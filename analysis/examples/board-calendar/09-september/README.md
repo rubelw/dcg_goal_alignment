@@ -1,0 +1,61 @@
+# September · Review annual goals and draft school assignments
+
+**Board discussion · Fictional rehearsal.** [Monthly index](../README.md)
+
+## Session handoff and preparation
+
+**Incoming:** August draft and existing Board records. **Lead:** Superintendent. **Output:** goal and assignment crosswalk. **Due:** September review.
+
+- [ ] Retrieve the [previous packet](../08-august/README.md) and confirm which items are open.
+- [ ] Attach the evidence and label its period, source and limits. Fill the form below before the session.
+- [ ] Confirm who presents, who records, and whether the item is posted for action or discussion.
+- [ ] Save the output and carry the assignment to the [next packet](../10-october/README.md).
+
+## Timed agenda · 35 minutes
+
+| Time | Lead and activity |
+|---|---|
+| 0–5 min | Facilitator confirms purpose and prior assignment. |
+| 5–15 min | Superintendent presents the completed input and its limits. |
+| 15–27 min | Members discuss the questions below. |
+| 27–35 min | Recorder captures goal and assignment crosswalk and confirms the owner and next review. |
+
+## Prepare the input
+
+Staff complete one row per item and attach the source, reporting period and evidence limits. Use the [example SIAC packet](../siac-example.md) where committee input applies.
+
+| Goal owner | approved outcome | building contribution | first report |
+|---|---|---|---|
+| | | | |
+
+## Filled example using the same form
+
+| Goal owner | approved outcome | building contribution | first report |
+|---|---|---|---|
+| Teaching and Learning | District reading draft pending February action | Grade 3: 70% → 74% | June scorecard |
+
+## Read-aloud script
+
+1. **President or workshop facilitator:** “Today’s purpose is to review annual goals and draft school assignments. Let’s start with the evidence.”
+2. **President or facilitator:** “Walk us through the district goal, the department contribution and one building target.”
+3. **Teaching and Learning lead:** “We can provide common reading measures. The example principal proposes 74% from a 70% baseline. The fictional Board vote comes in February. In a recurring cycle, place a ready district goal on the next appropriate action agenda.”
+4. **Board member:** “Which principal contribution is measurable and within the school’s control?”
+5. **President or facilitator:** “What should go into the record, who owns it, and when will we see it again?”
+
+For any separately posted action, use the playbook’s motion and minutes templates. This practice checkpoint supplies no additional vote.
+
+## Example discussion questions
+
+- Which principal contribution is measurable and within the school’s control?
+- What evidence would change the recommendation?
+- What should the designated owner bring to the next review?
+
+## Completed example output
+
+Draft building contribution: grade 3 reading 70% to 74%. Teaching and Learning provides comparable measures. See the February action for this example’s actual simulated approval.
+
+Record the outcome in the meeting notes or minutes as appropriate. Add applicable assignments to the [action tracker template](../../../guides/dcg-goal-alignment-playbook.md#action-tracker).
+
+**Sample record:** Send draft building assignments and evidence questions to October.
+
+If the recurring cycle is ready for posted action, use the [completed September approval example](early-approval-example.md).

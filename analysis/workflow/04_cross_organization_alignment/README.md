@@ -1,0 +1,27 @@
+# Step 4 — Cross-organization alignment
+
+**Reviewed:** November 26, 2026. Sources and status are listed in the Step 3 inventories. “Aligned” below means a subject-level relationship in the documents; it does not imply shared authority, a formal partnership, or agreement to act together.
+
+## Crosswalk
+
+| Community priority / source | Related DCG direction | Status | Evidence-based interpretation and follow-up |
+|---|---|---|---|
+| Grimes: quality-of-life amenities, community, services; Grimes 2050 covers housing, transportation, infrastructure, and future growth. | Community (D); environments/systems/operations (E); facilities and enrollment planning. | **Complementary** | These are city responsibilities and community context. Share enrollment/capacity assumptions and safety/access concerns through appropriate public processes; DCG does not control land use, streets, or city services. |
+| Grimes: Highway 44, annexation, development, trails/recreation, infrastructure priorities. | Student/family access, facilities, enrollment scenarios, partnerships. | **Potential dependency; coordination opportunity** | Growth, roads, and trail work can affect student travel and enrollment forecasts. Verify project geography, timing, and any formal coordination before stating a direct partnership. |
+| Dallas Center: preserve small-town character; orderly growth at a pace service capacity can support; diverse housing, sidewalks/parks, downtown, infrastructure. | Student enrollment, facilities capacity, family/community, transportation/access. | **Complementary with different growth assumptions** | The City plan expressly favors managed growth and quality of life. This is not a conflict with DCG’s goals; it is a reason to use low/base/high enrollment and housing scenarios rather than assume rapid uniform growth. |
+| Dallas Center: county road coordination and service infrastructure. | Facilities, transportation and student access; financial and operations planning. | **Complementary / possible coordination** | Dallas Center’s plan calls for coordination with Dallas County on shared roadway maintenance/capital needs. DCG may be an interested stakeholder for school routes and facility access, but a district role or agreement is not documented. |
+| Dallas County: public stewardship, efficient service, land-use plan/zoning update, economic vitality, clear public communication (FY27 budget adopted April 21, 2026; its budget document's “Challenges & Opportunities” are context, not a separate strategic plan). | Governance, finance, enrollment, community, facilities. | **Complementary; planning status varies** | Themes overlap, but the Board of Supervisors and DCG retain distinct authority. The county’s 20-year plan is in development; use its engagement process to submit district evidence and needs. |
+| Dallas County: comprehensive-plan update aims for a 20-year vision and plans for land use, housing, transportation, economic development, conservation, and facilities. | Board long-range planning and district capacity/facilities scenarios. | **Coordination opportunity** | Plan is not yet adopted. DCG can monitor drafts and provide input; do not present county goals as settled or as shared district commitments. |
+| DCG: learning, student supports, workforce, community, environments/systems/operations. | All proposed Board outcome areas. | **Direction available; outcome framework incomplete in reviewed sources** | The roadmap supplies direction, but separately documented Board outcomes, measures, baselines, targets, owners, and review cadence were not located. Verify Board records before concluding no such goals exist. |
+
+## Main findings
+
+1. **Shared themes:** student/family well-being, quality of life, community connection, infrastructure/facility planning, safe movement, responsible public-resource stewardship, and adapting to growth.
+2. **Different growth horizons and priorities:** Grimes’ plan is called Grimes 2050; Dallas Center’s 2022 plan uses a 20-year planning period and emphasizes managed growth and small-town character; Dallas County is developing a 20-year plan; DCG’s roadmap is strategic direction, while the supplied superintendent goals are annual. These horizons should be compared as context, not collapsed into a single schedule.
+3. **No documented direct contradiction found** among the reviewed priority statements. Potential tension is a planning assumption to test: development, service capacity, and enrollment may change at different rates across the district boundary.
+4. **No formal intergovernmental agreement or shared goal** was located in these sources. Any joint work needs authorization and a documented owner from each organization.
+5. **Next evidence to collect:** final adopted FY27 County budget; completed County Comprehensive Plan; current city annual priorities and amendments; DCG Board resolutions/minutes defining goals; current district enrollment and facilities forecasts; and public comments/SIAC records relevant to long-range needs.
+
+## Method note
+
+IASB guidance supports Board-level student-learning goals, shared vision, student-learning accountability, district culture/staff, policy/legal, fiscal responsibility, and community advocacy/engagement. It is professional guidance, not law. The proposed DCG outcomes in Step 5 use these recurring governance domains while remaining subject to DCG needs assessment and Board/community choice. See [IASB Standards for Effective School Boards](https://www.ia-sb.org/toolbox/standards-for-effective-school-boards).

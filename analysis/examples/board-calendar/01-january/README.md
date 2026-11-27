@@ -1,0 +1,75 @@
+# January · Hold the interim check and review criteria
+
+**Workshop · Fictional rehearsal.** [Monthly index](../README.md)
+
+## Session handoff and preparation
+
+**Incoming:** December request and draft scorecard. **Lead:** Superintendent. **Output:** revised return packet. **Due:** February 12, 2027 action.
+
+- [ ] Retrieve the [previous packet](../12-december/README.md) and confirm which items are open.
+- [ ] Attach the evidence and label its period, source and limits. Fill the form below before the session.
+- [ ] Confirm who presents, who records, and whether the item is posted for action or discussion.
+- [ ] Save the output and carry the assignment to the [next packet](../02-february/README.md).
+
+## Timed agenda · 35 minutes
+
+| Time | Lead and activity |
+|---|---|
+| 0–5 min | Facilitator confirms purpose and prior assignment. |
+| 5–15 min | Superintendent presents the completed input and its limits. |
+| 15–27 min | Members discuss the questions below. |
+| 27–35 min | Recorder captures revised return packet and confirms the owner and next review. |
+
+## Prepare the input
+
+Staff complete one row per item and attach the source, reporting period and evidence limits. Use the [example SIAC packet](../siac-example.md) where committee input applies.
+
+| Measure | interim result | action | owner | next check |
+|---|---|---|---|---|
+| | | | | |
+
+## Filled example using the same form
+
+| Measure | interim result | action | owner | next check |
+|---|---|---|---|---|
+| Reading access | Participation baseline pending | Add participation measure | Teaching and Learning | June 2027 |
+
+## Read-aloud script
+
+1. **President or workshop facilitator:** “Today’s purpose is to hold the interim check and review criteria. Let’s start with the evidence.”
+2. **President or facilitator:** “Show the baseline and interim indicator. Confirm the evidence and criteria already agreed for this cycle.”
+3. **Superintendent:** “We added intervention participation to the draft scorecard in response to SIAC-01. The 77% district reading target is still proposed. SIAC-02 remains open while staff confirm comparable math and science measures.”
+4. **Board member:** “What would we change now if progress is off pace?”
+5. **President or facilitator:** “What should go into the record, who owns it, and when will we see it again?”
+
+For any separately posted action, use the playbook’s motion and minutes templates. This practice checkpoint supplies no additional vote.
+
+## Example discussion questions
+
+- What would we change now if progress is off pace?
+- What evidence would change the recommendation?
+- What should the designated owner bring to the next review?
+
+## Completed example output
+
+Example January 13 checkpoint: add intervention participation to the progress review and confirm which criteria the evaluator will use.
+
+Record the outcome in the meeting notes or minutes as appropriate. Add applicable assignments to the [action tracker template](../../../guides/dcg-goal-alignment-playbook.md#action-tracker).
+
+**SIAC handoff:** Refer to [SIAC-01 and SIAC-02](../siac-example.md#recommendation-log) and carry their IDs into the next packet.
+
+Use the [evaluation record](../../../guides/integrating-with-current-evaluation.md#copyable-evaluation-record) for the agreement, interim feedback or year-end evidence.
+
+**Sample record:** Deliver revised packet for February 12.
+
+## Recurring science case · interim review
+
+Use the [September decision](../09-september/early-approval-example.md) and October implementation notes. **Teaching and Learning lead:** “The common check was 81% against an 82% checkpoint. It helps us decide what to reteach.” **High school principal:** “I’ll add two data interpretation practice sessions and bring student work to our six-week review.” **Superintendent:** “Keep the 84% spring target. Record the added support and continue tracking makeups for REC-SCI-01.” The secretary records the progress report. The designated evaluator records feedback separately. No new vote is part of this interim example.
+
+### January 2029 follow-up · SCI-05
+
+**Fictional staff review.** Following the [November checkpoint](../11-november/README.md#recurring-science-case--november-follow-up), the same 75 students worked with a new data set. Sixty-one (81.3%) met the classroom benchmark, compared with 60 of 75 (80%) in November. This measures classroom reasoning with unfamiliar data.
+
+**Principal:** “Sixty-one students met the benchmark on the unfamiliar data task. We’ll keep data interpretation in regular instruction and use the student work to identify who still needs practice.”
+
+**Recorded disposition:** SCI-05 is closed. The principal retains the scored work, rubric and participation count in the authorized district system. The public summary carries aggregate results. This staff check adds no Board vote.

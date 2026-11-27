@@ -1,0 +1,61 @@
+# May · Review SIAC recommendations and prepare evaluation evidence
+
+**Workshop · Fictional rehearsal.** [Monthly index](../README.md)
+
+## Session handoff and preparation
+
+**Incoming:** April notes and SIAC evidence. **Lead:** SIAC liaison and designated evaluator. **Output:** recommendation disposition and evidence inventory. **Due:** June 2027 review.
+
+- [ ] Retrieve the [previous packet](../04-april/README.md) and confirm which items are open.
+- [ ] Attach the evidence and label its period, source and limits. Fill the form below before the session.
+- [ ] Confirm who presents, who records, and whether the item is posted for action or discussion.
+- [ ] Save the output and carry the assignment to the [next packet](../06-june/README.md).
+
+## Timed agenda · 35 minutes
+
+| Time | Lead and activity |
+|---|---|
+| 0–5 min | Facilitator confirms purpose and prior assignment. |
+| 5–15 min | SIAC liaison and designated evaluator presents the completed input and its limits. |
+| 15–27 min | Members discuss the questions below. |
+| 27–35 min | Recorder captures recommendation disposition and evidence inventory and confirms the owner and next review. |
+
+## Prepare the input
+
+Staff complete one row per item and attach the source, reporting period and evidence limits. Use the [example SIAC packet](../siac-example.md) where committee input applies.
+
+| Recommendation | evidence | staff response | pending information |
+|---|---|---|---|
+| | | | |
+
+## Filled example using the same form
+
+| Recommendation | evidence | staff response | pending information |
+|---|---|---|---|
+| SIAC-01 protect intervention access | Participation and proficiency | Add both to June review | Confirm comparable participation |
+
+## Read-aloud script
+
+1. **President or workshop facilitator:** “Today’s purpose is to review SIAC recommendations and prepare evaluation evidence. Let’s start with the evidence.”
+2. **President or facilitator:** “Summarize SIAC themes. Identify which evidence belongs in the district scorecard and which goes to the designated evaluator.”
+3. **SIAC liaison:** “SIAC-01 is reflected in the June scorecard. SIAC-02 still needs comparable tested grades and participation data. The evaluator will receive the individual evidence through the district’s established process.”
+4. **Board member:** “Which recommendations should change next year’s goals?”
+5. **President or facilitator:** “What should go into the record, who owns it, and when will we see it again?”
+
+For any separately posted action, use the playbook’s motion and minutes templates. This practice checkpoint supplies no additional vote.
+
+## Example discussion questions
+
+- Which recommendations should change next year’s goals?
+- What evidence would change the recommendation?
+- What should the designated owner bring to the next review?
+
+## Completed example output
+
+Carry achievement and intervention access forward. Prepare an aggregate June report and separate evaluation evidence for the designated evaluator.
+
+Record the outcome in the meeting notes or minutes as appropriate. Add applicable assignments to the [action tracker template](../../../guides/dcg-goal-alignment-playbook.md#action-tracker).
+
+**SIAC handoff:** Refer to [SIAC-01 and SIAC-02](../siac-example.md#recommendation-log) and carry their IDs into the next packet.
+
+**Sample record:** Carry both dispositions to June and identify what to report back to SIAC.

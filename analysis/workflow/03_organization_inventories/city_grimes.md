@@ -1,0 +1,16 @@
+# Step 3A — City of Grimes inventory
+
+**Reviewed:** November 26, 2026  
+**Authority:** City Council / Mayor; municipal priorities do not set DCG policy.  
+**Sources:** [Grimes Strategic Plan](https://www.grimesiowa.gov/461/Strategic-Plan), [Policy Agenda](https://www.grimesiowa.gov/462/Policy-Agenda), [Management Agenda](https://www.grimesiowa.gov/463/Management-Agenda), [Major Projects](https://www.grimesiowa.gov/465/Major-Projects), [Grimes 2050 Comprehensive Plan process/adoption](https://grimesiowa.gov/482/Grimes-2050-Comprehensive-Plan-Process).
+
+**Source metadata:** The City describes an annual planning cycle aligned with its July–June fiscal year. The web overview does not display a publication/adoption date for the current agenda pages; a separate 2025–2026 plan is linked from a City news item, so the precise period of the currently displayed pages should be confirmed. The City Council is identified as decision-maker for policy direction; implementation ownership varies by item. The broad goals page does not provide baselines, numeric targets, or outcome measures for each goal.
+
+| Source direction | Status / time | Relevant content | Possible DCG relevance (inference only) |
+|---|---|---|---|
+| City strategic goals | City page describes recurring annual planning; current page’s individual agendas are organized by policy, management, in-progress work, and major projects. | Expanded quality-of-life amenities; exceptional services/high-performing organization; strong community; beautiful, vibrant community. The City says priorities are set for the coming fiscal year and initiatives may span multiple years. | Shared community context around quality of life, public services, and community engagement; no direct education obligation is stated. |
+| Grimes 2050 Comprehensive Plan | City says Council adopted it December 16, 2025, after public engagement; 25-year community-planning horizon. | Framework for housing, transportation, infrastructure, and future growth/development; implementation tracker. | Growth and housing patterns can inform district enrollment/capacity scenarios. The school district does not control City land-use decisions. |
+| Published annual policy agenda | Annual agenda; City page reviewed November 26, 2026. | Highway 44 widening and public engagement; Brenton Slough partnership consideration; expanded communications; alternate revenue sources; annexation strategy; recreation-field optimization; law enforcement contract; utility rates; economic development tools; major development support. | Possible coordination topics include transportation safety, trails/recreation, development projections, and communications where mutually agreed. |
+| Management agenda / projects | Agenda describes work in progress or requiring Council consideration; some items are explicitly subject to change. | Infrastructure upgrades, corridor development, safety planning, stormwater, parks, beautification, and city services. | Consider in facilities/access discussions and demographic assumptions; do not infer a school-city partnership. |
+
+**Evidence gaps:** Preserve the date and version of annual agendas when using them. Confirm the latest FY agenda and any amendments before making a current-year comparison. The city’s broad goals should not be confused with every work item in the annual agenda.
