@@ -39,6 +39,7 @@ The schools could ask families what makes it hard to get to school. Then the sch
 | I want to… | Go here |
 |---|---|
 | Plan a first talk | [First meeting guide](analysis/guides/launch-your-first-cycle.md) |
+| Learn how the Board sets goals and does its work | [Draft Board handbook](analysis/guides/dcg-board-handbook.md) |
 | See what to say at a meeting | [Meeting plans by month](analysis/examples/board-calendar/README.md) |
 | Use the forms our schools already have | [How to use the current staff review forms](analysis/guides/integrating-with-current-evaluation.md) |
 | Copy a form to make a plan | [Blank goal and review forms](analysis/guides/live-cycle-working-packet.md) |
