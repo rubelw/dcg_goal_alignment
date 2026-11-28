@@ -86,3 +86,11 @@ This fictional record follows the [September science approval](../examples/board
 | High school principal · evaluator to confirm | Move the fictional grade 10 measure from 76% to 80%. Review explanations with teachers and offer makeups. | Add two data interpretation sessions and review student work after six weeks. Keep the target recorded as agreed. | School reached 79%. Carry the instructional response into July and bring a verified new cohort baseline to August planning. |
 
 The Board scorecard carries aggregate outcomes and participation. The designated evaluator reviews individual contributions, support and feedback under the current district instrument.
+
+For the full superintendent review, see the [fictional year-end evaluation](../examples/board-calendar/06-june/superintendent-evaluation-example.md). The single-goal records here supply evidence for that broader review.
+
+## Set the calendar and share feedback
+
+At the year-end conference, talk about the district’s long-range direction, agree on what the superintendent should improve, and set next year’s two or three proposed leadership goals and the evidence of success. Confirm the instrument and criteria before the period they cover. Use regular superintendent updates and schedule a quarterly or midyear conversation for feedback and needed Board support.
+
+When a new Board member joins, the president and superintendent review the goals, leadership standards, forms and review dates with them. In early spring, confirm the year-end process and contract timeline. The full review includes self-assessment, individual Board input, review of all ten leadership standards and goal progress, and a written Board summary discussed with the superintendent. Use the district’s process for the final evaluation and personnel record. [IASB sample calendar](https://www.ia-sb.org/docs/default-source/learning-hub/_suptevalfeb25_26-resources.pdf#page=21)

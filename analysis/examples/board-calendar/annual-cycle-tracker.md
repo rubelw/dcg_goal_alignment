@@ -107,3 +107,7 @@ See the [completed September approval example](09-september/early-approval-examp
 | SCI-04 | [June 2029 makeup review](06-june/README.md#june-2029-makeup-review--sci-04): 812/820 tested, including eight completions in the added window. | Closed. Superintendent retains the added window in the example schedule. SIAC liaison receives the summary for the next committee report. |
 
 This finishes the recurring science worked example. For a new cycle, use the [copyable cycle record](#copyable-cycle-record) with current measures, owners and meeting dates.
+
+## Fit the superintendent review into the year
+
+In late spring or summer, the Board and superintendent review the last evaluation, confirm district direction and agree on two or three focused leadership goals. Before the cycle begins, confirm the instrument, standards, criteria and review dates. Use brief weekly or monthly updates and set a quarterly or midyear feedback conversation. When new members join, review the goals, forms and standards with them. In early spring, the president confirms the year-end process and contract timing. Use the [complete June evaluation rehearsal](06-june/superintendent-evaluation-example.md) for the self-assessment, Board feedback, written summary and new goals. The February case illustrates a later fictional goal decision. [IASB calendar](https://www.ia-sb.org/docs/default-source/learning-hub/_suptevalfeb25_26-resources.pdf#page=21)

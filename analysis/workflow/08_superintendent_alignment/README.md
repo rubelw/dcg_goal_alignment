@@ -13,8 +13,17 @@ During 2026–2027, guide Phase I design, bidding, and construction start within
 **Goal 3 — Enrollment and fiscal resilience**  
 By June 2027, present a Board-reviewed multi-year enrollment and financial forecast with documented assumptions and low/base/high scenarios. Recommend financial indicators and thresholds for Board decision, and show how resource options could affect student learning, student supports, workforce, programs, and facilities. Use verified data and identify decisions that remain with the Board.
 
-**Goal 4 (optional, only if Board selects it) — Student outcomes and support evidence**  
-By June 2027, recommend a small set of Board-approved learning and student-support indicators with definitions, verified baselines, disaggregation, reporting dates, and proposed targets for Board consideration. This can be incorporated into Goal 1 if the Board prefers to keep the superintendent goal set to three goals.
+## Connect the three goals to leadership growth
+
+These are sample growth commitments for discussion. The Board and superintendent agree on the final goals, how to judge progress, and what support the Board will provide. Review the Iowa Standards for School Leaders across the full evaluation, including standards that are outside these three goals.
+
+| Draft goal | Examples of relevant Iowa leadership standards | What the superintendent will improve and show |
+|---|---|---|
+| 1. Strategic outcomes | 4. Curriculum, Instruction and Assessment. 6. Professional Capacity. 10. School Improvement. | Improve how early school leaders get feedback and support. By midyear, bring one documented review and support decision for each participating school. Include student learning and support measures, participation, and evidence of what changed. |
+| 2. Facilities | 5. Community of Care and Support. 9. Operations and Management. | Improve how project decisions account for disruption to learning and access. Bring monthly risk reviews and show how staff responded, including any support or decisions needed from the Board. |
+| 3. Enrollment and fiscal resilience | 3. Equity and Cultural Responsiveness. 9. Operations and Management. | Improve how resource recommendations explain tradeoffs for students. By year end, present comparable scenarios and show how each affects learning and support access. Ask the Board to clarify service protections before choosing an option. |
+
+The role examples above complement the district scorecard. The evaluator reviews leadership actions and growth against the agreed criteria. See the [complete superintendent evaluation](../../examples/board-calendar/06-june/superintendent-evaluation-example.md) and [IASB sample evaluation guide](https://www.ia-sb.org/docs/default-source/learning-hub/_suptevalfeb25_26-resources.pdf#page=15).
 
 All targets, measures, and evaluation criteria require Board/superintendent agreement and verified DCG data. Professional growth/evaluation provisions must be checked against current Policy 302.05 and applicable current requirements.
 
@@ -24,8 +33,8 @@ All targets, measures, and evaluation criteria require Board/superintendent agre
 
 | Proposed long-range Board outcome | Current supplied goal support | Draft refined goal support | Final alignment summary / remaining gap |
 |---|---|---|---|
-| Student learning and readiness | Goal 1 broadly; Goal 3 protection of education quality | Goals 1 and optional 4 | **Partial.** Map roadmap learning direction to student outcome indicators, baselines, targets, and reporting. |
-| Well-being, belonging, and equitable access | Goal 1 broadly; Goal 3 says protect student services | Goals 1 and optional 4; Goal 3 guardrails | **Partial.** Student support access, safety/belonging, and response outcomes need explicit measures. |
+| Student learning and readiness | Goal 1 broadly; Goal 3 protection of education quality | Goal 1 | **Partial.** Map roadmap learning direction to student outcome indicators, baselines, targets, and reporting. |
+| Well-being, belonging, and equitable access | Goal 1 broadly; Goal 3 says protect student services | Goal 1 and Goal 3 guardrails | **Partial.** Student support access, safety/belonging, and response outcomes need explicit measures. |
 | Excellent and sustainable workforce | Goal 1 staff development; Goal 3 staffing review | Goals 1 and 3 | **Partial.** Add verified recruitment, retention, development, or staff experience measures as appropriate. |
 | Relevant programs and adaptable learning | Goal 1 continuous improvement; Goal 3 program review | Goals 1 and 3 | **Partial.** Identify program/pathway access and student impact evidence. |
 | Financial and program resilience | Goal 3 directly | Goal 3 | **Direct area, incomplete criteria.** Define forecast horizon, scenarios, baseline, indicators, thresholds, and student-outcome guardrails. |

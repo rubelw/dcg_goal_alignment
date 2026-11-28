@@ -109,3 +109,5 @@ Of the 30 trial makeup completions, eight occurred in the additional window. Ove
 [Final case disposition](../annual-cycle-tracker.md#completed-science-case-disposition)
 
 For a broader strategy close, use the [June governance scorecard](../../framework-coverage/README.md#june-governance-scorecard) to review goal ownership, evidence and SIAC follow-through.
+
+[Complete fictional superintendent evaluation](superintendent-evaluation-example.md) shows the self-assessment, Board feedback, all ten standards, written summary and next year’s goals.

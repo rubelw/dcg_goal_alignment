@@ -56,6 +56,21 @@ For each annual superintendent goal, use a crosswalk with: (1) the Board outcome
 5. **Review progress annually in public.** Compare results with baselines and targets, discuss differences among student groups, identify risks and needed Board decisions, and document changes to strategies or priorities.
 6. **Refresh the multi-year plan.** At least every 3–5 years, revisit the strategy with updated needs assessment and community input. Keep the 25-year outcomes stable when they remain useful; revise them when evidence, conditions, or community expectations materially change.
 
+## How the 25-year vision fits IASB guidance
+
+Keep 2051 as the proposed long-range direction. Review the evidence each year and use the rolling three- to five-year plan to decide what to work on next. The 25-year span and the specific AI, tax and funding ambitions are project choices. IASB supplies guidance on shared vision, student learning, roles and oversight. [IASB Standards for Effective School Boards](https://www.ia-sb.org/toolbox/standards-for-effective-school-boards)
+
+| IASB Board standard | How to apply it in this framework |
+|---|---|
+| Visionary team | The Board and superintendent revisit district direction and the last evaluation before agreeing on next year's work. The Board sets outcomes and checks progress. Staff lead implementation. |
+| Student learning | Keep learning and equitable access visible in the annual scorecard. Review comparable achievement, participation and support data alongside longer-term readiness measures. |
+| District culture | Give staff time and support to learn and improve. Ask administrators to show what support reached schools and how they used it. |
+| Policy and legal | Use current district policy, evaluation criteria and the applicable meeting process. Keep public aggregate reports and individual evaluation materials in their proper records. |
+| Fiscal responsibility | Link the budget and forecast to the rolling goals. Examine service effects, risks and facilities needs before making resource decisions. |
+| Advocacy | Listen to families, students and staff. Report back on their recommendations and identify when a city, county or state decision affects district work. |
+
+The annual superintendent review connects two or three agreed leadership goals to Iowa’s leadership standards and also considers all ten standards. At year end, the Board and superintendent use the evaluation to clarify growth, support and the next annual goals. [IASB evaluation calendar](https://www.ia-sb.org/docs/default-source/learning-hub/_suptevalfeb25_26-resources.pdf#page=21) · [Worked evaluation](../examples/board-calendar/06-june/superintendent-evaluation-example.md)
+
 ## Cross-organization alignment
 
 The district’s long-range direction should consider community priorities and opportunities to coordinate, while preserving the distinct authority and responsibilities of school districts, cities, and counties. Official source inventories for Grimes, Dallas Center, and Dallas County are now in the [step-by-step workflow](../workflow/03_organization_inventories). They identify contextual overlaps and planning opportunities but do not establish a formal shared goal or partnership. Dallas County's FY27 budget was adopted April 21, 2026; its 20-year plan is in development. Dallas Center's 2022 plan is adopted; Grimes' adopted Grimes 2050 plan and recurring annual priorities have different horizons. Recheck those statuses before future updates.

@@ -1,0 +1,237 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="2627" viewBox="0 0 1100 2627" role="img" aria-labelledby="title desc">
+<title id="title">School goal use case with inputs, decisions, and outputs</title>
+<desc id="desc">Inputs and people are on the left, workflow and decision diamonds in the middle, and records and follow-up steps on the right. Decisions test whether the starting number is ready, whether the Board approves, whether progress can be judged, and whether the goal is on track. The Board agrees on a linked superintendent goal, reviews interim evidence, and prepares in early spring for the formal review, including self-reflection and whole-Board feedback.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#426389"/></marker></defs>
+<g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="1100" height="2627" rx="12" fill="#edf2f8" stroke="#edf2f8"/>
+<text x="24" y="42" font-size="31" fill="#17335a" font-weight="700" text-anchor="start">How Board objectives guide the superintendent’s work</text>
+<text x="24" y="75" font-size="17" fill="#17335a" font-weight="400" text-anchor="start">Fictional Codex use case · People provide evidence and make decisions. Codex asks questions and drafts records.</text>
+<text x="24" y="102" font-size="17" fill="#17335a" font-weight="400" text-anchor="start">Recurring cycle shown · The first fictional case used February approval. Confirm local dates and requirements.</text>
+<text x="157" y="139" font-size="17" fill="#17335a" font-weight="700" text-anchor="middle">INPUTS AND PEOPLE</text>
+<text x="540" y="139" font-size="17" fill="#17335a" font-weight="700" text-anchor="middle">STEPS AND DECISIONS</text>
+<text x="927" y="139" font-size="17" fill="#17335a" font-weight="700" text-anchor="middle">OUTPUTS AND FOLLOW-UP</text>
+<rect x="24" y="164" width="269" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
+<text x="38" y="190" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">K + new community input</text>
+<text x="38" y="214" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Students, families, teachers,</text>
+<text x="38" y="236" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">support staff, and the School</text>
+<text x="38" y="258" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Improvement Advisory Committee</text>
+<text x="38" y="280" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">(SIAC) share needs.</text>
+<rect x="789" y="164" width="287" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
+<text x="803" y="190" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">A · Vision and milestone</text>
+<text x="803" y="214" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Save the draft visions, priority</text>
+<text x="803" y="236" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">milestone, and what people said. Use</text>
+<text x="803" y="258" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">A to pick a result to measure in Step</text>
+<text x="803" y="280" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">2.</text>
+<rect x="347" y="164" width="386" height="164" rx="12" fill="#e3effc" stroke="#9cb8d6"/>
+<text x="540" y="193" font-size="19" fill="#17335a" font-weight="700" text-anchor="middle">1. Draft or revisit the proposed vision</text>
+<text x="540" y="218" font-size="16" fill="#17335a" font-weight="400" text-anchor="middle">The Board president leads the workshop. Board</text>
+<text x="540" y="240" font-size="16" fill="#17335a" font-weight="400" text-anchor="middle">members draft ten visions for the proposed</text>
+<text x="540" y="262" font-size="16" fill="#17335a" font-weight="400" text-anchor="middle">25-year horizon and choose a proposed 3–5 year</text>
+<text x="540" y="284" font-size="16" fill="#17335a" font-weight="400" text-anchor="middle">milestone.</text>
+<line x1="734" y1="217" x2="786" y2="217" stroke="#426389" stroke-width="2.5"/><polygon points="786,217 779,213 779,221" fill="#426389"/>
+<line x1="540" y1="331" x2="540" y2="381" stroke="#426389" stroke-width="2.5"/><polygon points="540,381 536,374 544,374" fill="#426389"/>
+<line x1="295" y1="217" x2="333" y2="217" stroke="#426389" stroke-width="2.5"/><polygon points="333,217 326,213 326,221" fill="#426389"/>
+<rect x="24" y="384" width="269" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
+<text x="38" y="410" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">A + reports and local plans</text>
+<text x="38" y="434" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">The administrator brings district</text>
+<text x="38" y="456" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">figures. Cities and the county</text>
+<text x="38" y="478" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">share context and keep their own</text>
+<text x="38" y="500" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">authority.</text>
+<rect x="789" y="384" width="287" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
+<text x="803" y="410" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">B · Evidence record</text>
+<text x="803" y="434" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Ready: attach the source and number</text>
+<text x="803" y="456" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">to Step 3. Missing: log the gap,</text>
+<text x="803" y="478" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">owner, and due date. Return to Step 2</text>
+<text x="803" y="500" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">with the evidence.</text>
+<path d="M540 384L744 437L540 490L336 437Z" fill="#fff1d6" stroke="#9a6925" stroke-width="2"/>
+<text x="540" y="444" font-size="17" fill="#17335a" font-weight="700" text-anchor="middle">2. Is the starting number ready?</text>
+<text x="540" y="509" font-size="14" fill="#17335a" font-weight="400" text-anchor="middle">The administrator checks the source, date, who was</text>
+<text x="540" y="531" font-size="14" fill="#17335a" font-weight="400" text-anchor="middle">counted, and whether the measure fits the milestone.</text>
+<line x1="745" y1="437" x2="786" y2="437" stroke="#426389" stroke-width="2.5"/><polygon points="786,437 779,433 779,441" fill="#426389"/>
+<text x="765" y="427" font-size="13" fill="#17335a" font-weight="700" text-anchor="middle">Missing</text>
+<line x1="540" y1="568" x2="540" y2="601" stroke="#426389" stroke-width="2.5"/><polygon points="540,601 536,594 544,594" fill="#426389"/>
+<text x="597" y="583" font-size="13" fill="#17335a" font-weight="700" text-anchor="middle">Ready</text>
+<line x1="295" y1="437" x2="333" y2="437" stroke="#426389" stroke-width="2.5"/><polygon points="333,437 326,433 326,441" fill="#426389"/>
+<rect x="24" y="604" width="269" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
+<text x="38" y="630" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">A + B + choices and tradeoffs</text>
+<text x="38" y="654" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">The superintendent brings an annual</text>
+<text x="38" y="676" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">target, costs, service effects, and</text>
+<text x="38" y="698" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">a response to community and SIAC</text>
+<text x="38" y="720" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">input.</text>
+<rect x="789" y="604" width="287" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
+<text x="803" y="630" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">C · Board decision</text>
+<text x="803" y="654" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">The secretary saves the exact motion</text>
+<text x="803" y="676" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">and vote. Approved: use C in Step 4.</text>
+<text x="803" y="698" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Deferred or revised: update the</text>
+<text x="803" y="720" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">proposal and return to Step 3.</text>
+<path d="M540 604L744 657L540 710L336 657Z" fill="#fff1d6" stroke="#9a6925" stroke-width="2"/>
+<text x="540" y="664" font-size="17" fill="#17335a" font-weight="700" text-anchor="middle">3. Does the Board approve the goal?</text>
+<text x="540" y="729" font-size="14" fill="#17335a" font-weight="400" text-anchor="middle">The president leads discussion. Members weigh the</text>
+<text x="540" y="751" font-size="14" fill="#17335a" font-weight="400" text-anchor="middle">evidence and tradeoffs, then vote on posted action.</text>
+<line x1="745" y1="657" x2="786" y2="657" stroke="#426389" stroke-width="2.5"/><polygon points="786,657 779,653 779,661" fill="#426389"/>
+<text x="765" y="647" font-size="13" fill="#17335a" font-weight="700" text-anchor="middle">Deferred</text>
+<line x1="540" y1="788" x2="540" y2="821" stroke="#426389" stroke-width="2.5"/><polygon points="540,821 536,814 544,814" fill="#426389"/>
+<text x="597" y="803" font-size="13" fill="#17335a" font-weight="700" text-anchor="middle">Approved</text>
+<line x1="295" y1="657" x2="333" y2="657" stroke="#426389" stroke-width="2.5"/><polygon points="333,657 326,653 326,661" fill="#426389"/>
+<rect x="24" y="824" width="269" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
+<text x="38" y="850" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">C · Approved Board objective</text>
+<text x="38" y="874" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Example: 82% of tested third</text>
+<text x="38" y="896" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">graders meet the reading standard</text>
+<text x="38" y="918" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">by June.</text>
+<rect x="789" y="824" width="287" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
+<text x="803" y="850" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">D · Goal and review agreement</text>
+<text x="803" y="874" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Confirm the review form and criteria.</text>
+<text x="803" y="896" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Save the professional growth plan and</text>
+<text x="803" y="918" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">agreed targets. Use D to assign work</text>
+<text x="803" y="940" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">and check progress.</text>
+<rect x="347" y="824" width="386" height="164" rx="12" fill="#e3effc" stroke="#9cb8d6"/>
+<text x="540" y="853" font-size="19" fill="#17335a" font-weight="700" text-anchor="middle">4. Agree on a superintendent goal</text>
+<text x="540" y="878" font-size="16" fill="#17335a" font-weight="400" text-anchor="middle">Agree on the leader’s work, measures, evidence,</text>
+<text x="540" y="900" font-size="16" fill="#17335a" font-weight="400" text-anchor="middle">support, dates, and relevant Iowa Standards for</text>
+<text x="540" y="922" font-size="16" fill="#17335a" font-weight="400" text-anchor="middle">School Leaders (ISSL).</text>
+<line x1="734" y1="877" x2="786" y2="877" stroke="#426389" stroke-width="2.5"/><polygon points="786,877 779,873 779,881" fill="#426389"/>
+<line x1="540" y1="991" x2="540" y2="1041" stroke="#426389" stroke-width="2.5"/><polygon points="540,1041 536,1034 544,1034" fill="#426389"/>
+<line x1="295" y1="877" x2="333" y2="877" stroke="#426389" stroke-width="2.5"/><polygon points="333,877 326,873 326,881" fill="#426389"/>
+<rect x="24" y="1044" width="269" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
+<text x="38" y="1070" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">D · Goal and review agreement</text>
+<text x="38" y="1094" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">The superintendent names district</text>
+<text x="38" y="1116" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">and school owners. They confirm</text>
+<text x="38" y="1138" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">what support they need.</text>
+<rect x="789" y="1044" width="287" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
+<text x="803" y="1070" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">E · Staff assignments</text>
+<text x="803" y="1094" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Save each owner, action, due date,</text>
+<text x="803" y="1116" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">and expected evidence. Bring</text>
+<text x="803" y="1138" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">completed work and group results to</text>
+<text x="803" y="1160" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Step 6.</text>
+<rect x="347" y="1044" width="386" height="164" rx="12" fill="#e3effc" stroke="#9cb8d6"/>
+<text x="540" y="1073" font-size="19" fill="#17335a" font-weight="700" text-anchor="middle">5. Plan and do the work</text>
+<text x="540" y="1098" font-size="16" fill="#17335a" font-weight="400" text-anchor="middle">The district administrator supplies common</text>
+<text x="540" y="1120" font-size="16" fill="#17335a" font-weight="400" text-anchor="middle">tools. Principals lead the work. Teachers and</text>
+<text x="540" y="1142" font-size="16" fill="#17335a" font-weight="400" text-anchor="middle">support staff help students and track results.</text>
+<line x1="734" y1="1097" x2="786" y2="1097" stroke="#426389" stroke-width="2.5"/><polygon points="786,1097 779,1093 779,1101" fill="#426389"/>
+<line x1="540" y1="1211" x2="540" y2="1261" stroke="#426389" stroke-width="2.5"/><polygon points="540,1261 536,1254 544,1254" fill="#426389"/>
+<line x1="295" y1="1097" x2="333" y2="1097" stroke="#426389" stroke-width="2.5"/><polygon points="333,1097 326,1093 326,1101" fill="#426389"/>
+<rect x="24" y="1264" width="269" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
+<text x="38" y="1290" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">D + E + informal progress reports</text>
+<text x="38" y="1314" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">At agreed check-ins, the</text>
+<text x="38" y="1336" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">superintendent shares group</text>
+<text x="38" y="1358" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">results, leadership work, growth,</text>
+<text x="38" y="1380" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">and barriers.</text>
+<rect x="789" y="1264" width="287" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
+<text x="803" y="1290" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">F · Progress evidence</text>
+<text x="803" y="1314" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Comparable: use F in Step 7. Missing</text>
+<text x="803" y="1336" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">or changed: log the evidence needed,</text>
+<text x="803" y="1358" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">owner, and due date. Repeat Step 6.</text>
+<path d="M540 1264L744 1317L540 1370L336 1317Z" fill="#fff1d6" stroke="#9a6925" stroke-width="2"/>
+<text x="540" y="1324" font-size="17" fill="#17335a" font-weight="700" text-anchor="middle">6. Can the Board judge progress?</text>
+<text x="540" y="1389" font-size="14" fill="#17335a" font-weight="400" text-anchor="middle">Compare the new evidence with the measure,</text>
+<text x="540" y="1411" font-size="14" fill="#17335a" font-weight="400" text-anchor="middle">population, and review plan agreed in Step 4.</text>
+<line x1="745" y1="1317" x2="786" y2="1317" stroke="#426389" stroke-width="2.5"/><polygon points="786,1317 779,1313 779,1321" fill="#426389"/>
+<text x="765" y="1307" font-size="13" fill="#17335a" font-weight="700" text-anchor="middle">No</text>
+<line x1="540" y1="1448" x2="540" y2="1481" stroke="#426389" stroke-width="2.5"/><polygon points="540,1481 536,1474 544,1474" fill="#426389"/>
+<text x="597" y="1463" font-size="13" fill="#17335a" font-weight="700" text-anchor="middle">Yes</text>
+<line x1="295" y1="1317" x2="333" y2="1317" stroke="#426389" stroke-width="2.5"/><polygon points="333,1317 326,1313 326,1321" fill="#426389"/>
+<rect x="24" y="1484" width="269" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
+<text x="38" y="1510" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">D + F · Targets and work done</text>
+<text x="38" y="1534" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Example: 77% at midyear against</text>
+<text x="38" y="1556" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">79%. Check student results and</text>
+<text x="38" y="1578" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">evidence of superintendent follow-</text>
+<text x="38" y="1600" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">through.</text>
+<rect x="789" y="1484" width="287" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
+<text x="803" y="1510" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">G · Feedback and response</text>
+<text x="803" y="1534" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Save shared feedback and support,</text>
+<text x="803" y="1556" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">and the next check date. If off</text>
+<text x="803" y="1578" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">track, also name the change and</text>
+<text x="803" y="1600" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">owner. Use G in Step 8.</text>
+<path d="M540 1484L744 1537L540 1590L336 1537Z" fill="#fff1d6" stroke="#9a6925" stroke-width="2"/>
+<text x="540" y="1544" font-size="17" fill="#17335a" font-weight="700" text-anchor="middle">7. Is progress on track?</text>
+<text x="540" y="1609" font-size="14" fill="#17335a" font-weight="400" text-anchor="middle">The whole Board gives shared feedback 1–3 times a</text>
+<text x="540" y="1631" font-size="14" fill="#17335a" font-weight="400" text-anchor="middle">year. The superintendent explains changes and support</text>
+<text x="540" y="1653" font-size="14" fill="#17335a" font-weight="400" text-anchor="middle">needed.</text>
+<line x1="745" y1="1537" x2="786" y2="1537" stroke="#426389" stroke-width="2.5"/><polygon points="786,1537 779,1533 779,1541" fill="#426389"/>
+<text x="765" y="1527" font-size="13" fill="#17335a" font-weight="700" text-anchor="middle">No</text>
+<line x1="540" y1="1668" x2="540" y2="1701" stroke="#426389" stroke-width="2.5"/><polygon points="540,1701 536,1694 544,1694" fill="#426389"/>
+<text x="597" y="1683" font-size="13" fill="#17335a" font-weight="700" text-anchor="middle">Yes</text>
+<line x1="295" y1="1537" x2="333" y2="1537" stroke="#426389" stroke-width="2.5"/><polygon points="333,1537 326,1533 326,1541" fill="#426389"/>
+<rect x="24" y="1704" width="269" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
+<text x="38" y="1730" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">G + new report from schools</text>
+<text x="38" y="1754" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">The administrator and principal</text>
+<text x="38" y="1776" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">bring follow-up evidence. The</text>
+<text x="38" y="1798" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">superintendent explains what</text>
+<text x="38" y="1820" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">changed and what is still open.</text>
+<rect x="789" y="1704" width="287" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
+<text x="803" y="1730" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">H · Follow-up record</text>
+<text x="803" y="1754" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Example: 237 of 300 meet the standard</text>
+<text x="803" y="1776" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">at the six-week check. Feed H back to</text>
+<text x="803" y="1798" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Step 7 and include it at year-end.</text>
+<rect x="347" y="1704" width="386" height="164" rx="12" fill="#e3effc" stroke="#9cb8d6"/>
+<text x="540" y="1733" font-size="19" fill="#17335a" font-weight="700" text-anchor="middle">8. Check the next result</text>
+<text x="540" y="1758" font-size="16" fill="#17335a" font-weight="400" text-anchor="middle">Compare the follow-up with the plan. Keep what</text>
+<text x="540" y="1780" font-size="16" fill="#17335a" font-weight="400" text-anchor="middle">helps. If work is still off track, revise it and</text>
+<text x="540" y="1802" font-size="16" fill="#17335a" font-weight="400" text-anchor="middle">set a new check.</text>
+<line x1="734" y1="1757" x2="786" y2="1757" stroke="#426389" stroke-width="2.5"/><polygon points="786,1757 779,1753 779,1761" fill="#426389"/>
+<line x1="540" y1="1871" x2="540" y2="1921" stroke="#426389" stroke-width="2.5"/><polygon points="540,1921 536,1914 544,1914" fill="#426389"/>
+<line x1="295" y1="1757" x2="333" y2="1757" stroke="#426389" stroke-width="2.5"/><polygon points="333,1757 326,1753 326,1761" fill="#426389"/>
+<rect x="24" y="1924" width="269" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
+<text x="38" y="1950" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">D + G + Board policy</text>
+<text x="38" y="1974" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">In early spring, the president and</text>
+<text x="38" y="1996" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">superintendent bring the agreed</text>
+<text x="38" y="2018" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">review form, criteria, dates, and</text>
+<text x="38" y="2040" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">prior feedback.</text>
+<rect x="789" y="1924" width="287" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
+<text x="803" y="1950" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">I · Formal review plan</text>
+<text x="803" y="1974" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Confirm evidence, roles, and</text>
+<text x="803" y="1996" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">timeline. Use I with the</text>
+<text x="803" y="2018" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">superintendent’s self-reflection in</text>
+<text x="803" y="2040" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Step 10.</text>
+<rect x="347" y="1924" width="386" height="164" rx="12" fill="#e3effc" stroke="#9cb8d6"/>
+<text x="540" y="1953" font-size="19" fill="#17335a" font-weight="700" text-anchor="middle">9. Prepare for the formal review</text>
+<text x="540" y="1978" font-size="16" fill="#17335a" font-weight="400" text-anchor="middle">Confirm the form, policy, schedule, and how</text>
+<text x="540" y="2000" font-size="16" fill="#17335a" font-weight="400" text-anchor="middle">every Board member will contribute. Ask the</text>
+<text x="540" y="2022" font-size="16" fill="#17335a" font-weight="400" text-anchor="middle">superintendent for a self-reflection.</text>
+<line x1="734" y1="1977" x2="786" y2="1977" stroke="#426389" stroke-width="2.5"/><polygon points="786,1977 779,1973 779,1981" fill="#426389"/>
+<line x1="540" y1="2091" x2="540" y2="2141" stroke="#426389" stroke-width="2.5"/><polygon points="540,2141 536,2134 544,2134" fill="#426389"/>
+<line x1="295" y1="1977" x2="333" y2="1977" stroke="#426389" stroke-width="2.5"/><polygon points="333,1977 326,1973 326,1981" fill="#426389"/>
+<rect x="24" y="2144" width="269" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
+<text x="38" y="2170" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">C + D + F–I + self-reflection</text>
+<text x="38" y="2194" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Example: 83% against 82%. Bring</text>
+<text x="38" y="2216" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">student results, work completed,</text>
+<text x="38" y="2238" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">follow-up, and the superintendent’s</text>
+<text x="38" y="2260" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">contribution.</text>
+<rect x="789" y="2144" width="287" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
+<text x="803" y="2170" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">J · Year-end review</text>
+<text x="803" y="2194" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Share group results publicly. Keep</text>
+<text x="803" y="2216" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">the individual review and shared</text>
+<text x="803" y="2238" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">feedback in the approved record.</text>
+<text x="803" y="2260" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Carry growth priorities into Step 11.</text>
+<rect x="347" y="2144" width="386" height="164" rx="12" fill="#e3effc" stroke="#9cb8d6"/>
+<text x="540" y="2173" font-size="19" fill="#17335a" font-weight="700" text-anchor="middle">10. Assess the superintendent</text>
+<text x="540" y="2198" font-size="16" fill="#17335a" font-weight="400" text-anchor="middle">In late spring, the Board reviews results,</text>
+<text x="540" y="2220" font-size="16" fill="#17335a" font-weight="400" text-anchor="middle">leadership work, and growth using the agreed</text>
+<text x="540" y="2242" font-size="16" fill="#17335a" font-weight="400" text-anchor="middle">standards and criteria. It combines member input</text>
+<text x="540" y="2264" font-size="16" fill="#17335a" font-weight="400" text-anchor="middle">into shared feedback.</text>
+<line x1="734" y1="2197" x2="786" y2="2197" stroke="#426389" stroke-width="2.5"/><polygon points="786,2197 779,2193 779,2201" fill="#426389"/>
+<line x1="540" y1="2311" x2="540" y2="2361" stroke="#426389" stroke-width="2.5"/><polygon points="540,2361 536,2354 544,2354" fill="#426389"/>
+<line x1="295" y1="2197" x2="333" y2="2197" stroke="#426389" stroke-width="2.5"/><polygon points="333,2197 326,2193 326,2201" fill="#426389"/>
+<rect x="24" y="2364" width="269" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
+<text x="38" y="2390" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">J + staff and SIAC advice</text>
+<text x="38" y="2414" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">The superintendent recommends</text>
+<text x="38" y="2436" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">what to keep, revise, or stop. The</text>
+<text x="38" y="2458" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Board weighs results, needs, and</text>
+<text x="38" y="2480" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">resources.</text>
+<rect x="789" y="2364" width="287" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
+<text x="803" y="2390" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">K · Annual packet and handoff</text>
+<text x="803" y="2414" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Save decisions, scorecard, and open</text>
+<text x="803" y="2436" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">tasks. The liaison reports back to</text>
+<text x="803" y="2458" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">SIAC. Bring K and new input</text>
+<text x="803" y="2480" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">to next year’s Step 1.</text>
+<rect x="347" y="2364" width="386" height="164" rx="12" fill="#e3effc" stroke="#9cb8d6"/>
+<text x="540" y="2393" font-size="19" fill="#17335a" font-weight="700" text-anchor="middle">11. Decide what carries forward</text>
+<text x="540" y="2418" font-size="16" fill="#17335a" font-weight="400" text-anchor="middle">The Board acts on posted items. The secretary</text>
+<text x="540" y="2440" font-size="16" fill="#17335a" font-weight="400" text-anchor="middle">records decisions. Carry growth priorities</text>
+<text x="540" y="2462" font-size="16" fill="#17335a" font-weight="400" text-anchor="middle">forward and affirm new goals in summer.</text>
+<line x1="734" y1="2417" x2="786" y2="2417" stroke="#426389" stroke-width="2.5"/><polygon points="786,2417 779,2413 779,2421" fill="#426389"/>
+<line x1="295" y1="2417" x2="333" y2="2417" stroke="#426389" stroke-width="2.5"/><polygon points="333,2417 326,2413 326,2421" fill="#426389"/>
+<text x="24" y="2601" font-size="16" fill="#17335a" font-weight="400" text-anchor="start">Follow the arrows down. Match record letters A–K to later inputs. Next year starts with K and fresh community input.</text>
+</g>
+</svg>

@@ -56,9 +56,10 @@ These are planning windows. The [month-by-month meeting packets](../examples/boa
 
 ## How to review the superintendent
 
-- **Start of cycle.** For each annual goal, the Board and superintendent write down the district priority it supports, the superintendent’s role, the starting result, the target, the evidence they will review, the support needed, and the review dates. The superintendent identifies who will review each administrator’s or principal’s work.
-- **Midyear.** The Board reviews aggregate district results at its scheduled checkpoint. The designated evaluator records feedback about the individual leader’s work and any agreed changes in the evaluation record.
-- **Year-end.** Compare results with agreed targets. Review implementation evidence, the leader’s contribution, and the approved evaluation criteria. The Board completes the superintendent review under current policy, including applicable standards and professional growth. Designated supervisors follow the applicable process for other administrators.
+- **Start of cycle.** For each annual goal, the Board and superintendent write down the district priority it supports, the superintendent’s role, the starting result, the target, the evidence they will review, the support needed, and the review dates. Confirm the evaluation form, criteria, relevant Iowa Standards for School Leaders, and professional growth plan before the review period. The superintendent identifies who will review each administrator’s or principal’s work.
+- **Informal check-ins.** Review districtwide results, evidence of the superintendent’s work, and progress on professional growth. IASB suggests shared feedback from the whole Board one to three times a year. Record the feedback, support, and next check date.
+- **Early spring.** Confirm the evaluation form, Board policy, schedule, and how all Board members will contribute. Ask the superintendent to prepare a self-reflection.
+- **Formal year-end review.** Use the superintendent’s self-reflection, agreed criteria, district results, evidence of the leader’s work, and professional growth. Combine members’ input into shared Board feedback. Carry growth priorities into the next goal-setting cycle. Designated supervisors follow the applicable process for other administrators.
 - **Keep the right record.** Use public Board materials for aggregate district results and Board actions. Route individual evaluation materials through the approved evaluator and district records process.
 
 **DCG policy check** — 302.05 and 303.06. Use the evaluation record below to follow the same goal from the start of the year through the final review.
@@ -111,7 +112,7 @@ Public sources consulted November 27, 2026. The examples informed the handbook�
 | Source and location | What it informed |
 | --- | --- |
 | [DCG School Board page](https://dcgschools.com/school-board/) and [DCG Strategic Roadmap](https://dcgschools.com/dallas-center-grimes-csd-strategic-plan/) | Official publication location to consider and district planning context. Confirm any internal handbook and current policy versions with the secretary. |
-| [Iowa Association of School Boards standards](https://www.ia-sb.org/toolbox/standards-for-effective-school-boards) and [superintendent evaluation resources, annual cycle](https://www.ia-sb.org/docs/default-source/learning-hub/_suptevalfeb25_26-resources.pdf#page=21) | Board direction, oversight and an annual evaluation rhythm. |
+| [Iowa Association of School Boards standards](https://www.ia-sb.org/toolbox/standards-for-effective-school-boards) and [superintendent evaluation resources, annual cycle](https://www.ia-sb.org/docs/default-source/learning-hub/_suptevalfeb25_26-resources.pdf#page=3) | Board direction, oversight and an annual evaluation rhythm. |
 | [Iowa City Community School District, superintendent evaluation procedure](https://www.iowacityschools.org/our-district/school-board/board-policies/board-policies-details/~board/board-policies/post/3025g1-superintendent-evaluation-process) | Link the evaluation steps directly to the policy. |
 | [Community High School District 128, Illinois, September 29, 2025 Board packet](https://manuals.boardbook.org/Public/DownloadAgenda/3238?meeting=708703) | Connect strategic planning, yearly targets, the budget, and superintendent evaluation. |
 | [Lake Tahoe Unified School District, California, Board governance handbook](https://www.ltusd.org/district-link/board-of-education/board-governance-handbook) | Give members and residents a single public entry point. |

@@ -8,7 +8,7 @@
 
 ![School goal steps](analysis/guides/diagrams/school-goal-flow.svg)
 
-A big goal guides the work for years. Each year, the Board picks a step toward it. District and school leaders make a plan for that step. The Board checks what changed.
+The [draft 25-year vision](analysis/research/proposed-dcg-board-long-range-goal-framework.md) looks ahead to 2051. A big goal guides the work for years. Each year, the Board picks a step toward it. District and school leaders make a plan for that step. The Board checks what changed.
 
 ### How a meeting fits in
 
@@ -48,6 +48,36 @@ The schools could ask families what makes it hard to get to school. Then the sch
 
 **Real or practice?** The Iowa numbers are real. The sample meetings, votes, and future results are practice. The attendance plan is a draft.
 
+## Try the goal helper
+
+The helper asks one question at a time. The Board picks a goal. Staff make a plan. The helper writes down the answers so the next person can pick up the work.
+
+[Start the helper in Codex](analysis/guides/using-the-goal-assistant.md) · [See a finished reading example](analysis/examples/socratic-reading-goal.md)
+
+### Watch a practice run
+
+Watch a silent Codex chat example. Follow the whole chat as it scrolls. See what Codex asks, what the person types, and how Codex replies. Board members draft a 2051 vision for all ten areas first. Then the Board, superintendent, district administrator, and principal follow one reading goal. The numbers and votes are made up for practice.
+
+The left side shows who takes part and what they bring. The middle shows the steps and choices. The right side shows what gets saved or sent back for more work. Match the record letters to see where each record gets used again, including next year.
+
+![School goal use case with inputs on the left, steps and decisions in the middle, and outputs on the right](analysis/guides/diagrams/codex-simulation-flow.svg)
+
+**How the goals fit.** The Board sets the result it wants. The Board and superintendent agree on what the superintendent will do to help reach it. During the year, the whole Board gives shared feedback at agreed check-ins. In early spring, it gets ready for the formal review. In late spring, it uses student results, evidence of the superintendent’s work, the superintendent’s own reflection, and the agreed criteria to review the work and plan for growth.
+
+[See the full superintendent review example](analysis/examples/board-calendar/06-june/superintendent-evaluation-example.md) · [Read the draft Board handbook](analysis/guides/dcg-board-handbook.md#how-to-review-the-superintendent) · [See the IASB review cycle](https://www.ia-sb.org/docs/default-source/learning-hub/_suptevalfeb25_26-resources.pdf#page=3)
+
+**Who takes part?** Students, families, school staff, and the School Improvement Advisory Committee share ideas. The Board president leads meetings, the Board votes, and the secretary keeps the record. The superintendent, district administrators, principals, teachers, and support staff do and check the work. The diagram also shows the roles of evaluators, the committee liaison, local governments, and Codex.
+
+[![Looping video of the full fictional goal helper simulation](analysis/examples/media/goal-helper-loop.webp)](analysis/examples/media/goal-helper-simulation.mp4)
+
+[Open the MP4 with playback controls](analysis/examples/media/goal-helper-simulation.mp4) · [Read the chat](analysis/examples/socratic-simulation-script.md)
+
+The video opens each saved file in turn. You can open, edit, or print either Markdown handout. [Draft 2051 visions](analysis/examples/socratic-board-vision-drafts.md) · [Completed reading goal packet](analysis/examples/socratic-reading-goal.md).
+
+## What we hope to build
+
+We want to make an AI guide that asks one question at a time. It would help the Board and school staff pick a goal, write a plan, and check what changed. People would still make the decisions. [Read the proposed goal for the AI guide](analysis/guides/socratic-goal-planning-objective.md).
+
 ## Words you may see
 
 - **Baseline:** The starting number.
@@ -60,3 +90,5 @@ The schools could ask families what makes it hard to get to school. Then the sch
 
 
 See .
+
+[See a full example of how the Board checks the superintendent’s work](analysis/examples/board-calendar/06-june/superintendent-evaluation-example.md).
