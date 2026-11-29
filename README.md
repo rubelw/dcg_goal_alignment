@@ -78,6 +78,10 @@ The video opens each saved file in turn. You can open, edit, or print either Mar
 
 We want to make an AI guide that asks one question at a time. It would help the Board and school staff pick a goal, write a plan, and check what changed. People would still make the decisions. [Read the proposed goal for the AI guide](analysis/guides/socratic-goal-planning-objective.md).
 
+## Read or suggest a policy change
+
+[Find a school policy or draft a change](policies/README.md). Read the official wording first. Share an idea in an issue or propose an edit from your fork.
+
 ## Help improve this guide
 
 [Report a problem on GitHub](https://github.com/rubelw/dcg_goal_alignment/issues/new) or [learn how to propose an edit](CONTRIBUTING.md). GitHub posts are public. Keep private details out.
