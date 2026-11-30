@@ -8,6 +8,8 @@ Pick a result students need. Ask staff for the starting number and a way to chec
 
 Iowa law sets core expectations and grade-band teaching and offering requirements. The examples below show ways to check progress. The targets are local practice choices. Check current law and district policy before using them. Sources checked November 30, 2026. [Iowa core curriculum and standards, § 256.7(26) and (28)](https://www.legis.iowa.gov/docs/code/2026/256.7.pdf) · [Grade-band requirements, § 256.11](https://www.legis.iowa.gov/docs/code/2026/256.11.pdf) · [Iowa Academic Standards](https://educate.iowa.gov/pk-12/standards/academics)
 
+[Follow every example from the Board goal to teacher work](goals-by-subject.md).
+
 ## Core learning examples
 
 In these practice rows, the starting and target counts use the same example group. The superintendent reports in January and June 2028. Ask for the result, how many students took part, and what staff will do next.

@@ -9,6 +9,15 @@
 - [Principal](principal.md) · Check what students learn and help teachers fix gaps.
 - [Teacher](teacher.md) · Bring a lesson, a task, and the group results.
 
+**Fictional goal chain for 2027–28.** [See how goals fit in every subject](../../../guides/2027-28-start/goals-by-subject.md).
+
+- **School Board:** Raise district grade 3 reading from 225 of 300 to 246 of 300. The Board approved the practice goal 7–0.
+- **Superintendent:** Help reach that district result by protecting reading time and giving schools common tasks.
+- **Principal:** Move one school from 72 of 90 to 77 of 90. Give the teacher time and a common word check.
+- **Teacher:** Help 14 of 20 students become 16 of 20 who can read new words using the sounds they learned.
+
+**What changed:** The district missed its January checkpoint. Staff moved word practice earlier. In June, the district reached 249 of 300, the school reached 77 of 90, and the class reached 16 of 20 on its word check. The fictional Board voted 7–0 to keep the help and ask who can take part. [Follow the changes and votes](../../../guides/2027-28-start/goals-by-subject.md#see-what-changed-in-reading).
+
 **Follow the work:** Find the Iowa rule or skill → say where students learn it and how staff check it → fix any gaps → set annual goals → check results → decide what to do next.
 
 [Subject index and coverage](../coverage.md) · [Editable map](../standards-and-requirements.csv) · [Worked 2027–28 year](../worked-year.md) · [Blank forms](../templates.md)
