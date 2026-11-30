@@ -1,14 +1,28 @@
 # Build a Board packet for one school goal
 
-**Independent example for practice.** The reading results, agenda items and votes below are fictional. [Copy the blank forms](#blank-forms-to-copy) for your own packet. Use confirmed district records and the district’s meeting process for real work.
+**Independent example for practice.** The results, agenda items and votes below are fictional. [Copy the blank forms](#blank-forms-to-copy) for your own packet. Use confirmed district records and the district’s meeting process for real work.
 
-Put the **agenda item cover** first. Add the form that fits the meeting. The superintendent checks the numbers and recommendation. The Board secretary checks the agenda item and adds the decision reference after the meeting. Use reportable group counts in the public packet. Keep student records and individual staff reviews in the district’s approved records.
+Put the **Board scorecard** at the front of the goal section. Use the **agenda item cover** before any detailed attachment. The superintendent checks the numbers and recommendation. The Board secretary checks the agenda item and adds the decision reference after the meeting. Use reportable group counts in the public packet. Keep student records and individual staff reviews in the district’s approved records.
+
+## One-page Board scorecard
+
+**Fictional January 21, 2028 packet summary.** Use one row per adopted district priority. This practice case has one approved priority. Keep school, classroom, and subject details in staff records.
+
+| Board priority | Year-end target | Latest check | What staff are doing | What the Board is asked to do | Who reports back and when |
+| --- | --- | --- | --- | --- | --- |
+| DEMO-READ-01 · Third-grade reading | 246 of 300 tested students by June 16, 2028 | **Below the January checkpoint.** 231 of 300 met the mark against 237 of 300 planned. | Move small-group word practice earlier. Principals set aside time. | Review progress. No vote requested. | Superintendent · March 3, 2028 · Bring a comparable district result and report what is known about participation. |
+
+The scorecard can stand on its own for a routine update. Add a short progress report when a goal is off track, a district total may hide a gap, or the Board needs more evidence. Add a decision sheet when the Board is asked to act. Use the [24-area goal map](goals-by-subject.md) to help staff connect school and classroom work to district priorities.
+
+The Board monitors district goals. The superintendent leads staff work and brings progress updates. [Iowa Association of School Boards roles and responsibilities](https://www.ia-sb.org/docs/default-source/toolbox/board-development/bd-roles-resp/8-key-roles-resp2025.pdf)
+
+[Copy the blank scorecard](#blank-forms-to-copy) · [See the January and June packets](#two-filled-packets-ready-to-review) · [Try a packet with three priorities](#three-priority-practice-packet)
 
 | What the Board will do | What to include |
 | --- | --- |
 | Consider a new goal | [Goal card](#1-goal-card) |
 | Act on a proposal | [Decision sheet](#2-decision-sheet) and the goal card or progress report it uses |
-| Review progress | [Progress report](#3-progress-report) |
+| Review progress | [Board scorecard](#one-page-board-scorecard). Add a [progress report](#3-progress-report) when more detail will help. |
 | Review the year and plan what comes next | [Year-end report and follow-up list](#4-year-end-report-and-follow-up-list). Add a decision sheet if a vote is planned. |
 
 ## Agenda item cover
@@ -57,7 +71,7 @@ Put the **agenda item cover** first. Add the form that fits the meeting. The sup
 
 ## Two filled packets ready to review
 
-**Independent examples for practice.** In each packet, start with the cover. Ask what the Board is being asked to do and when it will hear back.
+**Independent examples for practice.** Read the scorecard first. Then use the cover to see why an item has its own attachment. Ask what the Board is being asked to do and when it will hear back.
 
 ### January 21, 2028 · Progress packet
 
@@ -79,9 +93,47 @@ Put the **agenda item cover** first. Add the form that fits the meeting. The sup
 
 **After the meeting.** The existing fictional record shows that seats 1–7 voted yes, **7–0**. Teaching and Learning sends group access counts and barriers to the superintendent by **September 15, 2028**. The superintendent brings the reportable group results to the Board. The example gives no separate date for that Board meeting. [Fictional item 5 and follow-up](../../examples/curriculum-goal-mapping/worked-year.md#board-progress-report-and-decisions)
 
+## Three-priority practice packet
+
+**Fictional January 21, 2028 rehearsal.** This expanded packet uses the existing reading case and adds two made-up priorities to show how a Board can review several goals. For this rehearsal, assume all three district priorities are already in place. The two new rows do not add decisions to the worked reading record.
+
+| District priority and annual target | Latest check | What staff are doing | What the Board is asked to do | Who reports back and when |
+| --- | --- | --- | --- | --- |
+| **PRACTICE-MATH-01.** By June 16, 84 of 100 tested grade 6 students meet the math mark. | **On track.** 80 of 100 met the mark against a January checkpoint of 79 of 100. | Keep the current math practice and check the spring result. | Receive the update. | Superintendent · June 16, 2028 |
+| **DEMO-READ-01.** By June 16, 246 of 300 tested grade 3 students meet the reading mark. | **Needs attention.** 231 of 300 met the mark against 237 of 300. | Move small-group word practice earlier. | Discuss progress and ask what support schools need. [Progress report](#january-21-2028--progress-packet) | Superintendent · March 3, 2028 |
+| **PRACTICE-ACCESS-01.** By June 16, 20 of 24 approved work-placement requests have a signed agreement. | **Action requested.** 16 of 24 have signed agreements, matching the January checkpoint. Two other requests have identified sites and still need a ride plan. | Ask for a limited ride trial to help students reach those sites. | Vote on the proposed trial. [Decision sheet](#decision-sheet-for-the-ride-trial) | Superintendent · February 18, 2028 |
+
+### Decision sheet for the ride trial
+
+**Fictional proposed action · January 21, 2028 · PRACTICE-ACCESS-01.** Staff need a decision on a ride trial for two students. The sample planning estimate is **up to $1,200** from existing transportation funds, subject to a check that the funds can be used for this purpose.
+
+| Option | What the Board should weigh |
+| --- | --- |
+| Approve a limited trial | Two students could reach their proposed sites. Staff would confirm schedules, supervision and funding before any ride begins. A ride plan alone does not establish a signed placement or a placement start. |
+| Wait for a less costly option | Staff keep looking. The two requests stay open and the Board hears back at the next check. |
+
+**Proposed motion for practice.** “Move to authorize a ride trial of up to $1,200 for the two pending work-placement requests, subject to confirmation of funding, schedules and supervision, and request a report on February 18, 2028.”
+
+**If approved:** The superintendent assigns Transportation and the School-to-Work Coordinator to confirm the plan. The February 18 report gives cost, signed agreements and starts as separate counts. **Decision status:** Proposed. No vote is recorded for this new example.
+
+### Quick Board member check
+
+Can you tell what is happening, what you are asked to do, and when you will hear back?
+
+- **Math:** On track. Receive the update. Hear back June 16. The scorecard provides enough detail for this update.
+- **Reading:** Below the January checkpoint. Discuss the change and the support needed. Hear back March 3. Use the short progress report.
+- **Placement access:** At the January checkpoint. Vote on the proposed ride trial to address a barrier. Hear back February 18. Use the decision sheet.
+
 ## Blank forms to copy
 
 ```markdown
+### One-page Board scorecard
+As of: __
+
+| Adopted district priority | Year-end target | Latest result and checkpoint | Staff response | Board request | Who reports back and when |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
+
 ### Agenda item cover
 - Meeting date, item number and goal ID:
 - Item type and what the Board is asked to do:

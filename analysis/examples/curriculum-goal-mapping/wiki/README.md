@@ -12,7 +12,7 @@
 
 [Copy a Codex prompt for your job](../../../guides/2027-28-start/codex-prompts.md#pick-your-role).
 
-[Copy Board packet forms and see filled examples](../../../guides/2027-28-start/board-packet-forms.md).
+[See the one-page Board scorecard and copy packet forms](../../../guides/2027-28-start/board-packet-forms.md).
 
 **[Try one goal from start to finish](../../../guides/2027-28-start/one-goal-tutorial.md).** Use the fictional September reading case. See what each person brings, saves and passes on.
 
