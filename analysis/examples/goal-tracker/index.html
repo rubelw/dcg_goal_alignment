@@ -94,6 +94,32 @@ h1,h2{line-height:1.2}form,section{background:white;border:1px solid #ccd8dd;bor
 </div>
 <p id="accessBoard" hidden></p>
 </section>
+<section>
+<h2>Check reading access again in October</h2>
+<p id="octoberStatus" role="status"></p>
+<button type="button" id="enterOctober">Enter fictional October report</button>
+<div id="octoberDetails" hidden>
+  <p>October 13, 2028 · Fictional school access report</p>
+  <div class="scroll" id="octoberCounts"></div>
+  <p id="octoberResponse"></p>
+  <label><input type="checkbox" id="checkedOctober"> Superintendent checked the counts, barrier and next step.</label>
+  <button type="button" id="closeOctober" disabled>Complete October follow-up</button>
+</div>
+<p id="octoberBoard" hidden></p>
+</section>
+<section>
+<h2>Finish the reading access check in November</h2>
+<p id="novemberStatus" role="status"></p>
+<button type="button" id="enterNovember">Enter fictional November report</button>
+<div id="novemberDetails" hidden>
+  <p>November 10, 2028 · Fictional school schedules and access counts</p>
+  <div class="scroll" id="novemberCounts"></div>
+  <p id="novemberResponse"></p>
+  <label><input type="checkbox" id="checkedNovember"> Superintendent checked the counts and support times against school schedules.</label>
+  <button type="button" id="closeNovember" disabled>Close November follow-up</button>
+</div>
+<p id="novemberBoard" hidden></p>
+</section>
 <script src="tracker.js"></script>
 <script>
 const el = id => document.getElementById(id);
@@ -202,7 +228,7 @@ function showAccess() {
   const reviewed = Boolean(record.accessReport?.reviewed);
   el("enterAccess").disabled = submitted || !record.boardDecision;
   el("accessDetails").hidden = !submitted;
-  el("accessStatus").textContent = reviewed ? "A-ACCESS completed. A-ACCESS-NEXT is open."
+  el("accessStatus").textContent = reviewed ? "A-ACCESS completed. " + (record.octoberAccess?.reviewed ? "October follow-up completed below." : "See the October follow-up below.")
     : submitted ? "A-ACCESS · Awaiting Superintendent review."
     : "Record the June decision first. Teaching and Learning can then enter the fictional access report.";
   el("checkedAccess").checked = reviewed;
@@ -230,12 +256,76 @@ el("closeAccess").addEventListener("click", () => {
   record.accessReport.reviewed = true;
   show();
 });
+function showOctober() {
+  const report = record.octoberAccess;
+  el("enterOctober").disabled = !record.accessReport?.reviewed || Boolean(report);
+  el("octoberDetails").hidden = !report;
+  el("octoberStatus").textContent = report?.reviewed
+    ? "A-ACCESS-NEXT completed. See the November follow-up below."
+    : report ? "October report awaits Superintendent review."
+    : "Complete the September assignment first. The Principal can then enter the October report.";
+  el("checkedOctober").checked = Boolean(report?.reviewed);
+  el("checkedOctober").disabled = Boolean(report?.reviewed);
+  el("closeOctober").disabled = true;
+  el("octoberBoard").hidden = !report?.reviewed;
+  el("octoberBoard").textContent = "October 20 Board update: " + octoberBoardUpdate()
+    + " Receive the update. No vote requested.";
+}
+table("octoberCounts", ["School", "Eligible for help", "Could take part"], octoberAccess.schools.map(
+  school => [school.label, school.eligible, school.canAttend]));
+el("octoberResponse").textContent = octoberAccess.response;
+el("enterOctober").addEventListener("click", () => {
+  if (!record.accessReport?.reviewed || record.octoberAccess) return;
+  record.octoberAccess = {id: octoberAccess.id, reviewed: false};
+  show();
+});
+el("checkedOctober").addEventListener("change", () => {
+  el("closeOctober").disabled = !el("checkedOctober").checked;
+});
+el("closeOctober").addEventListener("click", () => {
+  if (!record.octoberAccess || !el("checkedOctober").checked || record.octoberAccess.reviewed) return;
+  record.octoberAccess.reviewed = true;
+  show();
+});
+function showNovember() {
+  const report = record.novemberAccess;
+  el("enterNovember").disabled = !record.octoberAccess?.reviewed || Boolean(report);
+  el("novemberDetails").hidden = !report;
+  el("novemberStatus").textContent = report?.reviewed
+    ? "A-ACCESS-OCT-NEXT completed. No open action in this access series."
+    : report ? "November report awaits Superintendent review."
+    : "Complete October first. The Principal can then enter the November report.";
+  el("checkedNovember").checked = Boolean(report?.reviewed);
+  el("checkedNovember").disabled = Boolean(report?.reviewed);
+  el("closeNovember").disabled = true;
+  el("novemberBoard").hidden = !report?.reviewed;
+  el("novemberBoard").textContent = "November 17 Board update: " + novemberBoardUpdate()
+    + " Receive the update. No vote requested.";
+}
+table("novemberCounts", ["School", "Eligible for help", "Could take part"], novemberAccess.schools.map(
+  school => [school.label, school.eligible, school.canAttend]));
+el("novemberResponse").textContent = novemberAccess.response;
+el("enterNovember").addEventListener("click", () => {
+  if (!record.octoberAccess?.reviewed || record.novemberAccess) return;
+  record.novemberAccess = {id: novemberAccess.id, reviewed: false};
+  show();
+});
+el("checkedNovember").addEventListener("change", () => {
+  el("closeNovember").disabled = !el("checkedNovember").checked;
+});
+el("closeNovember").addEventListener("click", () => {
+  if (!record.novemberAccess || !el("checkedNovember").checked || record.novemberAccess.reviewed) return;
+  record.novemberAccess.reviewed = true;
+  show();
+});
 function show() {
   clearPacket();
   showSiac();
   showPacketReview();
   showBoardDecision();
   showAccess();
+  showOctober();
+  showNovember();
   const updates = viewRecord(record);
   const {alerts, rows} = runChecks(updates, record.asOf);
   table("history", ["Goal", "Role", "Check date", "Result", "Source", "Review box", "Next action"],

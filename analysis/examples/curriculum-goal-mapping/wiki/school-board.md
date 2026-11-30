@@ -4,7 +4,7 @@
 
 [Copy a Codex prompt for your job](../../../guides/2027-28-start/codex-prompts.md#school-board).
 
-[Try the fictional goal tracker](../../goal-tracker/README.md). Follow a goal from the Board to the classroom and back.
+[Try the fictional goal tracker](../../goal-tracker/README.md). Follow a goal from the Board to the classroom and back. See the [September closeout](../../goal-tracker/README.md#close-the-september-access-follow-up), [October follow-up](../../goal-tracker/README.md#check-reading-access-again-in-october), and [November closeout](../../goal-tracker/README.md#finish-the-reading-access-check-in-november).
 
 [See the one-page Board scorecard and copy packet forms](../../../guides/2027-28-start/board-packet-forms.md).
 
