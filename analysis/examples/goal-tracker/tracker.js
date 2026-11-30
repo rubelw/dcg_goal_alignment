@@ -319,6 +319,37 @@ function scienceCountBoardUpdate(status) {
     "Board request: Receive the update. No vote requested."].join("\n");
 }
 
+const levyDecision = {
+  id: "LEVY-2028-NEXT", goal: "FISCAL-LEVY", date: "2028-04-10", due: "2028-11-30",
+  motion: "I move to use the hold scenario for the 2028–29 budget recommendation and request a November 30 update on recurring coverage, certified levy components, enrollment stress tests and safeguards for services and reserves before beginning any phased change.",
+  vote: "Member E moved. Member F seconded. President and Members A, B, C, D, E and F voted yes. Carried 7–0.",
+  evidence: "Bring certified levy components, evidence of recurring funding at entry and full implementation, and enrollment tests showing protected services and reserves of at least $6 million."
+};
+
+function readLevyStatus(value) {
+  if (value == null) return null;
+  if (!["draft", "recorded"].includes(value)) throw new Error("Invalid saved levy decision status.");
+  return value;
+}
+
+function levyFollowup(record) {
+  const {goal, id, due, evidence} = levyDecision;
+  return record.levyStatus === "recorded"
+    ? [{goal, kind: id + " · Check whether a phase is ready", owner: "Superintendent", due, evidence, recipient: "Board"}]
+    : [];
+}
+
+function levyBoardUpdate(status) {
+  return [
+    "April 10, 2028 levy and funding review · FICTIONAL PRACTICE",
+    "Base case: Holding leaves $8 million in reserve. Starting in phases leaves $7.2 million after year one, with a recurring $800,000 gap at entry and $2.8 million at full implementation.",
+    "Low enrollment: Repeating the entry phase for a second year leaves $5.2 million, below the $6 million floor and putting reading help and high school pathways at risk.",
+    (status === "recorded" ? "Recorded motion: " : "Proposed motion: ") + levyDecision.motion,
+    status === "recorded" ? levyDecision.vote + " " + levyDecision.id + " · Superintendent · " + levyDecision.due + ". " + levyDecision.evidence
+      : "Vote pending."
+  ].join("\n");
+}
+
 function readAccessReport(value, decision) {
   if (value == null) return null;
   if (!decision || value.id !== accessReport.id || typeof value.reviewed !== "boolean") {
@@ -370,7 +401,7 @@ function decisionFollowup(record) {
 
 function practiceRecord() {
   const initial = seed();
-  return {version: 1, asOf: january, selected: "DEMO-READ-01", checkpoint: january, siac: initialSiac(), boardDecision: null, accessReport: null, octoberAccess: null, novemberAccess: null, decemberReading: null, januaryReading: null, februaryReading: null, readingYear: null, fallReading: null, scienceCountStatus: null,
+  return {version: 1, asOf: january, selected: "DEMO-READ-01", checkpoint: january, siac: initialSiac(), boardDecision: null, accessReport: null, octoberAccess: null, novemberAccess: null, decemberReading: null, januaryReading: null, februaryReading: null, readingYear: null, fallReading: null, scienceCountStatus: null, levyStatus: null,
     history: measures.map(g => ({goal: g.id, role: g.role, date: january, ...initial[g.id], nextAction: ""}))};
 }
 
@@ -403,7 +434,7 @@ function readPracticeRecord(text) {
   const januaryCheck = readJanuaryReading(data.januaryReading, december);
   const february = readFebruaryReading(data.februaryReading, januaryCheck);
   const year = readReadingYear(data.readingYear, february);
-  return {version: 1, asOf: data.asOf, selected: data.selected, checkpoint: data.checkpoint, history, siac: readSiac(data.siac), packetReview: readPacketReview(data.packetReview), boardDecision, accessReport: september, octoberAccess: october, novemberAccess: november, decemberReading: december, januaryReading: januaryCheck, februaryReading: february, readingYear: year, fallReading: readFallReading(data.fallReading, year), scienceCountStatus: readScienceCountStatus(data.scienceCountStatus)};
+  return {version: 1, asOf: data.asOf, selected: data.selected, checkpoint: data.checkpoint, history, siac: readSiac(data.siac), packetReview: readPacketReview(data.packetReview), boardDecision, accessReport: september, octoberAccess: october, novemberAccess: november, decemberReading: december, januaryReading: januaryCheck, februaryReading: february, readingYear: year, fallReading: readFallReading(data.fallReading, year), scienceCountStatus: readScienceCountStatus(data.scienceCountStatus), levyStatus: readLevyStatus(data.levyStatus)};
 }
 
 function validDate(date) {
@@ -560,6 +591,7 @@ function boardPacketDraft(record) {
       "Board request: Receive the update. No vote requested."
     ].join("\n")] : []),
     ...(record.scienceCountStatus ? [scienceCountBoardUpdate(record.scienceCountStatus)] : []),
+    ...(record.levyStatus ? [levyBoardUpdate(record.levyStatus)] : []),
     [
       "SIAC context · Separate fictional science case",
       "REC-SCI-01: Staff added participation and makeup access to the reporting plan. The Board requested both reports in the recorded 7–0 decision. The recommendation closed after the committee report-back.",

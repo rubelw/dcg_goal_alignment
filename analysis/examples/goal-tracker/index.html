@@ -184,6 +184,19 @@ h1,h2{line-height:1.2}form,section{background:white;border:1px solid #ccd8dd;bor
   <button type="button" id="closeScienceCount" disabled>Close the science follow-up</button>
 </div>
 </section>
+<section>
+<h2>Decide when to start a levy change</h2>
+<p><a href="README.md#compare-levy-options-and-record-the-vote">Read the fictional finance packet and meeting record</a>.</p>
+<p id="levyStatus" role="status"></p>
+<button type="button" id="loadLevy">Load the fictional levy packet</button>
+<div id="levyDetails" hidden>
+  <pre id="levyPacket" style="white-space: pre-wrap"></pre>
+  <div id="levyReview">
+    <label><input type="checkbox" id="checkedLevy"> Secretary checked the motion and vote against the fictional meeting record.</label>
+    <button type="button" id="recordLevy" disabled>Record the vote and staff follow-up</button>
+  </div>
+</div>
+</section>
 <script src="tracker.js"></script>
 <script>
 const el = id => document.getElementById(id);
@@ -553,6 +566,32 @@ el("closeScienceCount").addEventListener("click", () => {
   record.scienceCountStatus = "reviewed";
   show();
 });
+function showLevyDecision() {
+  const status = record.levyStatus;
+  el("loadLevy").disabled = Boolean(status);
+  el("levyDetails").hidden = !status;
+  el("levyReview").hidden = status !== "draft";
+  el("levyPacket").textContent = status ? levyBoardUpdate(status) : "";
+  el("checkedLevy").checked = false;
+  el("recordLevy").disabled = true;
+  el("levyStatus").textContent = status === "recorded"
+    ? "Hold decision recorded. The Superintendent reports back by November 30, 2028."
+    : status === "draft" ? "Vote pending. Check the fictional meeting record before recording the decision."
+    : "Compare the options before loading the packet.";
+}
+el("loadLevy").addEventListener("click", () => {
+  if (record.levyStatus) return;
+  record.levyStatus = "draft";
+  show();
+});
+el("checkedLevy").addEventListener("change", () => {
+  el("recordLevy").disabled = !el("checkedLevy").checked;
+});
+el("recordLevy").addEventListener("click", () => {
+  if (record.levyStatus !== "draft" || !el("checkedLevy").checked) return;
+  record.levyStatus = "recorded";
+  show();
+});
 function show() {
   clearPacket();
   showSiac();
@@ -567,13 +606,14 @@ function show() {
   showReadingYear();
   showFallReading();
   showScienceCount();
+  showLevyDecision();
   const updates = viewRecord(record);
   const {alerts, rows} = runChecks(updates, record.asOf);
   table("history", ["Goal", "Role", "Check date", "Result", "Source", "Review box", "Next action"],
     record.history.slice().reverse().map(e => [e.goal, e.role, e.date, e.value == null || e.total == null ? "Still needed" : e.value + " of " + e.total, e.source, e.reviewed ? "Checked" : "Pending", e.nextAction]));
   table("chain", ["Goal", "Parent goal", "Role", "Starting point", "June target"], goals.map(g => [
     g.id + " · " + g.label, g.parent || "Board priority", g.role, !g.measure ? "—" : updates[g.id].startMissing || g.start == null ? "Still needed" : g.start + " of " + g.size, g.target == null ? "—" : g.target + " of " + g.size]));
-  table("alerts", ["Goal", "Check", "Owner", "Due", "Evidence to bring"], [...alerts, ...decisionFollowup(record), ...scienceCountFollowup(record)].map(a => [a.goal, a.kind, a.owner, a.due, a.evidence + (a.recipient ? " To: " + a.recipient : "")]));
+  table("alerts", ["Goal", "Check", "Owner", "Due", "Evidence to bring"], [...alerts, ...decisionFollowup(record), ...scienceCountFollowup(record), ...levyFollowup(record)].map(a => [a.goal, a.kind, a.owner, a.due, a.evidence + (a.recipient ? " To: " + a.recipient : "")]));
   table("board", ["Priority", "June target", "Verified result and date", "Staff response", "Board request", "Next report"], rows.map(({goal:g, verified, update:u, next}) => {
     const result = document.createElement("span");
     result.textContent = verified ? u.value + " of " + u.total + " · " + u.date + (u.date === january ? " against " + g.check + " of " + g.size : "") + ". " : "Pending verification";
