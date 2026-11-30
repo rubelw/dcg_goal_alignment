@@ -4,6 +4,8 @@ The helper asks one question at a time. It saves your answers. The next person c
 
 Start with the [finished reading example](../examples/socratic-reading-goal.md). All of its numbers, motions, and votes are made up for practice.
 
+**[Quick start with Codex or Gemini](quick-start-no-git.md).** Try a school goal without Git.
+
 ## Start in Codex
 
 Open this project in Codex. Paste this into the chat:

@@ -2,6 +2,8 @@
 
 [See which district staff help with school goals](district-staff-roles.md).
 
+**[Quick start with Codex or Gemini](../quick-start-no-git.md).** Try a school goal without Git.
+
 **[Try this with your own district](try-your-own-district.md).** Start with a blank form and practice with a fictional district.
 
 **Practice on your own.** [Review a missed reading goal](solo-reading-practice.md) · [Find a missing science starting number](solo-science-practice.md) · [Check access to career courses and placements](solo-career-access-practice.md)

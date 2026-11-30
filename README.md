@@ -6,6 +6,8 @@ Dallas Center–Grimes Community School District in Iowa is the worked example. 
 
 [Read the public playbook website](https://rubelw.github.io/dcg_goal_alignment/) · [Report a mistake or a broken link](CONTRIBUTING.md#report-a-problem)
 
+**[Quick start with Codex or Gemini](analysis/guides/quick-start-no-git.md).** Try a school goal without Git.
+
 [See which district staff help with school goals](analysis/guides/2027-28-start/district-staff-roles.md).
 
 **[Try this with your own district](analysis/guides/2027-28-start/try-your-own-district.md).** Start with a blank form and practice with a fictional district.
