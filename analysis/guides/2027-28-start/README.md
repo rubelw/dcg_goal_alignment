@@ -2,7 +2,7 @@
 
 [See which district staff help with school goals](district-staff-roles.md).
 
-[Practice a reading goal handoff on your own](solo-reading-practice.md).
+**Practice on your own.** [Review a missed reading goal](solo-reading-practice.md) · [Find a missing science starting number](solo-science-practice.md)
 
 [Copy a Codex prompt for your job](codex-prompts.md#pick-your-role).
 
