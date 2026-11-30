@@ -1,0 +1,43 @@
+# From the 2051 vision to this year's school goals
+
+**Independent example for practice.** The vision, goals, numbers, dates and votes are fictional. Use the district's official records for real decisions.
+
+**Sample 2051 vision.** Every student leaves school ready to learn, work and take part in their community. Every student gets the help and chances they need. The district shows its work and takes care of public money.
+
+## What the Board wants by 2051
+
+| Area | Sample Board vision |
+| --- | --- |
+| Learning and curriculum | Students read well, use math, test ideas and explain what they know. They learn history, civics, arts, languages and life skills. |
+| Student support and belonging | Students feel safe and welcome. They get help early. Students with disabilities and students learning English can take part fully. |
+| Career and college | Students explore jobs and leave school with a next step for work, training or college. |
+| Technology, AI and learning through questions | Students ask good questions, check claims, use AI with care and show what they can do on their own. |
+| Teachers and staff | The district can hire and keep good staff. Staff have time to learn together. A teacher who teaches a course alone has someone to ask for help. |
+| Families and community | Families know what schools are working on and how to share ideas. Cities, the county and employers help where each has a role. |
+| Money and taxes | The district can pay for key services over time. It seeks a lower school property tax rate when recurring funds can cover costs, protect savings and keep services strong. It looks for steady local funding where it has authority. |
+| Buildings, buses and daily operations | Schools and buses are safe and easy to use. The district plans ahead for space, upkeep and energy costs as enrollment changes. |
+
+## What each role does in 2027–28
+
+The Board sets the result. The superintendent plans district support. The principal leads the work at school. Each teacher checks a skill they can teach. Group results go back up the same path. Keep measures for different groups and skills separate.
+
+| Area | Board goal | Superintendent goal | Principal goal | Teacher goal or contribution |
+| --- | --- | --- | --- | --- |
+| Reading | By June 16, move from 225 of 300 to 246 of 300 third graders meeting the district reading mark. | By October, give schools a shared task and protect time for help. Report in January and June. | Move one school from 72 of 90 to 77 of 90 by June 16. Set aside small-group time. | Move from 14 of 20 to 16 of 20 reading new words with taught sounds by June 16. Keep comparable word checks. |
+| Math | By June, move from 90 of 150 to 98 of 150 seventh graders who explain why a solution works. | Give schools a common task and scoring guide by October. Report in January and June. | By January, have four of four grade 7 sections use the task. Make time for teachers to compare scores. | Move from 12 of 20 to 15 of 20 who give a clear reason by June. Check a fresh problem. |
+| Science | By June, move from 80 of 160 to 88 of 160 eighth graders who back an answer with data. | Provide a common data task and check how schools score it. | By March, have all grade 8 sections use the task and save group results. | Move from 10 of 20 to 13 of 20 who back a claim with data by June. |
+| Student support | By June, move from 60 of 80 to 72 of 80 eligible students getting scheduled help. | Find barriers by school. Share group counts in January and June. | By March, review each missed help slot and offer a new time where needed. | Deliver at least 9 of every 10 planned intervention sessions by June. Check student work every six weeks. |
+| Career readiness | By June, move from 8 of 10 to 9 of 10 requests with signed placements in a sample program. Check starts and completion separately. | Review agreements, rides and supervision by January. Bring any funding request to the Board. | Review open requests monthly and give each barrier an owner and due date. | Move from 12 of 20 to 16 of 20 showing safe shop setup by June. This checks readiness for work. |
+| AI and learning through questions | By June, move from 12 of 20 to 16 of 20 pilot students explaining an answer on their own. Check access and privacy before any expansion. | Give teachers a shared guide and an independent task. Bring pilot results to the Board in June. | Check that each student can take part. Use a second scorer on a sample in January. | Move from 12 of 20 to 16 of 20 who explain what a test shows without AI help by June. |
+| Staff support | By June, move from 3 of 7 to 7 of 7 schools with a plan for shared scoring and help for teachers who work alone. | Give each school time to compare scored work. Help match lone teachers with a second scorer. | Arrange a second scorer for the high school French teacher by October. Review sample scores in January. | Move from 11 of 20 to 14 of 20 who can answer and ask a follow-up in French by June. |
+| Families and community | By June, move from 4 of 7 to 7 of 7 schools sharing two plain-language goal updates. | Give schools an update form. Bring family and School Improvement Advisory Committee feedback to the Board in June. | Send two updates and record one step the school took after hearing from families. | Share the class goal and one way families can help in each update. Store individual results in district records. |
+| Money, buildings and operations | By June, review two budget options and three facility readiness checks. Weigh costs, savings, safety, services and learning time. | Bring costs, staffing and service effects. Flag risks and propose a pause when evidence is missing. | Show how options affect class sizes, elective seats, support or room use. Plan ahead for any move. | Keep the classroom goal. If a change cuts practice time, record what was lost and tell the principal what students need. Budget and facility decisions stay with the Board and district leaders. |
+
+## See what changed in reading
+
+- **September:** The fictional Board voted 7–0 for the district goal. The principal set a school target. The teacher set a word-reading target.
+- **January:** The district reached 231 of 300 against a check of 237. The school reached 74 of 90 against 75. The class reached 14 of 20 against 15. Staff moved word practice earlier and kept the June targets.
+- **March:** Results reached 237 of 300, 75 of 90 and 15 of 20 on the three separate checks. Staff kept the earlier practice.
+- **June:** Results reached 249 of 300, 77 of 90 and 16 of 20. The fictional Board voted 7–0 to keep in-school help and asked for a September report on who can take part by school.
+
+[Follow all 24 subject and program examples](goals-by-subject.md) · [See goals by building and teaching role](../../examples/districtwide-goal-alignment/README.md) · [Copy the goal record](records.md)

@@ -27,6 +27,8 @@ Dallas Center–Grimes Community School District in Iowa is the worked example. 
 
 **See what to bring.** Follow one fictional reading goal from the Board meeting to the classroom. Each role page shows a completed example and what to pass on.
 
+[Read the fictional 2051 vision and annual goals for all four roles](analysis/guides/2027-28-start/vision-and-annual-goals.md) · [See the map by subject](analysis/guides/2027-28-start/goals-by-subject.md)
+
 **Fictional goal chain for 2027–28.** [See how goals fit in every subject](analysis/guides/2027-28-start/goals-by-subject.md).
 
 - **School Board:** Raise district grade 3 reading from 225 of 300 to 246 of 300. The Board approved the practice goal 7–0.
