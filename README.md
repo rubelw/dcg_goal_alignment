@@ -11,7 +11,7 @@ Dallas Center–Grimes Community School District in Iowa is the worked example. 
 - [Run an annual school district goal-setting cycle](analysis/examples/board-calendar/README.md)
 - [Read the draft school board handbook](analysis/guides/dcg-board-handbook.md)
 - [See a complete superintendent goal review](analysis/examples/board-calendar/06-june/superintendent-evaluation-example.md)
-- [Connect principal and teacher goals to the district plan](analysis/examples/teacher-goal-alignment.md)
+- [Find principal and teacher goals by school](analysis/examples/districtwide-goal-alignment/README.md)
 - [Copy blank goal and review forms](analysis/guides/live-cycle-working-packet.md)
 - [Run the school goal helper in Codex](analysis/guides/using-the-goal-assistant.md)
 
@@ -54,7 +54,7 @@ The schools could ask families what makes it hard to get to school. Then the sch
 | See what to say at a meeting | [Meeting plans by month](analysis/examples/board-calendar/README.md) |
 | Use the forms our schools already have | [How to use the current staff review forms](analysis/guides/integrating-with-current-evaluation.md) |
 | Copy a form to make a plan | [Blank goal and review forms](analysis/guides/live-cycle-working-packet.md) |
-| See how a school goal reaches each classroom | [Principal and teacher goal examples](analysis/examples/teacher-goal-alignment.md) |
+| See how a school goal reaches each classroom | [Districtwide principal and teacher goals](analysis/examples/districtwide-goal-alignment/README.md) |
 | See a goal from start to end | [Practice cases and forms](analysis/guides/dcg-goal-alignment-playbook.md) |
 | Find a report, a number, or a staff file | [Staff file map](analysis/guides/staff-file-map.md) |
 

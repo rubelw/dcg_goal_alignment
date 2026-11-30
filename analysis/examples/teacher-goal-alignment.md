@@ -53,3 +53,5 @@ The middle school math target is rounded up to the first whole student count tha
 | District evaluation form and criterion to confirm, if used for evaluation | |
 
 For public reports, use district and building totals that protect student privacy. Use the district’s approved process for individual feedback and evaluation records. Confirm the current evaluation form, criteria, and approved evaluator before using this plan for a formal review. [Archived certified employee evaluation policy](../../policies/snapshot/policy-405-08-certified-employee-evaluation-criteria-3abfcf362c.md) · [Principal goal guide](../workflow/09_administrator_alignment/README.md) · [Evaluation integration guide](../guides/integrating-with-current-evaluation.md)
+
+For goals organized by school and program, see the [districtwide goal index](districtwide-goal-alignment/README.md).
