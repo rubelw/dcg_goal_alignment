@@ -26,6 +26,8 @@ All three examples use made-up results and votes.
 
 [Open the tracker guide](analysis/examples/goal-tracker/README.md) · [Try the science handoff first](analysis/examples/goal-tracker/README.md#try-the-same-steps-with-science)
 
+[Check progress when students move](analysis/examples/goal-tracker/README.md#check-progress-when-students-move). Try a fictional roster change with the blank progress report.
+
 [See the one-page Board scorecard and copy packet forms](analysis/guides/2027-28-start/board-packet-forms.md).
 
 **[Try one goal from start to finish](analysis/guides/2027-28-start/one-goal-tutorial.md).** Use the fictional September reading case. See what each person brings, saves and passes on.

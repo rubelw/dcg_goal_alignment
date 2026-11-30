@@ -162,6 +162,14 @@ As of: __
 - What the Board is asked to do:
 - Next check date and evidence to bring:
 
+**If students joined or left, add these three lines.**
+
+- **Spring result:** ___ met the mark out of ___ tested. ___ were eligible.
+- **Same students in fall and spring:** Of ___ with both comparable scores, ___ met the mark in fall and ___ in spring. Score change, if available: ___.
+- **Roster changes:** ___ joined, ___ left, and ___ spring-eligible students missed the spring check, and ___ spring-tested students lacked a comparable fall score. Source and date: ___. Who checked it: ___. Help needed next: ___.
+
+Agree on which scores and students count before the review. Keep the original goal visible. Use group counts in the public packet. Keep student records with the staff who need them.
+
 ### Year-end report and follow-up list
 - Goal ID, final check date, target, result and source:
 - What staff did and what remains open:
