@@ -12,7 +12,7 @@ permalink: /
     <h1 id="start-title">Set one school goal.<br>See if it helped.</h1>
     <p>Pick a goal, plan the work, and check what changed. Follow a worked example from Dallas Center–Grimes, Iowa.</p>
     <div class="actions">
-      <a class="button primary" href="{{ examples }}#check-reading-after-access-improves">Follow the reading example</a>
+      <a class="button primary" href="{{ '/reading-example/' | relative_url }}">Follow the reading example</a>
       <a class="button secondary" href="{{ forms }}">Copy a blank goal card</a>
     </div>
   </div>
@@ -42,7 +42,7 @@ permalink: /
 <section class="home-section" aria-labelledby="practice-title">
   <h2 id="practice-title">Try a practice example</h2>
   <div class="card-grid">
-    <article><h3><a href="{{ examples }}#review-the-year-and-choose-next-years-reading-goal">Follow a reading goal</a></h3><p>See what teachers changed. Use the June results to plan next year and pass the work to staff.</p></article>
+    <article><h3><a href="{{ '/reading-example/' | relative_url }}">Follow a reading goal</a></h3><p>See what teachers changed. Use the June results to plan next year and pass the work to staff.</p></article>
     <article><h3><a href="{{ examples }}#find-a-missing-science-count">Find a missing science count</a></h3><p>Check who took the task. Write a Board update with two clear counts.</p></article>
     <article><h3><a href="{{ examples }}#compare-levy-options-and-record-the-vote">Record a levy vote</a></h3><p>Compare two funding choices. Save the vote and assign the next report.</p></article>
   </div>
