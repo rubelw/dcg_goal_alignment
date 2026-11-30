@@ -4,7 +4,7 @@
 
 1. **Bring:** your school goal, your teaching assignment, and one starting check from your class or service group.
 2. **Pick a skill you can teach.** Write what students will do, what you will try, and what evidence will show improvement.
-3. **Agree on the plan.** Check the measure, target, dates, and support with your evaluator. If it is part of an evaluation, confirm the exact form and criterion first.
+3. **Agree on the plan.** Check the measure, target, dates, and support with your evaluator. For a career teacher’s growth plan, connect the goal to the Iowa Teaching Standards and school and district learning goals. Confirm the evaluator, form, criterion, and review cycle.
 4. **Check again.** Bring a comparable result and explain what you changed. Name the help you need and the date of the next check.
 
 | If you teach… | Try this |
@@ -30,3 +30,5 @@
 | Check again | January: **14 of 20**, one below the checkpoint. Move practice to the first support block with the principal’s help. March 3: **15 of 20**. June: **16 of 20**, meeting the target. Share the result and teaching change with the evaluator. |
 
 **Pass on:** In the approved staff record, give the evaluator the goal ID, comparable results, the teaching change, and the support you received. The principal uses safe group results for school reporting. [Copy the goal record](records.md)
+
+[Check Iowa law, IASB guidance, and archived DCG policies](rules-and-guidance.md).

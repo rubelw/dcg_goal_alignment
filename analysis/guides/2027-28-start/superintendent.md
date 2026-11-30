@@ -5,7 +5,7 @@
 1. **Bring:** the Board priority and action or draft status, district starting numbers and source dates, and the district’s evaluation form, criteria, and calendar.
 2. **Write:** what you will do, what principals will receive, the district result you will report, and what evidence will show your work. Agree on the goal and support with the Board.
 3. **Hand off:** send each principal a short priority brief with the measure, group counted, timeline, help available, and what to report back.
-4. **Check:** compare group results with the agreed measure. Tell the Board what changed, what support schools received, and what decision or next check is needed. Use the district’s separate process for your evaluation.
+4. **Check:** compare group results with the agreed measure. Tell the Board what changed, what support schools received, and what decision or next check is needed. Use the district’s process for your evaluation. Prepare a self-reflection and evidence of your work and professional growth for the Board’s annual review.
 
 [Copy the priority brief and goal record](records.md) · [See one handoff](first-handoff.md)
 
@@ -21,3 +21,5 @@
 | Check | Report 231 of 300 (77%) against 79% in January. Tell the Board which support changed and that staff will check again on March 3. Report 249 of 300 (83%) in June. Following the fictional June vote, assign the Teaching and Learning Director to report school-by-school group access by September 15. |
 
 **Example brief for the principal:** “DEMO-READ-01. District target 82% by June 16, with a 79% check on January 21. Use the common reading measure and track participation. Protect time during school. Bring your building result, who could take part, and any help needed.” [Principal’s example](principal.md#worked-example--reading)
+
+[Check Iowa law, IASB guidance, and archived DCG policies](rules-and-guidance.md).
