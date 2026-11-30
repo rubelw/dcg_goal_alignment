@@ -4,6 +4,8 @@
 
 [Start the science practice](../../goal-tracker/README.md#try-the-same-steps-with-science). Write one question about learning and one about the students who missed the task. Use your line in the table and copy the handoff form.
 
+[Find a missing science count](../../goal-tracker/README.md#find-a-missing-science-count). Practice checking a report before sharing it with the Board.
+
 [Copy a Codex prompt for your job](../../../guides/2027-28-start/codex-prompts.md#school-board).
 
 [Try the fictional goal tracker](../../goal-tracker/README.md). Follow a goal from the Board to the classroom and back. See the [September closeout](../../goal-tracker/README.md#close-the-september-access-follow-up), [October follow-up](../../goal-tracker/README.md#check-reading-access-again-in-october), and [November closeout](../../goal-tracker/README.md#finish-the-reading-access-check-in-november). Then [check reading after access improves](../../goal-tracker/README.md#check-reading-after-access-improves) and [see the January result](../../goal-tracker/README.md#see-if-reading-improves-in-january).

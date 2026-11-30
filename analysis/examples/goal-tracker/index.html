@@ -172,6 +172,18 @@ h1,h2{line-height:1.2}form,section{background:white;border:1px solid #ccd8dd;bor
   <button type="button" id="closeFallReading" disabled>Close October assignment</button>
 </div>
 </section>
+<section>
+<h2>Find a missing science count</h2>
+<p>Fictional grade 5 practice · PRACTICE-SCI-FALL</p>
+<p id="scienceCountStatus" role="status"></p>
+<button type="button" id="requestScienceCount">Principal: Ask the Data Lead for the count</button>
+<button type="button" id="supplyScienceCount" hidden>Data Lead: Add the checked roster count</button>
+<p id="scienceCountSource" hidden></p>
+<div id="reviewScienceCount" hidden>
+  <label><input type="checkbox" id="checkedScienceCount"> Superintendent checked the roster and score tally.</label>
+  <button type="button" id="closeScienceCount" disabled>Close the science follow-up</button>
+</div>
+</section>
 <script src="tracker.js"></script>
 <script>
 const el = id => document.getElementById(id);
@@ -508,6 +520,39 @@ el("closeFallReading").addEventListener("click", () => {
   record.fallReading = "reviewed";
   show();
 });
+function showScienceCount() {
+  const status = record.scienceCountStatus;
+  el("requestScienceCount").disabled = Boolean(status);
+  el("supplyScienceCount").hidden = status !== "missing";
+  el("scienceCountSource").hidden = status !== "supplied" && status !== "reviewed";
+  el("reviewScienceCount").hidden = status !== "supplied";
+  el("checkedScienceCount").checked = false;
+  el("closeScienceCount").disabled = true;
+  el("scienceCountStatus").textContent = {
+    missing: "SCI-FALL-COUNT open. The Data Lead brings the count by January 23, 2030.",
+    supplied: "The count is ready for Superintendent review.",
+    reviewed: "SCI-FALL-COUNT complete. Copy the Board packet to see the two checked counts."
+  }[status] || "The January report says 72 students met the mark. It leaves out how many took the task.";
+}
+el("scienceCountSource").textContent = scienceCountSummary() + " Source: " + scienceCountCheck.source + ".";
+el("requestScienceCount").addEventListener("click", () => {
+  if (record.scienceCountStatus) return;
+  record.scienceCountStatus = "missing";
+  show();
+});
+el("supplyScienceCount").addEventListener("click", () => {
+  if (record.scienceCountStatus !== "missing") return;
+  record.scienceCountStatus = "supplied";
+  show();
+});
+el("checkedScienceCount").addEventListener("change", () => {
+  el("closeScienceCount").disabled = !el("checkedScienceCount").checked;
+});
+el("closeScienceCount").addEventListener("click", () => {
+  if (record.scienceCountStatus !== "supplied" || !el("checkedScienceCount").checked) return;
+  record.scienceCountStatus = "reviewed";
+  show();
+});
 function show() {
   clearPacket();
   showSiac();
@@ -521,13 +566,14 @@ function show() {
   showFebruaryReading();
   showReadingYear();
   showFallReading();
+  showScienceCount();
   const updates = viewRecord(record);
   const {alerts, rows} = runChecks(updates, record.asOf);
   table("history", ["Goal", "Role", "Check date", "Result", "Source", "Review box", "Next action"],
     record.history.slice().reverse().map(e => [e.goal, e.role, e.date, e.value == null || e.total == null ? "Still needed" : e.value + " of " + e.total, e.source, e.reviewed ? "Checked" : "Pending", e.nextAction]));
   table("chain", ["Goal", "Parent goal", "Role", "Starting point", "June target"], goals.map(g => [
     g.id + " · " + g.label, g.parent || "Board priority", g.role, !g.measure ? "—" : updates[g.id].startMissing || g.start == null ? "Still needed" : g.start + " of " + g.size, g.target == null ? "—" : g.target + " of " + g.size]));
-  table("alerts", ["Goal", "Check", "Owner", "Due", "Evidence to bring"], [...alerts, ...decisionFollowup(record)].map(a => [a.goal, a.kind, a.owner, a.due, a.evidence + (a.recipient ? " To: " + a.recipient : "")]));
+  table("alerts", ["Goal", "Check", "Owner", "Due", "Evidence to bring"], [...alerts, ...decisionFollowup(record), ...scienceCountFollowup(record)].map(a => [a.goal, a.kind, a.owner, a.due, a.evidence + (a.recipient ? " To: " + a.recipient : "")]));
   table("board", ["Priority", "June target", "Verified result and date", "Staff response", "Board request", "Next report"], rows.map(({goal:g, verified, update:u, next}) => {
     const result = document.createElement("span");
     result.textContent = verified ? u.value + " of " + u.total + " · " + u.date + (u.date === january ? " against " + g.check + " of " + g.size : "") + ". " : "Pending verification";
