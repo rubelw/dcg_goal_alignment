@@ -50,7 +50,7 @@ The Board sets the result. The superintendent plans district support. The princi
 
 ## Pick annual priorities and pass them on
 
-**Fictional practice labels.** The 2051 vision shows where the district wants to go. An annual priority tells staff what needs attention now. These labels explain the worked examples. They are sample planning choices, and no new Board vote is implied. Keep the priority, parent goal ID, and approval status with each assignment.
+**Fictional practice labels.** The 2051 vision shows where the district wants to go. An annual priority tells staff what needs attention now. These labels explain the worked examples. They are sample planning choices, and no new Board vote is implied. Keep the priority, parent goal ID, and approval status with each assignment. [Try the priority workshop](#choose-priorities-when-staff-time-is-tight).
 
 | Practice case | Priority and status | What the label changes |
 | --- | --- | --- |
@@ -73,3 +73,37 @@ The three reading counts come from different checks. Keep each with its own grou
 [Copy the goal card and scorecard](board-packet-forms.md#blank-forms-to-copy) · [Follow the tracker goal chain](../../examples/goal-tracker/README.md#follow-the-reading-goal) · [See the science handoff](../../examples/goal-tracker/README.md#try-the-same-steps-with-science) · [See the levy decision](../../examples/goal-tracker/README.md#compare-levy-options-and-record-the-vote)
 
 [See how new evidence changed the reading work in January and June](board-packet-forms.md#review-a-priority-when-the-evidence-changes). Copy the blank review to use with your own scorecard.
+
+## Choose priorities when staff time is tight
+
+**Fictional start-of-year workshop.** This rehearsal puts three examples from different years side by side. Use their records as practice inputs. The workshop does not add a meeting or a vote to any of the cases.
+
+**Time to plan with:** Assume the schedule has room to protect one daily block for extra instruction. Staff can still use a shared science scoring meeting and existing makeup time. Finance can update the model during its regular budget work. These are workshop assumptions.
+
+**Run it in 20 minutes.** Spend five minutes on what the evidence says, ten on what to protect and what can wait, and five on who brings the next report. The Board president asks, “What can we protect now, and what evidence do we need before we do more?” The superintendent explains what staff can fit into the schedule. The secretary records workshop direction and flags any item that needs a formal decision.
+
+### Filled priority worksheet
+
+| Need and evidence | Who is affected and how soon | Time or money needed | Practice direction, owner and next check |
+| --- | --- | --- | --- |
+| **Reading · DEMO-READ-01.** In fall, **225 of 300** tested third graders met the mark. The target was **246 of 300**. Families asked for help during school. | Third graders who need more help. Start while there is time to practice before the winter check. | Protect the daily school-day reading block. The principal makes room for small groups. Teaching and Learning helps with tasks and scoring. The case gives no cost estimate. | **Focus this year.** The superintendent protects reading time and reports on **January 21, 2028**. |
+| **Science · PRACTICE-SCI-FALL.** **64 of 100** tested fifth graders met the mark. **100 of 105** eligible students took the task. | Grade 5 students, including the five who missed the task. Offer makeup time before the next check. | Use a shared scoring meeting and existing makeup time. Wait to add a new daily block until staff have another comparable check. | **Watch closely.** The superintendent asks the principal to arrange makeup time and Teaching and Learning to help with scoring. Report both counts to the Board on **January 18, 2030**. |
+| **Levy · FISCAL-LEVY.** April's phase still needed **$800,000 a year at entry** and **$2.8 million at full implementation** under base enrollment. The second low-enrollment entry year left **$5.2 million** in reserves against a **$6 million** floor. | Students who use reading help and high school pathways. Funding and service protections need to be checked before any phase starts. | Use regular budget planning time to check recurring savings and reserves. Hold the phase and protect scheduled student services. | **Review before deciding.** The superintendent and Business Office bring updated funding, reserves, and service evidence to the Board by **November 30, 2028**. |
+
+**Record the trade-off.** Protect daily reading time first. Keep science makeup and scoring support in the schedule. Leave the levy phase on hold while Finance does its review. Carry each goal ID, owner, and report date into the next packet.
+
+**See what happened in the worked cases.** The reading case shows how staff responded to a missed January check and what the Board requested after the June result. The science case shows how staff checked a missing count before reporting. The finance case shows what the November evidence supported. [January and June reading reviews](board-packet-forms.md#review-a-priority-when-the-evidence-changes) · [Science count check](../../examples/goal-tracker/README.md#find-a-missing-science-count) · [November finance review](../../examples/goal-tracker/README.md#see-what-the-board-received-in-november)
+
+### Copy a blank priority worksheet
+
+| Need and evidence, including date and source | Who is affected and how soon | Time or money needed | Proposed direction, owner and next check |
+| --- | --- | --- | --- |
+| | | | |
+| | | | |
+| | | | |
+
+- **Protect now:** ___
+- **Help within the current schedule or budget:** ___
+- **Can wait, and what we need before deciding:** ___
+- **Workshop direction and any item for formal action:** ___
+- **Superintendent handoff:** Goal ID, staff assignment, support, evidence to bring, and next Board check date: ___
