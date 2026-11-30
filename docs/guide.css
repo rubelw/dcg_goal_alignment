@@ -66,8 +66,13 @@ nav { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; }
 .site-footer { padding-block: 1.5rem 2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .925rem; }
 .site-footer p { margin-bottom: .35rem; }
 
+.goal-card-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-block: 1rem; }
+.goal-card-pair section { background: white; border: 1px solid var(--line); border-top: 3px solid var(--red); border-radius: .35rem; padding: 1rem; }
+.goal-card-pair dt { font-weight: 750; }
+.goal-card-pair dd { margin: 0 0 .75rem; }
+
 @media (max-width: 45rem) {
-  .hero, .card-grid, .flow { grid-template-columns: 1fr; }
+  .hero, .card-grid, .flow, .goal-card-pair { grid-template-columns: 1fr; }
   .flow li { text-align: left; }
   .flow li + li::before { width: 2px; height: 1rem; right: auto; left: 1rem; top: auto; bottom: 100%; }
   .roles { grid-template-columns: repeat(2, 1fr); }
