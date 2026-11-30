@@ -278,3 +278,11 @@ The phase fell below the **$6 million** floor in the low and base cases. The hig
 The fictional Board voted **7–0 to continue the hold**. The November report completed the April assignment. The Board asked for a new funding and reserve check by **April 9, 2029**. That update found no further supported offsets. The full November model, exact second motion, roll call, minutes, and follow-through are in the worked record. [November finance review](../annual-cycles/dcg-example-2028-29-review-and-2029-30-goals.md#november-30-2028--fiscal-readiness)
 
 **Try the November handoff in the tracker.** After recording the April vote, select **Record delivery of the November finance report**. This closes **LEVY-2028-NEXT**. Check the November motion and roll call in the worked record, then record the second vote. The tracker keeps both votes and opens **LEVY-2029-APR** for the superintendent. Save and reopen to check that only the April 9 assignment is open.
+
+### Close the April finance assignment
+
+**April 9, 2029 · Fictional practice.** Finance brought the requested update and found no further supported recurring offsets. The November hold stayed in effect.
+
+1. After recording the November vote, select **Record receipt of the April 9 finance report**. This closes **LEVY-2029-APR**.
+2. Copy the Board draft, then save and reopen the practice file. Check that the April report shows as received, the assignment stays closed, and both earlier **7–0** votes remain.
+3. Use the [June 29 meeting record](../annual-cycles/dcg-example-2028-29-review-and-2029-30-goals.md#read-aloud-scripts-and-recorded-actions) for the next formal vote. The April step records receipt of the report.
