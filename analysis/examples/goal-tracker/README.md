@@ -36,3 +36,20 @@ The reading IDs, counts and March 3 date match the worked reading case. Math and
 The demo uses fixed rules and a text template. For an optional AI draft, copy only checked fictional group results and ask AI to draft a short update, preserve each count and source, and label open items. Check the draft before sharing it.
 
 Save a JSON file to keep applied edits and checkpoint history between sessions. The browser sends no emails or records. The demo has no user accounts, access controls, shared database or live data connections. The review boxes model a person checking the evidence. This page is for practice. A live system would need district-approved storage and access, a log of edits and approvals, and an approved way to send alerts and prepare official packets.
+
+## Audit the committee recommendation trail
+
+Open **School Improvement Advisory Committee recommendations**. Each row gives the request ID, source, receipt timing, related goal or proposal, staff response, Board record, committee reply owner and due time, and a separate staff action. If the source gives a month or a relative deadline, the tracker shows that level of detail. The log is a practice view of three existing cases. Its dates are separate from the goal checker's **Check dates as of** setting.
+
+| Record | How the tracker matches the written case |
+| --- | --- |
+| **SIAC-01** | Links to the February reading case with a 77% district target. Staff added participation to the scorecard. The source gives a sample report-back and leaves building follow-up open. The tracker leaves the delivery date blank. |
+| **SIAC-02** | Links to the February request for math and science proposals. Staff still need comparable evidence. The June practice record has no new vote on those targets. |
+| **REC-SCI-01** | Links to the recurring science case and the September 2027 reporting decision. The October 2028 report-back preceded the November closeout. At that November checkpoint, **SCI-04** stayed open. The action link leads to the separate June 2029 trial completion. |
+| **DEMO-READ-01** | The September reading case records committee input without a recommendation ID. The tracker leaves it without one. |
+
+[Recommendation log](../board-calendar/siac-example.md#recommendation-log) · [November disposition and open actions](../board-calendar/annual-cycle-tracker.md#november-2028-science-case-disposition) · [June trial completion](../board-calendar/06-june/README.md#june-2029-makeup-review--sci-04) · [September reading record](../../guides/2027-28-start/tutorial-practice-records.md#reading--demo-read-01)
+
+**Try the handoff.** Choose **REC-SCI-01**. Leave the recommendation closed and change the separate action status to “Completed in June 2029.” Select **Apply SIAC update**, then **Save practice record**. Reopen the file and check that the reply and action status were saved separately. Older practice files still open with the three original examples.
+
+The demo lets readers update replies and action status on the three supplied examples. For a live log, confirm DCG's numbering, response dates, and decision and report-back records.
