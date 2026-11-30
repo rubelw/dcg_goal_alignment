@@ -156,3 +156,45 @@ The December checkpoint is a new fictional check. The tracker keeps the earlier 
 > I move to continue grade 3 reading as a priority for 2029–30, set a target of 252 of 300 tested third graders by June 14, 2030, and direct the Superintendent to report the first progress check by October 19, 2029.
 
 4. **Superintendent:** Open the saved practice file. Find **READ-2029-NEXT** and bring the fall starting number, comparable reading results, and a small-group support summary by **October 19, 2029**. The January action is closed. The separate June 2028 decision and its **7–0** vote remain in the record.
+
+## Put the June reading decision to work in October
+
+**Fictional practice example.** Start with the [June decision](#review-the-year-and-choose-next-years-reading-goal). Use **DEMO-READ-01** on every record. The September 13, 2029 check gives this year's third graders their own starting number. **229 of 300** met the reading mark. The prior group's June result was **247 of 300**. The new target is **252 of 300** by June 14, 2030.
+
+| Who | By | What they bring |
+| --- | --- | --- |
+| Superintendent | September 20 | Confirm the fall count and pass the recorded June decision and target to Teaching and Learning and principals. |
+| Teaching and Learning | September 27 | Share the word practice and common scoring guide directly with teachers and principals. |
+| Principal | October 4 | Check that teachers have time and materials for small groups. Keep the support schedule and review group totals with teachers. |
+| Grade 3 teachers | October 11 | Try daily word practice. Use class errors to plan small groups. Share group totals and support needs with the principal. |
+| Superintendent | October 19 | Give the Board the district starting number, the help in place and the next check date. |
+
+The principal owns the school support check. Teaching and Learning can work directly with teachers on lessons and scoring. Class notes stay with staff. The Board receives district totals.
+
+In the tracker, select **Load fictional staff handoff**. Check the starting number and support as Superintendent, then select **Close October assignment**. Copy the Board packet draft. The October update closes **READ-2029-NEXT** and lists **January 18, 2030** as the next regular report. No vote is requested. Save and reopen to see both June votes and the closed action.
+
+### Try the same steps with science
+
+**Separate fictional practice example · PRACTICE-SCI-FALL.** Suppose the Board sets a grade 5 science target of **78 of 100 tested students** by June 14, 2030. A September 13 common task gives the new group a starting number of **64 of 100 tested**, with **105 eligible**. Staff report the five missing tests as a participation count.
+
+- By September 20, the superintendent gives the science goal and starting report to Teaching and Learning and principals.
+- By September 27, Teaching and Learning shares a common scoring guide for explaining a claim with evidence. Teachers can ask for help scoring sample work directly.
+- By October 4, the principal checks access to materials and sets makeup time. By October 11, grade 5 teachers add a short evidence-writing practice and bring group results to the principal.
+- On October 19, the superintendent reports both counts and the makeup plan to the Board. On January 18, 2030, staff bring a comparable task and report both the number tested and the number who met the mark.
+
+**Try it.** Write a staff handoff and a short Board update. Use the same goal ID on both. Say how many students were tested, how many met the mark, and what happens next. Then compare your work with these filled records.
+
+**Filled staff handoff · PRACTICE-SCI-FALL · Fictional**
+
+| Owner | Work to do | Check date | What to bring |
+| --- | --- | --- | --- |
+| Superintendent | Share the Board priority and starting number with Teaching and Learning and principals. | September 20, 2029 | Goal record and common task totals |
+| Teaching and Learning | Give teachers the scoring guide and score sample work together. | September 27, 2029 | Scoring guide and sample scoring notes |
+| Principal | Make sure classes have the materials and set a makeup time for the five students who missed the task. | October 4, 2029 | Materials check and makeup schedule |
+| Grade 5 teachers | Practice writing a claim with evidence and share group totals with the principal. | October 11, 2029 | Group totals and one change to the next lesson |
+
+**Filled Board update · October 19, 2029 · Fictional**
+
+> On the fall science task, 64 of 100 tested fifth graders met the mark. In all, 100 of 105 eligible students took the task. Teachers are practicing how to use evidence to explain a claim, and the principal has set makeup time for the five students who missed the task. The superintendent will report both counts again on January 18, 2030. The June target is 78 of 100 tested. Receive the update. No vote requested.
+
+Use the [science practice records](../../guides/2027-28-start/tutorial-practice-records.md) for a separate example where the starting number still needs to be found.

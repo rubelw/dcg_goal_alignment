@@ -160,6 +160,18 @@ h1,h2{line-height:1.2}form,section{background:white;border:1px solid #ccd8dd;bor
 <pre id="readingJune" hidden style="white-space: pre-wrap"></pre>
 <p id="readingJuneVote" hidden></p>
 </section>
+<section>
+<h2>Put the June reading decision to work in October</h2>
+<p id="fallReadingStatus" role="status"></p>
+<button type="button" id="loadFallReading">Load fictional staff handoff</button>
+<div id="fallReadingDetails" hidden>
+  <p id="fallReadingEvidence"></p>
+  <h3>Staff work for DEMO-READ-01</h3>
+  <ul id="fallReadingAssignments"></ul>
+  <label><input type="checkbox" id="checkedFallReading"> Superintendent checked the fall count and staff support.</label>
+  <button type="button" id="closeFallReading" disabled>Close October assignment</button>
+</div>
+</section>
 <script src="tracker.js"></script>
 <script>
 const el = id => document.getElementById(id);
@@ -466,6 +478,36 @@ el("readingYearNext").addEventListener("click", () => {
   record.readingYear = next;
   show();
 });
+function showFallReading() {
+  const complete = record.fallReading === "reviewed";
+  el("loadFallReading").disabled = record.readingYear !== "decision" || Boolean(record.fallReading);
+  el("fallReadingDetails").hidden = !record.fallReading;
+  el("fallReadingStatus").textContent = complete ? "READ-2029-NEXT complete. Copy the Board packet to see the district update."
+    : record.fallReading ? "October update awaits Superintendent review."
+    : "Record the June decision first.";
+  el("checkedFallReading").checked = complete;
+  el("checkedFallReading").disabled = complete;
+  el("closeFallReading").disabled = true;
+}
+el("fallReadingEvidence").textContent = fallReadingSummary();
+for (const assignment of fallReading.assignments) {
+  const item = document.createElement("li");
+  item.textContent = assignment;
+  el("fallReadingAssignments").append(item);
+}
+el("loadFallReading").addEventListener("click", () => {
+  if (record.readingYear !== "decision" || record.fallReading) return;
+  record.fallReading = "draft";
+  show();
+});
+el("checkedFallReading").addEventListener("change", () => {
+  el("closeFallReading").disabled = !el("checkedFallReading").checked;
+});
+el("closeFallReading").addEventListener("click", () => {
+  if (record.fallReading !== "draft" || !el("checkedFallReading").checked) return;
+  record.fallReading = "reviewed";
+  show();
+});
 function show() {
   clearPacket();
   showSiac();
@@ -478,6 +520,7 @@ function show() {
   showJanuaryReading();
   showFebruaryReading();
   showReadingYear();
+  showFallReading();
   const updates = viewRecord(record);
   const {alerts, rows} = runChecks(updates, record.asOf);
   table("history", ["Goal", "Role", "Check date", "Result", "Source", "Review box", "Next action"],
