@@ -6,6 +6,10 @@ Dallas Center–Grimes Community School District in Iowa is the worked example. 
 
 [Read the public playbook website](https://rubelw.github.io/dcg_goal_alignment/).
 
+## Set your 2027–28 goals
+
+[Choose your role and start a goal record](analysis/guides/2027-28-start/README.md) · [Open the project wiki](https://github.com/rubelw/dcg_goal_alignment/wiki)
+
 ## Start here
 
 - [Run an annual school district goal-setting cycle](analysis/examples/board-calendar/README.md)
