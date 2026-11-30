@@ -6,7 +6,7 @@ This step-by-step guide helps school boards, superintendents, district staff, pr
 
 [Read the public playbook website](https://rubelw.github.io/dcg_goal_alignment/) · [Report a mistake or a broken link](CONTRIBUTING.md#report-a-problem)
 
-**[Start a copy for another district](analysis/guides/template-reuse.md).** Check what the template copies, or [copy the CC BY 4.0 starter worksheet](analysis/guides/district-starter-worksheet.md) and try one Board-to-classroom handoff.
+**[Start a copy for another district](analysis/guides/template-reuse.md).** [Copy the blank CC BY 4.0 worksheet](analysis/guides/district-starter-worksheet.md) · [See it filled in for fictional Meadow Creek](analysis/guides/district-starter-worksheet-example.md).
 
 **[Quick start with Codex or Gemini](analysis/guides/quick-start-no-git.md).** Try a school goal without Git.
 
