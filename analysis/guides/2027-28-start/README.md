@@ -1,0 +1,31 @@
+# Set your 2027–28 school goals
+
+**Independent example for practice. Official district documents and decisions are available from the district.**
+
+Pick your role. Bring one goal to your first meeting. Leave with a plan that says who will help, what to check, and when to check again.
+
+This is a community planning guide. Confirm the district's goals, forms, and dates before using it for a formal review.
+
+| I am a… | Bring | Leave with |
+| --- | --- | --- |
+| School Board member | District direction, student results, and community input | A recorded district priority, the result the Board wants, and progress dates. [Board steps](board.md) |
+| Superintendent | Board direction, district results, and school needs | A superintendent goal and a short brief for each principal. [Superintendent steps](superintendent.md) |
+| Principal | Superintendent brief, school results, and staff assignments | A school goal, teacher supports, and check dates. [Principal steps](principal.md) |
+| Teacher | School goal, teaching assignment, and a starting result | One goal that fits the class, with a target, support, and dates. [Teacher steps](teacher.md) |
+
+## Set up the year once
+
+Use the [setup sheet and goal record](records.md). The Board secretary, superintendent, district data lead, and designated evaluators each check their part. If a fact is missing, name who will find it and by when. Drafting can continue while a fact is checked. Use the confirmed record before approving a goal or using it in an evaluation.
+
+| Planning window | What happens | What moves forward |
+| --- | --- | --- |
+| Late spring and summer | Board and superintendent review prior results, listen to families and staff, and draft priorities. Confirm dates and review forms. | A priority brief and a list of facts to check. |
+| Start of school | Confirm district priorities through the Board's applicable process. The superintendent, principals, and teachers agree on linked goals, evidence, and support. | Dated goal records and assigned work. |
+| During the year | Check results and work done. Record feedback, support, changes, and the next check. | A public group scorecard and, where applicable, separate individual review records. |
+| Early spring and year-end | Prepare for formal reviews and confirm who brings evidence. Review final results and decide what carries forward. | Final results, feedback, open tasks, and next-year priorities. |
+
+Use the [monthly meeting calendar](../../examples/board-calendar/README.md) for scripts. These windows are planning suggestions. Use district-confirmed dates.
+
+## Try it with one goal
+
+Use the [first handoff walkthrough](first-handoff.md) with a superintendent, principal, and teacher. It shows where a public starting number can help and where local records are needed. For more examples, [find goals by school and assignment](../../examples/districtwide-goal-alignment/README.md).
