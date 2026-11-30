@@ -4,6 +4,8 @@
 
 [See which district staff help with school goals](../../../guides/2027-28-start/district-staff-roles.md).
 
+**[Try this with your own district](../../../guides/2027-28-start/try-your-own-district.md).** Start with a blank form and practice with a fictional district.
+
 **Practice on your own.** [Review a missed reading goal](../../../guides/2027-28-start/solo-reading-practice.md) · [Find a missing science starting number](../../../guides/2027-28-start/solo-science-practice.md) · [Check access to career courses and placements](../../../guides/2027-28-start/solo-career-access-practice.md)
 
 [Copy a Codex prompt for your job](../../../guides/2027-28-start/codex-prompts.md#pick-your-role).
