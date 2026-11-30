@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title | escape }}{% unless page.url == "/" %} | School District Goal-Setting Playbook{% endunless %}</title>
   <meta name="description" content="{{ page.description | escape }}">
+  {% if page.url == "/" %}<meta name="google-site-verification" content="u6WmlIAbndS7wbBzfPsdMBRFwapWTadCHhQNOc7MpDI">{% endif %}
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="stylesheet" href="{{ '/guide.css' | relative_url }}">
 </head>
