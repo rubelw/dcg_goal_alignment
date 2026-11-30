@@ -6,6 +6,8 @@
 
 [Try the fictional goal tracker](../../goal-tracker/README.md). Follow a goal from the Board to the classroom and back. See the [September closeout](../../goal-tracker/README.md#close-the-september-access-follow-up), [October follow-up](../../goal-tracker/README.md#check-reading-access-again-in-october), and [November closeout](../../goal-tracker/README.md#finish-the-reading-access-check-in-november). Then [check reading after access improves](../../goal-tracker/README.md#check-reading-after-access-improves) and [see the January result](../../goal-tracker/README.md#see-if-reading-improves-in-january).
 
+[Follow the fictional reading example from September to February](../../goal-tracker/README.md#follow-the-reading-example-from-september-to-february). See how staff check access, respond to a missed reading target, and report back to the Board.
+
 [See the one-page Board scorecard and copy packet forms](../../../guides/2027-28-start/board-packet-forms.md).
 
 1. **Bring:** The superintendent’s [subject coverage report](../coverage.md) and [progress report](../worked-year.md#board-progress-report-and-decisions).

@@ -121,3 +121,24 @@ The December checkpoint is a new fictional check. The tracker keeps the earlier 
 2. The principal and Teaching and Learning keep daily word practice and ask teachers to help students who still struggle in a small group.
 3. As Superintendent, check both results and select **Complete December reading action**. This closes **READ-DEC-NEXT**. **READ-JAN-NEXT** asks the principal to bring a comparable reading check and word error tally by **February 23, 2029**.
 4. Save and reopen the practice file. Copy the Board packet draft and find the January 26 update. The Board can ask how staff will know the gains last. The separate **40 of 40** access result and the June vote remain in the record. No new vote is requested.
+
+## See if the reading gains hold in February
+
+**Fictional practice example.** Start with the [January reading check](#see-if-reading-improves-in-january).
+
+1. As Principal, select **Enter fictional February reading check**. On February 23, 2029, **244 of 300** third graders met the mark, up from **242 of 300** in January. Errors on comparable two-syllable word items fell from **86 of 600** attempts to **81 of 600**.
+2. The principal and Teaching and Learning keep daily word practice. Teachers use the remaining errors to plan small-group help. The principal brings the next regular check to the superintendent by **April 20, 2029**.
+3. As Superintendent, check the evidence and select **Complete January reading action**. Save and reopen the practice file. The **March 2** Board update shows the reading trend, the staff response, and the next check date. The separate **40 of 40** access result and June **7–0** vote stay in the record. No new vote is requested.
+
+## Follow the reading example from September to February
+
+**Fictional practice timeline for DEMO-READ-01.** Start by [recording the June Board decision](#record-a-decision-and-send-work-back-to-staff). Follow the dates below in order.
+
+| Staff check | What staff found | What happened next |
+| --- | --- | --- |
+| [September 15, 2028](#close-the-september-access-follow-up) | **38 of 40** could attend reading help. | The principal checked two support times. |
+| [October 13, 2028](#check-reading-access-again-in-october) | **39 of 40** could attend. | Staff worked around the remaining bus conflict. |
+| [November 10, 2028](#finish-the-reading-access-check-in-november) | **40 of 40** could attend. | The superintendent closed the access action. |
+| [December 8, 2028](#check-reading-after-access-improves) | **234 of 300** met the reading mark. The checkpoint was **240 of 300**. | Teachers added daily practice with unfamiliar two-syllable words. |
+| [January 19, 2029](#see-if-reading-improves-in-january) | **242 of 300** met the mark. There were **86 errors in 600** word attempts, down from **112**. | Staff kept daily practice and added small-group help. |
+| [February 23, 2029](#see-if-the-reading-gains-hold-in-february) | **244 of 300** met the mark. Word errors fell to **81 of 600**. | The superintendent closed the January action. The principal brings the next regular check by **April 20**. |
