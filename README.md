@@ -16,12 +16,15 @@ Dallas Center–Grimes Community School District in Iowa is the worked example. 
 
 [Copy a Codex prompt for your job](analysis/guides/2027-28-start/codex-prompts.md#pick-your-role).
 
-[Try the fictional goal tracker](analysis/examples/goal-tracker/README.md). Follow a goal from the Board to the classroom and back. **Apply update** runs checks on screen. **Save practice record** makes a file to hand off.
+## Pick a practice example
 
-- [Follow the reading example from Board vote to classroom work and back](analysis/examples/goal-tracker/README.md#put-the-june-reading-decision-to-work-in-october).
-- [Try the same steps with science](analysis/examples/goal-tracker/README.md#try-the-same-steps-with-science). Pick your role, fill in one handoff, then compare your work with the answers.
-- [Find a missing science count](analysis/examples/goal-tracker/README.md#find-a-missing-science-count). Practice checking a report before sharing it with the Board.
-- [Compare levy options and record the vote](analysis/examples/goal-tracker/README.md#compare-levy-options-and-record-the-vote). See what the Board considers in April and what Finance brings back in November.
+All three examples use made-up results and votes.
+
+- [Follow a reading goal to the classroom](analysis/examples/goal-tracker/README.md#put-the-june-reading-decision-to-work-in-october). See who helps teachers and what the Board sees.
+- [Find a missing science count](analysis/examples/goal-tracker/README.md#find-a-missing-science-count). Check a report before sharing it.
+- [Record a levy vote and follow-up](analysis/examples/goal-tracker/README.md#compare-levy-options-and-record-the-vote). Save the vote and see who brings the next report.
+
+[Open the tracker guide](analysis/examples/goal-tracker/README.md) · [Try the science handoff first](analysis/examples/goal-tracker/README.md#try-the-same-steps-with-science)
 
 [See the one-page Board scorecard and copy packet forms](analysis/guides/2027-28-start/board-packet-forms.md).
 

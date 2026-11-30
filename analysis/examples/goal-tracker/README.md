@@ -159,6 +159,8 @@ The December checkpoint is a new fictional check. The tracker keeps the earlier 
 
 ## Put the June reading decision to work in October
 
+[Copy the blank progress report](../../guides/2027-28-start/board-packet-forms.md#blank-forms-to-copy). Bring the June decision and fall count. Use the filled assignments below. Save the checked report and give the district totals to the Board.
+
 **Fictional practice example.** Start with the [June decision](#review-the-year-and-choose-next-years-reading-goal). Use **DEMO-READ-01** on every record. The September 13, 2029 check gives this year's third graders their own starting number. **229 of 300** met the reading mark. The prior group's June result was **247 of 300**. The new target is **252 of 300** by June 14, 2030.
 
 | Who | By | What they bring |
@@ -234,6 +236,8 @@ Use the [science practice records](../../guides/2027-28-start/tutorial-practice-
 
 ### Find a missing science count
 
+[Copy the blank science handoff and Board update](#try-the-same-steps-with-science). Bring the incomplete report. Save the checked counts and give the update to the Board after superintendent review.
+
 **Fictional follow-up for PRACTICE-SCI-FALL.** Start with the [science quick-start](#try-the-same-steps-with-science). Open the tracker and find **Find a missing science count**. You can run this exercise on its own.
 
 1. **Principal:** The January 18, 2030 report says **72 students met the mark**. It leaves out how many took the task. Select **Ask the Data Lead for the count**. This opens **SCI-FALL-COUNT**, due **January 23**. The Board draft says staff are checking the count and the superintendent will report by **January 25**.
@@ -242,6 +246,8 @@ Use the [science practice records](../../guides/2027-28-start/tutorial-practice-
 4. **Save and reopen.** Check that the two counts still appear and **SCI-FALL-COUNT** stays closed.
 
 ## Compare levy options and record the vote
+
+[Copy the blank decision sheet](../../guides/2027-28-start/board-packet-forms.md#blank-forms-to-copy). Bring the finance packet and checked meeting record. Save the vote and give the dated assignment to the superintendent.
 
 **One-page Board packet · April 10, 2028 · Fictional practice.** Use the [completed finance review and meeting record](../annual-cycles/dcg-example-2027-28-year-end-and-2028-29-goals.md#april-10--levy-and-funding-review).
 
