@@ -27,6 +27,21 @@ permalink: /
   </aside>
 </section>
 
+<section class="home-section" aria-labelledby="start-with-your-own-district">
+  <h2 id="start-with-your-own-district">Start with your own district</h2>
+  <p>Pick one goal. Write who does the work and when the Board will hear back.</p>
+  <div class="goal-card-pair">
+    <section aria-labelledby="starter-blank">
+      <h3 id="starter-blank"><a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/district-starter-worksheet.md">Copy the blank worksheet</a></h3>
+      <p>Copy, adapt, and share this worksheet with credit under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+    </section>
+    <section aria-labelledby="starter-filled">
+      <h3 id="starter-filled"><a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/district-starter-worksheet-example.md">See the filled Meadow Creek example</a></h3>
+      <p>Follow a fictional attendance goal from the Board to the teacher and back.</p>
+    </section>
+  </div>
+</section>
+
 <section class="home-section" aria-labelledby="flow-title">
   <h2 id="flow-title">How one goal moves through the year</h2>
   <ol class="flow">
