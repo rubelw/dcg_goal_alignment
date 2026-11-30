@@ -81,6 +81,19 @@ h1,h2{line-height:1.2}form,section{background:white;border:1px solid #ccd8dd;bor
 <p id="decisionStatus" role="status"></p>
 <div class="scroll" id="recordedDecision"></div>
 </section>
+<section>
+<h2>Close the September reading access follow-up</h2>
+<p id="accessStatus" role="status"></p>
+<button type="button" id="enterAccess" disabled>Enter fictional access report</button>
+<div id="accessDetails" hidden>
+  <p id="accessSource"></p>
+  <div class="scroll" id="accessCounts"></div>
+  <p id="accessBarrier"></p>
+  <label><input type="checkbox" id="checkedAccess"> Superintendent checked the access counts and barrier.</label>
+  <button type="button" id="closeAccess" disabled>Complete September assignment</button>
+</div>
+<p id="accessBoard" hidden></p>
+</section>
 <script src="tracker.js"></script>
 <script>
 const el = id => document.getElementById(id);
@@ -184,11 +197,45 @@ el("saveDecision").addEventListener("click", () => {
   el("decisionPreview").hidden = true;
   show();
 });
+function showAccess() {
+  const submitted = Boolean(record.accessReport);
+  const reviewed = Boolean(record.accessReport?.reviewed);
+  el("enterAccess").disabled = submitted || !record.boardDecision;
+  el("accessDetails").hidden = !submitted;
+  el("accessStatus").textContent = reviewed ? "A-ACCESS completed. A-ACCESS-NEXT is open."
+    : submitted ? "A-ACCESS · Awaiting Superintendent review."
+    : "Record the June decision first. Teaching and Learning can then enter the fictional access report.";
+  el("checkedAccess").checked = reviewed;
+  el("checkedAccess").disabled = reviewed;
+  el("closeAccess").disabled = true;
+  el("accessBoard").hidden = !reviewed;
+  el("accessBoard").textContent = "September 22 Board update: " + accessSummary() + " " + accessReport.barrier
+    + " The Principal will check other times by October 13. Receive the update. No vote requested.";
+}
+el("accessSource").textContent = accessReport.date + " · " + accessReport.source
+  + ". Access counts track who could attend reading help.";
+table("accessCounts", ["School", "Eligible for help", "Could take part"], accessReport.schools.map(
+  school => [school.label, school.eligible, school.canAttend]));
+el("accessBarrier").textContent = accessReport.barrier;
+el("enterAccess").addEventListener("click", () => {
+  if (!record.boardDecision || record.accessReport) return;
+  record.accessReport = {id: accessReport.id, reviewed: false};
+  show();
+});
+el("checkedAccess").addEventListener("change", () => {
+  el("closeAccess").disabled = !el("checkedAccess").checked;
+});
+el("closeAccess").addEventListener("click", () => {
+  if (!record.accessReport || !el("checkedAccess").checked || record.accessReport.reviewed) return;
+  record.accessReport.reviewed = true;
+  show();
+});
 function show() {
   clearPacket();
   showSiac();
   showPacketReview();
   showBoardDecision();
+  showAccess();
   const updates = viewRecord(record);
   const {alerts, rows} = runChecks(updates, record.asOf);
   table("history", ["Goal", "Role", "Check date", "Result", "Source", "Review box", "Next action"],

@@ -98,15 +98,46 @@ function readBoardDecision(data) {
   return structuredClone(readingDecision);
 }
 
+const accessReport = {
+  id: "A-ACCESS", date: "2028-09-15", boardDate: "2028-09-22",
+  source: "Fictional September school access report",
+  schools: [{label: "Example school A", eligible: 24, canAttend: 22},
+    {label: "Example school B", eligible: 16, canAttend: 16}],
+  barrier: "Two students at Example school A need a different support time.",
+  next: {id: "A-ACCESS-NEXT", owner: "Principal", due: "2028-10-13",
+    evidence: "Check two schedule options and report updated access counts.",
+    recipient: "Superintendent"}
+};
+
+function readAccessReport(value, decision) {
+  if (value == null) return null;
+  if (!decision || value.id !== accessReport.id || typeof value.reviewed !== "boolean") {
+    throw new Error("The saved access report needs its June decision and review status.");
+  }
+  return {id: accessReport.id, reviewed: value.reviewed};
+}
+
+function accessSummary() {
+  const eligible = accessReport.schools.reduce((sum, school) => sum + school.eligible, 0);
+  const canAttend = accessReport.schools.reduce((sum, school) => sum + school.canAttend, 0);
+  return canAttend + " of " + eligible + " eligible students could take part.";
+}
+
 function decisionFollowup(record) {
   if (!record.boardDecision) return [];
   const {goal, item, date, followup} = record.boardDecision;
+  if (record.accessReport?.reviewed) {
+    const {id, ...work} = accessReport.next;
+    return [{goal, kind: id + " · Schedule barrier", ...work}];
+  }
+  if (record.accessReport) return [{goal, kind: "A-ACCESS · Review evidence", owner: "Superintendent",
+    due: accessReport.date, evidence: "Check eligibility, access counts and the remaining schedule barrier."}];
   return [{goal, kind: "Board follow-up · " + date + " item " + item, ...followup}];
 }
 
 function practiceRecord() {
   const initial = seed();
-  return {version: 1, asOf: january, selected: "DEMO-READ-01", checkpoint: january, siac: initialSiac(), boardDecision: null,
+  return {version: 1, asOf: january, selected: "DEMO-READ-01", checkpoint: january, siac: initialSiac(), boardDecision: null, accessReport: null,
     history: measures.map(g => ({goal: g.id, role: g.role, date: january, ...initial[g.id], nextAction: ""}))};
 }
 
@@ -131,7 +162,8 @@ function readPracticeRecord(text) {
   if (!measures.every(g => history.some(e => e.goal === g.id && e.date === january))) {
     throw new Error("The practice record is missing a starting checkpoint.");
   }
-  return {version: 1, asOf: data.asOf, selected: data.selected, checkpoint: data.checkpoint, history, siac: readSiac(data.siac), packetReview: readPacketReview(data.packetReview), boardDecision: readBoardDecision(data.boardDecision)};
+  const boardDecision = readBoardDecision(data.boardDecision);
+  return {version: 1, asOf: data.asOf, selected: data.selected, checkpoint: data.checkpoint, history, siac: readSiac(data.siac), packetReview: readPacketReview(data.packetReview), boardDecision, accessReport: readAccessReport(data.accessReport, boardDecision)};
 }
 
 function validDate(date) {
@@ -230,6 +262,13 @@ function boardPacketDraft(record) {
     "BOARD PACKET DRAFT · FICTIONAL PRACTICE",
     "Check date: " + record.asOf + ". Superintendent review before sharing.",
     ...sections,
+    ...(record.accessReport?.reviewed ? [[
+      "September access update · DEMO-READ-01 · " + accessReport.boardDate,
+      accessSummary() + " " + accessReport.barrier,
+      "A-ACCESS: Completed after Superintendent review of the September 15 report.",
+      "Next: " + accessReport.next.owner + " brings updated access counts by " + accessReport.next.due + ".",
+      "Board request: Receive the update. No vote requested."
+    ].join("\n")] : []),
     [
       "SIAC context · Separate fictional science case",
       "REC-SCI-01: Staff added participation and makeup access to the reporting plan. The Board requested both reports in the recorded 7–0 decision. The recommendation closed after the committee report-back.",
@@ -255,6 +294,7 @@ function packetInputs(record) {
     checks: record.history.filter(entry => district.has(entry.goal) && entry.date <= record.asOf)
       .map(entry => Object.fromEntries(["goal", "role", "date", "value", "total", ...stringFields, ...flagFields]
         .map(key => [key, entry[key]]))),
+    ...(record.accessReport ? {access: record.accessReport} : {}),
     siac: siacExamples.map(({id}) => siacFields.map(key => record.siac[id][key]))
   });
 }
@@ -277,6 +317,7 @@ function packetReviewState(record) {
       siacExamples.forEach(({id}, i) => {
         if (JSON.stringify(old.siac[i]) !== JSON.stringify(now.siac[i])) changed.push(id);
       });
+      if (JSON.stringify(old.access) !== JSON.stringify(now.access)) changed.push(accessReport.id);
       if (changed.length) reason = "Changed: " + changed.join(", ");
     } catch {
       reason = "Review evidence changed";
@@ -303,4 +344,4 @@ function packetAttention(record) {
   ];
 }
 
-if (typeof module !== "undefined") module.exports = {goals, seed, runChecks, rootFor, practiceRecord, readPracticeRecord, viewRecord, latest, phases, siacExamples, boardPacketDraft, packetReviewState, savePacketReview, packetAttention, readingDecision, recordReadingDecision, decisionFollowup};
+if (typeof module !== "undefined") module.exports = {goals, seed, runChecks, rootFor, practiceRecord, readPracticeRecord, viewRecord, latest, phases, siacExamples, boardPacketDraft, packetReviewState, savePacketReview, packetAttention, readingDecision, recordReadingDecision, decisionFollowup, accessReport, accessSummary};
