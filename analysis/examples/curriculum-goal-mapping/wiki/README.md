@@ -4,6 +4,8 @@
 
 [See which district staff help with school goals](../../../guides/2027-28-start/district-staff-roles.md).
 
+[Practice a reading goal handoff on your own](../../../guides/2027-28-start/solo-reading-practice.md).
+
 [Copy a Codex prompt for your job](../../../guides/2027-28-start/codex-prompts.md#pick-your-role).
 
 **[Try one goal from start to finish](../../../guides/2027-28-start/one-goal-tutorial.md).** Use the fictional September reading case. See what each person brings, saves and passes on.

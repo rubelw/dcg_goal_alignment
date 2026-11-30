@@ -4,6 +4,8 @@
 
 Open Codex in the guide workspace. Pick a task below. Bring the listed records and paste the whole prompt. Start with **practice** to try it safely. For live work, use your district’s approved records and storage.
 
+[Practice a reading goal handoff on your own](solo-reading-practice.md).
+
 ## What do you need to do?
 
 - **Pick a goal.** [Pick a milestone and annual priority](#pick-a-milestone-and-annual-priority) · [Turn a Board decision into staff work](#turn-a-board-decision-into-staff-work) · [Turn the district brief into a school plan](#turn-the-district-brief-into-a-school-plan) · [Set one classroom goal](#set-one-classroom-goal)

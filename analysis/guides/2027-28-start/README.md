@@ -2,6 +2,8 @@
 
 [See which district staff help with school goals](district-staff-roles.md).
 
+[Practice a reading goal handoff on your own](solo-reading-practice.md).
+
 [Copy a Codex prompt for your job](codex-prompts.md#pick-your-role).
 
 **[Try one goal from start to finish](one-goal-tutorial.md).** Use the fictional September reading case. See what each person brings, saves and passes on.
