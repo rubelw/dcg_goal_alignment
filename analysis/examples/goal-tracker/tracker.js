@@ -109,6 +109,48 @@ const accessReport = {
     recipient: "Superintendent"}
 };
 
+const octoberAccess = {
+  id: accessReport.next.id, date: accessReport.next.due, boardDate: "2028-10-20",
+  schools: [{label: "Example school A", eligible: 24, canAttend: 23},
+    {label: "Example school B", eligible: 16, canAttend: 16}],
+  response: "The Principal checked two support times. An earlier slot helped one student. The other time still conflicts with transportation for one student.",
+  next: {id: "A-ACCESS-OCT-NEXT", owner: "Principal", due: "2028-11-10",
+    evidence: "Work with Teaching and Learning to offer a time the remaining student can attend and check access again.",
+    recipient: "Superintendent"}
+};
+
+function readOctoberAccess(value, september) {
+  if (value == null) return null;
+  if (!september?.reviewed || value.id !== octoberAccess.id || typeof value.reviewed !== "boolean") {
+    throw new Error("The saved October report needs a reviewed September report and an October review status.");
+  }
+  return {id: octoberAccess.id, reviewed: value.reviewed};
+}
+
+function octoberBoardUpdate() {
+  return accessSummary(octoberAccess).replace(" could take part.", " could take part, up from 38 of 40 in September.")
+    + " " + octoberAccess.response + " The Principal will bring a new check by November 10, 2028.";
+}
+
+const novemberAccess = {
+  id: octoberAccess.next.id, date: octoberAccess.next.due, boardDate: "2028-11-17",
+  schools: [{label: "Example school A", eligible: 24, canAttend: 24},
+    {label: "Example school B", eligible: 16, canAttend: 16}],
+  response: "The Principal and Teaching and Learning arranged a support time before the bus left. The school schedules show that all eligible students had a time they could attend."
+};
+
+function readNovemberAccess(value, october) {
+  if (value == null) return null;
+  if (!october?.reviewed || value.id !== novemberAccess.id || typeof value.reviewed !== "boolean") {
+    throw new Error("The saved November report needs a reviewed October report and a November review status.");
+  }
+  return {id: novemberAccess.id, reviewed: value.reviewed};
+}
+
+function novemberBoardUpdate() {
+  return accessSummary(novemberAccess) + " " + novemberAccess.response;
+}
+
 function readAccessReport(value, decision) {
   if (value == null) return null;
   if (!decision || value.id !== accessReport.id || typeof value.reviewed !== "boolean") {
@@ -117,15 +159,26 @@ function readAccessReport(value, decision) {
   return {id: accessReport.id, reviewed: value.reviewed};
 }
 
-function accessSummary() {
-  const eligible = accessReport.schools.reduce((sum, school) => sum + school.eligible, 0);
-  const canAttend = accessReport.schools.reduce((sum, school) => sum + school.canAttend, 0);
+function accessSummary(report = accessReport) {
+  const eligible = report.schools.reduce((sum, school) => sum + school.eligible, 0);
+  const canAttend = report.schools.reduce((sum, school) => sum + school.canAttend, 0);
   return canAttend + " of " + eligible + " eligible students could take part.";
 }
 
 function decisionFollowup(record) {
   if (!record.boardDecision) return [];
   const {goal, item, date, followup} = record.boardDecision;
+  if (record.novemberAccess?.reviewed) return [];
+  if (record.novemberAccess) return [{goal, kind: novemberAccess.id + " · Review November evidence",
+    owner: "Superintendent", due: novemberAccess.boardDate,
+    evidence: "Check eligibility and available support times against the school schedules."}];
+  if (record.octoberAccess?.reviewed) {
+    const {id, ...work} = octoberAccess.next;
+    return [{goal, kind: id + " · Remaining access barrier", ...work}];
+  }
+  if (record.octoberAccess) return [{goal, kind: octoberAccess.id + " · Review October evidence",
+    owner: "Superintendent", due: octoberAccess.boardDate,
+    evidence: "Check the school counts, the remaining barrier and the Principal’s next step."}];
   if (record.accessReport?.reviewed) {
     const {id, ...work} = accessReport.next;
     return [{goal, kind: id + " · Schedule barrier", ...work}];
@@ -137,7 +190,7 @@ function decisionFollowup(record) {
 
 function practiceRecord() {
   const initial = seed();
-  return {version: 1, asOf: january, selected: "DEMO-READ-01", checkpoint: january, siac: initialSiac(), boardDecision: null, accessReport: null,
+  return {version: 1, asOf: january, selected: "DEMO-READ-01", checkpoint: january, siac: initialSiac(), boardDecision: null, accessReport: null, octoberAccess: null, novemberAccess: null,
     history: measures.map(g => ({goal: g.id, role: g.role, date: january, ...initial[g.id], nextAction: ""}))};
 }
 
@@ -163,7 +216,9 @@ function readPracticeRecord(text) {
     throw new Error("The practice record is missing a starting checkpoint.");
   }
   const boardDecision = readBoardDecision(data.boardDecision);
-  return {version: 1, asOf: data.asOf, selected: data.selected, checkpoint: data.checkpoint, history, siac: readSiac(data.siac), packetReview: readPacketReview(data.packetReview), boardDecision, accessReport: readAccessReport(data.accessReport, boardDecision)};
+  const september = readAccessReport(data.accessReport, boardDecision);
+  const october = readOctoberAccess(data.octoberAccess, september);
+  return {version: 1, asOf: data.asOf, selected: data.selected, checkpoint: data.checkpoint, history, siac: readSiac(data.siac), packetReview: readPacketReview(data.packetReview), boardDecision, accessReport: september, octoberAccess: october, novemberAccess: readNovemberAccess(data.novemberAccess, october)};
 }
 
 function validDate(date) {
@@ -266,7 +321,21 @@ function boardPacketDraft(record) {
       "September access update · DEMO-READ-01 · " + accessReport.boardDate,
       accessSummary() + " " + accessReport.barrier,
       "A-ACCESS: Completed after Superintendent review of the September 15 report.",
-      "Next: " + accessReport.next.owner + " brings updated access counts by " + accessReport.next.due + ".",
+      (record.octoberAccess?.reviewed ? "The October update below records the result of the next check."
+        : "September handoff: " + accessReport.next.owner + " brings updated access counts by " + accessReport.next.due + "."),
+      "Board request: Receive the update. No vote requested."
+    ].join("\n")] : []),
+    ...(record.octoberAccess?.reviewed ? [[
+      "October access update · DEMO-READ-01 · " + octoberAccess.boardDate,
+      octoberBoardUpdate(),
+      "A-ACCESS-NEXT: Completed after Superintendent review of the October 13 report.",
+      (record.novemberAccess?.reviewed ? "See the November closeout below." : "Staff follow-up: " + octoberAccess.next.id + "."),
+      "Board request: Receive the update. No vote requested."
+    ].join("\n")] : []),
+    ...(record.novemberAccess?.reviewed ? [[
+      "November access update · DEMO-READ-01 · " + novemberAccess.boardDate,
+      novemberBoardUpdate(),
+      novemberAccess.id + ": Completed after Superintendent review of the November 10 report. No open action in this access series.",
       "Board request: Receive the update. No vote requested."
     ].join("\n")] : []),
     [

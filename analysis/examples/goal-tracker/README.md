@@ -85,3 +85,19 @@ The saved review models a local handoff. The demo does not sign, certify or publ
 3. Save and reopen the practice file. The June vote stays in the decision record. The September 22 Board update appears on screen and in **Copy Board packet draft** after review. The Board is asked to receive the update. No vote is requested. Review the new draft before handing it to the secretary.
 
 The dates and numbers in this closeout extend the earlier fictional case. The earlier case supplies the September assignment and due date. It gives no access results.
+
+## Check reading access again in October
+
+**Fictional practice example.** Start with the [September closeout](#close-the-september-access-follow-up).
+
+1. As Principal, select **Enter fictional October report**. On October 13, **39 of 40** students could get reading help, up from **38 of 40** in September. An earlier time helped one student. One student still needs a time that works with transportation.
+2. As Superintendent, check the school counts, the barrier and the next step. Select **Complete October follow-up**. This closes **A-ACCESS-NEXT** and opens **A-ACCESS-OCT-NEXT**. The Principal works with Teaching and Learning to offer a time the remaining student can attend and reports back by **November 10, 2028**.
+3. Save and reopen the practice file. Check that the November action appears once. Copy the Board packet draft. The October 20 update should appear after review, with access shown separately from district reading results. The Board receives the update. The fictional June vote stays in the decision record.
+
+## Finish the reading access check in November
+
+**Fictional practice example.** Start with the [October check](#check-reading-access-again-in-october).
+
+1. As Principal, select **Enter fictional November report**. The school schedules show that **40 of 40** students could get reading help on November 10, up from **39 of 40** in October. The last student got a time before the bus left.
+2. As Superintendent, check the counts and support times against the schedules. Select **Close November follow-up**. This closes **A-ACCESS-OCT-NEXT**. The access series has no open action.
+3. Save and reopen the practice file. Copy the Board packet draft and find the November 17 update. It shows who could get help. The district reading score stays in its own row. The Board receives the update with no vote requested.
