@@ -12,6 +12,14 @@ Open this project in Codex. Paste this into the chat:
 
 Answer each question in chat. Say **save here** when you want to stop. To continue in a new chat, give Codex the saved session file and say **resume this goal**. The next person can use the same file.
 
+## Practice one goal in Codex
+
+Open the [September reading tutorial](2027-28-start/one-goal-tutorial.md) and say:
+
+> Guide me through the fictional September reading case, DEMO-READ-01. Ask one question at a time. Show the filled example if I get stuck. At each step, show me the form to save and who gets it next. Keep the September approval and January check from this case. Stop at the next handoff when I say “save here.”
+
+For real work, choose your district's dates and confirmed sources. The February approval case is a separate rehearsal.
+
 ## Run and record a simulation
 
 In Codex, say **Simulate a school Board workshop. Help Board members draft a 2051 vision for each area. Then play all four roles and show one annual goal through the full cycle.** Start with the ten areas in the [proposed 2051 framework](../research/proposed-dcg-board-long-range-goal-framework.md). You can ask to play a role yourself. Label all practice decisions and figures as fictional.
