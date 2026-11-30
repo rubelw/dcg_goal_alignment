@@ -101,3 +101,23 @@ The dates and numbers in this closeout extend the earlier fictional case. The ea
 1. As Principal, select **Enter fictional November report**. The school schedules show that **40 of 40** students could get reading help on November 10, up from **39 of 40** in October. The last student got a time before the bus left.
 2. As Superintendent, check the counts and support times against the schedules. Select **Close November follow-up**. This closes **A-ACCESS-OCT-NEXT**. The access series has no open action.
 3. Save and reopen the practice file. Copy the Board packet draft and find the November 17 update. It shows who could get help. The district reading score stays in its own row. The Board receives the update with no vote requested.
+
+## Check reading after access improves
+
+**Fictional practice example.** Start with the [November access closeout](#finish-the-reading-access-check-in-november).
+
+1. As Principal, select **Enter fictional December reading check**. In November, all **40 of 40** eligible students had a time they could attend. On December 8, **234 of 300** tested third graders met the reading mark. The checkpoint was **240 of 300**.
+2. The Principal and Teaching and Learning review the missed questions. Students often missed unfamiliar words with two syllables. Grade 3 teachers add short daily practice reading those words in sentences.
+3. As Superintendent, check the report and select **Confirm reading check and assign follow-up**. This opens **READ-DEC-NEXT**. The Principal brings a comparable reading check and a group summary of word errors by **January 19, 2029**. The access action stays closed.
+4. Save and reopen the practice file. Copy the Board packet draft. The December 15 update shows the missed reading checkpoint, the staff response, and the next check date. The Board can ask, “What did students find hard, and how will we know the new practice helped?” No vote is requested.
+
+The December checkpoint is a new fictional check. The tracker keeps the earlier district reading record and the June vote.
+
+## See if reading improves in January
+
+**Fictional practice example.** Start with the [December reading check](#check-reading-after-access-improves).
+
+1. As Principal, select **Enter fictional January reading check**. On January 19, 2029, **242 of 300** third graders met the mark, up from **234 of 300** in December and above the **240 of 300** checkpoint. On two word items per student, errors fell from **112 of 600** attempts to **86 of 600**. The items are comparable across the two checks.
+2. The principal and Teaching and Learning keep daily word practice and ask teachers to help students who still struggle in a small group.
+3. As Superintendent, check both results and select **Complete December reading action**. This closes **READ-DEC-NEXT**. **READ-JAN-NEXT** asks the principal to bring a comparable reading check and word error tally by **February 23, 2029**.
+4. Save and reopen the practice file. Copy the Board packet draft and find the January 26 update. The Board can ask how staff will know the gains last. The separate **40 of 40** access result and the June vote remain in the record. No new vote is requested.
