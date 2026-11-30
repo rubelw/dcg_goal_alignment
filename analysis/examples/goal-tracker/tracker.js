@@ -157,4 +157,52 @@ function rootFor(goal) {
   return goal.parent ? rootFor(goals.find(g => g.id === goal.parent)) : goal.id;
 }
 
-if (typeof module !== "undefined") module.exports = {goals, seed, runChecks, rootFor, practiceRecord, readPracticeRecord, viewRecord, latest, phases, siacExamples};
+function boardPacketDraft(record) {
+  const {rows} = runChecks(viewRecord(record), record.asOf);
+  const guide = "https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/";
+  const forms = guide + "board-packet-forms.md";
+  const calendar = "https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/board-calendar/";
+  const sections = rows.map(({goal, verified, update, next}) => {
+    const result = verified
+      ? update.value + " of " + update.total + " (" + update.date + ")" +
+        (update.date === january ? " against a checkpoint of " + goal.check + " of " + goal.size : "")
+      : "Pending verification";
+    const lines = [
+      goal.id + " · " + goal.label,
+      "June target: " + goal.target + " of " + goal.size + ".",
+      "District result: " + result + ".",
+      "Recorded staff response: " + goal.response,
+      "Board request: " + goal.action + ". Next report: Superintendent · " + next + "."
+    ];
+    if (verified) {
+      const originalSource = goal.id === "DEMO-READ-01" ? readingPath : sourcePath;
+      const originalResult = update.date === january && update.value === goal.result && update.source === originalSource;
+      lines.push(originalResult ? "Practice source: " + (goal.id === "DEMO-READ-01"
+        ? guide + "tutorial-practice-records.md#reading--demo-read-01"
+        : forms + "#three-priority-practice-packet") : "Checked source reference: see the saved practice record.");
+    }
+    if (verified && update.date === january && update.value < goal.check) {
+      lines.push("Sample progress attachment: " + forms + "#january-21-2028--progress-packet");
+    }
+    if (goal.id === "PRACTICE-ACCESS-01") {
+      lines.push("Proposed action. Vote pending.", "Decision sheet: " + forms + "#decision-sheet-for-the-ride-trial");
+    }
+    return lines.join("\n");
+  });
+  const science = record.siac["REC-SCI-01"];
+  const completed = science.actionStatus === "Completed in June 2029";
+  return [
+    "BOARD PACKET DRAFT · FICTIONAL PRACTICE",
+    "Check date: " + record.asOf + ". Superintendent review before sharing.",
+    ...sections,
+    [
+      "SIAC context · Separate fictional science case",
+      "REC-SCI-01: Staff added participation and makeup access to the reporting plan. The Board requested both reports in the recorded 7–0 decision. The recommendation closed after the committee report-back.",
+      "SCI-04: Separate trial. " + (completed ? "Completed in June 2029." : "Open at the November 2028 checkpoint. The June disposition is in the linked record."),
+      "Recommendation and report-back: " + calendar + "siac-example.md#recurring-science-case--rec-sci-01",
+      "Trial record: " + calendar + "06-june/README.md#june-2029-makeup-review--sci-04"
+    ].join("\n")
+  ].join("\n\n");
+}
+
+if (typeof module !== "undefined") module.exports = {goals, seed, runChecks, rootFor, practiceRecord, readPracticeRecord, viewRecord, latest, phases, siacExamples, boardPacketDraft};

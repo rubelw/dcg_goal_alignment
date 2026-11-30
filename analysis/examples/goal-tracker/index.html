@@ -51,7 +51,12 @@ h1,h2{line-height:1.2}form,section{background:white;border:1px solid #ccd8dd;bor
 </form>
 </section>
 <section><h2>Saved check history</h2><p>New entries appear first. Earlier entries stay in the file.</p><div class="scroll" id="history"></div></section>
-<section><h2>Board scorecard draft</h2><p>Reportable district results only. The Superintendent checks the draft before it goes to the Board.</p><div class="scroll" id="board"></div></section>
+<section><h2>Board scorecard draft</h2><p>Reportable district results only. The Superintendent checks the draft before it goes to the Board.</p><div class="scroll" id="board"></div>
+<button type="button" id="copyPacket">Copy Board packet draft</button>
+<p id="packetStatus" role="status"></p>
+<label id="packetLabel" hidden>Board packet draft
+<textarea id="packetText" rows="12" readonly style="display:block;width:100%;box-sizing:border-box"></textarea>
+</label></section>
 <script src="tracker.js"></script>
 <script>
 const el = id => document.getElementById(id);
@@ -106,9 +111,15 @@ el("siacEditor").addEventListener("submit", event => {
   event.preventDefault();
   record.siac[el("siacId").value] = {status: el("siacStatus").value, reply: el("siacReply").value,
     sent: el("siacSent").value, actionStatus: el("siacAction").value};
+  clearPacket();
   showSiac();
 });
+function clearPacket() {
+  el("packetLabel").hidden = true;
+  el("packetStatus").textContent = "";
+}
 function show() {
+  clearPacket();
   showSiac();
   const updates = viewRecord(record);
   const {alerts, rows} = runChecks(updates, record.asOf);
@@ -174,6 +185,18 @@ el("editor").addEventListener("submit", event => {
   const prior = latest(record.history, goal.id, entry.date);
   if (Object.keys(entry).some(key => entry[key] !== prior?.[key])) record.history.push(entry);
   show();
+});
+el("copyPacket").addEventListener("click", async () => {
+  el("packetText").value = boardPacketDraft(record);
+  el("packetLabel").hidden = false;
+  try {
+    await navigator.clipboard.writeText(el("packetText").value);
+    el("packetStatus").textContent = "Draft copied. Check it before sharing.";
+  } catch {
+    el("packetText").focus();
+    el("packetText").select();
+    el("packetStatus").textContent = "Use your browser’s Copy command to copy the selected draft.";
+  }
 });
 el("download").addEventListener("click", () => {
   const url = URL.createObjectURL(new Blob([JSON.stringify(record, null, 2)], {type: "application/json"}));
