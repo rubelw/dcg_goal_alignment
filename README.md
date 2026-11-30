@@ -6,6 +6,8 @@ Dallas Center–Grimes Community School District in Iowa is the worked example. 
 
 [Read the public playbook website](https://rubelw.github.io/dcg_goal_alignment/) · [Report a mistake or a broken link](CONTRIBUTING.md#report-a-problem)
 
+**[Try one goal from start to finish](analysis/guides/2027-28-start/one-goal-tutorial.md).** Use the fictional September reading case. See what each person brings, saves and passes on.
+
 ## Start here · Map what students learn and set goals
 
 **Independent example for practice.** Find the Iowa rules. Show where students learn each skill and how staff check it. Fix gaps, set a goal, and decide what to do after the next check.

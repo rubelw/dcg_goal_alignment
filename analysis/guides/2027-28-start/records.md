@@ -34,6 +34,6 @@ Keep working copies in district-approved storage. Public versions use group resu
 | Final result and evidence of the owner's work | |
 | Next step, owner, due date, and where the record goes | |
 
-If a starting number is missing, note the source to check, owner, and due date. If a task or group changes, check whether the results can be compared before judging progress.
+If a starting number is missing, write “still needed.” Give the source to check, owner and due date. Add the first comparable result when it comes in. Mark the target as a proposal until the right person or Board approves it. [See a filled science record](tutorial-practice-records.md#science--gap-sci) If a task or group changes, check whether the results can be compared before judging progress.
 
 [Back to the role guide](README.md)
