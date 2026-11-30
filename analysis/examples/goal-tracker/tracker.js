@@ -225,6 +225,35 @@ function februaryReadingSummary() {
     + " The Principal brings the next regular reading check to the Superintendent by " + nextReport + ".";
 }
 
+const readingYear = {
+  april: "April 20, 2029: 246 of 300 met the reading mark and word errors fell to 78 of 600, from 244 of 300 and 81 of 600 in February. The Principal and Teaching and Learning kept daily practice and used the remaining errors to adjust small-group lessons.",
+  june: "June 15, 2029: 247 of 300 met the mark. The fictional 2028–29 target was 246 of 300, carried forward from the earlier example as a practice assumption. Word errors fell to 75 of 600 on comparable items. Staff will continue small-group help for students who still struggle.",
+  motion: "I move to continue grade 3 reading as a priority for 2029–30, set a target of 252 of 300 tested third graders by June 14, 2030, and direct the Superintendent to report the first progress check by October 19, 2029.",
+  vote: "June 22, 2029 · Item 5 · Director 1 moved, Director 2 seconded. Directors 1, 2, 3, 4, 5, 6 and 7 voted yes. Motion carried 7–0.",
+  next: {owner: "Superintendent", due: "2029-10-19", recipient: "Board",
+    evidence: "Bring the fall starting number, comparable reading results and a summary of small-group support."}
+};
+
+const readingYearStages = ["april", "june-draft", "june-reviewed", "decision"];
+
+function readReadingYear(value, february) {
+  if (value == null) return null;
+  if (!february?.reviewed || !readingYearStages.includes(value)) {
+    throw new Error("The year-end reading record needs the reviewed February check and a valid stage.");
+  }
+  return value;
+}
+
+function readingYearSummary() {
+  return [
+    "2028–29 reading year-end summary · DEMO-READ-01 · FICTIONAL PRACTICE",
+    readingYear.april, readingYear.june,
+    "Separate November access result: " + accessSummary(novemberAccess),
+    "June 22 Board choice: Continue reading as a priority and set a higher target, or keep the current target and ask for another check.",
+    "Proposed motion: " + readingYear.motion
+  ].join("\n");
+}
+
 function readAccessReport(value, decision) {
   if (value == null) return null;
   if (!decision || value.id !== accessReport.id || typeof value.reviewed !== "boolean") {
@@ -242,6 +271,7 @@ function accessSummary(report = accessReport) {
 function decisionFollowup(record) {
   if (!record.boardDecision) return [];
   const {goal, item, date, followup} = record.boardDecision;
+  if (record.readingYear === "decision") return [{goal, kind: "READ-2029-NEXT · First check of new priority", ...readingYear.next}];
   if (record.februaryReading?.reviewed) return [];
   if (record.februaryReading) return [{goal, kind: januaryReading.id + " · Review February evidence",
     owner: "Superintendent", due: februaryReading.boardDate,
@@ -274,7 +304,7 @@ function decisionFollowup(record) {
 
 function practiceRecord() {
   const initial = seed();
-  return {version: 1, asOf: january, selected: "DEMO-READ-01", checkpoint: january, siac: initialSiac(), boardDecision: null, accessReport: null, octoberAccess: null, novemberAccess: null, decemberReading: null, januaryReading: null, februaryReading: null,
+  return {version: 1, asOf: january, selected: "DEMO-READ-01", checkpoint: january, siac: initialSiac(), boardDecision: null, accessReport: null, octoberAccess: null, novemberAccess: null, decemberReading: null, januaryReading: null, februaryReading: null, readingYear: null,
     history: measures.map(g => ({goal: g.id, role: g.role, date: january, ...initial[g.id], nextAction: ""}))};
 }
 
@@ -305,7 +335,8 @@ function readPracticeRecord(text) {
   const november = readNovemberAccess(data.novemberAccess, october);
   const december = readDecemberReading(data.decemberReading, november);
   const januaryCheck = readJanuaryReading(data.januaryReading, december);
-  return {version: 1, asOf: data.asOf, selected: data.selected, checkpoint: data.checkpoint, history, siac: readSiac(data.siac), packetReview: readPacketReview(data.packetReview), boardDecision, accessReport: september, octoberAccess: october, novemberAccess: november, decemberReading: december, januaryReading: januaryCheck, februaryReading: readFebruaryReading(data.februaryReading, januaryCheck)};
+  const february = readFebruaryReading(data.februaryReading, januaryCheck);
+  return {version: 1, asOf: data.asOf, selected: data.selected, checkpoint: data.checkpoint, history, siac: readSiac(data.siac), packetReview: readPacketReview(data.packetReview), boardDecision, accessReport: september, octoberAccess: october, novemberAccess: november, decemberReading: december, januaryReading: januaryCheck, februaryReading: february, readingYear: readReadingYear(data.readingYear, february)};
 }
 
 function validDate(date) {
@@ -448,6 +479,12 @@ function boardPacketDraft(record) {
       "November access: " + accessSummary(novemberAccess),
       januaryReading.id + ": Complete. Next check is part of regular reporting.",
       "Board request: Receive the update. No vote requested."
+    ].join("\n")] : []),
+    ...(readingYearStages.indexOf(record.readingYear) >= 2 ? [[
+      readingYearSummary(),
+      ...(record.readingYear === "decision"
+        ? ["Recorded motion: " + readingYear.motion, readingYear.vote, "READ-2029-NEXT · Superintendent · " + readingYear.next.due + " · " + readingYear.next.evidence]
+        : ["Vote pending."])
     ].join("\n")] : []),
     [
       "SIAC context · Separate fictional science case",
