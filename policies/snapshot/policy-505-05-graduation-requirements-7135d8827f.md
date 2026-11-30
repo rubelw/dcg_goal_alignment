@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                                  Board Policy Manual
-                                                                                                      Dallas Center-Grimes Community
-                                                                                                                        School District
- Policy 505.05: Graduation Requirements                                                                                         Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 12/01/1996 | Last Revised Date: 07/21/2025 | Last Reviewed Date: 07/21/2025
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 505.05: Graduation Requirements**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 12/01/1996 | **Last Revised Date:** 07/21/2025 | **Last Reviewed Date:** 07/21/2025
 
 Students must successfully complete the courses required by the Board and Iowa Department of Education in order to graduate.
 
@@ -57,33 +60,35 @@ Mathematics                            6 credits Core and Regular Diploma
                                                  Alegbra                                                     2 credits
 ~~~
 
-Aug. 2018 requirement change: any student, at any grade level, who satisfactorily completes a high school-level unit of instruction at an accredited school has satisfactorily completed a unit of the high school graduation requirements for that area of instruction and the school district or accredited nonpublic school of enrollment shall issue high school credit for the unit to the student. These requirements are not retroactive to credits earned before that date. Class of 2022 6 credits needed for math graduation requirements (must be taken during 9-12 grade). No high school level math credits earned before 9th grade could be accepted toward the math graduation requirements.
+Aug. 2018 requirement change: any student, at any grade level, who satisfactorily completes a high school-level unit of instruction at an accredited school has satisfactorily completed a unit of the high school graduation requirements for that area of instruction and the school district or accredited nonpublic school of enrollment shall issue high school credit for the unit to the student. These requirements are not retroactive to credits earned before that date.
 
-Class of 2023 6 credits needed for math graduation requirement. High school level math courses, at an accredited school, completed in 8th grade are accepted toward meeting graduation requirements. Class of 2024 and beyond 6 credits needed for math graduation requirement. High school level math courses, at an accredited school, completed before 9th grade are accepted toward meeting graduation requirements.
+Class of 2022 6 credits needed for math graduation requirements (must be taken during 9-12 grade).
 
-~~~text
-                                 Honors Diploma
-                                 Regular Diploma requirements plus two additional credits to include advanced coursework.
+No high school level math credits earned before 9th grade could be accepted toward the math graduation requirements.
+
+Class of 2023 6 credits needed for math graduation requirement.
+
+High school level math courses, at an accredited school, completed in 8th grade are accepted toward meeting graduation requirements. Class of 2024 and beyond 6 credits needed for math graduation requirement.
+
+High school level math courses, at an accredited school, completed before 9th grade are accepted toward meeting graduation requirements.
+
+Honors Diploma Regular Diploma requirements plus two additional credits to include advanced coursework.
+
 Social Studies           7 credits         Minimum of 7 credits and at least one class in each group
-~~~
 
 ## PDF page 2
 
-~~~text
- Core and Regular Diploma                                                                                                      s
-~~~
+Core and Regular Diploma                                                                                                      s
 
 ~~~text
-
  Class of 2024 and beyond
  *7 credits required         Group 1: (Geography) World Geography                                                1 credit
                                                   AP World History                                               2 credits
 ~~~
 
-~~~text
-                             Group 2: (US History)     US History or                                             2 credits
-                                                       AP US History
-~~~
+Group 2: (US History)     US History or                                             2 credits
+
+AP US History
 
 ~~~text
                              Group 3: (Behavioral      Sociology                                                 1 credit
@@ -97,22 +102,15 @@ Social Studies           7 credits         Minimum of 7 credits and at least one
                              Government)               AP US Govt & Politics
 ~~~
 
-~~~text
-                             Group 6: (World           West Civ. Age of Exploration to Today AP World History 2 credits
-                             History)
-~~~
+Group 6: (World           West Civ. Age of Exploration to Today AP World History 2 credits History)
 
 Class of 2022 and 2023 *7 credits required to include 1 credit US Government, 1 credit of Economics and 2 credits US History
 
 Class of 2027 and beyond Beginning with the school year starting July 1, 2026, students must receive a passing score on the civics test as set forth by the Iowa Department of Education and required by relevant laws.
 
-~~~text
-                               Honors Diploma
-                               Regular Diploma requirements plus 1 additional Social Studies credit to include advanced coursework.
-~~~
+Honors Diploma Regular Diploma requirements plus 1 additional Social Studies credit to include advanced coursework.
 
 ~~~text
-
 Health                                               1 credit           Core, Regular and Honors Diploma
 Financial Lit                                        1 credit           Core, Regular and Honors Diploma
 Electives                                                               Core Diploma 7, Regular Diploma 17 and Honors Diploma 12
@@ -152,7 +150,7 @@ The Board will review the required courses of study annually.
 
 Prior to graduation, the district will advise students on how to successfully complete the free application for federal student aid.
 
- Beginning with the class of 2022, graduation requirements for special education students will include successful completion of four years of English, three years of math, three years of social studies and three years of science.
+Beginning with the class of 2022, graduation requirements for special education students will include successful completion of four years of English, three years of math, three years of social studies and three years of science.
 
 Students who complete a regular session in the Legislative Page Program of the general assembly at the state capitol will be credited ½ credit of social studies.
 

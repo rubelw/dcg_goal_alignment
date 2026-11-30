@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 501.07: Student Transfers Out or Withdrawals                                                       Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 03/01/2013 | Last Revised Date: 02/01/2022 | Last Reviewed Date: 02/01/2022
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 501.07: Student Transfers Out or Withdrawals**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 03/01/2013 | **Last Revised Date:** 02/01/2022 | **Last Reviewed Date:** 02/01/2022
 
 If the student's parents wish to withdraw or transfer the student from school prior to completing and graduating from the education program, they should notify the superintendent in writing as soon as possible of the decision to withdraw or transfer the student from the education program. The student or parent should present this written notice at the office and receive instructions regarding the return of textbooks, library books, locker equipment, etc. The notice should state the student's final day of attendance. If the student is not enrolling in another school district, the school district will maintain the student's records in the same manner as the records of students who have graduated from the school district.
 

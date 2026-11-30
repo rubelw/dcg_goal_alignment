@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                               Board Policy Manual
-                                                                                   Dallas Center-Grimes Community
-                                                                                                     School District
- Policy 802.01: Maintenance Schedule                                                                       Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 11/01/1995 | Last Reviewed Date: 03/01/2015
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 802.01: Maintenance Schedule**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 11/01/1995 | **Last Reviewed Date:** 03/01/2015
 
 The District buildings and sites, including the grounds, buildings and equipment, will be kept clean and in good repair. Employees should notify the building principal when something is in need of repair or removal, including graffiti.
 

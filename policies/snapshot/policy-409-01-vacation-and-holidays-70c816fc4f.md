@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 409.01: Vacation and Holidays                                                                      Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 03/01/1989 | Last Revised Date: 02/01/2022 | Last Reviewed Date: 02/01/2022
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 409.01: Vacation and Holidays**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 03/01/1989 | **Last Revised Date:** 02/01/2022 | **Last Reviewed Date:** 02/01/2022
 
 To qualify for paid vacation periods, an employee must work or be scheduled to work 2000 hours annually. (July 1 through June 30 of the next year.)
 

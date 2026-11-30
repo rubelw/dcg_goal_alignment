@@ -9,13 +9,16 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 704.08: Solicitation Projects By Groups or Individual                                              Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 06/01/1981 | Last Revised Date: 07/21/2025 | Last Reviewed Date: 07/21/2025
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 704.08: Solicitation Projects By Groups or Individual**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 06/01/1981 | **Last Revised Date:** 07/21/2025 | **Last Reviewed Date:** 07/21/2025
 
 All programs or projects requiring solicitation of funds, either by individuals or groups from within the school, or outside of the school, for which the District is to be the ultimate benefactor, shall be presented to the Superintendent for approval before said projects are undertaken.

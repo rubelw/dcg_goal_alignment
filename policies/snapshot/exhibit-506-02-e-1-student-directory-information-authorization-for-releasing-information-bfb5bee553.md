@@ -9,27 +9,27 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                    Board Policy Manual
-                                                                                        Dallas Center-Grimes Community
-                                                                                                          School District
-Exhibit 506.02-E(1): Student Directory Information - Authorization for Releasing                          Status: ADOPTED
-Information
-Original Adopted Date: 02/20/2023 | Last Revised Date: 10/27/2025 | Last Reviewed Date: 10/27/2025
-~~~
+Board Policy Manual
+
+Dallas Center-Grimes Community
+
+School District
+
+Exhibit 506.02-E(1): Student Directory Information - Authorization for Releasing                          Status: ADOPTED Information Original Adopted Date: 02/20/2023 | Last Revised Date: 10/27/2025 | Last Reviewed Date: 10/27/2025
 
 See PDF on the next page.
 
 ## PDF page 2
 
-~~~text
-                                                                       Code no. 506.02 E1
+Code no. 506.02 E1
+
 Student Directory Information - Authorization for Releasing Student Directory Information
-~~~
 
 The Dallas Center - Grimes Community School District has adopted a policy designed to assure parents and students the full implementation, protection and enjoyment of their rights under the Family Educational Rights and Privacy Act of 1974 (FERPA). A copy of the school district's policy is available for review online within the district website.
 
-This law requires the school district to designate as "directory information" any personally identifiable information taken from a student's educational records prior to making such information available to the public. The school district has designated the following information as directory information:
+This law requires the school district to designate as "directory information" any personally identifiable information taken from a student's educational records prior to making such information available to the public.
+
+The school district has designated the following information as directory information:
 
 •Student's name •Participation in officially recognized activities and sports •Weight and height of members of athletic teams •Photograph •Degrees, honors, and awards received •Dates of attendance •Grade level •The most recent educational agency or institution attended •Release of information on the District’s website will be limited to information that does not allow for the identification of individual students by address or telephone numbers.
 
@@ -70,7 +70,7 @@ C.F.R. - Code of Federal Regulations ​ Description
 34 C.F.R. Pt. 99​      ​      ​        Education - Family Rights and Privacy
 ~~~
 
- Cross References
+Cross References
 
 ~~~text
 Code​ ​       ​      ​      ​      Description

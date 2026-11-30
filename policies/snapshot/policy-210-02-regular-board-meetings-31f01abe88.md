@@ -9,13 +9,18 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 210.02: Regular Board Meetings                                                                     Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 05/01/1989 | Last Revised Date: 04/01/2021 | Last Reviewed Date: 04/01/2021
+Dallas Center-Grimes Community
 
-Regular meetings of the Board of Directors shall be set by the Board at the annual organizational meeting. All meetings shall be held in the meeting place officially designated by the Board, which shall be at the administration building unless otherwise approved by the Board in regular session. Regular meetings shall begin at a time to be set at the annual organizational meeting. Public notice of each regular meeting of the Board shall be provided.
+School District
+
+**Policy 210.02: Regular Board Meetings**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 05/01/1989 | **Last Revised Date:** 04/01/2021 | **Last Reviewed Date:** 04/01/2021
+
+Regular meetings of the Board of Directors shall be set by the Board at the annual organizational meeting. All meetings shall be held in the meeting place officially designated by the Board, which shall be at the administration building unless otherwise approved by the Board in regular session. Regular meetings shall begin at a time to be set at the annual organizational meeting.
+
+Public notice of each regular meeting of the Board shall be provided.

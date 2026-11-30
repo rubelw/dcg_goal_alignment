@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 502.09: Interviews of Students by Outside Agencies                                                 Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 04/01/1989 | Last Revised Date: 02/20/2023 | Last Reviewed Date: 02/20/2023
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 502.09: Interviews of Students by Outside Agencies**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 04/01/1989 | **Last Revised Date:** 02/20/2023 | **Last Reviewed Date:** 02/20/2023
 
 A student may not be interviewed during the school day or periods of extra-curricular activities unless the principal or another delegated staff member is present or permission given by the parents.
 

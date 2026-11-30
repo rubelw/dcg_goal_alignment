@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 705.02*: Advertisements                                                                            Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 06/01/1981 | Last Revised Date: 08/12/2025 | Last Reviewed Date: 08/12/2025
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 705.02*: Advertisements**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 06/01/1981 | **Last Revised Date:** 08/12/2025 | **Last Reviewed Date:** 08/12/2025
 
 Advertisements of a nature that attempt to sell a commercial product will not be posted, unless it is a school project or school related service.
 

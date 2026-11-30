@@ -9,13 +9,16 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 410.05: Replacement (Interim) Teachers                                                             Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 03/01/1989 | Last Revised Date: 05/01/2021 | Last Reviewed Date: 05/01/2021
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 410.05: Replacement (Interim) Teachers**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 03/01/1989 | **Last Revised Date:** 05/01/2021 | **Last Reviewed Date:** 05/01/2021
 
 In order to gain knowledge of educational methods in other Districts - either inside or outside the United States and to promote international goodwill, the Board of Directors may contract with another board or other educational authorities for the exchange of teaching services.

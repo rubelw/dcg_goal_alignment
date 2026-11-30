@@ -9,28 +9,27 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                 Board Policy Manual
-                                                                     Dallas Center-Grimes Community
-                                                                                       School District
-Exhibit 503.06-E(2): Physical Restraint and Seclusion of Students                      Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 03/01/2021 | Last Reviewed Date: 03/01/2021
+Dallas Center-Grimes Community
+
+School District
+
+**Exhibit 503.06-E(2): Physical Restraint and Seclusion of Students**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 03/01/2021 | **Last Reviewed Date:** 03/01/2021
 
 See PDF on the next page.
 
 ## PDF page 2
 
-~~~text
-                                                                                      Code No. 503.6E2
-~~~
+Code No. 503.6E2
 
-~~~text
+DEBRIEFING LETTER TO GUARDIAN OF STUDENT INVOLVED IN AN OCCURRENCE
 
-  DEBRIEFING LETTER TO GUARDIAN OF STUDENT INVOLVED IN AN OCCURRENCE
-          WHERE PHYSICAL RESTRAINT AND/OR SECLUSION WAS USED
-~~~
+WHERE PHYSICAL RESTRAINT AND/OR SECLUSION WAS USED
 
 [This letter and the enclosed report may be transmitted electronically via email or fax, picked up in person, or mailed. If the district and the guardian do not agree on how to transmit this letter, it must be mailed via postage prepaid, first class mail to the guardian within 3 school days of the occurrence.]
 

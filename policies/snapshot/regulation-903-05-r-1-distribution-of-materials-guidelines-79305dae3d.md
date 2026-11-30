@@ -9,13 +9,16 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Regulation 903.05-R(1): Distribution of Materials - Guidelines                                            Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 09/01/2010 | Last Revised Date: 09/01/2022 | Last Reviewed Date: 09/01/2022
+Dallas Center-Grimes Community
+
+School District
+
+**Regulation 903.05-R(1): Distribution of Materials - Guidelines**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 09/01/2010 | **Last Revised Date:** 09/01/2022 | **Last Reviewed Date:** 09/01/2022
 
 Non-school related materials will not be distributed to all students. Students will be informed of the availability of any materials and will be made available for pick up in the school offices and/or classroom.

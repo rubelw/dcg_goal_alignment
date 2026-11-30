@@ -9,13 +9,18 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                             Board Policy Manual
-                                                                                 Dallas Center-Grimes Community
-                                                                                                   School District
- Policy 503.03: Fines - Fees - Charges                                                                  Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 05/01/2022 | Last Reviewed Date: 05/01/2022
+Dallas Center-Grimes Community
 
-The board believes students should respect school district property and assist in its preservation for future use by others. Students may be assessed fines, charges, or fees for the materials needed in a course, for overdue school materials, for participating in activities, or for misuse of school property. The superintendent will inform the board of the dollar amount to be charged to students or others for fines, charges, or fees annually. Parents of students meeting specific financial eligibility standards will be eligible for a waiver of student fees or a reduction of student fees based upon the request of the parent. It is the responsibility of the superintendent, in conjunction with the principal, to develop administrative regulations regarding this policy.
+School District
+
+**Policy 503.03: Fines - Fees - Charges**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 05/01/2022 | **Last Reviewed Date:** 05/01/2022
+
+The board believes students should respect school district property and assist in its preservation for future use by others. Students may be assessed fines, charges, or fees for the materials needed in a course, for overdue school materials, for participating in activities, or for misuse of school property.
+
+The superintendent will inform the board of the dollar amount to be charged to students or others for fines, charges, or fees annually. Parents of students meeting specific financial eligibility standards will be eligible for a waiver of student fees or a reduction of student fees based upon the request of the parent. It is the responsibility of the superintendent, in conjunction with the principal, to develop administrative regulations regarding this policy.

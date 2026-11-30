@@ -9,29 +9,27 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                    Board Policy Manual
-                                                                                        Dallas Center-Grimes Community
-                                                                                                          School District
-Exhibit 208-E(1): Ad Hoc Committees - AD HOC Committees Exhibit                                           Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 01/01/2016 | Last Revised Date: 04/01/2021 | Last Reviewed Date: 04/01/2021
+Dallas Center-Grimes Community
+
+School District
+
+**Exhibit 208-E(1): Ad Hoc Committees - AD HOC Committees Exhibit**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 01/01/2016 | **Last Revised Date:** 04/01/2021 | **Last Reviewed Date:** 04/01/2021
 
 See PDF on the next page.
 
 ## PDF page 2
 
-~~~text
-                                                                                                   Code No. 208.1E1
-~~~
+Code No. 208.1E1
 
-~~~text
+AD HOC COMMITTEES EXHIBIT
 
-                                        AD HOC COMMITTEES EXHIBIT
-~~~
-
- Ad Hoc Committee Purpose and Function
+Ad Hoc Committee Purpose and Function
 
 The specific purpose of each ad hoc committee varies. Generally, the primary function of an ad hoc committee is to give specific advice and suggestions. The advice and suggestions should focus on the purpose and duties stated in the board resolution establishing the committee. It is the board's role to take action based on information received from the ad hoc committee and other sources. Ad hoc committees may be subject to the open meetings law.
 

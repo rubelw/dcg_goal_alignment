@@ -9,23 +9,24 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 306.01: Central Administration & Supervisory Personnel                                             Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 02/01/1989 | Last Revised Date: 07/01/2021 | Last Reviewed Date: 07/01/2021
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 306.01: Central Administration & Supervisory Personnel**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 02/01/1989 | **Last Revised Date:** 07/01/2021 | **Last Reviewed Date:** 07/01/2021
 
 The following positions are responsible for making recommendations on hiring personnel, termination of personnel, evaluation of personnel, supervision of personnel, determine rules and regulations of employment, and other management functions, and are, therefore, considered as management, and therefore, exempt from belonging to any employee group or groups for negotiations:
 
-~~~text
-  1. Superintendent
-  2. Associate Superintendent
-  3. Principal
-  4. Assistant Principal
-  5. Business Manager
-  6. Board Secretary
-  7. Directors
-~~~
+1. Superintendent
+2. Associate Superintendent
+3. Principal
+4. Assistant Principal
+5. Business Manager
+6. Board Secretary
+7. Directors

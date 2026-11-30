@@ -20,6 +20,6 @@ Issues, comments, branches, and pull requests are public. Use the district’s c
 
 ## About the Markdown copies
 
-The snapshot came from the supplied PDF folder. Each copy lists the filename, file hash, and PDF page numbers. Dates and any adopted label describe that PDF. Some identifiers occur more than once. Four pages had no text. We checked the PDF images and confirmed that those pages are blank. If a later import uses optical character recognition (OCR), compare the result with the PDF before quoting it. Use the official manual for current wording and check the original PDF for tables, forms, images, or layout.
+The snapshot came from the supplied PDF folder. Each copy lists the filename, file hash, and PDF page numbers. Dates and any adopted label describe that PDF. Some identifiers occur more than once. Four pages had no text. We checked the PDF images and confirmed that those pages are blank. If a later import uses optical character recognition (OCR), compare the result with the PDF before quoting it. The Markdown uses editable paragraphs and lists. Spacing is kept for tables and forms that depend on it. Use the official manual for current wording and check the original PDF for images, exact layout, or any missing formatting.
 
 The public-review build keeps index entries for files flagged for OCR or named district email addresses. Those entries point readers to the official manual. Review rights to republish and the contents of this candidate bundle before publishing it.

@@ -9,15 +9,20 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 909.01: Posting Announcements                                                                      Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 04/01/1981 | Last Revised Date: 09/01/2022 | Last Reviewed Date: 09/01/2022
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 909.01: Posting Announcements**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 04/01/1981 | **Last Revised Date:** 09/01/2022 | **Last Reviewed Date:** 09/01/2022
 
 Notices
 
-Any notice that is detrimental to the normal functioning of the school, or which will be detrimental to school spirit, and student cooperation, will not be posted. Any notice shall be approved by building principal.
+Any notice that is detrimental to the normal functioning of the school, or which will be detrimental to school spirit, and student cooperation, will not be posted.
+
+Any notice shall be approved by building principal.

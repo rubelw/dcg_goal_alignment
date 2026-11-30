@@ -9,16 +9,21 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Regulation 705.04-R(1): Requisitions/Purchase Orders - Requisitions/Purchase Orders                       Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 03/01/2015 | Last Revised Date: 08/12/2025 | Last Reviewed Date: 08/12/2025
+Dallas Center-Grimes Community
 
-When ordering merchandise from a vendor, a requisition and purchase order must be used. All orders must be approved in advance by obtaining the signature of an administrative team member on a requisition, and then further approved by the superintendent on a purchase order before the order may be placed. Completion of the requisition form is self-explanatory. Please read it carefully. The requisition should include all pertinent ordering information such as vendor name, address, telephone number, facsimile number, item identification number, quantity, price, and item description. An estimated amount for shipping should be included.
+School District
+
+**Regulation 705.04-R(1): Requisitions/Purchase Orders - Requisitions/Purchase Orders**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 03/01/2015 | **Last Revised Date:** 08/12/2025 | **Last Reviewed Date:** 08/12/2025
+
+When ordering merchandise from a vendor, a requisition and purchase order must be used. All orders must be approved in advance by obtaining the signature of an administrative team member on a requisition, and then further approved by the superintendent on a purchase order before the order may be placed.
+
+Completion of the requisition form is self-explanatory. Please read it carefully. The requisition should include all pertinent ordering information such as vendor name, address, telephone number, facsimile number, item identification number, quantity, price, and item description. An estimated amount for shipping should be included.
 
 In preparing requisitions, all items to be ordered from one vendor should be put on one requisition, thus limiting the amount of paper work handled. By the same token, when purchasing several related items but from different vendors, a separate requisition should be prepared for each vendor.
 

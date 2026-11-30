@@ -9,15 +9,20 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 302.06: Superintendent Professional Development                                                    Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 06/01/1989 | Last Revised Date: 07/01/2021 | Last Reviewed Date: 07/01/2021
+Dallas Center-Grimes Community
 
-The Board encourages the Superintendent to continue professional growth by being involved in professional organizations, attending conferences, continuing the Superintendent’s education, and participating in other professional activities. It shall be the responsibility of the Superintendent to arrange the schedule of events in order to enable the Superintendent’s attendance at various conferences and events. If a conference or event requires the Superintendent to be absent from the office for more than three days, or involves unusual expense, the Superintendent shall bring it to the attention of the Board prior to attending the event.
+School District
+
+**Policy 302.06: Superintendent Professional Development**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 06/01/1989 | **Last Revised Date:** 07/01/2021 | **Last Reviewed Date:** 07/01/2021
+
+The Board encourages the Superintendent to continue professional growth by being involved in professional organizations, attending conferences, continuing the Superintendent’s education, and participating in other professional activities.
+
+It shall be the responsibility of the Superintendent to arrange the schedule of events in order to enable the Superintendent’s attendance at various conferences and events. If a conference or event requires the Superintendent to be absent from the office for more than three days, or involves unusual expense, the Superintendent shall bring it to the attention of the Board prior to attending the event.
 
 The Superintendent shall report to the Board about each event attended.

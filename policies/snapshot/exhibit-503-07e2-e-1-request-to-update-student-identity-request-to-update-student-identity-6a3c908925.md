@@ -9,51 +9,40 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                      Board Policy Manual
-                                                                          Dallas Center-Grimes Community
-                                                                                            School District
-Exhibit 503.07E2-E(1): Request to Update Student Identity - Request to Update Student       Status: ADOPTED
-Identity
-Original Adopted Date: 08/28/2023 | Last Reviewed Date: 08/28/2023
-~~~
+Board Policy Manual
+
+Dallas Center-Grimes Community
+
+School District
+
+Exhibit 503.07E2-E(1): Request to Update Student Identity - Request to Update Student       Status: ADOPTED Identity Original Adopted Date: 08/28/2023 | Last Reviewed Date: 08/28/2023
 
 See PDF on the next page.
 
 ## PDF page 2
 
-~~~text
-                                                                                    Code No. 503.7E2
-~~~
+Code No. 503.7E2
+
+REQUEST TO UPDATE STUDENT IDENTITY
 
 ~~~text
-
-                           REQUEST TO UPDATE STUDENT IDENTITY
-~~~
-
-~~~text
-
 __________________________________________________                             __________________
 (Student’s current name on registration)                                       (Student ID)
 ~~~
 
- Please update my student’s names, pronouns, and/or gender identities on my student’s registration paperwork to include all of the following:
+Please update my student’s names, pronouns, and/or gender identities on my student’s registration paperwork to include all of the following:
 
- __________________________________________________________________________________ (Names)
+\__________________________________________________________________________________ (Names)
 
-__________________________________________________________________________________ (Pronouns)
+\__________________________________________________________________________________ (Pronouns)
 
-__________________________________________________________________________________ (Gender identities)
+\__________________________________________________________________________________ (Gender identities)
 
 ~~~text
-
 __________________________________                                             __________________
 Parent/Guardian                                                                Date
 ~~~
 
-~~~text
-
 Approved                                Reviewed                                Revised
-~~~
 
- © IASB POLICY REFERENCE MANUAL
+© IASB POLICY REFERENCE MANUAL

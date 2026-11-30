@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 604.20: Supervision After School Events                                                            Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 03/01/2014 | Last Revised Date: 04/24/2023 | Last Reviewed Date: 04/24/2023
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 604.20: Supervision After School Events**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 03/01/2014 | **Last Revised Date:** 04/24/2023 | **Last Reviewed Date:** 04/24/2023
 
 To supervise the school facility, there shall be a District employee or a person designated by the District available while students wait at the school building after a school activity.
 

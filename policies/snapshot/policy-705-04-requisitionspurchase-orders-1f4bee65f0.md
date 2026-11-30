@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 705.04: Requisitions/Purchase Orders                                                               Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 01/01/1989 | Last Revised Date: 08/12/2025 | Last Reviewed Date: 08/12/2025
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 705.04: Requisitions/Purchase Orders**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 01/01/1989 | **Last Revised Date:** 08/12/2025 | **Last Reviewed Date:** 08/12/2025
 
 Requisitions for equipment, supplies, and services shall be made on properly authorized forms. Forms must be signed by officially designated personnel before being processed.
 

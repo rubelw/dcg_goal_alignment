@@ -9,13 +9,16 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                    Board Policy Manual
-                                                                                        Dallas Center-Grimes Community
-                                                                                                          School District
-Policy 705.05: Private Purchases                                                                          Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 06/01/1989 | Last Revised Date: 08/12/2025 | Last Reviewed Date: 08/12/2025
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 705.05: Private Purchases**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 06/01/1989 | **Last Revised Date:** 08/12/2025 | **Last Reviewed Date:** 08/12/2025
 
 The District shall not purchase items on behalf of employees, students, board members, or community members.

@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                           Board Policy Manual
-                                                                               Dallas Center-Grimes Community
-                                                                                                 School District
- Regulation 604.08-R(1): International Students - International Students                              Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 03/01/2022 | Last Reviewed Date: 03/01/2022
+Dallas Center-Grimes Community
+
+School District
+
+**Regulation 604.08-R(1): International Students - International Students**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 03/01/2022 | **Last Reviewed Date:** 03/01/2022
 
 Principals are to ensure that international students that apply for admittance to Dallas Center-Grimes meet the requirements as outlined in the policy.
 

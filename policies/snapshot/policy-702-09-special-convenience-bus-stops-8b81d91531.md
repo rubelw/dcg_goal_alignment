@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 702.09: Special Convenience Bus Stops                                                              Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 08/01/1989 | Last Revised Date: 02/24/2025 | Last Reviewed Date: 02/24/2025
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 702.09: Special Convenience Bus Stops**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 08/01/1989 | **Last Revised Date:** 02/24/2025 | **Last Reviewed Date:** 02/24/2025
 
 No bus shall leave the public roadway to receive or discharge students unless doing so enhances safety and/or the private road is maintained in the same manner as the public highway.
 

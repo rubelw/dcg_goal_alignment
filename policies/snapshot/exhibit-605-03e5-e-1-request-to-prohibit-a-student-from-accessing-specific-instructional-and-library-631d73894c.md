@@ -9,31 +9,25 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                         Board Policy Manual
-                                                                             Dallas Center-Grimes Community
-                                                                                               School District
-Exhibit 605.03E5-E(1): Request to Prohibit a Student from Accessing Specific Instructional     Status: ADOPTED
-and Library Materials - Request to Prohibit a Student from Accessing Specific Instructional
-Material
-Original Adopted Date: 08/28/2023 | Last Reviewed Date: 08/28/2023
-~~~
+Board Policy Manual
+
+Dallas Center-Grimes Community
+
+School District
+
+Exhibit 605.03E5-E(1): Request to Prohibit a Student from Accessing Specific Instructional     Status: ADOPTED and Library Materials - Request to Prohibit a Student from Accessing Specific Instructional Material Original Adopted Date: 08/28/2023 | Last Reviewed Date: 08/28/2023
 
 See PDF on the next page.
 
 ## PDF page 2
 
-~~~text
-                                                                                          Code No. 605.3E5
-~~~
+Code No. 605.3E5
 
-~~~text
+REQUEST TO PROHIBIT A STUDENT FROM ACCESSING SPECIFIC INSTRUCTIONAL
 
-     REQUEST TO PROHIBIT A STUDENT FROM ACCESSING SPECIFIC INSTRUCTIONAL
-                                 MATERIALS
-~~~
+MATERIALS
 
- Request to prohibit a student from checking out certain instructional materials to be submitted to the superintendent. Please complete one form per student.
+Request to prohibit a student from checking out certain instructional materials to be submitted to the superintendent. Please complete one form per student.
 
 ~~~text
 REQUEST INITIATED BY ____________________________________                    DATE _________________
@@ -51,9 +45,7 @@ Requester’s Relationship to Student (must be parent/legal guardian)
 
 BOOK OR OTHER PRINTED MATERIAL TO PROHIBIT STUDENT FROM ACCESSING:
 
-~~~text
- Author                                        Hardcover              Paperback              Other
-~~~
+Author                                        Hardcover              Paperback              Other
 
 Title
 
@@ -61,7 +53,7 @@ Publisher (if known)
 
 Date of Publication
 
- MULTIMEDIA MATERIAL TO PROHIBIT STUDENT FROM ACCESSING:
+MULTIMEDIA MATERIAL TO PROHIBIT STUDENT FROM ACCESSING:
 
 Title
 
@@ -69,9 +61,6 @@ Producer (if known)
 
 Type of material (filmstrip, motion picture, etc.)
 
-~~~text
+Dated                                             Signature
 
-     Dated                                             Signature
-~~~
-
- © IASB POLICY REFERENCE MANUAL
+© IASB POLICY REFERENCE MANUAL

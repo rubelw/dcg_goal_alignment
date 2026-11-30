@@ -9,13 +9,16 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 216.05: Board Member Insurance                                                                     Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 07/01/1989 | Last Revised Date: 05/01/2021 | Last Reviewed Date: 05/01/2021
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 216.05: Board Member Insurance**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 07/01/1989 | **Last Revised Date:** 05/01/2021 | **Last Reviewed Date:** 05/01/2021
 
 The District shall carry adequate insurance to protect the District, the Board and its members from legal liability while acting on behalf of the School District. The insurance coverage will include School Board Errors and Omissions insurance.

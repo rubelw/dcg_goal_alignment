@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 501.06: Student Transfers In                                                                       Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 12/01/1996 | Last Revised Date: 03/01/2022 | Last Reviewed Date: 03/01/2022
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 501.06: Student Transfers In**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 12/01/1996 | **Last Revised Date:** 03/01/2022 | **Last Reviewed Date:** 03/01/2022
 
 Students who transfer into the Dallas Center-Grimes Community School District must meet the immunizations, screenings, and age requirements for students who initially enroll in the District.
 

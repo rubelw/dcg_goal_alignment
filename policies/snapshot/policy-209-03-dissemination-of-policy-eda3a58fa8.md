@@ -9,13 +9,16 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 209.03: Dissemination of Policy                                                                    Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 05/01/1989 | Last Revised Date: 04/01/2021 | Last Reviewed Date: 04/01/2021
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 209.03: Dissemination of Policy**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 05/01/1989 | **Last Revised Date:** 04/01/2021 | **Last Reviewed Date:** 04/01/2021
 
 The board policy manual is available electronically. Persons unable to access the policy manual electronically should contact the board secretary for assistance.

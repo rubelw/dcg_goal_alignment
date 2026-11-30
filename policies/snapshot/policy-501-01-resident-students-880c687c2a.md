@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 501.01: Resident Students                                                                          Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 10/01/2012 | Last Revised Date: 02/01/2022 | Last Reviewed Date: 02/01/2022
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 501.01: Resident Students**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 10/01/2012 | **Last Revised Date:** 02/01/2022 | **Last Reviewed Date:** 02/01/2022
 
 Children who are residents of the school district community will attend the school district without paying tuition.
 

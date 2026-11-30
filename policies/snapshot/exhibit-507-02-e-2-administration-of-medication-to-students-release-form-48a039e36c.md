@@ -9,59 +9,47 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                    Board Policy Manual
-                                                                                        Dallas Center-Grimes Community
-                                                                                                          School District
-Exhibit 507.02-E(2): Administration of Medication to Students - Release Form                              Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 10/01/2020 | Last Revised Date: 08/28/2023 | Last Reviewed Date: 08/28/2023
+Dallas Center-Grimes Community
+
+School District
+
+**Exhibit 507.02-E(2): Administration of Medication to Students - Release Form**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 10/01/2020 | **Last Revised Date:** 08/28/2023 | **Last Reviewed Date:** 08/28/2023
 
 See PDF on the next page.
 
 ## PDF page 2
 
-~~~text
-                                                                                              Code No. 507.2E2
-~~~
+Code No. 507.2E2
+
+PARENTAL AUTHORIZATION AND RELEASE FORM FOR THE ADMINISTRATION
+
+OF MEDICATION OR SPECIAL HEALTH SERVICES TO STUDENTS
 
 ~~~text
-
-          PARENTAL AUTHORIZATION AND RELEASE FORM FOR THE ADMINISTRATION
-               OF MEDICATION OR SPECIAL HEALTH SERVICES TO STUDENTS
-~~~
-
-~~~text
-
 _________________________________                 ___/___/___    _________________       ___/___/___
 Student's Name (Last), (First), (Middle)            Birthday            School              Date
 ~~~
 
 School medications and special health services are administered following these guidelines:
 
-~~~text
-    •   Parent has provided a signed, dated authorization to administer prescription medication and/or provide
-        special health services listed. Electronic signatures meet the requirement of written signatures.
-    •   The prescribed medication is in the original, labeled container as dispensed.
-    •   The prescription medication label contains the student’s name, name of the medication, the medication
-        dosage, time(s) to administer, route to administer, and date.
-    •   Authorization is renewed annually and as soon as practical when the parent notifies the school that
-        changes are necessary.
-~~~
-
-~~~text
+- Parent has provided a signed, dated authorization to administer prescription medication and/or provide special health services listed. Electronic signatures meet the requirement of written signatures.
+- The prescribed medication is in the original, labeled container as dispensed.
+- The prescription medication label contains the student’s name, name of the medication, the medication dosage, time(s) to administer, route to administer, and date.
+- Authorization is renewed annually and as soon as practical when the parent notifies the school that changes are necessary.
 
 Prescribed Medication                    Dosage                  Route                   Time at School
-~~~
 
 Special Health Services and instructions, in indicated:
 
-~~~text
+/      /
 
-        /      /
 Discontinue/Re-Evaluate/Follow-up Date for Prescribed Medication or Special Health Services Listed
-~~~
 
 ~~~text
                                                                  /       /
@@ -69,20 +57,15 @@ Prescriber’s Signature                                   Date
 And credentials (when indicated for health service delivery)
 ~~~
 
-~~~text
-
 Parent/Guardian Signature                                 Date
-~~~
 
 ~~~text
 _______________________________________                   __________________________
 Parent/Guardian address                                   Home Phone
 ~~~
 
-~~~text
 Additional Information                                           Business Phone
-~~~
 
- Authorization Form
+Authorization Form
 
- © IASB POLICY REFERENCE MANUAL
+© IASB POLICY REFERENCE MANUAL

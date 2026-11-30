@@ -9,22 +9,19 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                    Board Policy Manual
-                                                                                        Dallas Center-Grimes Community
-                                                                                                          School District
-Exhibit 403.03-E(1): Communicable Diseases - Employees - Hepatitis B Vaccine                              Status: ADOPTED
-Information and Record
-Original Adopted Date: 05/01/1989 | Last Revised Date: 10/27/2025 | Last Reviewed Date: 10/27/2025
-~~~
+Board Policy Manual
+
+Dallas Center-Grimes Community
+
+School District
+
+Exhibit 403.03-E(1): Communicable Diseases - Employees - Hepatitis B Vaccine                              Status: ADOPTED Information and Record Original Adopted Date: 05/01/1989 | Last Revised Date: 10/27/2025 | Last Reviewed Date: 10/27/2025
 
 See PDF on the next page.
 
 ## PDF page 2
 
-~~~text
 Exhibit         HEPATITIS B VACCINE INFORMATION AND RECORD                                403.3E1
-~~~
 
 The Disease
 
@@ -46,13 +43,11 @@ Possible Vaccine Side Effects
 
 The incidence of side effects is very low. No serious side effects have been reported with the vaccine. Ten to 20 percent of persons experience tenderness and redness at the site of injection and low grade fever. Rash, nausea, joint pain, and mild fatigue have also been reported. The possibility exists that other side effects may be identified with more extensive use.
 
-*********************************************************************************
+\*********************************************************************************
 
 ## PDF page 3
 
-~~~text
-                         CONSENT OF HEPATITIS B VACCINATION
-~~~
+CONSENT OF HEPATITIS B VACCINATION
 
 I have knowledge of Hepatitis B and the Hepatitis B vaccination. I have had an opportunity to ask questions of a qualified nurse or physician and understand the benefits and risks of Hepatitis B vaccination. I understand that I must have three doses of the vaccine to obtain immunity. However, as with all medical treatment, there is no guarantee that I will become immune or that I will not experience side effects from the vaccine. I give my consent to be vaccinated for Hepatitis B.
 
@@ -62,16 +57,13 @@ Signature of Employee (consent for Hepatitis B vaccination)                     
 ~~~
 
 ~~~text
-
 _______________________________________________                                  _______________
 Signature of Witness                                                             Date
 ~~~
 
- *********************************************************************************
+\*********************************************************************************
 
-~~~text
-                         REFUSAL OF HEPATITIS B VACCINATION
-~~~
+REFUSAL OF HEPATITIS B VACCINATION
 
 ~~~text
 I understand that due to my occupational exposure to blood or other potentially infectious materials I
@@ -86,22 +78,19 @@ Signature of Employee (refusal for Hepatitis B vaccination)                     
 ~~~
 
 ~~~text
-
 _______________________________________________                                 _______________
 Signature of Witness                                                            Date
 ~~~
 
 I refuse because I believe I have (check one)
 
-_____ started the series _____ completed the series
+\_____ started the series _____ completed the series
 
 ## PDF page 4
 
-*********************************************************************************
+\*********************************************************************************
 
-~~~text
-                  RELEASE FOR HEPATITIS B MEDICAL INFORMATION
-~~~
+RELEASE FOR HEPATITIS B MEDICAL INFORMATION
 
 I hereby authorize _____________________ (individual or organization holding Hepatitis B records and address) to release to the _____________________ Community School District, my Hepatitis B vaccination records for required employee records.
 
@@ -113,43 +102,29 @@ Signature of Employee                                                           
 ~~~
 
 ~~~text
-
 _______________________________________________                                  _________________
 Signature of Witness                                                             Date
 ~~~
 
-*********************************************************************************
+\*********************************************************************************
+
+CONFIDENTIAL RECORD
+
+Employee Name (last, first, middle)                                 Social Security No.
+
+Job Title:
+
+Hepatitis B Vaccination            Lot Number            Site               Administered by Date
 
 ~~~text
-                                    CONFIDENTIAL RECORD
-~~~
-
-~~~text
-         Employee Name (last, first, middle)                                 Social Security No.
-~~~
-
-~~~text
-     Job Title:
-~~~
-
-~~~text
-
-      Hepatitis B Vaccination            Lot Number            Site               Administered by
-      Date
-~~~
-
-~~~text
-
  1    _______________________            _________            _________            ________________
 ~~~
 
 ~~~text
-
  2    _______________________            _________             ________            ________________
 ~~~
 
 ~~~text
-
  3    _______________________            _________             ________            ________________
 ~~~
 
@@ -157,68 +132,68 @@ Signature of Witness                                                            
 
 Additional Hepatitis B status information:
 
-_________________________________________________________________________
+\_________________________________________________________________________
 
-_________________________________________________________________________
+\_________________________________________________________________________
 
-_________________________________________________________________________
+\_________________________________________________________________________
 
-_________________________________________________________________________
+\_________________________________________________________________________
 
 Post-exposure incident: (Date, time, circumstances, route under which exposure occurred)
 
-_________________________________________________________________________
+\_________________________________________________________________________
 
-_________________________________________________________________________
+\_________________________________________________________________________
 
-_________________________________________________________________________
+\_________________________________________________________________________
 
-_________________________________________________________________________
+\_________________________________________________________________________
 
- Identification and documentation of source individual:
+Identification and documentation of source individual:
 
-_________________________________________________________________________
+\_________________________________________________________________________
 
-_________________________________________________________________________
+\_________________________________________________________________________
 
- Source blood testing consent:
+Source blood testing consent:
 
-_______________________________________________________________________
+\_______________________________________________________________________
 
-_______________________________________________________________________
+\_______________________________________________________________________
 
-_______________________________________________________________________
+\_______________________________________________________________________
 
 ## PDF page 6
 
 Description of employee's duties as related to the exposure incident:
 
-_________________________________________________________________________
+\_________________________________________________________________________
 
-_________________________________________________________________________
+\_________________________________________________________________________
 
-_________________________________________________________________________
+\_________________________________________________________________________
 
-_________________________________________________________________________
+\_________________________________________________________________________
 
- Copy of information provided to health care professional evaluating an employee after an exposure incident:
+Copy of information provided to health care professional evaluating an employee after an exposure incident:
 
-_________________________________________________________________________
+\_________________________________________________________________________
 
-_________________________________________________________________________
+\_________________________________________________________________________
 
-_________________________________________________________________________
+\_________________________________________________________________________
 
-_________________________________________________________________________
+\_________________________________________________________________________
 
- Attach a copy of all results of examinations, medical testing, follow-up procedures, and health care professional's written opinion.
+Attach a copy of all results of examinations, medical testing, follow-up procedures, and health care professional's written opinion.
 
- Training Record: (date, time, instructor, location of training summary)
+Training Record: (date, time, instructor, location of training summary)
 
-_________________________________________________________________________
+\_________________________________________________________________________
 
-_________________________________________________________________________
+\_________________________________________________________________________
 
-_________________________________________________________________________
+\_________________________________________________________________________
 
-_________________________________________________________________________
+\_________________________________________________________________________

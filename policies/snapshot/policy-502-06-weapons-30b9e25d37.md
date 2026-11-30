@@ -9,16 +9,21 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 502.06: Weapons                                                                                    Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 04/01/2022 | Last Revised Date: 07/22/2024 | Last Reviewed Date: 07/22/2024
+Dallas Center-Grimes Community
 
-The Board believes weapons and other dangerous objects and look-a-likes in District facilities cause material and substantial disruption to the school environment or present a threat to the health and safety of students, employees, and visitors on the District premises or property within the jurisdiction of the District. School District facilities are not an appropriate place for weapons or dangerous objects and look-a-likes. Weapons and other dangerous objects and look-a-likes shall be taken from students and others who bring them onto the District property or onto property within the jurisdiction of the District or from students who are within the control of the District.
+School District
+
+**Policy 502.06: Weapons**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 04/01/2022 | **Last Revised Date:** 07/22/2024 | **Last Reviewed Date:** 07/22/2024
+
+The Board believes weapons and other dangerous objects and look-a-likes in District facilities cause material and substantial disruption to the school environment or present a threat to the health and safety of students, employees, and visitors on the District premises or property within the jurisdiction of the District.
+
+School District facilities are not an appropriate place for weapons or dangerous objects and look-a-likes. Weapons and other dangerous objects and look-a-likes shall be taken from students and others who bring them onto the District property or onto property within the jurisdiction of the District or from students who are within the control of the District.
 
 Parents of students found to possess a weapon or dangerous objects or look-a-likes on school property are notified of the incident. Possession or confiscation of weapons or dangerous objects or look-a-likes will be reported to the law enforcement officials, and the student will be subject to disciplinary action including suspension or expulsion.
 

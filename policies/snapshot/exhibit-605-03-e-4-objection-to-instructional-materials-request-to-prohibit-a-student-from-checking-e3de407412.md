@@ -9,28 +9,23 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                         Board Policy Manual
-                                                                             Dallas Center-Grimes Community
-                                                                                               School District
-Exhibit 605.03-E(4): Objection to Instructional Materials - Request to Prohibit a Student      Status: ADOPTED
-from Checking out Specific Library Materials
-Original Adopted Date: 12/19/2022 | Last Reviewed Date: 12/19/2022
-~~~
+Board Policy Manual
+
+Dallas Center-Grimes Community
+
+School District
+
+Exhibit 605.03-E(4): Objection to Instructional Materials - Request to Prohibit a Student      Status: ADOPTED from Checking out Specific Library Materials Original Adopted Date: 12/19/2022 | Last Reviewed Date: 12/19/2022
 
 See PDF on the next page.
 
 ## PDF page 2
 
-~~~text
-                                                                                          Code No. 605.3E4
-~~~
+Code No. 605.3E4
 
-~~~text
+REQUEST TO PROHIBIT A STUDENT FROM CHECKING OUT SPECIFIC LIBRARY
 
-         REQUEST TO PROHIBIT A STUDENT FROM CHECKING OUT SPECIFIC LIBRARY
-                                    MATERIALS
-~~~
+MATERIALS
 
 Request to prohibit a student from checking out certain library materials to be submitted to the superintendent. Please complete one form per student.
 
@@ -50,9 +45,7 @@ Requester’s Relationship to Student (must be parent/legal guardian)___________
 
 BOOK OR OTHER PRINTED MATERIAL TO PROHIBIT STUDENT FROM CHECKING OUT:
 
-~~~text
 Author                                        Hardcover             Paperback              Other
-~~~
 
 Title
 
@@ -60,7 +53,7 @@ Publisher (if known)
 
 Date of Publication
 
- MULTIMEDIA MATERIAL TO PROHIBIT STUDENT FROM CHECKING OUT:
+MULTIMEDIA MATERIAL TO PROHIBIT STUDENT FROM CHECKING OUT:
 
 Title
 
@@ -68,9 +61,6 @@ Producer (if known)
 
 Type of material (filmstrip, motion picture, etc.)
 
-~~~text
+Dated                                             Signature
 
-    Dated                                             Signature
-~~~
-
- © IASB POLICY REFERENCE MANUAL
+© IASB POLICY REFERENCE MANUAL

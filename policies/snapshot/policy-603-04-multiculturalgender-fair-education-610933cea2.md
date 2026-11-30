@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 603.04: Multicultural/Gender Fair Education                                                          Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 06/26/2023 | Last Revised Date: 06/10/2025 | Last Reviewed Date: 06/10/2025
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 603.04: Multicultural/Gender Fair Education**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 06/26/2023 | **Last Revised Date:** 06/10/2025 | **Last Reviewed Date:** 06/10/2025
 
 Students shall have an equal opportunity for a quality education without discrimination, regardless of their race, color, creed, national origin, religion, socio-economic status, sex, disability, sexual orientation, or marital status.
 

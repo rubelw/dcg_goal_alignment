@@ -9,33 +9,25 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                    Board Policy Manual
-                                                                                        Dallas Center-Grimes Community
-                                                                                                          School District
-Exhibit 506.01-E(3): Student Records Access - Request for Hearing on Correction of                        Status: ADOPTED
-Records
-Original Adopted Date: 02/20/2023 | Last Revised Date: 11/25/2024 | Last Reviewed Date: 11/25/2024
-~~~
+Board Policy Manual
+
+Dallas Center-Grimes Community
+
+School District
+
+Exhibit 506.01-E(3): Student Records Access - Request for Hearing on Correction of                        Status: ADOPTED Records Original Adopted Date: 02/20/2023 | Last Revised Date: 11/25/2024 | Last Reviewed Date: 11/25/2024
 
 See PDF on the next page.
 
 ## PDF page 2
 
-~~~text
-                                                                                             Code No. 506.01E3
-~~~
+Code No. 506.01E3
 
-~~~text
-
-              REQUEST FOR HEARING ON CORRECTION OF EDUCATION RECORDS
-~~~
-
-~~~text
+REQUEST FOR HEARING ON CORRECTION OF EDUCATION RECORDS
 
 To:                                                        Address:
-      Board Secretary (Custodian)
-~~~
+
+Board Secretary (Custodian)
 
 ~~~text
 I believe certain official education records of my child,                               , (full legal name of
@@ -45,35 +37,22 @@ my child.
 
 The official education records which I believe are inaccurate, misleading or in violation of the privacy or other rights of my child are:
 
- The reason I believe such records are inaccurate, misleading or in violation of the privacy or other rights of my child is:
+The reason I believe such records are inaccurate, misleading or in violation of the privacy or other rights of my child is:
 
- My relationship to the child is:
+My relationship to the child is:
 
 I understand that I will be notified in writing of the time and place of the hearing; that I will be notified in writing of the decision; and I have the right to appeal the decision by so notifying the hearing officer in writing within ten days after my receipt of the decision or a right to place a statement in my child's record stating I disagree with the decision and why.
 
-~~~text
+(Signature)
 
-                                                        (Signature)
-~~~
+Date:
 
-~~~text
-                                                        Date:
-~~~
+Address:
 
-~~~text
-                                                        Address:
-~~~
+City:
 
-~~~text
-                                                        City:
-~~~
+State:                              ZIP
 
-~~~text
-                                                        State:                              ZIP
-~~~
+Phone Number:
 
-~~~text
-                                                        Phone Number:
-~~~
-
- © IASB POLICY REFERENCE MANUAL
+© IASB POLICY REFERENCE MANUAL

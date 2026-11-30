@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 209.07: Review of Administrative Regulations                                                       Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 05/01/1989 | Last Revised Date: 04/01/2021 | Last Reviewed Date: 04/01/2021
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 209.07: Review of Administrative Regulations**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 05/01/1989 | **Last Revised Date:** 04/01/2021 | **Last Reviewed Date:** 04/01/2021
 
 Board policy sets the direction for the administration of the education program and District operations. Some policies require administrative regulations to implement them.
 

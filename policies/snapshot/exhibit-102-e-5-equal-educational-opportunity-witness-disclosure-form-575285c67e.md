@@ -9,68 +9,71 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                    Board Policy Manual
-                                                                                        Dallas Center-Grimes Community
-                                                                                                          School District
-Exhibit 102-E(5): Equal Educational Opportunity - Witness Disclosure Form                                 Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 09/01/2020 | Last Revised Date: 06/10/2025 | Last Reviewed Date: 06/10/2025
+Dallas Center-Grimes Community
+
+School District
+
+**Exhibit 102-E(5): Equal Educational Opportunity - Witness Disclosure Form**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 09/01/2020 | **Last Revised Date:** 06/10/2025 | **Last Reviewed Date:** 06/10/2025
 
 See PDF on the next page.
 
 ## PDF page 2
 
-~~~text
-                                                              Code No. 102.E5
-                         WITNESS DISCLOSURE FORM
-~~~
+Code No. 102.E5
 
-Name of Witness: ____________________________________________________________________
+WITNESS DISCLOSURE FORM
 
-Date of interview: ____________________________________________________________________
+Name of Witness:
 
-Date of initial complaint: _______________________________________________________________
+\____________________________________________________________________
 
-Name of Complainant (include whether the Complainant is a student or employee): _______________________________________________________________________
+Date of interview:
 
-Date and place of alleged incident(s): ________________________________________________________________________
+\____________________________________________________________________
+
+Date of initial complaint:
+
+\_______________________________________________________________
+
+Name of Complainant (include whether the Complainant is a student or employee):
+
+\_______________________________________________________________________
+
+Date and place of alleged incident(s):
+
+\________________________________________________________________________
 
 Nature of discrimination, alleged (check all that apply):
 
-~~~text
+Age                           Sex
 
-      Age                           Sex
-~~~
+Disability                    Sexual Orientation
 
-~~~text
-      Disability                    Sexual Orientation
-~~~
+Race/Color                    Socio-economic
 
-~~~text
-      Race/Color                    Socio-economic
-                                    Background
-~~~
+Background
 
-~~~text
-      Religion/Creed
-~~~
+Religion/Creed
 
-~~~text
-      Marital Status
-~~~
+Marital Status
 
-~~~text
-      National Origin/Ethnic
-      Background/Ancentry
-~~~
+National Origin/Ethnic Background/Ancentry
 
 ## PDF page 3
 
-Description of incident witnessed: ________________________________________________________________________ ________________________________________________________________________ ________________________________________________________________________ ________________________________________________________________________ ________________________________________________________________________
+Description of incident witnessed:
 
-Additional information: ________________________________________________________________________ ________________________________________________________________________ ________________________________________________________________________ ________________________________________________________________________
+\________________________________________________________________________ ________________________________________________________________________ ________________________________________________________________________ ________________________________________________________________________ ________________________________________________________________________
+
+Additional information:
+
+\________________________________________________________________________ ________________________________________________________________________ ________________________________________________________________________ ________________________________________________________________________
 
 I agree that all of the information on this form is accurate and true to the best of my knowledge.
 
@@ -78,6 +81,4 @@ Signature: _____________________________________
 
 Date: _________________________________________
 
-~~~text
 Approved: June 2025         Reviewed: June 2025          Revised : June 2025
-~~~

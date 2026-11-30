@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 505.09: Grading                                                                                    Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 10/01/1982 | Last Revised Date: 06/01/2022 | Last Reviewed Date: 06/01/2022
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 505.09: Grading**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 10/01/1982 | **Last Revised Date:** 06/01/2022 | **Last Reviewed Date:** 06/01/2022
 
 ~~~text
 Grading
@@ -47,4 +50,6 @@ In order to achieve weighted quality points for a class, both of the following r
 ☞ The course is an Advanced Placement course that is recognized and approved by the College Board.
 ~~~
 
-All courses that do not meet the above requirements would accumulate non-weighted quality points. All students who take an Advanced Placement course would also have the AP distinction on their transcript. An explanation of the weighted grades system will be communicated to staff, students, and parents through the course registration book and process. Student transcripts will reflect both weighted and non-weighted grading for all high school students. Transfer transcripts will be evaluated by principal or designee and weighting assigned based on local weighted course standards.
+All courses that do not meet the above requirements would accumulate non-weighted quality points. All students who take an Advanced Placement course would also have the AP distinction on their transcript. An explanation of the weighted grades system will be communicated to staff, students, and parents through the course registration book and process. Student transcripts will reflect both weighted and non-weighted grading for all high school students.
+
+Transfer transcripts will be evaluated by principal or designee and weighting assigned based on local weighted course standards.

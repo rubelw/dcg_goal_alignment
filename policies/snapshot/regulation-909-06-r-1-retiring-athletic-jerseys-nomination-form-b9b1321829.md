@@ -9,30 +9,33 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Regulation 909.06-R(1): Retiring Athletic Jerseys - Nomination Form                                       Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 01/01/2016 | Last Revised Date: 09/01/2022 | Last Reviewed Date: 09/01/2022
+Dallas Center-Grimes Community
+
+School District
+
+**Regulation 909.06-R(1): Retiring Athletic Jerseys - Nomination Form**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 01/01/2016 | **Last Revised Date:** 09/01/2022 | **Last Reviewed Date:** 09/01/2022
 
 Jersey Retirement Nomination Form
 
-Directions: Please complete all three sections of this form. Provide as much specific information as you can about your nominee and his/her achievements, as well as why you believe he/she should be selected. Applications should be typed in 12-point font size or neatly written. Attach no more than five additional sheets of supporting documents. It is vital that you submit documentation that supports and validates the nomination, particularly when you cite statistics and awards. Be sure to include your name, address and telephone number should the Jersey Retirement Committee need to contact you for additional information. Completed nomination forms may be mailed or delivered in person to the Dallas Center-Grimes High School Principal.
+Directions: Please complete all three sections of this form. Provide as much specific information as you can about your nominee and his/her achievements, as well as why you believe he/she should be selected.
+
+Applications should be typed in 12-point font size or neatly written. Attach no more than five additional sheets of supporting documents. It is vital that you submit documentation that supports and validates the nomination, particularly when you cite statistics and awards. Be sure to include your name, address and telephone number should the Jersey Retirement Committee need to contact you for additional information.
+
+Completed nomination forms may be mailed or delivered in person to the Dallas Center-Grimes High School Principal.
 
 ~~~text
-
 Section I     Nominee Information
 Name of nominee: _________________________________________________________________
 Years played: ______________________Sports played: _______________________________
 ~~~
 
-~~~text
-
 Section II     Your Contact Information
-~~~
 
 Nominator’s name: _________________________________________________________________ Address: _____________________________________________________________________________
 

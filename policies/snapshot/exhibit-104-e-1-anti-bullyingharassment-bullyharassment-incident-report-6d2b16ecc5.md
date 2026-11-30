@@ -9,66 +9,66 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                    Board Policy Manual
-                                                                                        Dallas Center-Grimes Community
-                                                                                                          School District
-Exhibit 104-E(1): Anti-Bullying/Harassment - Bully/Harassment Incident Report                             Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 02/01/2016 | Last Revised Date: 07/21/2025 | Last Reviewed Date: 07/21/2025
+Dallas Center-Grimes Community
+
+School District
+
+**Exhibit 104-E(1): Anti-Bullying/Harassment - Bully/Harassment Incident Report**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 02/01/2016 | **Last Revised Date:** 07/21/2025 | **Last Reviewed Date:** 07/21/2025
 
 See PDF on the next page.
 
 ## PDF page 2
 
-~~~text
 Policy Title        ANTI-BULLYING/ANTI-HARASSMENT                   CODE 104.E1
-~~~
 
-~~~text
-                       Bullying & Harassment Form
-~~~
+Bullying & Harassment Form
 
 Bullying and harassment of students and staff by students, school employees and volunteers will not be tolerated at Dallas Center-Grimes CSD. Bullying and harassment shall mean any repeated and targeted electronic, written, verbal, or physical act or conduct toward a student, school employee or volunteer which creates an objectively hostile school environment. This form will send a bullying and harassment claim to a DCG CSD investigator.
 
 Date (Required)
 
-________________________________________________ MM/DD/YYYY
+\________________________________________________ MM/DD/YYYY
 
 Your Name (Required)
 
 First ________________________Last_____________________
 
- Email________________________________________________
+Email________________________________________________
 
- Are you filling out this form for yourself or someone else?(Required)
+Are you filling out this form for yourself or someone else?(Required)
 
-______________________________________________________________
+\______________________________________________________________
 
- Who or what entity do you believe discriminated against, harassed or bullied you (or someone else)? (Required) ________________________________________________________________ _________________________________________________ _________________________________________________ Date and place of alleged incident(s): (Required)
+Who or what entity do you believe discriminated against, harassed or bullied you (or someone else)? (Required) ________________________________________________________________ _________________________________________________ _________________________________________________ Date and place of alleged incident(s): (Required)
 
-________________________________________________________________
+\________________________________________________________________
 
 Name of any witness (if any): (Required)
 
-________________________________________________________________
+\________________________________________________________________
 
 ## PDF page 3
 
-In the space below, please describe what happened and why you believe that you or someone else has been discriminated against, harassed, or bullied. Please be as specific as possible and attach additional pages if necessary. (Required) ____________________________________________________ ____________________________________________________ ____________________________________________________ ____________________________________________________ ____________________________________________________ ____________________________________________________ ____________________________________________________ ____________________________________________________ ____________________________________________________ ____________________________________________________ ____________________________________________________
+In the space below, please describe what happened and why you believe that you or someone else has been discriminated against, harassed, or bullied.
 
- Signature (Required):
+Please be as specific as possible and attach additional pages if necessary. (Required) ____________________________________________________ ____________________________________________________ ____________________________________________________ ____________________________________________________ ____________________________________________________ ____________________________________________________ ____________________________________________________ ____________________________________________________ ____________________________________________________ ____________________________________________________ ____________________________________________________
 
-________________________________________________________________
+Signature (Required):
+
+\________________________________________________________________
 
 Date (Required):
 
-________________________________________________________________
+\________________________________________________________________
 
 ## PDF page 4
 
-~~~text
 Supporting Documents
-     Bullying & Harassment Form
-~~~
+
+Bullying & Harassment Form

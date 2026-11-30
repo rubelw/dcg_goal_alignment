@@ -9,13 +9,16 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 703.03: Classification of Accounts                                                                 Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 05/01/1989 | Last Revised Date: 07/21/2025 | Last Reviewed Date: 07/21/2025
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 703.03: Classification of Accounts**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 05/01/1989 | **Last Revised Date:** 07/21/2025 | **Last Reviewed Date:** 07/21/2025
 
 Revenue and expenditures of the District shall be properly classified in the accounting system per GAAP. All funds may be comprised of several sub-accounts at the discretion of the Superintendent or Board Secretary.

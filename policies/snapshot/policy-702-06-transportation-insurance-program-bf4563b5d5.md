@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 702.06: Transportation Insurance Program                                                           Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 08/01/1989 | Last Revised Date: 02/24/2025 | Last Reviewed Date: 02/24/2025
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 702.06: Transportation Insurance Program**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 08/01/1989 | **Last Revised Date:** 02/24/2025 | **Last Reviewed Date:** 02/24/2025
 
 The Board of Directors shall carry insurance on all school owned, leased or borrowed motor vehicles, including buses.
 

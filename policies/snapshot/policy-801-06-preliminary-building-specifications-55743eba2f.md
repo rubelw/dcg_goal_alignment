@@ -9,15 +9,20 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                             Board Policy Manual
-                                                                                 Dallas Center-Grimes Community
-                                                                                                   School District
- Policy 801.06: Preliminary Building Specifications                                                     Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 08/01/1989 | Last Reviewed Date: 03/01/2015
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 801.06: Preliminary Building Specifications**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 08/01/1989 | **Last Reviewed Date:** 03/01/2015
 
 The architect shall proceed with preparation of the preliminary plans and specifications after receiving authorization from the Board of Directors.
 
-The Superintendent shall provide the architect with educational specifications, financial data, and other pertinent information necessary to the architect’s planning. The architect shall make revisions to the plans until a consensus of opinion is reached and approval is given by the Board of Directors.
+The Superintendent shall provide the architect with educational specifications, financial data, and other pertinent information necessary to the architect’s planning.
+
+The architect shall make revisions to the plans until a consensus of opinion is reached and approval is given by the Board of Directors.

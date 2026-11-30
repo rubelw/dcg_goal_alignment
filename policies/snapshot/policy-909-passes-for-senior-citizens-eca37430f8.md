@@ -9,13 +9,20 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 909: Passes for Senior Citizens                                                                    Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 11/01/1977 | Last Revised Date: 09/01/2022 | Last Reviewed Date: 09/01/2022
+Dallas Center-Grimes Community
 
-Dallas Center-Grimes Community School District residents who have reached age 65 are eligible to receive a pass for all in-District activities. These passes will be issued by the superintendent’s secretary and are lifetime passes as long as their residence is in the District. For non-district residents that have reached age 65 are eligible to purchase a pass at ½ price for all in-district activities. (All passes exclude state tournament series events, e.g., sectional or district tournaments.)
+School District
+
+**Policy 909: Passes for Senior Citizens**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 11/01/1977 | **Last Revised Date:** 09/01/2022 | **Last Reviewed Date:** 09/01/2022
+
+Dallas Center-Grimes Community School District residents who have reached age 65 are eligible to receive a pass for all in-District activities. These passes will be issued by the superintendent’s secretary and are lifetime passes as long as their residence is in the District.
+
+For non-district residents that have reached age 65 are eligible to purchase a pass at ½ price for all in-district activities.
+
+(All passes exclude state tournament series events, e.g., sectional or district tournaments.)

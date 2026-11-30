@@ -9,16 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                        Board Policy Manual
-                                                                                            Dallas Center-Grimes Community
-                                                                                                              School District
-    Policy 405.02: Licensed Employee Recruitment, Qualifications and Selection                                Status: ADOPTED
-~~~
+Board Policy Manual
 
-~~~text
-    Original Adopted Date: 03/01/1989 | Last Revised Date: 07/21/2025 | Last Reviewed Date: 07/21/2025
-~~~
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 405.02: Licensed Employee Recruitment, Qualifications and Selection**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 03/01/1989 | **Last Revised Date:** 07/21/2025 | **Last Reviewed Date:** 07/21/2025
 
 ~~~text
 Persons interested in a licensed position, other than administrative positions which will be employed in accordance

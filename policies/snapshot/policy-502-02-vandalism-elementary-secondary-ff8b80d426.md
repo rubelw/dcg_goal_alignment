@@ -9,13 +9,16 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 502.02: Vandalism (Elementary & Secondary)                                                         Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 12/01/1981 | Last Revised Date: 04/01/2022 | Last Reviewed Date: 04/01/2022
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 502.02: Vandalism (Elementary & Secondary)**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 12/01/1981 | **Last Revised Date:** 04/01/2022 | **Last Reviewed Date:** 04/01/2022
 
 Students will treat school district property with the care and the respect they would treat their own property. Students found to have destroyed or otherwise harmed school district property or private property on the school grounds; during a school activity or event off the school grounds, may be required to reimburse the school district. They may be subject to discipline under board policy and the school district rules and regulations. They may also be referred to local law enforcement authorities.

@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 303.03: Administrator Contract and Contract Nonrenewal                                             Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 02/01/1989 | Last Revised Date: 07/01/2021 | Last Reviewed Date: 07/01/2021
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 303.03: Administrator Contract and Contract Nonrenewal**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 02/01/1989 | **Last Revised Date:** 07/01/2021 | **Last Reviewed Date:** 07/01/2021
 
 The length of the contract for employment between an administrator and the board will be determined by the board and stated in the contract. The contract will also state the terms of the employment.
 

@@ -9,44 +9,37 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                        Board Policy Manual
-                                                                            Dallas Center-Grimes Community
-                                                                                              School District
-Exhibit 503.07E1-E(1): Report of Student Disclosure of Identity - Report of Student           Status: ADOPTED
-Disclosure of Identity
-Original Adopted Date: 08/28/2023 | Last Reviewed Date: 08/28/2023
-~~~
+Board Policy Manual
+
+Dallas Center-Grimes Community
+
+School District
+
+Exhibit 503.07E1-E(1): Report of Student Disclosure of Identity - Report of Student           Status: ADOPTED Disclosure of Identity Original Adopted Date: 08/28/2023 | Last Reviewed Date: 08/28/2023
 
 See PDF on the next page.
 
 ## PDF page 2
 
-~~~text
-                                                                                     Code No. 503.7E1
-~~~
+Code No. 503.7E1
 
-~~~text
+REPORT OF STUDENT DISCLOSURE OF IDENTITY
 
-                       REPORT OF STUDENT DISCLOSURE OF IDENTITY
-~~~
-
- Dear (Parent/Guardian) _________________,
+Dear (Parent/Guardian) _________________,
 
 This letter is to inform you that your student (student’s name listed on registration) ________________ has made a request of a licensed employee to (check all that apply):
 
-______ make an accommodation that is intended to affirm the student’s gender identity as follows: ___________________________________________________________________________________ ___________________________________________________________________________________
+\______ make an accommodation that is intended to affirm the student’s gender identity as follows: ___________________________________________________________________________________ ___________________________________________________________________________________
 
-______ use a name, pronoun or gender identity that is different from the name, pronoun and/or gender identity listed on the student’s school registration forms. The name, pronoun, or gender identity requested is _________________________________________________________________________.
+\______ use a name, pronoun or gender identity that is different from the name, pronoun and/or gender identity listed on the student’s school registration forms. The name, pronoun, or gender identity requested is _________________________________________________________________________.
 
 If you would like to amend the student’s registration paperwork to permit the student’s requested accommodation and/or include the use of the above-referenced name/pronoun/gender identity, please complete the attached form and return it to the district administration office.
 
 Sincerely,
 
 ~~~text
-
 ____________________________________________                                    __________________
 Administrator                                                                   Date
 ~~~
 
- © IASB POLICY REFERENCE MANUAL
+© IASB POLICY REFERENCE MANUAL

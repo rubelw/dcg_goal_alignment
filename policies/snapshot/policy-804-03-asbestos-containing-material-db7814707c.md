@@ -9,13 +9,16 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                             Board Policy Manual
-                                                                                 Dallas Center-Grimes Community
-                                                                                                   School District
- Policy 804.03: Asbestos Containing Material                                                            Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 11/01/1995 | Last Reviewed Date: 03/01/2015
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 804.03: Asbestos Containing Material**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 11/01/1995 | **Last Reviewed Date:** 03/01/2015
 
 Friable and non-friable asbestos containing materials will be maintained in good condition and appropriate precautions will be followed when the material is disturbed. If there is a need to replace asbestos it will be replaced with non-asbestos containing materials. Each school building will maintain a copy of the asbestos management plan. The District will appoint and train appropriate employees as necessary.

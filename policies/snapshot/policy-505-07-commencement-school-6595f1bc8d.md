@@ -9,13 +9,18 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 505.07: Commencement School                                                                        Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 03/01/2013 | Last Revised Date: 06/01/2022 | Last Reviewed Date: 06/01/2022
+Dallas Center-Grimes Community
 
-Students that wish to participate in commencement exercises must have completed all the requirements as set forth by the Board of Directors of the Dallas Center-Grimes School District and provided they abide by the proceedings organized by the school district. Failure of a student to participate in commencement will not be a reason for withholding the student's final progress report or diploma certifying the student's completion of high school.
+School District
+
+**Policy 505.07: Commencement School**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 03/01/2013 | **Last Revised Date:** 06/01/2022 | **Last Reviewed Date:** 06/01/2022
+
+Students that wish to participate in commencement exercises must have completed all the requirements as set forth by the Board of Directors of the Dallas Center-Grimes School District and provided they abide by the proceedings organized by the school district.
+
+Failure of a student to participate in commencement will not be a reason for withholding the student's final progress report or diploma certifying the student's completion of high school.

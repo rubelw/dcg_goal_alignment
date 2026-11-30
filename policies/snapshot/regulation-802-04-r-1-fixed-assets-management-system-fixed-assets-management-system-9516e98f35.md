@@ -9,14 +9,13 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Regulation 802.04-R(1): Fixed Assets Management System - Fixed Assets Management                          Status: ADOPTED
- System
- Original Adopted Date: 05/01/2022 | Last Revised Date: 10/28/2024 | Last Reviewed Date: 10/28/2024
-~~~
+Board Policy Manual
+
+Dallas Center-Grimes Community
+
+School District
+
+Regulation 802.04-R(1): Fixed Assets Management System - Fixed Assets Management                          Status: ADOPTED System Original Adopted Date: 05/01/2022 | Last Revised Date: 10/28/2024 | Last Reviewed Date: 10/28/2024
 
 ~~~text
 The District shall maintain oversight of capitalized fixed assets by assigning and recording them to specific facilities
