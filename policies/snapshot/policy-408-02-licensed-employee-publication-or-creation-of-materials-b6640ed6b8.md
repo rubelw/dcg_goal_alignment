@@ -9,13 +9,16 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 408.02: Licensed Employee Publication or Creation of Materials                                     Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 07/01/2012 | Last Revised Date: 02/01/2022 | Last Reviewed Date: 02/01/2022
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 408.02: Licensed Employee Publication or Creation of Materials**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 07/01/2012 | **Last Revised Date:** 02/01/2022 | **Last Reviewed Date:** 02/01/2022
 
 Materials created by licensed employees and the financial gain therefrom are the property of the District if school materials and time were used in their creation and/or such materials were created in the scope of the licensed employee's employment. The licensed employee must seek prior written approval of the superintendent concerning such activities.

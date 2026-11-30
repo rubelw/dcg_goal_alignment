@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 603.03: Special Education                                                                          Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 05/01/1989 | Last Revised Date: 04/24/2023 | Last Reviewed Date: 04/24/2023
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 603.03: Special Education**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 05/01/1989 | **Last Revised Date:** 04/24/2023 | **Last Reviewed Date:** 04/24/2023
 
 The board recognizes some students have different educational needs than other students. The board shall provide a free appropriate public education program and related services to students identified in need of special education. The special education services will be provided from birth until the appropriate education is completed, age twenty- one or to maximum age allowable in accordance with the law. Students requiring special education shall attend general education classes, participate in nonacademic and extracurricular services and activities and receive services in a general education setting to the maximum extent appropriate to the needs of each individual student. The appropriate education for each student shall be written in the student's Individualized Education Program (IEP).
 

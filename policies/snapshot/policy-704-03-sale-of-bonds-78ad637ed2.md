@@ -9,13 +9,18 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 704.03: Sale of Bonds                                                                              Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 01/01/1989 | Last Revised Date: 07/21/2025 | Last Reviewed Date: 07/21/2025
+Dallas Center-Grimes Community
 
-The board may conduct an election for the authority to issue bonded indebtedness. Revenues generated from an approved bond issue are used only for the purpose stated on the ballot. Once the purpose on the ballot is completed, any balance remaining in a capital projects fund may be retained for future capital projects in accordance with the purpose stated on the ballot or any remaining balance may be transferred by board resolution to the debt service fund or the physical plant and equipment levy fund. Voter approval is required to transfer monies to the general fund from the capital projects fund. Revenues received from the issuing of bonded indebtedness are deposited into the capital projects fund.
+School District
+
+**Policy 704.03: Sale of Bonds**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 01/01/1989 | **Last Revised Date:** 07/21/2025 | **Last Reviewed Date:** 07/21/2025
+
+The board may conduct an election for the authority to issue bonded indebtedness. Revenues generated from an approved bond issue are used only for the purpose stated on the ballot. Once the purpose on the ballot is completed, any balance remaining in a capital projects fund may be retained for future capital projects in accordance with the purpose stated on the ballot or any remaining balance may be transferred by board resolution to the debt service fund or the physical plant and equipment levy fund. Voter approval is required to transfer monies to the general fund from the capital projects fund.
+
+Revenues received from the issuing of bonded indebtedness are deposited into the capital projects fund.

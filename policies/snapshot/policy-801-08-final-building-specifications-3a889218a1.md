@@ -9,13 +9,16 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 801.08: Final Building Specifications                                                              Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 08/01/1989 | Last Revised Date: 02/01/2010 | Last Reviewed Date: 03/01/2015
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 801.08: Final Building Specifications**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 08/01/1989 | **Last Revised Date:** 02/01/2010 | **Last Reviewed Date:** 03/01/2015
 
 The architect and/or engineer will present the final construction specifications to the Board for its approval prior to advertisement for bids. The specifications shall include a life cycle cost analysis. These specifications shall have the endorsement of the State Fire Marshal, City/County Engineer, the State Health Department.

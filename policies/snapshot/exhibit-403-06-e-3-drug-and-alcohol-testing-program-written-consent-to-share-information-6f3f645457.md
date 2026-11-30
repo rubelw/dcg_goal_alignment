@@ -9,25 +9,23 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                      Board Policy Manual
-                                                                          Dallas Center-Grimes Community
-                                                                                            School District
-Exhibit 403.06-E(3): Drug and Alcohol Testing Program - Written Consent to Share            Status: ADOPTED
-Information
-Original Adopted Date: 03/31/2025 | Last Reviewed Date: 03/31/2025
-~~~
+Board Policy Manual
+
+Dallas Center-Grimes Community
+
+School District
+
+Exhibit 403.06-E(3): Drug and Alcohol Testing Program - Written Consent to Share            Status: ADOPTED Information Original Adopted Date: 03/31/2025 | Last Reviewed Date: 03/31/2025
 
 See PDF on the next page.
 
 ## PDF page 2
 
-~~~text
-                     DRUG & ALCOHOL PROGRAM AND PRE-EMPLOYMENT TESTING
-                            WRITTEN CONSENT TO SHARE INFORMATION
-~~~
+DRUG & ALCOHOL PROGRAM AND PRE-EMPLOYMENT TESTING
 
- I, ________________________ , understand that as part of my employment in a position that requires a commercial driver’s license in the _____________ District, I grant consent for the District to conduct queries of the Federal Motor Carrier Safety Administration (“FMCSA”) Commercial Driver’s License Drug and Alcohol Clearinghouse to determine whether drug or alcohol violation information about me exists in the Clearinghouse. I further consent to the District sharing information related to my drug and alcohol testing results with prior, current and future employers, as well as the FMCSA Clearinghouse in accordance with state and federal laws.
+WRITTEN CONSENT TO SHARE INFORMATION
+
+I, ________________________ , understand that as part of my employment in a position that requires a commercial driver’s license in the _____________ District, I grant consent for the District to conduct queries of the Federal Motor Carrier Safety Administration (“FMCSA”) Commercial Driver’s License Drug and Alcohol Clearinghouse to determine whether drug or alcohol violation information about me exists in the Clearinghouse. I further consent to the District sharing information related to my drug and alcohol testing results with prior, current and future employers, as well as the FMCSA Clearinghouse in accordance with state and federal laws.
 
 I understand that the District will check and perform queries of my drug and alcohol testing results prior to my employment in any position which requires the use of a commercial driver’s license. I further understand the District will check and perform queries of my testing results annually and is required to report any drug and alcohol violations of this policy to the FMCSA Clearinghouse.
 
@@ -39,13 +37,10 @@ I hereby give my consent to the District to perform queries of the FMCSA Clearin
 __________________________________________________                    ________________________
 ~~~
 
-~~~text
 (Signature of Employee)                                            (Date)
-~~~
 
 ## PDF page 3
 
-~~~text
 Supporting Documents
-     403_6_E3
-~~~
+
+403_6_E3

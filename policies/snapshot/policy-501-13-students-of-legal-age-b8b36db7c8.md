@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 501.13: Students of Legal Age                                                                      Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 06/01/2002 | Last Revised Date: 03/01/2022 | Last Reviewed Date: 03/01/2022
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 501.13: Students of Legal Age**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 06/01/2002 | **Last Revised Date:** 03/01/2022 | **Last Reviewed Date:** 03/01/2022
 
 Students who have attained legal age may continue the education program without payment of Tuition as long as they are eligible to attend an Iowa public school and are residents of the school District.
 

@@ -9,34 +9,34 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                              Board Policy Manual
-                                                                                  Dallas Center-Grimes Community
-                                                                                                    School District
- Policy 603.08: Teaching About Religion                                                                   Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 01/22/2024 | Last Reviewed Date: 01/22/2024
+Dallas Center-Grimes Community
 
-~~~text
-The school district is required to keep the practice of religion out of the school curriculum. The board recognizes the
-key role religion has played in the history of the world and authorizes the study of religious history and traditions as
-part of the curriculum. Preferential or derogatory treatment of a single religion will not take place.
-It is the responsibility of the superintendent to ensure the study of religion in the schools in keeping with the
-following guidelines:
-      the proposed activity must have a secular purpose;
-      the primary objective of the activity must not be one that advances or inhibits religion; and
-      the activity must not foster excessive governmental entanglement with religion.
-~~~
+School District
 
- NOTE: This policy and the accompanying regulation reflect the law on teaching religion in the public schools.
+**Policy 603.08: Teaching About Religion**
 
-~~~text
+**Status: ADOPTED**
+
+**Original Adopted Date:** 01/22/2024 | **Last Reviewed Date:** 01/22/2024
+
+The school district is required to keep the practice of religion out of the school curriculum. The board recognizes the key role religion has played in the history of the world and authorizes the study of religious history and traditions as part of the curriculum. Preferential or derogatory treatment of a single religion will not take place. It is the responsibility of the superintendent to ensure the study of religion in the schools in keeping with the following guidelines:
+
+- the proposed activity must have a secular purpose;
+- the primary objective of the activity must not be one that advances or inhibits religion; and
+- the activity must not foster excessive governmental entanglement with religion.
+
+NOTE: This policy and the accompanying regulation reflect the law on teaching religion in the public schools.
 
 Legal Reference:      U.S. Const. amend. I.
-                      Lee v. Weisman. 112 S.Ct. 2649 (1992).
-                      Lemon v. Kurtzman, 403 U.S. 602 (1971).
-                      Graham v. Central Community School District of Decatur County, 608 F.Supp. 531
-                        (S.D. Iowa 1985).
-                      Iowa Code §§ 279.8; 280.6.
-~~~
+
+Lee v. Weisman. 112 S.Ct. 2649 (1992).
+
+Lemon v. Kurtzman, 403 U.S. 602 (1971).
+
+Graham v. Central Community School District of Decatur County, 608 F.Supp. 531
+
+(S.D. Iowa 1985).
+
+Iowa Code §§ 279.8; 280.6.

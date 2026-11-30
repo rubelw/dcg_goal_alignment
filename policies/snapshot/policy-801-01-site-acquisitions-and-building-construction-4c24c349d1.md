@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                            Board Policy Manual
-                                                                                Dallas Center-Grimes Community
-                                                                                                  School District
- Policy 801.01: Site Acquisitions and Building Construction                                            Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 08/01/1989 | Last Reviewed Date: 03/01/2015
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 801.01: Site Acquisitions and Building Construction**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 08/01/1989 | **Last Reviewed Date:** 03/01/2015
 
 The primary purpose of the school building program is to provide the best environment in which to achieve the educational objectives of the District.
 

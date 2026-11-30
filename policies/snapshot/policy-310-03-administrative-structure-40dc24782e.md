@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 310.03: Administrative Structure                                                                   Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 02/01/1989 | Last Revised Date: 12/16/2024 | Last Reviewed Date: 12/16/2024
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 310.03: Administrative Structure**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 02/01/1989 | **Last Revised Date:** 12/16/2024 | **Last Reviewed Date:** 12/16/2024
 
 It is the Superintendent’s responsibility to organize and arrange the administrative and supervisory staff of the District in a fashion, which in their judgment, best serves the interests of the District based upon board approval.
 

@@ -9,24 +9,20 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Regulation 103-R(1): Long-Range Needs Assessment - Administrative Regs                                    Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 09/01/2020 | Last Revised Date: 10/27/2025 | Last Reviewed Date: 10/27/2025
+Dallas Center-Grimes Community
 
-~~~text
+School District
+
+**Regulation 103-R(1): Long-Range Needs Assessment - Administrative Regs**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 09/01/2020 | **Last Revised Date:** 10/27/2025 | **Last Reviewed Date:** 10/27/2025
+
 The school district's long range needs assessment process includes these items:
-      provisions for collecting, analyzing and reporting information derived from local, state and national sources;
-      provisions for reviewing information acquired on the following:
-                  state indicators and other locally determined indicators,
-                  locally established student learning goals,
-                  specific data collection required by state and federal programs;
-      provisions for collecting and analyzing assessment data on the following:
-                  state indicators
-                  locally determined indicators
-                  locally established student learning goals
-~~~
+
+- provisions for collecting, analyzing and reporting information derived from local, state and national sources;
+- provisions for reviewing information acquired on the following: state indicators and other locally determined indicators, locally established student learning goals, specific data collection required by state and federal programs;
+- provisions for collecting and analyzing assessment data on the following: state indicators locally determined indicators locally established student learning goals

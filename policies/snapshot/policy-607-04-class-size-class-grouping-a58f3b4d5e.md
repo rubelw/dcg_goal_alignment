@@ -9,15 +9,20 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 607.04: Class Size - Class Grouping                                                                Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 05/01/1989 | Last Revised Date: 10/27/2025 | Last Reviewed Date: 10/27/2025
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 607.04: Class Size - Class Grouping**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 05/01/1989 | **Last Revised Date:** 10/27/2025 | **Last Reviewed Date:** 10/27/2025
 
 It shall be within the sole discretion of the Board to determine the size of classes and to determine whether class grouping shall take place. The Board shall review the class size annually.
 
-It shall be the responsibility of the Superintendent to make a recommendation to the Board on class size based upon the financial condition of the District, the qualifications of and number of licensed personnel, and other factors deemed relevant to the Board. Class size will be determined by counting general education students and integrated special needs students. Class sizes for grades K-6 may exceed suggested maximums with possible special accommodations.
+It shall be the responsibility of the Superintendent to make a recommendation to the Board on class size based upon the financial condition of the District, the qualifications of and number of licensed personnel, and other factors deemed relevant to the Board.
+
+Class size will be determined by counting general education students and integrated special needs students. Class sizes for grades K-6 may exceed suggested maximums with possible special accommodations.

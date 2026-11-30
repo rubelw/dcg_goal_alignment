@@ -9,13 +9,18 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Regulation 605.02-R(1): Instructional and Library Materials Inspection and Display                        Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 06/01/2014 | Last Revised Date: 12/19/2022 | Last Reviewed Date: 12/19/2022
+Dallas Center-Grimes Community
 
-Parents and other members of the District community may view the instructional materials used by the students. Such requests are to be made to the building principal. The District will produce such materials within seven business days of the request. All instructional materials may be viewed on District premises.
+School District
+
+**Regulation 605.02-R(1): Instructional and Library Materials Inspection and Display**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 06/01/2014 | **Last Revised Date:** 12/19/2022 | **Last Reviewed Date:** 12/19/2022
+
+Parents and other members of the District community may view the instructional materials used by the students. Such requests are to be made to the building principal. The District will produce such materials within seven business days of the request.
+
+All instructional materials may be viewed on District premises.

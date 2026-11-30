@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 212: Closed Sessions of the Board                                                                  Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 05/01/1989 | Last Revised Date: 01/01/2022 | Last Reviewed Date: 01/01/2022
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 212: Closed Sessions of the Board**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 05/01/1989 | **Last Revised Date:** 01/01/2022 | **Last Reviewed Date:** 01/01/2022
 
 In general, all meetings of the Board of Directors shall be conducted in open public sessions. Closed sessions take place as part of an open meeting. The board may enter into closed session for any reason permitted by law.
 

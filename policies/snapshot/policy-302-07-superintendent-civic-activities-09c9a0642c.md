@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                             Board Policy Manual
-                                                                                 Dallas Center-Grimes Community
-                                                                                                   School District
- Policy 302.07: Superintendent Civic Activities                                                         Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 07/01/2021 | Last Reviewed Date: 07/01/2021
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 302.07: Superintendent Civic Activities**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 07/01/2021 | **Last Reviewed Date:** 07/01/2021
 
 The board encourages the superintendent to be involved in the school district community by belonging to school district community organizations and attending and participating in school district community activities.
 

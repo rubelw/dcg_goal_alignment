@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 305.01: Administrative Cabinet                                                                     Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 02/01/1989 | Last Revised Date: 07/01/2021 | Last Reviewed Date: 07/01/2021
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 305.01: Administrative Cabinet**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 02/01/1989 | **Last Revised Date:** 07/01/2021 | **Last Reviewed Date:** 07/01/2021
 
 In order to facilitate and coordinate the District administration, the Superintendent may create an Administrative Cabinet that will serve in a consulting and advisory capacity to the Superintendent.
 

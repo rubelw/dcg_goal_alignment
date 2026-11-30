@@ -9,13 +9,16 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 413.05: Reduction in Force of Classified Staff                                                     Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 03/01/1989 | Last Revised Date: 02/01/2022 | Last Reviewed Date: 02/01/2022
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 413.05: Reduction in Force of Classified Staff**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 03/01/1989 | **Last Revised Date:** 02/01/2022 | **Last Reviewed Date:** 02/01/2022
 
 The number of support staff may be reduced due to budgetary considerations or other good reason as determined by the Board whose decision shall be final. Reduction shall be accomplished through normal staff attrition unless the best interests of the District dictate otherwise. When reductions beyond normal staff attrition are made, support personnel will receive two weeks notice of termination.

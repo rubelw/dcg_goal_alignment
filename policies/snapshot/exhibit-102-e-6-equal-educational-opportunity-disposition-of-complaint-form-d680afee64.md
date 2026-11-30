@@ -9,46 +9,45 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                    Board Policy Manual
-                                                                                        Dallas Center-Grimes Community
-                                                                                                          School District
-Exhibit 102-E(6): Equal Educational Opportunity - Disposition of Complaint Form                           Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 09/01/2020 | Last Revised Date: 10/27/2025 | Last Reviewed Date: 10/27/2025
+Dallas Center-Grimes Community
+
+School District
+
+**Exhibit 102-E(6): Equal Educational Opportunity - Disposition of Complaint Form**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 09/01/2020 | **Last Revised Date:** 10/27/2025 | **Last Reviewed Date:** 10/27/2025
 
 See PDF on the next page.
 
 ## PDF page 2
 
-~~~text
-                                                                                  Code No. 102E6
-                             DISPOSITION OF COMPLAINT FORM
-~~~
+Code No. 102E6
 
- Date: _______________________________________________________________________ Date of initial complaint: ________________________________________________________ Name of Complainant (include whether the Complainant is a student or employee): ____________________________________________________________________________
+DISPOSITION OF COMPLAINT FORM
+
+Date: _______________________________________________________________________ Date of initial complaint: ________________________________________________________ Name of Complainant (include whether the Complainant is a student or employee):
+
+\____________________________________________________________________________
 
 Date and place of alleged incident(s): ______________________________________________
 
-Name of Respondent (include whether the Respondent is a student or employee): ____________________________________________________________________________
+Name of Respondent (include whether the Respondent is a student or employee):
 
-~~~text
-       Nature of discrimination, harassment, or bullying alleged (check all that apply):
-~~~
+\____________________________________________________________________________
 
-~~~text
- Age                              Sex
-~~~
+Nature of discrimination, harassment, or bullying alleged (check all that apply):
 
-~~~text
- Disability                       Sexual Orientation
-~~~
+Age                              Sex
 
-~~~text
- Marital Status                   Socio-economic
-                                  Background
-~~~
+Disability                       Sexual Orientation
+
+Marital Status                   Socio-economic
+
+Background
 
 National Origin/Ethnic Background/Ancestry
 
@@ -56,10 +55,10 @@ Race/Color
 
 Religion/Creed
 
- Summary of Investigation: _______________________________________________________ ____________________________________________________________________________ ____________________________________________________________________________ ____________________________________________________________________________ ____________________________________________________________________________
+Summary of Investigation: _______________________________________________________ ____________________________________________________________________________ ____________________________________________________________________________ ____________________________________________________________________________ ____________________________________________________________________________
 
 I agree that all of the information on this form is accurate and true to the best of my knowledge.
 
 Signature: ____________________________________________ Date: __________________
 
- Approved: Oct 2025​ Reviewed: Oct 2025​ Revised: Oct 2025
+Approved: Oct 2025​ Reviewed: Oct 2025​ Revised: Oct 2025

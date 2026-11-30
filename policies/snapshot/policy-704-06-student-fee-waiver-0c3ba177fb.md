@@ -9,13 +9,16 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 704.06: Student Fee Waiver                                                                         Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 07/01/1996 | Last Revised Date: 07/21/2025 | Last Reviewed Date: 07/21/2025
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 704.06: Student Fee Waiver**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 07/01/1996 | **Last Revised Date:** 07/21/2025 | **Last Reviewed Date:** 07/21/2025
 
 The Board recognizes that while certain fees charged students are appropriate and authorized, certain students and their families are not financially able to pay the fees. The District will grant either full waivers, partial waivers or temporary waivers depending upon the circumstances and the student or student’s parents’ ability to meet the financial criteria.

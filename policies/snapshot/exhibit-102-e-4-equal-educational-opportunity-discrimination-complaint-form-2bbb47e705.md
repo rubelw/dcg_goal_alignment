@@ -9,79 +9,70 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                    Board Policy Manual
-                                                                                        Dallas Center-Grimes Community
-                                                                                                          School District
-Exhibit 102-E(4): Equal Educational Opportunity - Discrimination Complaint Form                           Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 09/01/2020 | Last Revised Date: 06/10/2025 | Last Reviewed Date: 06/10/2025
+Dallas Center-Grimes Community
+
+School District
+
+**Exhibit 102-E(4): Equal Educational Opportunity - Discrimination Complaint Form**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 09/01/2020 | **Last Revised Date:** 06/10/2025 | **Last Reviewed Date:** 06/10/2025
 
 See PDF on the next page.
 
 ## PDF page 2
 
-~~~text
-                                                                                  Code No. 102.E4
-~~~
+Code No. 102.E4
+
+DISCRIMINATION COMPLAINT FORM
 
 ~~~text
-                            DISCRIMINATION COMPLAINT FORM
-~~~
-
-~~~text
-
 Date of Complaint:      ___________________________________________
 ~~~
 
 Name of Complainant: _________________________________________
 
-Are you filling out this form for yourself or someone else (please identify the individual if you are submitting on behalf of someone else): ______________________________________________________________
+Are you filling out this form for yourself or someone else (please identify the individual if you are submitting on behalf of someone else):
+
+\______________________________________________________________
 
 Who or what entity do you believe discriminated against you (or someone else)? ______________________________________________________________
 
-Date and place of alleged incident(s): ______________________________________________________________
+Date and place of alleged incident(s):
 
-Names of any witnesses (if any): ______________________________________________________________
+\______________________________________________________________
 
- Nature of discrimination, alleged (check all that apply):
+Names of any witnesses (if any):
 
-~~~text
-       Age                              Sex
-~~~
+\______________________________________________________________
 
-~~~text
-       Disability                       Sexual Orientation
-~~~
+Nature of discrimination, alleged (check all that apply):
 
-~~~text
-       Race/Color                       Socio-economic
-                                        Background
-~~~
+Age                              Sex
 
-~~~text
+Disability                       Sexual Orientation
 
-       Religion/Creed
-~~~
+Race/Color                       Socio-economic
 
-~~~text
-       Marital Status
-~~~
+Background
 
-~~~text
-       National Origin/Ethnic
-       Background/Ancestry
-~~~
+Religion/Creed
+
+Marital Status
+
+National Origin/Ethnic Background/Ancestry
 
 ## PDF page 3
 
-In the space below, please describe what happened and why you believe that you or someone else has been discriminated against. Please be as specific as possible and attach additional pages if necessary. ______________________________________________________________________________ ______________________________________________________________________________ ______________________________________________________________________________ ______________________________________________________________________________ ______________________________________________________________________________
+In the space below, please describe what happened and why you believe that you or someone else has been discriminated against. Please be as specific as possible and attach additional pages if necessary.
 
- I agree that all of the information on this form is accurate and true to the best of my knowledge.
+\______________________________________________________________________________ ______________________________________________________________________________ ______________________________________________________________________________ ______________________________________________________________________________ ______________________________________________________________________________
+
+I agree that all of the information on this form is accurate and true to the best of my knowledge.
 
 Signature: _____________________________________ Date: __________________________
 
-~~~text
 Approved: June 2025              Reviewed: June 2025           Revised: June 2025
-~~~

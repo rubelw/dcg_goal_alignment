@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                             Board Policy Manual
-                                                                                 Dallas Center-Grimes Community
-                                                                                                   School District
- Regulation 505.03-R(1): Student Honors and Awards                                                     Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 06/01/2022 | Last Reviewed Date: 06/01/2022
+Dallas Center-Grimes Community
+
+School District
+
+**Regulation 505.03-R(1): Student Honors and Awards**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 06/01/2022 | **Last Reviewed Date:** 06/01/2022
 
 ~~~text
 Students with the following cumulative GPA’s will be awarded with the corresponding award:

@@ -9,22 +9,23 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                    Board Policy Manual
-                                                                                        Dallas Center-Grimes Community
-                                                                                                          School District
-Exhibit 403.06-E(1): Drug and Alcohol Testing Program - Notice to Employees                               Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 02/01/2022 | Last Revised Date: 09/16/2022 | Last Reviewed Date: 09/16/2022
+Dallas Center-Grimes Community
+
+School District
+
+**Exhibit 403.06-E(1): Drug and Alcohol Testing Program - Notice to Employees**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 02/01/2022 | **Last Revised Date:** 09/16/2022 | **Last Reviewed Date:** 09/16/2022
 
 See PDF on the next page.
 
 ## PDF page 2
 
-~~~text
 DRUG AND ALCOHOL TESTING PROGRAM NOTICE TO EMPLOYEES                                Code 403.6E1
-~~~
 
 EMPLOYEES GOVERNED BY THE DRUG AND ALCOHOL TESTING POLICY ARE HEREBY NOTIFIED they are subject to the school district's drug and alcohol testing program for pre-employment drug testing and random, reasonable suspicion and post-accident drug and alcohol testing as outlined in the Drug and Alcohol Testing Program policy, its supporting documents and the law.
 

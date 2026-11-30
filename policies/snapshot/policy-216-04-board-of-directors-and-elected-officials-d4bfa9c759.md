@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 216.04: Board of Directors and Elected Officials                                                   Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 11/01/1992 | Last Revised Date: 05/01/2021 | Last Reviewed Date: 05/01/2021
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 216.04: Board of Directors and Elected Officials**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 11/01/1992 | **Last Revised Date:** 05/01/2021 | **Last Reviewed Date:** 05/01/2021
 
 Being aware of, and expressing their opinion on, proposed law revisions and new laws is essential to maintaining and creating an education program to meet the needs of the District community.
 

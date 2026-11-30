@@ -9,13 +9,16 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 607.01: Student Guidance and Counseling Program                                                    Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 06/01/1989 | Last Revised Date: 04/24/2023 | Last Reviewed Date: 04/24/2023
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 607.01: Student Guidance and Counseling Program**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 06/01/1989 | **Last Revised Date:** 04/24/2023 | **Last Reviewed Date:** 04/24/2023
 
 The Board shall provide a student guidance and counseling program. The School Counselor shall be certified with the Iowa Board of Educational Examiners and hold the qualifications required by the Board. The guidance and counseling program will serve grades kindergarten through twelve. The program will assist students with their personal, educational, and career development. The program shall be coordinated with the education program and involve licensed employees.

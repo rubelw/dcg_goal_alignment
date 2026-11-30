@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                             Board Policy Manual
-                                                                                 Dallas Center-Grimes Community
-                                                                                                   School District
- Policy 304.02: Monitoring of Administrative Regulations                                                Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 07/01/2021 | Last Reviewed Date: 07/01/2021
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 304.02: Monitoring of Administrative Regulations**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 07/01/2021 | **Last Reviewed Date:** 07/01/2021
 
 The administrative regulations will be monitored and revised when necessary. It is the responsibility of the superintendent to monitor and revise the administrative regulations.
 

@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 403.04: Hazardous Chemical Disclosure                                                              Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 05/01/1989 | Last Revised Date: 10/01/2021 | Last Reviewed Date: 10/01/2021
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 403.04: Hazardous Chemical Disclosure**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 05/01/1989 | **Last Revised Date:** 10/01/2021 | **Last Reviewed Date:** 10/01/2021
 
 The Board authorizes the development of a comprehensive hazardous chemical communication program for the District to disseminate information about hazardous chemicals in the workplace.
 

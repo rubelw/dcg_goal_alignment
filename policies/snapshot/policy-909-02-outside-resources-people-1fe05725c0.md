@@ -9,13 +9,18 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 909.02: Outside Resources People                                                                   Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 05/01/1989 | Last Revised Date: 09/01/2022 | Last Reviewed Date: 09/01/2022
+Dallas Center-Grimes Community
 
-The Board of Directors recognizes that the people of the community are one of the greatest resources of the school system, and that they have special knowledge and particular talents to contribute to the school program. The Board of Directors therefore encourages the use of community resources and citizens to assist in furthering the educational program. Use of outside personnel and resources shall be under regulations approved by the Superintendent of Schools. As a matter of courtesy, the classroom teacher shall notify the building principal of a visiting speaker at least one week before the expected visit takes place.
+School District
+
+**Policy 909.02: Outside Resources People**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 05/01/1989 | **Last Revised Date:** 09/01/2022 | **Last Reviewed Date:** 09/01/2022
+
+The Board of Directors recognizes that the people of the community are one of the greatest resources of the school system, and that they have special knowledge and particular talents to contribute to the school program. The Board of Directors therefore encourages the use of community resources and citizens to assist in furthering the educational program. Use of outside personnel and resources shall be under regulations approved by the Superintendent of Schools.
+
+As a matter of courtesy, the classroom teacher shall notify the building principal of a visiting speaker at least one week before the expected visit takes place.

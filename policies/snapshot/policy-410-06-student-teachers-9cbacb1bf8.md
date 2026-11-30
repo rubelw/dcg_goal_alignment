@@ -9,13 +9,16 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 410.06: Student Teachers                                                                           Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 03/01/1989 | Last Revised Date: 05/01/2021 | Last Reviewed Date: 05/01/2021
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 410.06: Student Teachers**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 03/01/1989 | **Last Revised Date:** 05/01/2021 | **Last Reviewed Date:** 05/01/2021
 
 It is the policy of the District to cooperate with the higher educational institutions in the practical preparation of future teachers. Contracts shall be confirmed annually for each institution that places student teachers in the District.

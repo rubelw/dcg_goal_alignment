@@ -9,15 +9,20 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 201: Elections to the Board                                                                        Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 07/01/1989 | Last Revised Date: 01/01/2021 | Last Reviewed Date: 01/01/2021
+Dallas Center-Grimes Community
 
-The annual school election takes place on the first Tuesday after the first Monday in November of odd-numbered years. Each school election is used to elect citizens to the board to maintain a seven member board and to address questions that are submitted to the voters. Citizens of the District community seeking a seat on the board must file their nomination papers with the board secretary, or the board secretary's designee, in accordance with the timelines established by law. If a vacancy occurs on the board it shall be filled in accordance with law and board policy.
+School District
+
+**Policy 201: Elections to the Board**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 07/01/1989 | **Last Revised Date:** 01/01/2021 | **Last Reviewed Date:** 01/01/2021
+
+The annual school election takes place on the first Tuesday after the first Monday in November of odd-numbered years. Each school election is used to elect citizens to the board to maintain a seven member board and to address questions that are submitted to the voters.
+
+Citizens of the District community seeking a seat on the board must file their nomination papers with the board secretary, or the board secretary's designee, in accordance with the timelines established by law. If a vacancy occurs on the board it shall be filled in accordance with law and board policy.
 
 It is the responsibility of the county commissioner of elections to conduct school elections

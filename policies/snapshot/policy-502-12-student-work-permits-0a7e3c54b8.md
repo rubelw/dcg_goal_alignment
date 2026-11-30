@@ -9,13 +9,16 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 502.12: Student Work Permits                                                                       Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 04/01/1989 | Last Revised Date: 06/01/2022 | Last Reviewed Date: 06/01/2022
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 502.12: Student Work Permits**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 04/01/1989 | **Last Revised Date:** 06/01/2022 | **Last Reviewed Date:** 06/01/2022
 
 The administration shall, when requested, issue age and work permits to students in accordance with provisions of the state and federal child labor laws.

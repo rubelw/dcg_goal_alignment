@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 202.03: Term of Office of Board Members                                                            Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 07/01/1989 | Last Revised Date: 01/01/2021 | Last Reviewed Date: 01/01/2021
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 202.03: Term of Office of Board Members**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 07/01/1989 | **Last Revised Date:** 01/01/2021 | **Last Reviewed Date:** 01/01/2021
 
 Each member of the Board of Directors is elected for a term of four years, or for the time it takes to complete the unexpired term of a regularly elected member.
 

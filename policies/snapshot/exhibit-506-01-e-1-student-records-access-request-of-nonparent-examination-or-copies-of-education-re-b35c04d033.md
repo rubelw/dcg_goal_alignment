@@ -9,52 +9,32 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                    Board Policy Manual
-                                                                                        Dallas Center-Grimes Community
-                                                                                                          School District
-Exhibit 506.01-E(1): Student Records Access - Request of Nonparent Examination or                         Status: ADOPTED
-Copies of Education Records
-Original Adopted Date: 02/20/2023 | Last Revised Date: 11/25/2024 | Last Reviewed Date: 11/25/2024
-~~~
+Board Policy Manual
+
+Dallas Center-Grimes Community
+
+School District
+
+Exhibit 506.01-E(1): Student Records Access - Request of Nonparent Examination or                         Status: ADOPTED Copies of Education Records Original Adopted Date: 02/20/2023 | Last Revised Date: 11/25/2024 | Last Reviewed Date: 11/25/2024
 
 See PDF on the next page.
 
 ## PDF page 2
 
-~~~text
-                                                                                              Code No. 506.01E1
-~~~
+Code No. 506.01E1
 
-~~~text
+REQUEST OF NONPARENT FOR EXAMINATION OR COPIES OF EDUCATION RECORDS
 
-      REQUEST OF NONPARENT FOR EXAMINATION OR COPIES OF EDUCATION RECORDS
-~~~
+The undersigned hereby requests permission to examine the                                  Community School District's official education records of:
 
-~~~text
-
-The undersigned hereby requests permission to examine the                                  Community School
-District's official education records of:
-~~~
-
-~~~text
 (Legal Name of Student)                                                (Date of Birth)
-~~~
 
-~~~text
+The undersigned requests copies of the following official education records of the above student:
 
-       The undersigned requests copies of the following official education records of the above student:
-~~~
+The undersigned certifies that they are (check one):
 
- The undersigned certifies that they are (check one):
-
-~~~text
-(a)    An official of another school system in which the student intends to enroll.               ( )
-~~~
-
-~~~text
-(b)    An authorized representative of the Comptroller General of the United States.              ( )
-~~~
+- (a) An official of another school system in which the student intends to enroll.               ( )
+- (b) An authorized representative of the Comptroller General of the United States.              ( )
 
 ~~~text
 (c)    An authorized representative of the Secretary of
@@ -68,23 +48,15 @@ District's official education records of:
        aid (SPECIFY DETAILS ABOVE.)
 ~~~
 
-~~~text
-(f)    Otherwise authorized by law. (SPECIFY DETAILS:                                 ).          ( )
-~~~
+- (f) Otherwise authorized by law. (SPECIFY DETAILS:                                 ).          ( )
 
 The undersigned agrees that the information obtained will only be redisclosed consistent with state or federal law without the written permission of the parents of the student, or the student if the student is of majority age.
 
-~~~text
-                                                         (Signature)
-~~~
+(Signature)
 
-~~~text
-                                                         (Title)
-~~~
+(Title)
 
-~~~text
-                                                         (Agency)
-~~~
+(Agency)
 
 ~~~text
 APPROVED:                                                Date:
@@ -94,4 +66,4 @@ Title:                                                   State:                 
 Dated:                                                   Phone Number:
 ~~~
 
- © IASB POLICY REFERENCE MANUAL
+© IASB POLICY REFERENCE MANUAL

@@ -9,13 +9,16 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                            Board Policy Manual
-                                                                                Dallas Center-Grimes Community
-                                                                                                  School District
- Policy 804.01: Facilities Inspections                                                                 Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 11/01/1995 | Last Reviewed Date: 03/01/2015
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 804.01: Facilities Inspections**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 11/01/1995 | **Last Reviewed Date:** 03/01/2015
 
 A program for annual inspection, in addition to those conducted by authorized agencies, of the equipment, facilities, and grounds shall be conducted as part of the maintenance schedule for District buildings and sites. The results of this inspection shall be reported to the Board at its annual meeting. Further, the Board may conduct its own inspection of the District buildings and sites annually.

@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 210.01: Annual Meeting of the Board                                                                Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 05/01/1989 | Last Revised Date: 05/01/2021 | Last Reviewed Date: 05/01/2021
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 210.01: Annual Meeting of the Board**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 05/01/1989 | **Last Revised Date:** 05/01/2021 | **Last Reviewed Date:** 05/01/2021
 
 Each year after August 31 and prior to the organizational meeting of the board in odd-numbered years, the board will hold its annual meeting.
 

@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 604.03: Program for Talented and Gifted Students                                                   Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 06/01/1989 | Last Revised Date: 04/24/2023 | Last Reviewed Date: 04/24/2023
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 604.03: Program for Talented and Gifted Students**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 06/01/1989 | **Last Revised Date:** 04/24/2023 | **Last Reviewed Date:** 04/24/2023
 
 The board recognizes some students require programming beyond the regular education program. Staff will identify students with special abilities and provide education programming.
 

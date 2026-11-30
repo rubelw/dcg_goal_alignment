@@ -9,16 +9,21 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 711.02: Student Conduct On School Transportation                                                   Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 08/01/1989 | Last Revised Date: 12/01/2021 | Last Reviewed Date: 12/01/2021
+Dallas Center-Grimes Community
 
-Students utilizing school transportation shall conduct themselves in an orderly manner fitting to their age level and maturity with mutual respect and consideration for the rights of the school vehicle driver and the other passengers. Students who fail to behave in an orderly manner will be subject to disciplinary measures. The driver shall have the authority to maintain order on the school vehicle and can impose reasonable measures, such as, but not limited to, preferred seating, etc. It shall be the responsibility of the driver to report misconduct to the Director of Transportation and the building administrator.
+School District
+
+**Policy 711.02: Student Conduct On School Transportation**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 08/01/1989 | **Last Revised Date:** 12/01/2021 | **Last Reviewed Date:** 12/01/2021
+
+Students utilizing school transportation shall conduct themselves in an orderly manner fitting to their age level and maturity with mutual respect and consideration for the rights of the school vehicle driver and the other passengers. Students who fail to behave in an orderly manner will be subject to disciplinary measures.
+
+The driver shall have the authority to maintain order on the school vehicle and can impose reasonable measures, such as, but not limited to, preferred seating, etc. It shall be the responsibility of the driver to report misconduct to the Director of Transportation and the building administrator.
 
 The Board would allow the use of recording devices on school buses used for transportation to and from school as well as for field trips, curricular or extracurricular events. The recording devices would be used to monitor student behavior and may be used as evidence in a student disciplinary proceeding. The recordings are student records subject to District confidentiality, board policy and administrative regulations.
 

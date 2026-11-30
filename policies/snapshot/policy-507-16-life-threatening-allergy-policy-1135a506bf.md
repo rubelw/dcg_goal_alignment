@@ -9,13 +9,16 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 507.16: Life-Threatening Allergy Policy                                                            Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 03/01/2018 | Last Revised Date: 10/27/2025 | Last Reviewed Date: 10/27/2025
+Dallas Center-Grimes Community
 
- Recognizing that students with life-threatening allergies attend our schools, the District will maintain a system-wide emergency plan for addressing life-threatening allergic reactions and maintain an Individual Health Plan for any student whose parents/guardians and physician have informed the Principal and/or School Nurse in writing that the student has a potentially life-threatening allergy. Further, the District will utilize procedures to minimize the chance of a child experiencing a life-threatening allergic reaction.
+School District
+
+**Policy 507.16: Life-Threatening Allergy Policy**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 03/01/2018 | **Last Revised Date:** 10/27/2025 | **Last Reviewed Date:** 10/27/2025
+
+Recognizing that students with life-threatening allergies attend our schools, the District will maintain a system-wide emergency plan for addressing life-threatening allergic reactions and maintain an Individual Health Plan for any student whose parents/guardians and physician have informed the Principal and/or School Nurse in writing that the student has a potentially life-threatening allergy. Further, the District will utilize procedures to minimize the chance of a child experiencing a life-threatening allergic reaction.

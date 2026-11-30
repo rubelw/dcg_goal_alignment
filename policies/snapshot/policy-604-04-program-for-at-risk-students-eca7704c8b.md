@@ -9,13 +9,18 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                              Board Policy Manual
-                                                                                  Dallas Center-Grimes Community
-                                                                                                    School District
- Policy 604.04: Program for At-Risk Students                                                             Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 08/28/2023 | Last Reviewed Date: 08/28/2023
+Dallas Center-Grimes Community
 
-The Board recognizes some students require additional assistance in order to graduate from the regular education program. The Board shall provide a program to encourage and provide an opportunity for students at risk to achieve their potential and obtain their high school diploma. It shall also be the responsibility of the Superintendent to develop a plan for identifying students, for program evaluation, and for the training of District personnel.
+School District
+
+**Policy 604.04: Program for At-Risk Students**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 08/28/2023 | **Last Reviewed Date:** 08/28/2023
+
+The Board recognizes some students require additional assistance in order to graduate from the regular education program. The Board shall provide a program to encourage and provide an opportunity for students at risk to achieve their potential and obtain their high school diploma.
+
+It shall also be the responsibility of the Superintendent to develop a plan for identifying students, for program evaluation, and for the training of District personnel.

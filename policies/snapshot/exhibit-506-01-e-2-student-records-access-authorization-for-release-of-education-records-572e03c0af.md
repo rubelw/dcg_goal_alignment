@@ -9,37 +9,29 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                    Board Policy Manual
-                                                                                        Dallas Center-Grimes Community
-                                                                                                          School District
-Exhibit 506.01-E(2): Student Records Access - Authorization for Release of Education                      Status: ADOPTED
-Records
-Original Adopted Date: 02/20/2023 | Last Revised Date: 11/25/2024 | Last Reviewed Date: 11/25/2024
-~~~
+Board Policy Manual
+
+Dallas Center-Grimes Community
+
+School District
+
+Exhibit 506.01-E(2): Student Records Access - Authorization for Release of Education                      Status: ADOPTED Records Original Adopted Date: 02/20/2023 | Last Revised Date: 11/25/2024 | Last Reviewed Date: 11/25/2024
 
 See PDF on the next page.
 
 ## PDF page 2
 
-~~~text
-                                                                                              Code No. 506.01E2
-~~~
+Code No. 506.01E2
 
-~~~text
+AUTHORIZATION FOR RELEASE OF EDUCATION RECORDS
 
-                    AUTHORIZATION FOR RELEASE OF EDUCATION RECORDS
-~~~
-
- The undersigned hereby authorizes
+The undersigned hereby authorizes
 
 School District to release copies of the following official education records:
 
-~~~text
-
 concerning
-                   (Full Legal Name of Student)                                  (Date of Birth)
-~~~
+
+(Full Legal Name of Student)                                  (Date of Birth)
 
 ~~~text
                                                                                      from 20       to 20
@@ -52,34 +44,18 @@ My relationship to the child is:
 
 Copies of the records to be released are to be furnished to:
 
-~~~text
-             ( ) the undersigned
-             ( ) the student
-             ( ) other (please specify)
-~~~
+( ) the undersigned ( ) the student ( ) other (please specify)
 
-~~~text
-                                                      (Signature)
-~~~
+(Signature)
 
-~~~text
-                                                      Date:
-~~~
+Date:
 
-~~~text
-                                                      Address:
-~~~
+Address:
 
-~~~text
-                                                      City:
-~~~
+City:
 
-~~~text
-                                                      State:                                ZIP
-~~~
+State:                                ZIP
 
-~~~text
-                                                      Phone Number:
-~~~
+Phone Number:
 
- © IASB POLICY REFERENCE MANUAL
+© IASB POLICY REFERENCE MANUAL

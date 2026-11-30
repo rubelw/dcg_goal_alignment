@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 503.04: Good Conduct Rule                                                                           Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 08/01/2018 | Last Revised Date: 05/01/2022 | Last Reviewed Date: 05/01/2022
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 503.04: Good Conduct Rule**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 08/01/2018 | **Last Revised Date:** 05/01/2022 | **Last Reviewed Date:** 05/01/2022
 
 The Board of Directors of the Dallas Center-Grimes Community School District offers a variety of voluntary activities designed to enhance the classroom education of its students.
 

@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 410.03: Truancy Officer                                                                            Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 03/01/2000 | Last Revised Date: 02/02/2022 | Last Reviewed Date: 02/02/2022
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 410.03: Truancy Officer**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 03/01/2000 | **Last Revised Date:** 02/02/2022 | **Last Reviewed Date:** 02/02/2022
 
 The Board shall appoint a licensed employee from each school building to serve as the building’s truancy officer.
 

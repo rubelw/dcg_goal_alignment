@@ -9,13 +9,18 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 209.05: Administration in the Absence of Policy                                                    Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 05/01/1989 | Last Revised Date: 04/01/2021 | Last Reviewed Date: 04/01/2021
+Dallas Center-Grimes Community
 
-When there is no board policy in existence to provide guidance on a matter before the administration, the Superintendent is authorized to act appropriately under the circumstances surrounding the situation, keeping in mind the educational philosophy of the District. The Superintendent shall draft a policy recommendation if deemed appropriate.
+School District
+
+**Policy 209.05: Administration in the Absence of Policy**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 05/01/1989 | **Last Revised Date:** 04/01/2021 | **Last Reviewed Date:** 04/01/2021
+
+When there is no board policy in existence to provide guidance on a matter before the administration, the Superintendent is authorized to act appropriately under the circumstances surrounding the situation, keeping in mind the educational philosophy of the District.
+
+The Superintendent shall draft a policy recommendation if deemed appropriate.

@@ -9,18 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                    Board Policy Manual
-                                                                                        Dallas Center-Grimes Community
-                                                                                                          School District
-Policy 401.21: Complimentary Passes                                                                       Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 10/01/1981 | Last Revised Date: 02/12/2022 | Last Reviewed Date: 02/12/2022
+Dallas Center-Grimes Community
 
-~~~text
- A. All passes include staff personnel and guest. No children are admitted on a pass. All school activities that take
-    place at DCG facilities are included, with the exception of state sponsored events.
- B. Conference passes and District football passes are good when presented for admission at conference schools.
-    These can be issued to administrators, teachers, coaches, board members, and bus drivers.
-~~~
+School District
+
+**Policy 401.21: Complimentary Passes**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 10/01/1981 | **Last Revised Date:** 02/12/2022 | **Last Reviewed Date:** 02/12/2022
+
+- A. All passes include staff personnel and guest. No children are admitted on a pass. All school activities that take place at DCG facilities are included, with the exception of state sponsored events.
+- B. Conference passes and District football passes are good when presented for admission at conference schools. These can be issued to administrators, teachers, coaches, board members, and bus drivers.

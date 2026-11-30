@@ -9,13 +9,18 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 402.01: Release of Credit Information                                                              Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 07/01/2012 | Last Revised Date: 10/01/2021 | Last Reviewed Date: 10/01/2021
+Dallas Center-Grimes Community
 
-The following information will be released to an entity with whom an employee has applied for credit or has obtained credit: title of position, income, and number of years employed. This information will be released only with permission given by the employee. It is the responsibility of the board secretary or designee to respond to inquiries from creditors.
+School District
+
+**Policy 402.01: Release of Credit Information**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 07/01/2012 | **Last Revised Date:** 10/01/2021 | **Last Reviewed Date:** 10/01/2021
+
+The following information will be released to an entity with whom an employee has applied for credit or has obtained credit: title of position, income, and number of years employed. This information will be released only with permission given by the employee.
+
+It is the responsibility of the board secretary or designee to respond to inquiries from creditors.

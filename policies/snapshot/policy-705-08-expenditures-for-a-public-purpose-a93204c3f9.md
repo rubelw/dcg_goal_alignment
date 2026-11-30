@@ -9,16 +9,19 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                                             Board Policy Manual
-                                                                                                                 Dallas Center-Grimes Community
-                                                                                                                                   School District
- Policy 705.08: Expenditures For A Public Purpose                                                                                                       Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 05/28/2024 | Last Reviewed Date: 05/28/2024
+Dallas Center-Grimes Community
 
- The board recognizes that school district funds are public funds, and as such, should be used to further a public purpose and the overall educational mission of the school community. The district is committed to managing and spending public funds in a transparent and responsible manner. Prior to making a purchase with public funds, an individual should be comfortable defending the purchase/reimbursement to the taxpayers in the district. If the individual is uncomfortable doing so, the purchase may not fulfill a public purpose and additional guidance should be sought before the purchase is made.
+School District
+
+**Policy 705.08: Expenditures For A Public Purpose**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 05/28/2024 | **Last Reviewed Date:** 05/28/2024
+
+The board recognizes that school district funds are public funds, and as such, should be used to further a public purpose and the overall educational mission of the school community. The district is committed to managing and spending public funds in a transparent and responsible manner. Prior to making a purchase with public funds, an individual should be comfortable defending the purchase/reimbursement to the taxpayers in the district. If the individual is uncomfortable doing so, the purchase may not fulfill a public purpose and additional guidance should be sought before the purchase is made.
 
 Individuals who have concerns about the public purpose of a purchase or reimbursement should utilize the district’s Internal Controls policy and regulation as a resource for questioning a purchase. Concerns should be reported to the superintendent and/or the board president.
 
@@ -28,8 +31,8 @@ Additional guidance regarding appropriate expenditures of school funds is provid
 
 NOTE: All use of public funds should directly serve a public propose in a clear and transparent manner. Districts should consider what purchasing and reimbursement flexibility is needed for their district and apply all restrictions equally.​
 
-~~~text
 Legal Reference: Iowa Constitution Art. III, sec. 31;
-                 Iowa Code §§ 68A.505; 279.8; 721.2.
-                 281 I.A.C. 98.70
-~~~
+
+Iowa Code §§ 68A.505; 279.8; 721.2.
+
+281 I.A.C. 98.70

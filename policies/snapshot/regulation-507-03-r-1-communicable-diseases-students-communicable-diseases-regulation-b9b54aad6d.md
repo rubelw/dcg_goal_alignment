@@ -9,13 +9,12 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Regulation 507.03-R(1): Communicable Diseases - Students - Communicable Diseases                          Status: ADOPTED
- Regulation
- Original Adopted Date: 10/01/2020 | Last Revised Date: 10/27/2025 | Last Reviewed Date: 10/27/2025
-~~~
+Board Policy Manual
+
+Dallas Center-Grimes Community
+
+School District
+
+Regulation 507.03-R(1): Communicable Diseases - Students - Communicable Diseases                          Status: ADOPTED Regulation Original Adopted Date: 10/01/2020 | Last Revised Date: 10/27/2025 | Last Reviewed Date: 10/27/2025
 
 Procedures for dealing with communicable diseases will follow the guidelines as set forth by the Iowa Department of Health and Human Services . https://hhs.iowa.gov/health-prevention/report-disease-or-outbreak

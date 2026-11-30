@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 507.08: Student Special Health Services                                                            Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 02/01/2000 | Last Revised Date: 02/01/2021 | Last Reviewed Date: 02/01/2021
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 507.08: Student Special Health Services**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 02/01/2000 | **Last Revised Date:** 02/01/2021 | **Last Reviewed Date:** 02/01/2021
 
 The Board recognizes that some special education students need special health services during the school day. These students shall receive special health services in conjunction with their individualized health program.
 

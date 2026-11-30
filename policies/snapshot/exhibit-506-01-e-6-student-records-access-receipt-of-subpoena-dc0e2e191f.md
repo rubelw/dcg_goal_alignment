@@ -9,45 +9,35 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                    Board Policy Manual
-                                                                                        Dallas Center-Grimes Community
-                                                                                                          School District
-Exhibit 506.01-E(6): Student Records Access - Receipt of Subpoena                                         Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 02/20/2023 | Last Revised Date: 11/25/2024 | Last Reviewed Date: 11/25/2024
+Dallas Center-Grimes Community
+
+School District
+
+**Exhibit 506.01-E(6): Student Records Access - Receipt of Subpoena**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 02/20/2023 | **Last Revised Date:** 11/25/2024 | **Last Reviewed Date:** 11/25/2024
 
 See PDF on the next page.
 
 ## PDF page 2
 
-~~~text
-                                                                                           Code No. 506.01E6
-~~~
+Code No. 506.01E6
 
-~~~text
+LETTER TO PARENT REGARDING RECEIPT OF A SUBPOENA
 
-                    LETTER TO PARENT REGARDING RECEIPT OF A SUBPOENA
-~~~
+Date
 
- Date
-
-~~~text
 Dear    (Parent) :
-~~~
 
-~~~text
 This letter is to notify you that the                                                  Community School
-~~~
 
-~~~text
 District has received a     (subpoena or court order)   requesting copies of your child's education records.
-~~~
 
-~~~text
 The specific records requested are                                  .
-~~~
 
 The school district has until (date on subpoena or court order) to deliver the documents to
 
@@ -55,8 +45,8 @@ The school district has until (date on subpoena or court order) to deliver the d
 
 me at (phone #) .
 
- Sincerely,
+Sincerely,
 
- (Principal or Superintendent)
+(Principal or Superintendent)
 
- © IASB POLICY REFERENCE MANUAL
+© IASB POLICY REFERENCE MANUAL

@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 704.01: Local - State - Federal - Miscellaneous Revenue                                            Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 05/01/2021 | Last Revised Date: 06/24/2024 | Last Reviewed Date: 06/24/2024
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 704.01: Local - State - Federal - Miscellaneous Revenue**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 05/01/2021 | **Last Revised Date:** 06/24/2024 | **Last Reviewed Date:** 06/24/2024
 
 Revenues of the school district are received by the board treasurer or their designee. Other persons receiving revenues on behalf of the school district will promptly turn them over to the board treasurer or their designee.
 
@@ -28,21 +31,16 @@ Proceeds from the sale of real property are placed in the Physical Plant and Equ
 
 The board may claim exemption from the law prohibiting competition with private enterprise for the following activities:
 
-~~~text
-      Goods and services directly and reasonably related to the educational mission;
-      Goods and services offered only to students, employees or guests which cannot be provided by private
-      enterprise at the same or lower cost;
-      Use of vehicles for charter trips offered to the public, full- or part-time, or temporary students;
-      Goods and services which are not otherwise available in the quantity or quality required by the school district;
-      Telecommunications other than radio or television stations;
-       Sponsoring or providing facilities for fitness and recreation;
-      Food service and sales;
-      Sale of books, records, tapes, software, educational equipment, and supplies.
-      Items displaying the emblem, mascot, or logo of the district or that otherwise promote the identity of the
-      District and its programs if sold on district property;
-      Souvenirs and programs relating to events sponsored by or at the district if sold on district property; and
-      Goods, products or professional services which are produced, created or sold incidental to the district's
-      teaching, research, and extension missions.
-~~~
+- Goods and services directly and reasonably related to the educational mission;
+- Goods and services offered only to students, employees or guests which cannot be provided by private enterprise at the same or lower cost;
+- Use of vehicles for charter trips offered to the public, full- or part-time, or temporary students;
+- Goods and services which are not otherwise available in the quantity or quality required by the school district;
+- Telecommunications other than radio or television stations;
+- Sponsoring or providing facilities for fitness and recreation;
+- Food service and sales;
+- Sale of books, records, tapes, software, educational equipment, and supplies.
+- Items displaying the emblem, mascot, or logo of the district or that otherwise promote the identity of the District and its programs if sold on district property;
+- Souvenirs and programs relating to events sponsored by or at the district if sold on district property; and
+- Goods, products or professional services which are produced, created or sold incidental to the district's teaching, research, and extension missions.
 
 It is the responsibility of the superintendent to bring to the board's attention additional sources of revenue for the school district.

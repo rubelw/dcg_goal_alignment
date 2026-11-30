@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 200.01: Organization of the Board of Directors                                                     Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 01/01/2021 | Last Revised Date: 01/01/2022 | Last Reviewed Date: 01/01/2022
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 200.01: Organization of the Board of Directors**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 01/01/2021 | **Last Revised Date:** 01/01/2022 | **Last Reviewed Date:** 01/01/2022
 
 The Dallas Center - Grimes Community School District board is authorized by and derives its organization from Iowa law. The board will consist of 7 board members. Board members are elected by director district and at-large.
 

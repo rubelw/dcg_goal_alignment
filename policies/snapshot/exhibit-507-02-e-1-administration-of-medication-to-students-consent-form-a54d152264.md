@@ -9,29 +9,29 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                    Board Policy Manual
-                                                                                        Dallas Center-Grimes Community
-                                                                                                          School District
-Exhibit 507.02-E(1): Administration of Medication to Students - Consent Form                              Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 10/01/2020 | Last Revised Date: 01/17/2024 | Last Reviewed Date: 01/17/2024
+Dallas Center-Grimes Community
+
+School District
+
+**Exhibit 507.02-E(1): Administration of Medication to Students - Consent Form**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 10/01/2020 | **Last Revised Date:** 01/17/2024 | **Last Reviewed Date:** 01/17/2024
 
 See PDF on the next page.
 
 ## PDF page 2
 
-~~~text
-                                                                                                Code No. 507.2E1
-                                                                                                      Page 1 of 2
-~~~
+Code No. 507.2E1
 
-~~~text
+Page 1 of 2
 
-        AUTHORIZATION- ASTHMA, AIRWAY CONSTRICTING, OR RESPIRATORY DISTRESS
-                  MEDICATION SELF-ADMINISTRATION CONSENT FORM
-~~~
+AUTHORIZATION- ASTHMA, AIRWAY CONSTRICTING, OR RESPIRATORY DISTRESS
+
+MEDICATION SELF-ADMINISTRATION CONSENT FORM
 
 ~~~text
 _____________________________               ___/___/___       _________________         ___/___/___
@@ -65,22 +65,20 @@ Pursuant to state law, the school district or and its employees are to incur no 
 
 ## PDF page 3
 
-~~~text
-                                                                                               Code No. 507.2E1
-                                                                                                     Page 2 of 2
-~~~
+Code No. 507.2E1
 
-~~~text
-       AUTHORIZATION-ASTHMA, AIRWAY CONSTRICTING, OR RESPIRATORY DISTRESS
-                 MEDICATION SELF-ADMINISTRATION CONSENT FORM
-~~~
+Page 2 of 2
+
+AUTHORIZATION-ASTHMA, AIRWAY CONSTRICTING, OR RESPIRATORY DISTRESS
+
+MEDICATION SELF-ADMINISTRATION CONSENT FORM
 
 ~~~text
 ________________              ____________             __________________           _______________
 Medication                    Dosage                    Route                          Time
 ~~~
 
-________________________________________________________________________________ Purpose of Medication & Administration /Instructions
+\________________________________________________________________________________ Purpose of Medication & Administration /Instructions
 
 ~~~text
 ___________________________________________               __________/_________ /________
@@ -97,25 +95,13 @@ ___________________________________________              _______________________
 Prescriber’s Address                                     Emergency Phone
 ~~~
 
-~~~text
-
-   ●   I request the above-named student possess and self-administer asthma medication, bronchodilators
-       canisters or spacers, or other airway constricting disease medication(s) and/or an epinephrine
-       auto-injector at school and in school activities according to the authorization and instructions.
-   ●   I understand the school district and its employees acting reasonably and in good faith shall incur no
-       liability for any improper use of medication or an epinephrine auto-injector or for supervising,
-       monitoring, or interfering with a student's self-administration of medication or use of an epinephrine
-       auto-injector. I acknowledge that the school district is to incur no liability, except for gross negligence,
-       as a result of self-administration of medication or use of an epinephrine auto-injector by the student.
-   ●   I agree to coordinate and work with school personnel and notify them when questions arise or relevant
-       conditions change.
-   ●   I agree to provide safe delivery of medication and equipment to and from school and to pick up
-       remaining medication and equipment.
-   ●   I agree the information is shared with school personnel in accordance with the Family Educational
-       Rights and Privacy Act (FERPA) and any other applicable laws.
-   ●   I agree to provide the school with back-up medication approved in this form.
-   ●   Student maintains self-administration record.
-~~~
+- I request the above-named student possess and self-administer asthma medication, bronchodilators canisters or spacers, or other airway constricting disease medication(s) and/or an epinephrine auto-injector at school and in school activities according to the authorization and instructions.
+- I understand the school district and its employees acting reasonably and in good faith shall incur no liability for any improper use of medication or an epinephrine auto-injector or for supervising, monitoring, or interfering with a student's self-administration of medication or use of an epinephrine auto-injector. I acknowledge that the school district is to incur no liability, except for gross negligence, as a result of self-administration of medication or use of an epinephrine auto-injector by the student.
+- I agree to coordinate and work with school personnel and notify them when questions arise or relevant conditions change.
+- I agree to provide safe delivery of medication and equipment to and from school and to pick up remaining medication and equipment.
+- I agree the information is shared with school personnel in accordance with the Family Educational Rights and Privacy Act (FERPA) and any other applicable laws.
+- I agree to provide the school with back-up medication approved in this form.
+- Student maintains self-administration record.
 
 ~~~text
 ______________________________________________________                   ________/_______/_________
@@ -123,7 +109,7 @@ Parent/Guardian Signature                                                Date
 (agreed to above statement)
 ~~~
 
- ©IASB POLICY REFERENCE MANUAL
+©IASB POLICY REFERENCE MANUAL
 
 ## PDF page 4
 
@@ -132,13 +118,10 @@ ______________________________________________________   _______________________
 Parent/Guardian Address                                  Home Phone
 ~~~
 
-~~~text
-                                                         _____________________________
-                                                         Business Phone
-~~~
+\_____________________________ Business Phone
 
-_________________________________________________________________________________________
+\_________________________________________________________________________________________
 
-_________________________________________________________________________________________ Self-Administration Authorization Additional Information
+\_________________________________________________________________________________________ Self-Administration Authorization Additional Information
 
- ©IASB POLICY REFERENCE MANUAL
+©IASB POLICY REFERENCE MANUAL

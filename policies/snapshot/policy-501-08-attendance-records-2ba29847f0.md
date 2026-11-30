@@ -9,14 +9,17 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 501.08: Attendance Records                                                                         Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 04/01/1989 | Last Revised Date: 06/10/2025 | Last Reviewed Date: 06/10/2025
+Dallas Center-Grimes Community
+
+School District
+
+**Policy 501.08: Attendance Records**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 04/01/1989 | **Last Revised Date:** 06/10/2025 | **Last Reviewed Date:** 06/10/2025
 
 As part of the school district's records, the daily attendance of each student is recorded and maintained on file with the permanent records of the board secretary.
 

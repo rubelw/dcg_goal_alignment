@@ -9,16 +9,15 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                              Board Policy Manual
-                                                                                  Dallas Center-Grimes Community
-                                                                                                    School District
- Policy 503.08: Discipline of Students Who Make Threats of Violence or Cause Incidents of                Status: ADOPTED
- Violence
- Original Adopted Date: 11/27/2023 | Last Reviewed Date: 12/07/2023
-~~~
+Board Policy Manual
 
- Discipline Policy Discipline is designed to promote behavior that will enable students to learn and successfully participate in their educational and social environments. The district discipline policy for students who make a threat of violence or commit an act of violence is developed to help students understand their obligations to others in the school setting, secure the safety of all students, staff and the community, and to correct student behavior if a violation occurs (2023 Iowa Acts, chapter 96 (House File 604), sec. 7, new section 279.79, subsection 1).
+Dallas Center-Grimes Community
+
+School District
+
+Policy 503.08: Discipline of Students Who Make Threats of Violence or Cause Incidents of                Status: ADOPTED Violence Original Adopted Date: 11/27/2023 | Last Reviewed Date: 12/07/2023
+
+Discipline Policy Discipline is designed to promote behavior that will enable students to learn and successfully participate in their educational and social environments. The district discipline policy for students who make a threat of violence or commit an act of violence is developed to help students understand their obligations to others in the school setting, secure the safety of all students, staff and the community, and to correct student behavior if a violation occurs (2023 Iowa Acts, chapter 96 (House File 604), sec. 7, new section 279.79, subsection 1).
 
 Students will conduct themselves in a manner fitting their age, grade level, and maturity, and with respect and consideration for the rights of others while on school district property or on property within the jurisdiction of the school district; while on school owned and/or operated school or chartered vehicles; while attending or engaged in school activities; and while away from school grounds if misconduct will directly affect the good order, efficient management and welfare of the school district. Consequences for the misconduct will be fair and tailored to the age, grade level and maturity of the student.
 
@@ -48,342 +47,235 @@ Property Damage Property damage means any destruction, damage, impairment or alt
 
 Assault Assault means when, without justification, a student does any of the following:
 
-~~~text
-         an act which is intended to cause pain or injury to, or which is intended to result in physical contact which will
-         be insulting or offensive to another, coupled with the apparent ability to execute the act; or any act which is
-         intended to place another in fear of immediate physical contact which will be painful, injurious, insulting or
-         offensive, coupled with the apparent ability to execute the act; or intentionally points any firearm toward
-         another or displays in a threatening manner any dangerous weapon toward another.
-~~~
+an act which is intended to cause pain or injury to, or which is intended to result in physical contact which will be insulting or offensive to another, coupled with the apparent ability to execute the act; or any act which is intended to place another in fear of immediate physical contact which will be painful, injurious, insulting or offensive, coupled with the apparent ability to execute the act; or intentionally points any firearm toward another or displays in a threatening manner any dangerous weapon toward another.
 
 The act is not an assault when the person doing any of the above and the other person are voluntary participants in a sport, social or other activity, not in itself criminal, when the act is a reasonably foreseeable incident of such sport or activity, and does not create an unreasonable risk of serious injury or breach of the peace (Following Iowa Code section 708.1).
 
 Escalating Responses by Grade Band Grades PK-2
 
-~~~text
- Level         Escalating Response
-~~~
+Level         Escalating Response
 
 ## PDF page 3
 
-~~~text
 Level 1   Requires parent or guardian notification
-          Requires individualized educational program (IEP) meeting, if the student
-          has an IEP.
-          Responses may include any of the following:
-          Parent or guardian conference that includes the student, when appropriate;
-          When appropriate and with written parent consent, counseling, and/or
-          mental health counseling subject to available resources of the district;
-          Behavior intervention student agreement coupled with another
-          response(s);
-          Restitution or opportunities to repair relationships coupled with another
-          response(s);
-          Detention; and/or
-          Temporary removal from class.
-          Unless the first offense is unusually serious, the administrator will avoid
-          permanent removal from a class
-~~~
 
-~~~text
-          Requires parent or guardian notification
-          Review of response to prior offense, if applicable, to inform increased level
+- Requires individualized educational program (IEP) meeting, if the student has an IEP.
+- Responses may include any of the following:
+- Parent or guardian conference that includes the student, when appropriate;
+- When appropriate and with written parent consent, counseling, and/or mental health counseling subject to available resources of the district;
+- Behavior intervention student agreement coupled with another response(s);
+- Restitution or opportunities to repair relationships coupled with another response(s);
+- Detention; and/or
+- Temporary removal from class.
+- Unless the first offense is unusually serious, the administrator will avoid permanent removal from a class
+- Requires parent or guardian notification
+- Review of response to prior offense, if applicable, to inform increased level
+
 Level 2   of response.
-          Requires individualized educational program (IEP) meeting, if the student
-          has an IEP.
-          Responses to the incident may include the following:
-          Parent or guardian conference that includes the student, when
-          appropriate;
-          When appropriate, with written parent/guardian consent, counseling,
-          and/or mental health counseling subject to available resources of the
-          district;
-          Behavior intervention student agreement coupled with another
-          response(s);
-          Restitution or opportunities to repair relationships coupled with another
-          response(s);
-          Detention;
-          Temporary or permanent removal from extracurricular activities;
-          Temporary or permanent removal from class;
-          In-school suspension;
-          Suspension of transportation privileges, if misconduct occurred in a school
-          vehicle; and/or
-          Placement in an alternative learning environment, including a therapeutic
-          classroom, when appropriate.
-~~~
+
+- Requires individualized educational program (IEP) meeting, if the student has an IEP.
+- Responses to the incident may include the following:
+- Parent or guardian conference that includes the student, when appropriate;
+- When appropriate, with written parent/guardian consent, counseling, and/or mental health counseling subject to available resources of the district;
+- Behavior intervention student agreement coupled with another response(s);
+- Restitution or opportunities to repair relationships coupled with another response(s);
+- Detention;
+- Temporary or permanent removal from extracurricular activities;
+- Temporary or permanent removal from class;
+- In-school suspension;
+- Suspension of transportation privileges, if misconduct occurred in a school vehicle; and/or
+- Placement in an alternative learning environment, including a therapeutic classroom, when appropriate.
 
 ## PDF page 4
 
-~~~text
-                  Requires parent or guardian notification.
+- Requires parent or guardian notification.
+
 Level 3           Review of response to prior offense, if applicable, to inform increased level
-                  of response.
-                  Requires individualized educational program (IEP) meeting, if the student
-                  has an IEP.
-                  Responses to an incident may include the following:
-                  Parent or guardian conference that includes the student, when
-                  appropriate;
-                  When appropriate, with written parent/guardian consent, counseling,
-                  and/or mental health counseling subject to available resources of the
-                  district;
-                  Behavior intervention student agreement coupled with another
-                  response(s);
-                  Restitution or opportunities to repair relationships coupled with another
-                  response(s).
-                  Detention;
-                  Temporary or permanent removal from extracurricular activities;
-                  Temporary or permanent removal from class;
-                  In-school suspension;
-                  Out-of-school suspension;
-                  Suspension of transportation privileges, if misconduct occurred in a school
-                  vehicle;
-                  Placement in an alternative learning environment, including a therapeutic
-                  classroom, when appropriate; and/or
-                  Recommendation for expulsion.
-~~~
 
- Grades 3-4
+of response.
 
-~~~text
- Level       Escalating Response
-~~~
+- Requires individualized educational program (IEP) meeting, if the student has an IEP.
+- Responses to an incident may include the following:
+- Parent or guardian conference that includes the student, when appropriate;
+- When appropriate, with written parent/guardian consent, counseling, and/or mental health counseling subject to available resources of the district;
+- Behavior intervention student agreement coupled with another response(s);
+- Restitution or opportunities to repair relationships coupled with another response(s).
+- Detention;
+- Temporary or permanent removal from extracurricular activities;
+- Temporary or permanent removal from class;
+- In-school suspension;
+- Out-of-school suspension;
+- Suspension of transportation privileges, if misconduct occurred in a school vehicle;
+- Placement in an alternative learning environment, including a therapeutic classroom, when appropriate; and/or
+- Recommendation for expulsion.
 
-~~~text
+Grades 3-4
+
+Level       Escalating Response
 
 Level 1           Requires parent or guardian notification.
-                  Requires individualized educational program (IEP) meeting, if the student has
-                  an IEP.
-                  Responses to an incident may include the following:
-                  Parent or guardian conference that may include the student, when
-                  appropriate;
-                  When appropriate and with written parent consent, counseling, and/or
-                  mental health counseling subject to available resources of the district;
-                  Behavior intervention student agreement coupled with another response(s);
-                  Restitution or opportunities to repair relationships coupled with another
-                  response(s);
-                  Detention; and/or
-                  Temporary removal from class.
-                  Unless the first offense is unusually serious, the administrator will avoid
-                  permanent removal from a class.
-~~~
+
+- Requires individualized educational program (IEP) meeting, if the student has an IEP.
+- Responses to an incident may include the following:
+- Parent or guardian conference that may include the student, when appropriate;
+- When appropriate and with written parent consent, counseling, and/or mental health counseling subject to available resources of the district;
+- Behavior intervention student agreement coupled with another response(s);
+- Restitution or opportunities to repair relationships coupled with another response(s);
+- Detention; and/or
+- Temporary removal from class.
+- Unless the first offense is unusually serious, the administrator will avoid permanent removal from a class.
 
 ## PDF page 5
 
-~~~text
-                  Requires parent or guardian notification.
-Level 2           Review of response to prior offense, if applicable, to inform increased level
-                  of response.
-                  Requires individualized educational program (IEP) meeting, if the student has
-                  an IEP.
-                  Response to an incident may include, but are not limited to, the following:
-                  Parent or guardian conference that includes the student, when
-                  appropriate;
-                  When appropriate, with written parent/guardian consent, counseling,
-                  and/or mental health counseling subject to available resources of the
-                  district;
-                  Behavior intervention student agreement coupled with another
-                  response(s);
-                  Restitution or opportunities to repair relationships coupled with another
-                  response(s);
-                  Detention;
-                  Temporary or permanent removal from extracurricular activities;
-                  Temporary or permanent removal from class;
-                  In-school suspension;
-                  Suspension of transportation privileges, if misconduct occurred in a school
-                  vehicle; and/or
-                  Placement in an alternative learning environment, including a therapeutic
-                  classroom, when appropriate.
-~~~
+- Requires parent or guardian notification.
 
-~~~text
+Level 2           Review of response to prior offense, if applicable, to inform increased level
+
+of response.
+
+- Requires individualized educational program (IEP) meeting, if the student has an IEP.
+- Response to an incident may include, but are not limited to, the following:
+- Parent or guardian conference that includes the student, when appropriate;
+- When appropriate, with written parent/guardian consent, counseling, and/or mental health counseling subject to available resources of the district;
+- Behavior intervention student agreement coupled with another response(s);
+- Restitution or opportunities to repair relationships coupled with another response(s);
+- Detention;
+- Temporary or permanent removal from extracurricular activities;
+- Temporary or permanent removal from class;
+- In-school suspension;
+- Suspension of transportation privileges, if misconduct occurred in a school vehicle; and/or
+- Placement in an alternative learning environment, including a therapeutic classroom, when appropriate.
 
 Level 3           Requires parent or guardian notification.
-                  Review of response to prior offense, if applicable, to inform increased level
-                  of response.
-                  Requires individualized educational program (IEP) meeting, if the student has
-                  an IEP.
-                  Response to an incident may include the following:
-                  Parent or guardian conference that includes the student, when appropriate;
-                  When appropriate and with written parent/guardian consent, counseling,
-                  and/or mental health counseling subject to available resources of the
-                  district;
-                  Behavior intervention student agreement coupled with another
-                  response(s);
-                  Restitution or opportunities to repair relationships coupled with another
-                  response(s);
-                  Detention;
-                  Temporary or permanent removal from extracurricular activities;
-                  Temporary or permanent removal from class;
-                  In-school suspension;
-                  Out-of-school suspension;
-                  Suspension of transportation privileges, if misconduct occurred in a school
-                  vehicle; and/or
-                  Placement in an alternative learning environment, including a therapeutic
-                  classroom, when appropriate; and/or
-                  Recommendation for expulsion.
-~~~
 
- Grades 5-8
+- Review of response to prior offense, if applicable, to inform increased level of response.
+- Requires individualized educational program (IEP) meeting, if the student has an IEP.
+- Response to an incident may include the following:
+- Parent or guardian conference that includes the student, when appropriate;
+- When appropriate and with written parent/guardian consent, counseling, and/or mental health counseling subject to available resources of the district;
+- Behavior intervention student agreement coupled with another response(s);
+- Restitution or opportunities to repair relationships coupled with another response(s);
+- Detention;
+- Temporary or permanent removal from extracurricular activities;
+- Temporary or permanent removal from class;
+- In-school suspension;
+- Out-of-school suspension;
+- Suspension of transportation privileges, if misconduct occurred in a school vehicle; and/or
+- Placement in an alternative learning environment, including a therapeutic classroom, when appropriate; and/or
+- Recommendation for expulsion.
 
-~~~text
- Level       Escalating Response
-~~~
+Grades 5-8
+
+Level       Escalating Response
 
 ## PDF page 6
 
-~~~text
 Level 1   Requires parent or guardian notification.
-          Requires individualized educational program (IEP) meeting, if the student has
-          an IEP.
-          Responses to an incident may include the following:
-          Responses to an incident may include the following:
-          When appropriate and with written parent consent, counseling, and/or
-          mental health counseling subject to available resources of the district;
-          Behavior intervention student agreement coupled with another
-          response(s);
-          Restitution or opportunities to repair relationships coupled with another
-          response(s);
-          Detention; and/or
-          Temporary removal from class.
-~~~
 
-~~~text
-          Requires parent or guardian notification.
+- Requires individualized educational program (IEP) meeting, if the student has an IEP.
+- Responses to an incident may include the following:
+- Responses to an incident may include the following:
+- When appropriate and with written parent consent, counseling, and/or mental health counseling subject to available resources of the district;
+- Behavior intervention student agreement coupled with another response(s);
+- Restitution or opportunities to repair relationships coupled with another response(s);
+- Detention; and/or
+- Temporary removal from class.
+- Requires parent or guardian notification.
+
 Level 2   Review of response to prior offense, if applicable, to inform increased level
-          of response.
-          Requires individualized educational program (IEP) meeting, if the student has
-          an IEP.
-          Requires individualized educational program (IEP) meeting, if the student has
-          an IEP.
-          Parent or guardian conference that includes the student, when appropriate;
-          When appropriate and with written parent/guardian consent, counseling,
-          and/or mental health counseling subject to available resources of the
-          district;
-          Behavior intervention student agreement coupled with another
-          response(s);
-          Restitution or opportunities to repair relationships coupled with another
-          response(s);
-          Detention;
-          Temporary or permanent removal from extracurricular activities;
-          Temporary or permanent removal from class;
-          In-school suspension;
-          Out-of-school suspension;
-          Suspension of transportation privileges, if misconduct occurred in a school
-          vehicle; and/or
-          Placement in an alternative learning environment, including a therapeutic
-          classroom, when appropriate.
-~~~
+
+of response.
+
+- Requires individualized educational program (IEP) meeting, if the student has an IEP.
+- Requires individualized educational program (IEP) meeting, if the student has an IEP.
+- Parent or guardian conference that includes the student, when appropriate;
+- When appropriate and with written parent/guardian consent, counseling, and/or mental health counseling subject to available resources of the district;
+- Behavior intervention student agreement coupled with another response(s);
+- Restitution or opportunities to repair relationships coupled with another response(s);
+- Detention;
+- Temporary or permanent removal from extracurricular activities;
+- Temporary or permanent removal from class;
+- In-school suspension;
+- Out-of-school suspension;
+- Suspension of transportation privileges, if misconduct occurred in a school vehicle; and/or
+- Placement in an alternative learning environment, including a therapeutic classroom, when appropriate.
 
 ## PDF page 7
 
-~~~text
 Level 3            Requires parent or guardian notification.
-                   Review of response to prior offense, if applicable, to inform increased level
-                   of response.
-                   Requires individualized educational program (IEP) meeting, if the student has
-                   an IEP.
-                   Response to an incident may include the following:
-                   Parent or guardian conference that may include the student, when
-                   appropriate;
-                   When appropriate and with written parent consent, counseling, and/or
-                   mental health counseling subject to available resources of the district;
-                   Behavior intervention student agreement coupled with another
-                   response(s);
-                   Restitution or opportunities to repair relationships coupled with another
-                   response(s);
-                   Detention;
-                   Temporary or permanent removal from extracurricular activities;
-                   Temporary or permanent removal from class;
-                   In-school suspension;
-                   Out-of-school suspension;
-                   Suspension of transportation privileges, if misconduct occurred in a school
-                   vehicle;
-                   Placement in an alternative learning environment, including a therapeutic
-                   classroom, when appropriate; and/or
-                   Recommendation for expulsion.
-~~~
 
- Grades 9-12
+- Review of response to prior offense, if applicable, to inform increased level of response.
+- Requires individualized educational program (IEP) meeting, if the student has an IEP.
+- Response to an incident may include the following:
+- Parent or guardian conference that may include the student, when appropriate;
+- When appropriate and with written parent consent, counseling, and/or mental health counseling subject to available resources of the district;
+- Behavior intervention student agreement coupled with another response(s);
+- Restitution or opportunities to repair relationships coupled with another response(s);
+- Detention;
+- Temporary or permanent removal from extracurricular activities;
+- Temporary or permanent removal from class;
+- In-school suspension;
+- Out-of-school suspension;
+- Suspension of transportation privileges, if misconduct occurred in a school vehicle;
+- Placement in an alternative learning environment, including a therapeutic classroom, when appropriate; and/or
+- Recommendation for expulsion.
 
-~~~text
- Level        Escalating Response
-~~~
+Grades 9-12
 
-~~~text
+Level        Escalating Response
 
 Level 1            Requires parent or guardian notification.
-                   Requires individualized educational program (IEP) meeting, if the student has
-                   an IEP.
-                   Responses to an incident may include, but are not limited to, the following:
-                   Parent or guardian conference that includes the student, when appropriate;
-                   When appropriate and with written parent/guardian consent, counseling,
-                   and/or mental health counseling subject to available resources of the
-                   district;
-                   Behavior intervention student agreement coupled with another
-                   response(s);
-                   Restitution or opportunities to repair relationships coupled with another
-                   response(s);
-                   Detention;
-                   Temporary removal from extracurricular activities;
-                   Temporary removal from class;
-                   In-school suspension; and/or
-                   Suspension of transportation, if misconduct occurred in a school vehicle.
-~~~
+
+- Requires individualized educational program (IEP) meeting, if the student has an IEP.
+- Responses to an incident may include, but are not limited to, the following:
+- Parent or guardian conference that includes the student, when appropriate;
+- When appropriate and with written parent/guardian consent, counseling, and/or mental health counseling subject to available resources of the district;
+- Behavior intervention student agreement coupled with another response(s);
+- Restitution or opportunities to repair relationships coupled with another response(s);
+- Detention;
+- Temporary removal from extracurricular activities;
+- Temporary removal from class;
+- In-school suspension; and/or
+- Suspension of transportation, if misconduct occurred in a school vehicle.
 
 ## PDF page 8
 
-~~~text
 Level 2           Requires parent or guardian notification.
-                  Review of response to prior offense, if applicable, to inform increased level
-                  of response.
-                  Requires individualized educational program (IEP) meeting, if the student has
-                  an IEP.
-                  Response to an incident may include the following:
-                  Parent or guardian conference that includes the student, when appropriate;
-                  When appropriate and with written parent/guardian consent, counseling,
-                  and/or mental health counseling subject to available resources of the
-                  district;
-                  Behavior intervention student agreement coupled with another response(s);
-                  Restitution or opportunities to repair relationships coupled with another
-                  response(s);
-                  Detention;
-                  Temporary or permanent removal from extracurricular activities;
-                  Temporary or permanent removal from class;
-                  In-school suspension;
-                  Out-of-school suspension;
-                  Suspension of transportation privileges, if misconduct occurred in a school
-                  vehicle; and/or
-                  Placement in an alternative learning environment, including a therapeutic
-                  classroom, when appropriate.
-~~~
 
-~~~text
+- Review of response to prior offense, if applicable, to inform increased level of response.
+- Requires individualized educational program (IEP) meeting, if the student has an IEP.
+- Response to an incident may include the following:
+- Parent or guardian conference that includes the student, when appropriate;
+- When appropriate and with written parent/guardian consent, counseling, and/or mental health counseling subject to available resources of the district;
+- Behavior intervention student agreement coupled with another response(s);
+- Restitution or opportunities to repair relationships coupled with another response(s);
+- Detention;
+- Temporary or permanent removal from extracurricular activities;
+- Temporary or permanent removal from class;
+- In-school suspension;
+- Out-of-school suspension;
+- Suspension of transportation privileges, if misconduct occurred in a school vehicle; and/or
+- Placement in an alternative learning environment, including a therapeutic classroom, when appropriate.
 
 Level 3           Requires parent or guardian notification.
-                  Review of response to prior offense, if applicable, to inform increased level
-                  of response.
-                  Requires individualized educational program (IEP) meeting, if the student has
-                  an IEP.
-                  Response to an incident may include the following:
-                  Parent or guardian conference that includes the student, when appropriate;
-                  When appropriate and with written parent/guardian consent, counseling,
-                  and/or mental health counseling subject to available resources of the
-                  district;
-                  Behavior intervention student agreement coupled with another
-                  response(s);
-                  Restitution or opportunities to repair relationships coupled with another
-                  response(s);
-                  Detention;
-                  Temporary or permanent removal from extracurricular activities;
-                  Temporary or permanent removal from class;
-                  In-school suspension;
-                  Out-of-school suspension;
-                  Suspension of transportation privileges, if misconduct occurred in a school
-                  vehicle;
-                  Placement in an alternative learning environment, including a therapeutic
-                  classroom, when appropriate; and/or
-                  Recommendation for expulsion.
-~~~
 
- Definitions Detention means the student's presence is required during non-school hours for disciplinary purposes. The student can be required to appear prior to the beginning of the school day, after school has been dismissed for the day or on a non-school day. Whether a student will serve detention, and the length of the detention, is within the discretion of the licensed employee or the building principal disciplining the student.
+- Review of response to prior offense, if applicable, to inform increased level of response.
+- Requires individualized educational program (IEP) meeting, if the student has an IEP.
+- Response to an incident may include the following:
+- Parent or guardian conference that includes the student, when appropriate;
+- When appropriate and with written parent/guardian consent, counseling, and/or mental health counseling subject to available resources of the district;
+- Behavior intervention student agreement coupled with another response(s);
+- Restitution or opportunities to repair relationships coupled with another response(s);
+- Detention;
+- Temporary or permanent removal from extracurricular activities;
+- Temporary or permanent removal from class;
+- In-school suspension;
+- Out-of-school suspension;
+- Suspension of transportation privileges, if misconduct occurred in a school vehicle;
+- Placement in an alternative learning environment, including a therapeutic classroom, when appropriate; and/or
+- Recommendation for expulsion.
+
+Definitions Detention means the student's presence is required during non-school hours for disciplinary purposes. The student can be required to appear prior to the beginning of the school day, after school has been dismissed for the day or on a non-school day. Whether a student will serve detention, and the length of the detention, is within the discretion of the licensed employee or the building principal disciplining the student.
 
 ## PDF page 9
 

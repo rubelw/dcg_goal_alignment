@@ -9,13 +9,20 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                            Board Policy Manual
-                                                                                Dallas Center-Grimes Community
-                                                                                                  School District
- Policy 405.06: Licensed Employee Assignment                                                          Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 10/28/2024 | Last Reviewed Date: 10/28/2024
+Dallas Center-Grimes Community
 
-Determining the assignment of each licensed employee is the responsibility of and within the sole discretion of the board. In making such assignments the board will consider the qualifications of each licensed employee and the needs of the school district. It is the responsibility of the Director of HR to make recommendations to the board regarding the assignment of licensed employees. The requirements stated in the employee handbook and Master Contract between employees in the certified collective bargaining unit and the board regarding assignment of such employees will be followed. ​
+School District
+
+**Policy 405.06: Licensed Employee Assignment**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 10/28/2024 | **Last Reviewed Date:** 10/28/2024
+
+Determining the assignment of each licensed employee is the responsibility of and within the sole discretion of the board. In making such assignments the board will consider the qualifications of each licensed employee and the needs of the school district.
+
+It is the responsibility of the Director of HR to make recommendations to the board regarding the assignment of licensed employees.
+
+The requirements stated in the employee handbook and Master Contract between employees in the certified collective bargaining unit and the board regarding assignment of such employees will be followed. ​

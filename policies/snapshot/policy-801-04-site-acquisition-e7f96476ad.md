@@ -9,13 +9,18 @@
 
 ## PDF page 1
 
-~~~text
-                                                                                                     Board Policy Manual
-                                                                                         Dallas Center-Grimes Community
-                                                                                                           School District
- Policy 801.04: Site Acquisition                                                                           Status: ADOPTED
-~~~
+Board Policy Manual
 
-Original Adopted Date: 08/01/1989 | Last Revised Date: 05/01/2021 | Last Reviewed Date: 05/01/2021
+Dallas Center-Grimes Community
 
-Sites acquired by the board will meet or, upon improvement, be able to meet the specifications set out by the board prior to using the site for the education program. The board may meet in closed session to discuss potential purchases of specific sites in compliance with applicable laws. It is the responsibility of the superintendent to assist the board and to make recommendations concerning the acquisition of sites.
+School District
+
+**Policy 801.04: Site Acquisition**
+
+**Status: ADOPTED**
+
+**Original Adopted Date:** 08/01/1989 | **Last Revised Date:** 05/01/2021 | **Last Reviewed Date:** 05/01/2021
+
+Sites acquired by the board will meet or, upon improvement, be able to meet the specifications set out by the board prior to using the site for the education program. The board may meet in closed session to discuss potential purchases of specific sites in compliance with applicable laws.
+
+It is the responsibility of the superintendent to assist the board and to make recommendations concerning the acquisition of sites.
