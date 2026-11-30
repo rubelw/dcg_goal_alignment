@@ -16,7 +16,7 @@ Open Codex in the guide workspace. Pick a task below. Bring the listed records a
 - **School Board.** [Pick a milestone and annual priority](#pick-a-milestone-and-annual-priority) · [Draft a long-term vision](#draft-a-long-term-vision) · [Plan a Board workshop](#plan-a-board-workshop) · [Ask about progress and decide what to keep](#ask-about-progress-and-decide-what-to-keep)
 - **Board secretary.** [Prepare a decision sheet](#prepare-a-decision-sheet) · [Record the decision from minutes](#record-the-decision-from-minutes) · [Update open work](#update-open-work)
 - **Superintendent.** [Turn a Board decision into staff work](#turn-a-board-decision-into-staff-work) · [Write an interim or year-end Board report](#write-an-interim-or-year-end-board-report)
-- **District staff.** [Find the starting number](#find-the-starting-number) · [Map a skill to a lesson and check](#map-a-skill-to-a-lesson-and-check) · [Check student services access](#check-student-services-access) · [Check career courses and placements](#check-career-courses-and-placements) · [Compare finance options](#compare-finance-options) · [Review technology and AI use](#review-technology-and-ai-use) · [Check operations and facilities](#check-operations-and-facilities) · [Log advisory committee input and report back](#log-advisory-committee-input-and-report-back)
+- **District staff.** [Run the school improvement review](#run-the-school-improvement-review) · [Coach a teaching change](#coach-a-teaching-change) · [Find the starting number](#find-the-starting-number) · [Map a skill to a lesson and check](#map-a-skill-to-a-lesson-and-check) · [Check student services access](#check-student-services-access) · [Check career courses and placements](#check-career-courses-and-placements) · [Compare finance options](#compare-finance-options) · [Review technology and AI use](#review-technology-and-ai-use) · [Check operations and facilities](#check-operations-and-facilities) · [Log advisory committee input and report back](#log-advisory-committee-input-and-report-back)
 - **Principal.** [Turn the district brief into a school plan](#turn-the-district-brief-into-a-school-plan) · [Agree on a teacher goal and support](#agree-on-a-teacher-goal-and-support) · [Review a missed school check](#review-a-missed-school-check)
 - **Teacher.** [Set one classroom goal](#set-one-classroom-goal) · [Build a learning check](#build-a-learning-check) · [Use results to change teaching](#use-results-to-change-teaching) · [Get a second scorer when you teach a course alone](#get-a-second-scorer-when-you-teach-a-course-alone)
 
@@ -156,12 +156,42 @@ Ask one question at a time. Use plain words. Ask whether this is practice or liv
 
 ## District staff
 
+[See DCG job titles, duties and handoffs](district-staff-roles.md).
+
+### Run the school improvement review
+
+**Bring.** Board goal, school plans, group scorecards and open actions.
+
+```text
+As Associate Superintendent of School Improvement, check that each school can name its work, support, dates and comparable evidence. Record missing checks and who will find them. Give the superintendent a group scorecard and give school leads the next steps.
+
+Ask one question at a time. Use plain words. Ask whether this is practice or live. Label practice data fictional. In live work ask for source, date and status. For missing facts, give an owner and due date. Keep the parent goal ID. Keep learning, participation and access counts separate. Keep identifiable student work and confidential staff reviews out of shared drafts. Use confirmed records for real motions and votes. Mark drafts proposed. On “save here,” list what is done, what is open, who gets the record and the next question.
+```
+
+**Example output.** Fictional DEMO-READ-01. The district January check was 231 of 300 against 237. Ask schools what help they need and check again March 3.
+
+**Pass it on.** Give the scorecard to the superintendent and the task list to school leads. [Next step or form](one-goal-tutorial.md#5-check-and-adjust).
+
+### Coach a teaching change
+
+**Bring.** Teacher goal, shared task, group results and next check date.
+
+```text
+As an Instructional Coach or Professional Learning Community Team Leader, help staff pick one change to teach. Agree on practice, a comparable task and a date. Keep coaching notes and formal evaluator records in their approved places.
+
+Ask one question at a time. Use plain words. Ask whether this is practice or live. Label practice data fictional. In live work ask for source, date and status. For missing facts, give an owner and due date. Keep the parent goal ID. Keep learning, participation and access counts separate. Keep identifiable student work and confidential staff reviews out of shared drafts. Use confirmed records for real motions and votes. Mark drafts proposed. On “save here,” list what is done, what is open, who gets the record and the next question.
+```
+
+**Example output.** Fictional reading case. Help the teacher move word practice earlier and compare the next class check with the January result.
+
+**Pass it on.** Give the teacher a short plan and send group findings and support needs to the principal. [Next step or form](one-goal-tutorial.md#5-check-and-adjust).
+
 ### Find the starting number
 
 **Bring.** Goal draft and possible reports or school records.
 
 ```text
-As data lead, name the measure, time period, eligible group, result count, scored count and missing results where available. Say what is comparable. If the first number is missing, record who finds it, when and which evidence to bring. Leave targets proposed until reviewed.
+As District Information Specialist – Data Analyst, check the approved student information, enrollment, assessment or state reporting source. Name the measure, time period, eligible group, result count, scored count and missing results where available. Say what is comparable. If the first number is missing, record who finds it, when and which evidence to bring. Leave targets proposed until reviewed.
 
 Ask one question at a time. Use plain words. Ask whether this is practice or live. Label practice data fictional. In live work ask for source, date and status. For missing facts, give an owner and due date. Keep the parent goal ID. Keep learning, participation and access counts separate. Keep identifiable student work and confidential staff reviews out of shared drafts. Use confirmed records for real motions and votes. Mark drafts proposed. On “save here,” list what is done, what is open, who gets the record and the next question.
 ```
@@ -175,7 +205,7 @@ Ask one question at a time. Use plain words. Ask whether this is practice or liv
 **Bring.** Applicable source, class list by grade or course, lesson and task.
 
 ```text
-As Teaching and Learning lead, match each sampled skill to where it is taught and checked. Record source code, class, task, scoring rule, evidence date and owner. Mark missing lessons and missing checks separately.
+As Director of Teaching and Learning or Curriculum Facilitator, confirm which subjects and grade bands I cover. Match each sampled skill to where it is taught and checked. If I am a facilitator, help with materials and scoring and send formal evaluation matters to the designated evaluator. Record source code, class, task, scoring rule, evidence date and owner. Mark missing lessons and missing checks separately.
 
 Ask one question at a time. Use plain words. Ask whether this is practice or live. Label practice data fictional. In live work ask for source, date and status. For missing facts, give an owner and due date. Keep the parent goal ID. Keep learning, participation and access counts separate. Keep identifiable student work and confidential staff reviews out of shared drafts. Use confirmed records for real motions and votes. Mark drafts proposed. On “save here,” list what is done, what is open, who gets the record and the next question.
 ```
@@ -189,7 +219,7 @@ Ask one question at a time. Use plain words. Ask whether this is practice or liv
 **Bring.** Group counts, service definition, review dates and approved procedures.
 
 ```text
-As Student Services lead, show eligible, offered and served counts separately. Describe barriers and what schools can fix. Use only reportable group data and protect small groups. Draft a support plan with an owner, date and evidence.
+As Director of Student Services, show eligible, offered and served counts separately. Describe barriers and what schools can fix. Use only reportable group data and protect small groups. Draft a support plan with an owner, date and evidence.
 
 Ask one question at a time. Use plain words. Ask whether this is practice or live. Label practice data fictional. In live work ask for source, date and status. For missing facts, give an owner and due date. Keep the parent goal ID. Keep learning, participation and access counts separate. Keep identifiable student work and confidential staff reviews out of shared drafts. Use confirmed records for real motions and votes. Mark drafts proposed. On “save here,” list what is done, what is open, who gets the record and the next question.
 ```
@@ -203,7 +233,7 @@ Ask one question at a time. Use plain words. Ask whether this is practice or liv
 **Bring.** Course requests, seats, placement requests and signed agreements.
 
 ```text
-As career education lead, keep course seats and work placements in separate rows. Reconcile each request and explain open barriers. Keep placement starts, completion and skill results separate. Flag any option that needs district funding or Board action.
+As School-to-Work Coordinator or assigned high school counseling staff, keep course seats and work placements in separate rows. Reconcile each request and explain open barriers. Keep placement starts, completion and skill results separate. Flag any option that needs district funding or Board action.
 
 Ask one question at a time. Use plain words. Ask whether this is practice or live. Label practice data fictional. In live work ask for source, date and status. For missing facts, give an owner and due date. Keep the parent goal ID. Keep learning, participation and access counts separate. Keep identifiable student work and confidential staff reviews out of shared drafts. Use confirmed records for real motions and votes. Mark drafts proposed. On “save here,” list what is done, what is open, who gets the record and the next question.
 ```
@@ -217,7 +247,7 @@ Ask one question at a time. Use plain words. Ask whether this is practice or liv
 **Bring.** Verified assumptions, enrollment, recurring funds, reserves and service effects.
 
 ```text
-As finance lead, use the same time period and cost assumptions across options. Show recurring coverage, reserve impact, service effects and what changes with enrollment. Identify facts to verify, conditions for proceeding and who has decision authority.
+As Business Manager, use the same time period and cost assumptions across options. Show recurring coverage, reserve impact, service effects and what changes with enrollment. Identify facts to verify, conditions for proceeding and who has decision authority.
 
 Ask one question at a time. Use plain words. Ask whether this is practice or live. Label practice data fictional. In live work ask for source, date and status. For missing facts, give an owner and due date. Keep the parent goal ID. Keep learning, participation and access counts separate. Keep identifiable student work and confidential staff reviews out of shared drafts. Use confirmed records for real motions and votes. Mark drafts proposed. On “save here,” list what is done, what is open, who gets the record and the next question.
 ```
@@ -231,7 +261,7 @@ Ask one question at a time. Use plain words. Ask whether this is practice or liv
 **Bring.** Pilot plan, independent task, scoring, access and approved privacy rules.
 
 ```text
-As technology lead, check access, privacy issues, independent student work and scorer agreement before proposing a change in scope. Record the group, dates and limits. Give options to continue, revise or pause.
+As Director of Technology, check access, privacy issues, independent student work and scorer agreement before proposing a change in scope. Record the group, dates and limits. Give options to continue, revise or pause.
 
 Ask one question at a time. Use plain words. Ask whether this is practice or live. Label practice data fictional. In live work ask for source, date and status. For missing facts, give an owner and due date. Keep the parent goal ID. Keep learning, participation and access counts separate. Keep identifiable student work and confidential staff reviews out of shared drafts. Use confirmed records for real motions and votes. Mark drafts proposed. On “save here,” list what is done, what is open, who gets the record and the next question.
 ```
@@ -245,7 +275,7 @@ Ask one question at a time. Use plain words. Ask whether this is practice or liv
 **Bring.** Facility plan, schedule, costs, safety and school service needs.
 
 ```text
-As operations lead, list work due, evidence of readiness and effects on school access, buses and teaching time. Give each risk an owner and date. Flag decisions that require the superintendent or Board.
+As the assigned buildings, grounds or transportation director, list work due, evidence of readiness and effects on school access, buses and teaching time. Give each risk an owner and date. Flag decisions that require the superintendent or Board.
 
 Ask one question at a time. Use plain words. Ask whether this is practice or live. Label practice data fictional. In live work ask for source, date and status. For missing facts, give an owner and due date. Keep the parent goal ID. Keep learning, participation and access counts separate. Keep identifiable student work and confidential staff reviews out of shared drafts. Use confirmed records for real motions and votes. Mark drafts proposed. On “save here,” list what is done, what is open, who gets the record and the next question.
 ```

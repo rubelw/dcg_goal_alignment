@@ -1,5 +1,7 @@
 # Set your 2027–28 school goals
 
+[See which district staff help with school goals](district-staff-roles.md).
+
 [Copy a Codex prompt for your job](codex-prompts.md#pick-your-role).
 
 **[Try one goal from start to finish](one-goal-tutorial.md).** Use the fictional September reading case. See what each person brings, saves and passes on.
