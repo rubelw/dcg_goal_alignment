@@ -231,3 +231,12 @@ Staff will ___. The next report is on ___.
 Use the [science practice records](../../guides/2027-28-start/tutorial-practice-records.md) for a separate example where the starting number still needs to be found.
 
 **Simulated walkthrough.** The Board member asked how students used evidence and when the five students could make up the task. The superintendent assigned scoring support and makeup planning. The principal passed the schedule and materials check to teachers. Teachers sent group counts and a lesson change back to the principal. The superintendent used those records to report **64 of 100 meeting the mark** and **100 of 105 taking the task**. This walkthrough used fictional roles and records.
+
+### Find a missing science count
+
+**Fictional follow-up for PRACTICE-SCI-FALL.** Start with the [science quick-start](#try-the-same-steps-with-science). Open the tracker and find **Find a missing science count**. You can run this exercise on its own.
+
+1. **Principal:** The January 18, 2030 report says **72 students met the mark**. It leaves out how many took the task. Select **Ask the Data Lead for the count**. This opens **SCI-FALL-COUNT**, due **January 23**. The Board draft says staff are checking the count and the superintendent will report by **January 25**.
+2. **Data Lead:** Compare the fictional task roster and score tally. Select **Add the checked roster count**. They show **103 tested** and **105 eligible**. The Board draft still says **waiting for review**.
+3. **Superintendent:** Check both records. Select **Close the science follow-up**. Copy the Board packet. It now shows **72 of 103 tested students met the mark** and **103 of 105 eligible students took the task**. The principal offers makeup time to the two who missed it. No vote is requested.
+4. **Save and reopen.** Check that the two counts still appear and **SCI-FALL-COUNT** stays closed.

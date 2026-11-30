@@ -4,6 +4,8 @@
 
 [Start the science practice](../../goal-tracker/README.md#try-the-same-steps-with-science). Turn the Board target and fall count into clear staff assignments. Use your line in the table and copy the handoff form.
 
+[Find a missing science count](../../goal-tracker/README.md#find-a-missing-science-count). Practice checking a report before sharing it with the Board.
+
 [See which district staff help with school goals](../../../guides/2027-28-start/district-staff-roles.md).
 
 [Copy a Codex prompt for your job](../../../guides/2027-28-start/codex-prompts.md#superintendent).

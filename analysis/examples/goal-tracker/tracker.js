@@ -279,6 +279,46 @@ function fallReadingSummary() {
     + "and set aside time for small groups. The Superintendent brings the next district check by " + fallReading.nextCheck + ".";
 }
 
+const scienceCountCheck = {
+  goal: "PRACTICE-SCI-FALL", id: "SCI-FALL-COUNT", met: 72, tested: 103, eligible: 105,
+  due: "2030-01-23", boardDate: "2030-01-25",
+  source: "Fictional January 18 common-task score tally and grade 5 participation roster, reconciled on January 23"
+};
+
+function readScienceCountStatus(value) {
+  if (value == null) return null;
+  if (!["missing", "supplied", "reviewed"].includes(value)) {
+    throw new Error("Invalid saved science count review status.");
+  }
+  return value;
+}
+
+function scienceCountFollowup(record) {
+  const {goal, id, due, boardDate} = scienceCountCheck;
+  if (record.scienceCountStatus === "missing") return [{goal, kind: id + " · Find the count tested",
+    owner: "Data Lead", due, evidence: "Reconcile the January task roster with the score tally.", recipient: "Principal and Superintendent"}];
+  if (record.scienceCountStatus === "supplied") return [{goal, kind: id + " · Check the source",
+    owner: "Superintendent", due: boardDate, evidence: "Check the reconciled roster and score tally before reporting."}];
+  return [];
+}
+
+function scienceCountSummary() {
+  const {met, tested, eligible} = scienceCountCheck;
+  return met + " of " + tested + " tested students met the science mark. "
+    + tested + " of " + eligible + " eligible students took the task.";
+}
+
+function scienceCountBoardUpdate(status) {
+  const {goal, id, boardDate, source} = scienceCountCheck;
+  const heading = "January science count check · " + goal + " · FICTIONAL PRACTICE";
+  if (status !== "reviewed") return [heading,
+    "Waiting for review. Staff are checking how many students took the task.",
+    "The Superintendent will report back by " + boardDate + ". No vote requested."].join("\n");
+  return [heading, scienceCountSummary(), "Checked source: " + source + ".",
+    id + ": Complete. The Principal will offer makeup time to the two students who missed the task.",
+    "Board request: Receive the update. No vote requested."].join("\n");
+}
+
 function readAccessReport(value, decision) {
   if (value == null) return null;
   if (!decision || value.id !== accessReport.id || typeof value.reviewed !== "boolean") {
@@ -330,7 +370,7 @@ function decisionFollowup(record) {
 
 function practiceRecord() {
   const initial = seed();
-  return {version: 1, asOf: january, selected: "DEMO-READ-01", checkpoint: january, siac: initialSiac(), boardDecision: null, accessReport: null, octoberAccess: null, novemberAccess: null, decemberReading: null, januaryReading: null, februaryReading: null, readingYear: null, fallReading: null,
+  return {version: 1, asOf: january, selected: "DEMO-READ-01", checkpoint: january, siac: initialSiac(), boardDecision: null, accessReport: null, octoberAccess: null, novemberAccess: null, decemberReading: null, januaryReading: null, februaryReading: null, readingYear: null, fallReading: null, scienceCountStatus: null,
     history: measures.map(g => ({goal: g.id, role: g.role, date: january, ...initial[g.id], nextAction: ""}))};
 }
 
@@ -363,7 +403,7 @@ function readPracticeRecord(text) {
   const januaryCheck = readJanuaryReading(data.januaryReading, december);
   const february = readFebruaryReading(data.februaryReading, januaryCheck);
   const year = readReadingYear(data.readingYear, february);
-  return {version: 1, asOf: data.asOf, selected: data.selected, checkpoint: data.checkpoint, history, siac: readSiac(data.siac), packetReview: readPacketReview(data.packetReview), boardDecision, accessReport: september, octoberAccess: october, novemberAccess: november, decemberReading: december, januaryReading: januaryCheck, februaryReading: february, readingYear: year, fallReading: readFallReading(data.fallReading, year)};
+  return {version: 1, asOf: data.asOf, selected: data.selected, checkpoint: data.checkpoint, history, siac: readSiac(data.siac), packetReview: readPacketReview(data.packetReview), boardDecision, accessReport: september, octoberAccess: october, novemberAccess: november, decemberReading: december, januaryReading: januaryCheck, februaryReading: february, readingYear: year, fallReading: readFallReading(data.fallReading, year), scienceCountStatus: readScienceCountStatus(data.scienceCountStatus)};
 }
 
 function validDate(date) {
@@ -519,6 +559,7 @@ function boardPacketDraft(record) {
       "READ-2029-NEXT: Complete. January is the next regular report.",
       "Board request: Receive the update. No vote requested."
     ].join("\n")] : []),
+    ...(record.scienceCountStatus ? [scienceCountBoardUpdate(record.scienceCountStatus)] : []),
     [
       "SIAC context · Separate fictional science case",
       "REC-SCI-01: Staff added participation and makeup access to the reporting plan. The Board requested both reports in the recorded 7–0 decision. The recommendation closed after the committee report-back.",
