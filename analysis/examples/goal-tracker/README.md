@@ -68,3 +68,12 @@ The draft includes one block per district priority and uses only checked distric
 4. Try the reading update with an unverified count. The new draft holds it as **Pending verification**. The ride trial stays a proposal. Use the confirmed meeting record to record an official decision in the packet process.
 
 The saved review models a local handoff. The demo does not sign, certify or publish a packet.
+
+## Record a decision and send work back to staff
+
+1. Save and review the packet as the fictional Superintendent. Then open **Record a Board decision and send work back to staff**. The reviewed draft and decision are separate records.
+2. As the fictional Board Secretary, select **Load the fictional June reading decision** and open the linked meeting record. Compare the date, item, outcome and follow-up. Check the confirmation box and select **Record decision and staff follow-up**.
+3. The staff list now shows **DEMO-READ-01**, the June 23, 2028 item 5 decision, and the **September 15, 2028** deadline for Teaching and Learning to bring reportable school-by-school reading support access counts and barriers to the Superintendent. Save and reopen the practice file to see the same follow-up.
+4. Check that the original reviewed draft is still available and the ride trial still shows **Vote pending**. This demo records the supplied fictional reading decision. The decision remains an open staff follow-up in the demo.
+
+[June practice meeting record](../curriculum-goal-mapping/worked-year.md#board-progress-report-and-decisions) · [Worked reading handoff](../../guides/2027-28-start/tutorial-practice-records.md#reading--demo-read-01)
