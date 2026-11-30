@@ -189,6 +189,7 @@ h1,h2{line-height:1.2}form,section{background:white;border:1px solid #ccd8dd;bor
 <p><a href="README.md#compare-levy-options-and-record-the-vote">Read the fictional finance packet and meeting record</a>.</p>
 <p id="levyStatus" role="status"></p>
 <button type="button" id="loadLevy">Load the fictional levy packet</button>
+<button type="button" id="loadLevyNovember" hidden>Record delivery of the November finance report</button>
 <div id="levyDetails" hidden>
   <pre id="levyPacket" style="white-space: pre-wrap"></pre>
   <div id="levyReview">
@@ -569,13 +570,16 @@ el("closeScienceCount").addEventListener("click", () => {
 function showLevyDecision() {
   const status = record.levyStatus;
   el("loadLevy").disabled = Boolean(status);
+  el("loadLevyNovember").hidden = status !== "recorded";
   el("levyDetails").hidden = !status;
-  el("levyReview").hidden = status !== "draft";
+  el("levyReview").hidden = status !== "draft" && status !== "november-draft";
   el("levyPacket").textContent = status ? levyBoardUpdate(status) : "";
   el("checkedLevy").checked = false;
   el("recordLevy").disabled = true;
   el("levyStatus").textContent = status === "recorded"
     ? "Hold decision recorded. The Superintendent reports back by November 30, 2028."
+    : status === "november-draft" ? "November report delivered. Check the November meeting record before recording its vote."
+    : status === "november-recorded" ? "November hold recorded. The Superintendent reports back by April 9, 2029."
     : status === "draft" ? "Vote pending. Check the fictional meeting record before recording the decision."
     : "Compare the options before loading the packet.";
 }
@@ -584,12 +588,19 @@ el("loadLevy").addEventListener("click", () => {
   record.levyStatus = "draft";
   show();
 });
+el("loadLevyNovember").addEventListener("click", () => {
+  if (record.levyStatus !== "recorded") return;
+  record.levyStatus = "november-draft";
+  show();
+});
 el("checkedLevy").addEventListener("change", () => {
   el("recordLevy").disabled = !el("checkedLevy").checked;
 });
 el("recordLevy").addEventListener("click", () => {
-  if (record.levyStatus !== "draft" || !el("checkedLevy").checked) return;
-  record.levyStatus = "recorded";
+  if (!el("checkedLevy").checked) return;
+  if (record.levyStatus === "draft") record.levyStatus = "recorded";
+  else if (record.levyStatus === "november-draft") record.levyStatus = "november-recorded";
+  else return;
   show();
 });
 function show() {
