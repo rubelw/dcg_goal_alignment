@@ -13,6 +13,8 @@ This is a community planning guide. Confirm the district's goals, forms, and dat
 | Principal | Superintendent brief, school results, and staff assignments | A school goal, teacher supports, and check dates. [Principal steps](principal.md) |
 | Teacher | School goal, teaching assignment, and a starting result | One goal that fits the class, with a target, support, and dates. [Teacher steps](teacher.md) |
 
+Each role page includes a worked reading example. Follow the same goal and see what to bring, what to do, and what to pass on.
+
 ## Set up the year once
 
 Use the [setup sheet and goal record](records.md). The Board secretary, superintendent, district data lead, and designated evaluators each check their part. If a fact is missing, name who will find it and by when. Drafting can continue while a fact is checked. Use the confirmed record before approving a goal or using it in an evaluation.

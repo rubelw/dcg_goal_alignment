@@ -10,6 +10,16 @@ Dallas Center–Grimes Community School District in Iowa is the worked example. 
 
 [Choose your role and start a goal record](analysis/guides/2027-28-start/README.md) · [Open the project wiki](https://github.com/rubelw/dcg_goal_alignment/wiki)
 
+**See what to bring.** Follow one fictional reading goal from the Board meeting to the classroom. Each role page shows a completed example and what to pass on.
+
+| Role | Worked example |
+| --- | --- |
+| School Board | [Review the evidence, record a vote, and ask for a progress check](analysis/guides/2027-28-start/board.md#worked-example--reading) |
+| Superintendent | [Write a short goal brief for principals](analysis/guides/2027-28-start/superintendent.md#worked-example--reading) |
+| Principal | [Set a school target and help teachers plan their work](analysis/guides/2027-28-start/principal.md#worked-example--reading) |
+| Teacher | [Pick a skill, check the result, and show what changed](analysis/guides/2027-28-start/teacher.md#worked-example--reading) |
+
+
 ## Start here
 
 - [Run an annual school district goal-setting cycle](analysis/examples/board-calendar/README.md)
