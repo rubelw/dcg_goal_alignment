@@ -16,6 +16,8 @@ Dallas Center–Grimes Community School District in Iowa is the worked example. 
 
 [Copy a Codex prompt for your job](analysis/guides/2027-28-start/codex-prompts.md#pick-your-role).
 
+[Try the fictional goal tracker](analysis/examples/goal-tracker/README.md). Follow a goal from the Board to the classroom and back.
+
 [See the one-page Board scorecard and copy packet forms](analysis/guides/2027-28-start/board-packet-forms.md).
 
 **[Try one goal from start to finish](analysis/guides/2027-28-start/one-goal-tutorial.md).** Use the fictional September reading case. See what each person brings, saves and passes on.

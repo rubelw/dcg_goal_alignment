@@ -4,6 +4,8 @@
 
 [Copy a Codex prompt for your job](../../../guides/2027-28-start/codex-prompts.md#school-board).
 
+[Try the fictional goal tracker](../../goal-tracker/README.md). Follow a goal from the Board to the classroom and back.
+
 [See the one-page Board scorecard and copy packet forms](../../../guides/2027-28-start/board-packet-forms.md).
 
 1. **Bring:** The superintendent’s [subject coverage report](../coverage.md) and [progress report](../worked-year.md#board-progress-report-and-decisions).

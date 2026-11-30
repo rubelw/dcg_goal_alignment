@@ -4,6 +4,8 @@
 
 Put the **Board scorecard** at the front of the goal section. Use the **agenda item cover** before any detailed attachment. The superintendent checks the numbers and recommendation. The Board secretary checks the agenda item and adds the decision reference after the meeting. Use reportable group counts in the public packet. Keep student records and individual staff reviews in the district’s approved records.
 
+[Try the fictional goal tracker](../../examples/goal-tracker/README.md). Follow a goal from the Board to the classroom and back.
+
 ## One-page Board scorecard
 
 **Fictional January 21, 2028 packet summary.** Use one row per adopted district priority. This practice case has one approved priority. Keep school, classroom, and subject details in staff records.
