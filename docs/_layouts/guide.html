@@ -10,13 +10,24 @@
   <link rel="stylesheet" href="{{ '/guide.css' | relative_url }}">
 </head>
 <body>
-  <header>
-    <nav aria-label="Main"><a href="{{ '/' | relative_url }}">Goal-setting playbook</a> <a href="https://github.com/rubelw/dcg_goal_alignment">GitHub repository</a></nav>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="{{ '/' | relative_url }}">School Goal Playbook</a>
+      <nav aria-label="Main">
+        <a href="{{ '/annual-cycle/' | relative_url }}">School year</a>
+        <a href="{{ '/forms/' | relative_url }}">Forms</a>
+        <a href="{{ '/codex-goal-helper/' | relative_url }}">Codex guide</a>
+      </nav>
+    </div>
   </header>
-  <main>
-    <h1>{{ page.title | escape }}</h1>
+  <main id="main" class="wrap{% unless page.url == "/" %} guide-page{% endunless %}">
+    {% unless page.url == "/" %}<h1>{{ page.title | escape }}</h1>{% endunless %}
     {{ content }}
   </main>
-  <footer>Independent community guide. Practice records are fictional.</footer>
+  <footer class="wrap site-footer">
+    <p>Independent community guide. Practice records are fictional. For real decisions, use your district’s policies and checked numbers.</p>
+    <a href="https://github.com/rubelw/dcg_goal_alignment">GitHub repository</a>
+  </footer>
 </body>
 </html>

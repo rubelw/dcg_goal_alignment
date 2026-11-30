@@ -3,15 +3,57 @@ title: School District Goal-Setting Playbook
 description: Learn how a school board sets district goals, how staff carry them out, and how the Board checks progress.
 permalink: /
 ---
-A step-by-step guide for school boards, superintendents, district staff, principals, and teachers. Start with a long-term vision. Pick one goal for the year. Write down who will help, what you will measure, and when you will check again.
+{% assign examples = 'https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md' %}
+{% assign forms = 'https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#blank-forms-to-copy' %}
 
-This independent guide uses Dallas Center–Grimes Community School District in Iowa as a worked example. Practice goals, motions, votes, and results are fictional. Use your own district’s policies and verified numbers when making real decisions.
+<section class="hero" aria-labelledby="start-title">
+  <div class="hero-copy">
+    <p class="eyebrow">Independent practice guide · Fictional examples</p>
+    <h1 id="start-title">Set one school goal.<br>See if it helped.</h1>
+    <p>Pick a goal, plan the work, and check what changed. Follow a worked example from Dallas Center–Grimes, Iowa.</p>
+    <div class="actions">
+      <a class="button primary" href="{{ examples }}#check-reading-after-access-improves">Follow the reading example</a>
+      <a class="button secondary" href="{{ forms }}">Copy a blank goal card</a>
+    </div>
+  </div>
+  <aside class="example-preview" aria-labelledby="preview-title">
+    <p class="eyebrow">Fictional reading example</p>
+    <h2 id="preview-title">From goal to result</h2>
+    <dl>
+      <div><dt>Practice target</dt><dd>246 of 300 third graders meet the reading mark by June.</dd></div>
+      <div><dt>What teachers tried</dt><dd>Daily practice with unfamiliar two-syllable words.</dd></div>
+      <div><dt>What staff saw</dt><dd><strong>247 of 300</strong> met the mark in June.</dd></div>
+    </dl>
+  </aside>
+</section>
 
-## Start here
+<section class="home-section" aria-labelledby="flow-title">
+  <h2 id="flow-title">How one goal moves through the year</h2>
+  <ol class="flow">
+    <li>Board picks a goal</li>
+    <li>Staff plan the work</li>
+    <li>Teachers try it</li>
+    <li>Staff check results</li>
+    <li>Board reviews</li>
+  </ol>
+  <a href="{{ '/annual-cycle/' | relative_url }}">See the full school year</a>
+</section>
 
-- [Run one year of goal setting and review]({{ '/annual-cycle/' | relative_url }})
-- [See how the School Board does its work]({{ '/board-handbook/' | relative_url }})
-- [Set and review superintendent goals]({{ '/superintendent-review/' | relative_url }})
-- [Take a district goal into schools and classrooms]({{ '/principal-and-teacher-goals/' | relative_url }})
-- [Copy forms for goals, decisions, and check-ins]({{ '/forms/' | relative_url }})
-- [Try the guided Codex conversation]({{ '/codex-goal-helper/' | relative_url }})
+<section class="home-section" aria-labelledby="practice-title">
+  <h2 id="practice-title">Try a practice example</h2>
+  <div class="card-grid">
+    <article><h3><a href="{{ examples }}#review-the-year-and-choose-next-years-reading-goal">Follow a reading goal</a></h3><p>See what teachers changed. Use the June results to plan next year and pass the work to staff.</p></article>
+    <article><h3><a href="{{ examples }}#find-a-missing-science-count">Find a missing science count</a></h3><p>Check who took the task. Write a Board update with two clear counts.</p></article>
+    <article><h3><a href="{{ examples }}#compare-levy-options-and-record-the-vote">Record a levy vote</a></h3><p>Compare two funding choices. Save the vote and assign the next report.</p></article>
+  </div>
+</section>
+
+<section class="home-section" aria-labelledby="roles-title">
+  <h2 id="roles-title">Find your role</h2>
+  <ul class="roles">
+    <li><a href="{{ '/board-handbook/' | relative_url }}">I’m a Board member</a><span>Set direction and check progress.</span></li>
+    <li><a href="{{ '/superintendent-review/' | relative_url }}">I’m a superintendent</a><span>Plan the work and report results.</span></li>
+    <li><a href="{{ '/principal-and-teacher-goals/' | relative_url }}#principal">I’m a principal</a><span>Make a school plan and help teachers.</span></li>
+    <li><a href="{{ '/principal-and-teacher-goals/' | relative_url }}#teacher">I’m a teacher</a><span>Try a lesson and check what students learned.</span></li>
+  </ul>
+</section>
