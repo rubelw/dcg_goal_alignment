@@ -2,6 +2,8 @@
 
 **Independent example for practice.** All case decisions and results are fictional.
 
+[Copy a Codex prompt for your job](../../../guides/2027-28-start/codex-prompts.md#teacher).
+
 1. **Bring:** The [skill for your class](../standards-and-requirements.csv) and one starting check.
 2. **Do:** Write where you teach the skill and what student work shows it. In the practice case, a grade 7 teacher asks students to check two sources. The class starts at 12 of 20 and aims for 15 of 20. If you teach a course alone, ask the principal how to get help checking scores.
 3. **Save and share:** Give the evaluator the goal, work samples, the result, and the next step through the approved district process. The principal uses group results to check the school goal.

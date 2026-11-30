@@ -2,6 +2,8 @@
 
 **Independent example for practice.** All case decisions and results are fictional.
 
+[Copy a Codex prompt for your job](../../../guides/2027-28-start/codex-prompts.md#principal).
+
 1. **Bring:** The district brief and [subject map](../coverage.md). Check that each skill has a teacher, a place it is taught, and a way to check it.
 2. **Do:** Give teachers time, tools, and a date to bring back a result. In the practice case, the Oak View principal helps grade 8 science teachers complete a shared check by February 16. Their March starting result is 80 of 160.
 3. **Save and share:** Send the superintendent group results and a note about help teachers received. Keep individual review records in the district’s approved process.

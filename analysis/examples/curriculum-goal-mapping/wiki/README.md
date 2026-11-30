@@ -2,6 +2,8 @@
 
 **Independent example for practice.** Iowa sources and district site names are real. Plans, targets, actions, votes, and results are fictional. Teaching maps and assessments still need local confirmation.
 
+[Copy a Codex prompt for your job](../../../guides/2027-28-start/codex-prompts.md#pick-your-role).
+
 **[Try one goal from start to finish](../../../guides/2027-28-start/one-goal-tutorial.md).** Use the fictional September reading case. See what each person brings, saves and passes on.
 
 **Choose your role.** Each page shows what to bring, what to do, and who gets the result.

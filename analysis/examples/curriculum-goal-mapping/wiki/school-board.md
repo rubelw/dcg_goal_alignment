@@ -2,6 +2,8 @@
 
 **Independent example for practice.** All case decisions and results are fictional.
 
+[Copy a Codex prompt for your job](../../../guides/2027-28-start/codex-prompts.md#school-board).
+
 1. **Bring:** The superintendent’s [subject coverage report](../coverage.md) and [progress report](../worked-year.md#board-progress-report-and-decisions).
 2. **Do:** Ask what is taught, what is checked, and how students do. In the practice case, reading starts at 225 of 300. The Board sets a June goal of 246 of 300. Science needs a shared check. Keep it on the task list.
 3. **Save and share:** Record the posted decision, the next check date, and who will report back. On June 23, the fictional Board keeps reading practice and asks for reading access by school in September. The secretary sends the action to the superintendent.
