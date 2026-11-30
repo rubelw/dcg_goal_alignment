@@ -1,0 +1,10 @@
+title: School District Goal-Setting Playbook
+description: A practical guide for school boards, superintendents, principals, and teachers.
+url: https://rubelw.github.io
+baseurl: /dcg_goal_alignment
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: guide

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}{% unless page.url == "/" %} | School District Goal-Setting Playbook{% endunless %}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/guide.css' | relative_url }}">
+</head>
+<body>
+  <header>
+    <nav aria-label="Main"><a href="{{ '/' | relative_url }}">Goal-setting playbook</a> <a href="https://github.com/rubelw/dcg_goal_alignment">GitHub repository</a></nav>
+  </header>
+  <main>
+    <h1>{{ page.title | escape }}</h1>
+    {{ content }}
+  </main>
+  <footer>Independent community guide. Practice records are fictional.</footer>
+</body>
+</html>
