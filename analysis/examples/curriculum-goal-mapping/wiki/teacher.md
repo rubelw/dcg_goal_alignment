@@ -1,0 +1,15 @@
+# Wiki draft · Teacher
+
+**Independent example for practice.** All case decisions and results are fictional.
+
+1. **Bring:** The [skill for your class](../standards-and-requirements.csv) and one starting check.
+2. **Do:** Write where you teach the skill and what student work shows it. In the practice case, a grade 7 teacher asks students to check two sources. The class starts at 12 of 20 and aims for 15 of 20. If you teach a course alone, ask the principal how to get help checking scores.
+3. **Save and share:** Give the evaluator the goal, work samples, the result, and the next step through the approved district process. The principal uses group results to check the school goal.
+
+[Follow the singleton French case](../worked-year.md#high-school-singleton-example) · [Copy a goal record](../templates.md#annual-goal)
+
+**Reading handoff:** Use `SCHOOL-READ-01` to start `CLASS-READ-01`. Start with 14 of 20 students and aim for 16 of 20 by June 16. Use short word practice in small groups. At the March 3 check, share what changed with the principal. The group scorecard follows `DEMO-READ-01`.
+
+**Try the October review.** Bring one lesson, one task and the rule you use to score it. Count students who had a score, still need a score and met the mark. Send the principal the group counts and what you’ll teach next. [See a filled classroom form](../middle-school-computer-science-gap-example.md#the-completed-one-page-form) · [Copy the classroom form](../templates.md#program-rule-and-learning-check).
+
+[Back to the wiki start](README.md) · [All blank forms](../templates.md)

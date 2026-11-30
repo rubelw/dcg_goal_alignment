@@ -1,0 +1,15 @@
+# Wiki draft · School Board
+
+**Independent example for practice.** All case decisions and results are fictional.
+
+1. **Bring:** The superintendent’s [subject coverage report](../coverage.md) and [progress report](../worked-year.md#board-progress-report-and-decisions).
+2. **Do:** Ask what is taught, what is checked, and how students do. In the practice case, reading starts at 225 of 300. The Board sets a June goal of 246 of 300. Science needs a shared check. Keep it on the task list.
+3. **Save and share:** Record the posted decision, the next check date, and who will report back. On June 23, the fictional Board keeps reading practice and asks for reading access by school in September. The secretary sends the action to the superintendent.
+
+[See the goals and owners](../worked-year.md#goals-and-owners) · [Copy a Board report](../templates.md#board-progress-report)
+
+**Reading handoff:** On September 17, pass `DEMO-READ-01` and the 7–0 decision to the superintendent. At the January 21 check, 231 of 300 students meet the mark. The checkpoint was 237. Ask how students will get help. On June 16, 249 meet the mark. The target was 246.
+
+**Try the October review.** Bring the group report. Ask which gaps still need help and when staff will report back. Save the request and the next date in the minutes. Give that record to the superintendent. [Read the sample report and minutes](../districtwide-curriculum-review-example.md#superintendent-report-and-sample-minutes).
+
+[Back to the wiki start](README.md) · [All blank forms](../templates.md)
