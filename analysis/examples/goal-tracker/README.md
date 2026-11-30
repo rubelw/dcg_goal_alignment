@@ -175,6 +175,35 @@ In the tracker, select **Load fictional staff handoff**. Check the starting numb
 
 ### Try the same steps with science
 
+**Start here.** Pick your role. Use your line in the table and copy the form below. Then [compare with the filled science records](#compare-with-the-filled-science-records).
+
+| Your role | Bring | Do and save | Give it to |
+| --- | --- | --- | --- |
+| Board member | The practice target and fall counts below | Write one question about learning and one about the five missed tests. Save both for the October 19 discussion. | Superintendent |
+| Superintendent | The Board target, fall counts and questions | Write a short staff handoff. Name who shares the scoring guide, who sets makeup time and when each step is due. Collect group totals for the Board. | Teaching and Learning and principals. Send the district update to the Board. |
+| Principal | The staff handoff and the common task | Check class materials. Set a makeup time. Save the schedule and ask teachers for group totals. | Teachers first, then the superintendent |
+| Teacher | The common task, scoring guide and school plan | Teach students to back a claim with evidence. Save the number tested, number meeting the mark and one change to the next lesson. | Principal |
+
+**Copy one line for each handoff.**
+
+```text
+Goal ID: PRACTICE-SCI-FALL
+My role:
+What I brought:
+What I did:
+What I saved:
+Who gets it next:
+Date:
+```
+
+**Board update to complete.** Use the counts and dates below.
+
+```text
+Of ___ tested students, ___ met the mark.
+Of ___ eligible students, ___ took the task.
+Staff will ___. The next report is on ___.
+```
+
 **Separate fictional practice example · PRACTICE-SCI-FALL.** Suppose the Board sets a grade 5 science target of **78 of 100 tested students** by June 14, 2030. A September 13 common task gives the new group a starting number of **64 of 100 tested**, with **105 eligible**. Staff report the five missing tests as a participation count.
 
 - By September 20, the superintendent gives the science goal and starting report to Teaching and Learning and principals.
@@ -183,6 +212,8 @@ In the tracker, select **Load fictional staff handoff**. Check the starting numb
 - On October 19, the superintendent reports both counts and the makeup plan to the Board. On January 18, 2030, staff bring a comparable task and report both the number tested and the number who met the mark.
 
 **Try it.** Write a staff handoff and a short Board update. Use the same goal ID on both. Say how many students were tested, how many met the mark, and what happens next. Then compare your work with these filled records.
+
+#### Compare with the filled science records
 
 **Filled staff handoff · PRACTICE-SCI-FALL · Fictional**
 
@@ -198,3 +229,5 @@ In the tracker, select **Load fictional staff handoff**. Check the starting numb
 > On the fall science task, 64 of 100 tested fifth graders met the mark. In all, 100 of 105 eligible students took the task. Teachers are practicing how to use evidence to explain a claim, and the principal has set makeup time for the five students who missed the task. The superintendent will report both counts again on January 18, 2030. The June target is 78 of 100 tested. Receive the update. No vote requested.
 
 Use the [science practice records](../../guides/2027-28-start/tutorial-practice-records.md) for a separate example where the starting number still needs to be found.
+
+**Simulated walkthrough.** The Board member asked how students used evidence and when the five students could make up the task. The superintendent assigned scoring support and makeup planning. The principal passed the schedule and materials check to teachers. Teachers sent group counts and a lesson change back to the principal. The superintendent used those records to report **64 of 100 meeting the mark** and **100 of 105 taking the task**. This walkthrough used fictional roles and records.

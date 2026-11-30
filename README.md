@@ -19,7 +19,7 @@ Dallas Center–Grimes Community School District in Iowa is the worked example. 
 [Try the fictional goal tracker](analysis/examples/goal-tracker/README.md). Follow a goal from the Board to the classroom and back. **Apply update** runs checks on screen. **Save practice record** makes a file to hand off.
 
 - [Follow the reading example from Board vote to classroom work and back](analysis/examples/goal-tracker/README.md#put-the-june-reading-decision-to-work-in-october).
-- [Try the same steps with science](analysis/examples/goal-tracker/README.md#try-the-same-steps-with-science). Copy the staff handoff and compare your Board update with the filled example.
+- [Try the same steps with science](analysis/examples/goal-tracker/README.md#try-the-same-steps-with-science). Pick your role, fill in one handoff, then compare your work with the answers.
 
 [See the one-page Board scorecard and copy packet forms](analysis/guides/2027-28-start/board-packet-forms.md).
 
