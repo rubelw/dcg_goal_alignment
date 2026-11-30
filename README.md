@@ -1,8 +1,17 @@
-# DCG school goals
+# School District Goal-Setting Playbook | Dallas Center–Grimes Example
 
-**Community review draft.** The DCG goal-alignment project maintains this guide. It is separate from official district publications. The meetings, votes and future results are practice examples.
+This step-by-step guide helps school boards, superintendents, district staff, principals, and teachers set goals and check their work. Start with a long-term vision. Pick a result for this year. Write down who will do the work, what to check, and when to decide what comes next.
 
-**We want each child to learn and do well.** A goal tells us what we want to get better at. This guide shows how the Dallas Center–Grimes schools can set goals and check how things go.
+Dallas Center–Grimes Community School District in Iowa is the worked example. This is an independent community guide. The practice meetings, votes, and results are fictional. Use your district’s policies and verified numbers for real decisions.
+
+## Start here
+
+- [Run an annual school district goal-setting cycle](analysis/examples/board-calendar/README.md)
+- [Read the draft school board handbook](analysis/guides/dcg-board-handbook.md)
+- [See a complete superintendent goal review](analysis/examples/board-calendar/06-june/superintendent-evaluation-example.md)
+- [Connect principal and teacher goals to the district plan](analysis/examples/teacher-goal-alignment.md)
+- [Copy blank goal and review forms](analysis/guides/live-cycle-working-packet.md)
+- [Run the school goal helper in Codex](analysis/guides/using-the-goal-assistant.md)
 
 ## See the plan at a glance
 
@@ -43,6 +52,7 @@ The schools could ask families what makes it hard to get to school. Then the sch
 | See what to say at a meeting | [Meeting plans by month](analysis/examples/board-calendar/README.md) |
 | Use the forms our schools already have | [How to use the current staff review forms](analysis/guides/integrating-with-current-evaluation.md) |
 | Copy a form to make a plan | [Blank goal and review forms](analysis/guides/live-cycle-working-packet.md) |
+| See how a school goal reaches each classroom | [Principal and teacher goal examples](analysis/examples/teacher-goal-alignment.md) |
 | See a goal from start to end | [Practice cases and forms](analysis/guides/dcg-goal-alignment-playbook.md) |
 | Find a report, a number, or a staff file | [Staff file map](analysis/guides/staff-file-map.md) |
 

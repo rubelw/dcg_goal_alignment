@@ -93,3 +93,7 @@ Use one row per administrator goal:
 - [IASB Superintendent Evaluation: A Guide for Board–Superintendent Teams](https://www.ia-sb.org/docs/default-source/learning-hub/_suptevalfeb25_26-resources.pdf) and [IASB Standards for Effective School Boards](https://www.ia-sb.org/toolbox/standards-for-effective-school-boards) are professional guidance, not law.
 
 For the 25-year vision, legal answers, financial caveats, and unresolved source questions, see [`../../2026-11-open-questions-research-and-25-year-direction.md`](../../research/2026-11-open-questions-research-and-25-year-direction.md). For the current DCG superintendent-goal crosswalk, see [`../08_superintendent_alignment/README.md`](../08_superintendent_alignment/README.md).
+
+## Carry a building goal into the classroom
+
+See the [worked principal and teacher goal example](../../examples/teacher-goal-alignment.md). It follows one Board priority into elementary reading, middle school math and science, and high school math and science. It includes a blank record for an individual teacher goal.
