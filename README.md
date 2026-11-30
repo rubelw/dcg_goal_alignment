@@ -87,15 +87,17 @@ All three examples use made-up results and votes.
 
 ## See the plan at a glance
 
-![School goal steps](analysis/guides/diagrams/school-goal-flow.svg)
+**Independent practice examples · No district affiliation.**
+
+![School goal steps from community input and annual priorities to classroom work and Board review](analysis/guides/diagrams/school-goal-flow.svg)
 
 The [draft 25-year vision](analysis/research/proposed-dcg-board-long-range-goal-framework.md) looks ahead to 2051. A big goal guides the work for years. Each year, the Board picks a step toward it. District and school leaders make a plan for that step. The Board checks what changed.
 
 ### How a meeting fits in
 
-![Board meeting steps](analysis/guides/diagrams/board-meeting-flow.svg)
+![Board meeting paths for a progress report, a request for more facts, or a vote](analysis/guides/diagrams/board-meeting-flow.svg)
 
-Bring the facts. Talk about the choices. Vote when ready, or name who will get the missing facts. Staff report back.
+Bring the facts. Hear a progress report without a vote, ask for more facts, or vote on a posted item. Record who reports back and when.
 
 [Plan a meeting by month](analysis/examples/board-calendar/README.md) · [See how staff check their work](analysis/guides/integrating-with-current-evaluation.md)
 
@@ -142,6 +144,15 @@ Watch a silent Codex chat example. Follow the whole chat as it scrolls. See what
 
 The left side shows who takes part and what they bring. The middle shows the steps and choices. The right side shows what gets saved or sent back for more work. Match the record letters to see where each record gets used again, including next year.
 
+**Read the flow in six steps**
+
+1. Bring community input and a checked starting number.
+2. The Board picks an annual priority, sets the target and dates, and records any vote.
+3. Agree on the superintendent’s work and how the Board will check it.
+4. Pass the priority, goal ID, support, and check date to staff. Principals help teachers carry out the work.
+5. Staff check progress. When students move, show current results, results for students with both scores, and who joined or left.
+6. The Board reviews district results and the superintendent’s work using the agreed evidence. Save any changes and open tasks for the next year.
+
 ![School goal use case with inputs on the left, steps and decisions in the middle, and outputs on the right](analysis/guides/diagrams/codex-simulation-flow.svg)
 
 **How the goals fit.** The Board sets the result it wants. The Board and superintendent agree on what the superintendent will do to help reach it. During the year, the whole Board gives shared feedback at agreed check-ins. In early spring, it gets ready for the formal review. In late spring, it uses student results, evidence of the superintendent’s work, the superintendent’s own reflection, and the agreed criteria to review the work and plan for growth.
@@ -149,6 +160,8 @@ The left side shows who takes part and what they bring. The middle shows the ste
 [See the full superintendent review example](analysis/examples/board-calendar/06-june/superintendent-evaluation-example.md) · [Read the draft Board handbook](analysis/guides/dcg-board-handbook.md#how-to-review-the-superintendent) · [See the IASB review cycle](https://www.ia-sb.org/docs/default-source/learning-hub/_suptevalfeb25_26-resources.pdf#page=3)
 
 **Who takes part?** Students, families, school staff, and the School Improvement Advisory Committee share ideas. The Board president leads meetings, the Board votes, and the secretary keeps the record. The superintendent, district administrators, principals, teachers, and support staff do and check the work. The diagram also shows the roles of evaluators, the committee liaison, local governments, and Codex.
+
+**Independent practice recording · No district affiliation.** The recording follows one fictional reading case. The guide also has a [priority workshop](analysis/guides/2027-28-start/vision-and-annual-goals.md#choose-priorities-when-staff-time-is-tight), a [student roster example](analysis/examples/goal-tracker/README.md#check-progress-when-students-move), a [science count check](analysis/examples/goal-tracker/README.md#find-a-missing-science-count), and a [levy decision](analysis/examples/goal-tracker/README.md#compare-levy-options-and-record-the-vote).
 
 [![Looping video of the full fictional goal helper simulation](analysis/examples/media/goal-helper-loop.webp)](analysis/examples/media/goal-helper-simulation.mp4)
 

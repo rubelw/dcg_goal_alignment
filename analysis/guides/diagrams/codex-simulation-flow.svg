@@ -54,20 +54,20 @@
 <line x1="295" y1="437" x2="333" y2="437" stroke="#426389" stroke-width="2.5"/><polygon points="333,437 326,433 326,441" fill="#426389"/>
 <rect x="24" y="604" width="269" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
 <text x="38" y="630" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">A + B + choices and tradeoffs</text>
-<text x="38" y="654" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">The superintendent brings an annual</text>
-<text x="38" y="676" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">target, costs, service effects, and</text>
-<text x="38" y="698" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">a response to community and SIAC</text>
-<text x="38" y="720" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">input.</text>
+<text x="38" y="654" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">The superintendent brings choices,</text>
+<text x="38" y="676" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">annual targets, costs, and effects on</text>
+<text x="38" y="698" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">services, plus a reply to community</text>
+<text x="38" y="720" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">and SIAC input.</text>
 <rect x="789" y="604" width="287" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
 <text x="803" y="630" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">C · Board decision</text>
-<text x="803" y="654" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">The secretary saves the exact motion</text>
+<text x="803" y="654" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Save the goal ID, priority, motion,</text>
 <text x="803" y="676" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">and vote. Approved: use C in Step 4.</text>
 <text x="803" y="698" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Deferred or revised: update the</text>
 <text x="803" y="720" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">proposal and return to Step 3.</text>
 <path d="M540 604L744 657L540 710L336 657Z" fill="#fff1d6" stroke="#9a6925" stroke-width="2"/>
 <text x="540" y="664" font-size="17" fill="#17335a" font-weight="700" text-anchor="middle">3. Does the Board approve the goal?</text>
-<text x="540" y="729" font-size="14" fill="#17335a" font-weight="400" text-anchor="middle">The president leads discussion. Members weigh the</text>
-<text x="540" y="751" font-size="14" fill="#17335a" font-weight="400" text-anchor="middle">evidence and tradeoffs, then vote on posted action.</text>
+<text x="540" y="729" font-size="14" fill="#17335a" font-weight="400" text-anchor="middle">The Board picks an annual priority, target, and checks.</text>
+<text x="540" y="751" font-size="14" fill="#17335a" font-weight="400" text-anchor="middle">Members weigh trade-offs and vote on posted action.</text>
 <line x1="745" y1="657" x2="786" y2="657" stroke="#426389" stroke-width="2.5"/><polygon points="786,657 779,653 779,661" fill="#426389"/>
 <text x="765" y="647" font-size="13" fill="#17335a" font-weight="700" text-anchor="middle">Deferred</text>
 <line x1="540" y1="788" x2="540" y2="821" stroke="#426389" stroke-width="2.5"/><polygon points="540,821 536,814 544,814" fill="#426389"/>
@@ -99,9 +99,9 @@
 <text x="38" y="1138" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">what support they need.</text>
 <rect x="789" y="1044" width="287" height="174" rx="12" fill="#ffffff" stroke="#b8cbe0"/>
 <text x="803" y="1070" font-size="15" fill="#17335a" font-weight="700" text-anchor="start">E · Staff assignments</text>
-<text x="803" y="1094" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Save each owner, action, due date,</text>
-<text x="803" y="1116" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">and expected evidence. Bring</text>
-<text x="803" y="1138" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">completed work and group results to</text>
+<text x="803" y="1094" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Keep the priority and goal ID with</text>
+<text x="803" y="1116" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">each owner, task, support, and date.</text>
+<text x="803" y="1138" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Bring work and group results to</text>
 <text x="803" y="1160" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">Step 6.</text>
 <rect x="347" y="1044" width="386" height="164" rx="12" fill="#e3effc" stroke="#9cb8d6"/>
 <text x="540" y="1073" font-size="19" fill="#17335a" font-weight="700" text-anchor="middle">5. Plan and do the work</text>
@@ -124,8 +124,8 @@
 <text x="803" y="1358" font-size="15" fill="#17335a" font-weight="400" text-anchor="start">owner, and due date. Repeat Step 6.</text>
 <path d="M540 1264L744 1317L540 1370L336 1317Z" fill="#fff1d6" stroke="#9a6925" stroke-width="2"/>
 <text x="540" y="1324" font-size="17" fill="#17335a" font-weight="700" text-anchor="middle">6. Can the Board judge progress?</text>
-<text x="540" y="1389" font-size="14" fill="#17335a" font-weight="400" text-anchor="middle">Compare the new evidence with the measure,</text>
-<text x="540" y="1411" font-size="14" fill="#17335a" font-weight="400" text-anchor="middle">population, and review plan agreed in Step 4.</text>
+<text x="540" y="1389" font-size="14" fill="#17335a" font-weight="400" text-anchor="middle">Use agreed rules for who counts. When students move,</text>
+<text x="540" y="1411" font-size="14" fill="#17335a" font-weight="400" text-anchor="middle">show current results, same-student results, and moves.</text>
 <line x1="745" y1="1317" x2="786" y2="1317" stroke="#426389" stroke-width="2.5"/><polygon points="786,1317 779,1313 779,1321" fill="#426389"/>
 <text x="765" y="1307" font-size="13" fill="#17335a" font-weight="700" text-anchor="middle">No</text>
 <line x1="540" y1="1448" x2="540" y2="1481" stroke="#426389" stroke-width="2.5"/><polygon points="540,1481 536,1474 544,1474" fill="#426389"/>
