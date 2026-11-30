@@ -4,6 +4,8 @@
 
 **Follow one goal ID: `DEMO-READ-01`.** Keep it on each record. Staff can add their own IDs for the work they lead. Plan to leave each step with one record to give the next person.
 
+[Copy a Codex prompt for your job](codex-prompts.md#what-do-you-need-to-do).
+
 [See the filled reading and science records](tutorial-practice-records.md). Compare them with what you saved. For votes, use the decision reference and copy exact wording only when the source gives it.
 
 [1. Pick a priority](#1-pick-a-priority) · [2. Write the goal](#2-write-the-goal) · [3. Record the decision](#3-record-the-decision) · [4. Plan the school and class work](#4-plan-the-school-and-class-work) · [5. Check and adjust](#5-check-and-adjust) · [6. Close the year](#6-close-the-year)

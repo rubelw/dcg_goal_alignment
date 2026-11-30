@@ -2,6 +2,8 @@
 
 **Independent example for practice.** All case decisions and results are fictional.
 
+[Copy a Codex prompt for your job](../../../guides/2027-28-start/codex-prompts.md#superintendent).
+
 1. **Bring:** The [Board decision and coverage gaps](../worked-year.md#board-progress-report-and-decisions).
 2. **Do:** Give principals a target, support, and dates. In the practice case, send the third-grade target of 246 of 300 and protect time for reading help. For grade 7 technology, give staff shared scoring time when the January result is 64 of 100 against 68 of 100.
 3. **Save and share:** Send principals the brief and check dates. Give the Board group results and the support provided. Assign the September reading access report.

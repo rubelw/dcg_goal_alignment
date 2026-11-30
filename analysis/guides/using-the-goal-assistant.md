@@ -12,6 +12,8 @@ Open this project in Codex. Paste this into the chat:
 
 Answer each question in chat. Say **save here** when you want to stop. To continue in a new chat, give Codex the saved session file and say **resume this goal**. The next person can use the same file.
 
+[Copy a Codex prompt for your job](2027-28-start/codex-prompts.md#pick-your-role).
+
 ## Practice one goal in Codex
 
 Open the [September reading tutorial](2027-28-start/one-goal-tutorial.md) and say:
