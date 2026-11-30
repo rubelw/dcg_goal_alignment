@@ -1,5 +1,7 @@
 # Set your 2027–28 school goals
 
+[Read the fictional 2051 vision and annual goals for all four roles](vision-and-annual-goals.md) · [See the map by subject](goals-by-subject.md)
+
 **Independent example for practice. Official district documents and decisions are available from the district.**
 
 Pick your role. Bring one goal to your first meeting. Leave with a plan that says who will help, what to check, and when to check again.
