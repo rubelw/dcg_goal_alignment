@@ -31,3 +31,5 @@ Use the [monthly meeting calendar](../../examples/board-calendar/README.md) for 
 ## Try it with one goal
 
 Use the [first handoff walkthrough](first-handoff.md) with a superintendent, principal, and teacher. It shows where a public starting number can help and where local records are needed. For more examples, [find goals by school and assignment](../../examples/districtwide-goal-alignment/README.md).
+
+[Check Iowa law, IASB guidance, and archived DCG policies](rules-and-guidance.md).

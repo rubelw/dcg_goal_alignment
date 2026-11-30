@@ -20,6 +20,8 @@ Dallas Center–Grimes Community School District in Iowa is the worked example. 
 | Teacher | [Pick a skill, check the result, and show what changed](analysis/guides/2027-28-start/teacher.md#worked-example--reading) |
 
 
+[See the Iowa laws, IASB guidance, and DCG policies behind these examples](analysis/guides/2027-28-start/rules-and-guidance.md).
+
 ## Start here
 
 - [Run an annual school district goal-setting cycle](analysis/examples/board-calendar/README.md)
