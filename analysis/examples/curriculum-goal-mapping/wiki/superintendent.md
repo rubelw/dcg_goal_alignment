@@ -1,6 +1,6 @@
 # Wiki draft · Superintendent
 
-**Independent example for practice.** All case decisions and results are fictional.
+**Independent practice guide. No affiliation with Dallas Center–Grimes Community School District.** All case decisions and results are fictional.
 
 [Start the science practice](../../goal-tracker/README.md#try-the-same-steps-with-science). Turn the Board target and fall count into clear staff assignments. Use your line in the table and copy the handoff form.
 

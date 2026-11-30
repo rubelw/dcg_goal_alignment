@@ -8,9 +8,9 @@ permalink: /
 
 <section class="hero" aria-labelledby="start-title">
   <div class="hero-copy">
-    <p class="eyebrow">Independent practice guide · Fictional examples</p>
+    <p class="eyebrow">Independent guide · No district affiliation</p>
     <h1 id="start-title">Set one school goal.<br>See if it helped.</h1>
-    <p>Pick a goal, plan the work, and check what changed. Follow a worked example from Dallas Center–Grimes, Iowa.</p>
+    <p>Pick a goal, plan the work, and check what changed. Follow a fictional example using Dallas Center–Grimes, Iowa.</p>
     <div class="actions">
       <a class="button primary" href="{{ '/reading-example/' | relative_url }}">Follow the reading example</a>
       <a class="button secondary" href="{{ forms }}">Copy a blank goal card</a>

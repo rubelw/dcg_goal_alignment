@@ -1,12 +1,12 @@
 # Help improve the school goal guide
 
-This public project shows how Dallas Center–Grimes schools could set goals and check their work. It is a community guide. The district’s official decisions are recorded through its Board process.
+This independent community project uses Dallas Center–Grimes Community School District as a practice example. It has no affiliation with the district. GitHub Issues and pull requests here are for feedback on this guide, its examples, and its draft proposals.
 
 ## Report a problem
 
 Open a [GitHub Issue](https://github.com/rubelw/dcg_goal_alignment/issues/new). Link to the page or step, say what you expected, and explain what was confusing, wrong, or missing. For example, “Step 7 could say who sets the next check date when a goal falls behind.”
 
-Issues, pull requests, and commits are public. Use public sources and group results. Keep private student, family, and personnel details out of the repository and its public conversations. Use the district’s usual channels for individual concerns or formal public comment. [DCG School Board](https://dcgschools.com/school-board/).
+Issues, pull requests, and commits are public. Use public sources and group results. Keep private student, family, and personnel details out of the repository and its public conversations.
 
 ## Propose an edit
 
@@ -22,4 +22,4 @@ Issues, pull requests, and commits are public. Use public sources and group resu
 
 A merge publishes a change to this guide. For a change to official district policy or procedure, link the proposal to the district’s process and cite the official decision if one is made. Board deliberation and official votes follow the applicable meeting process. [Iowa Code Chapter 21](https://www.legis.iowa.gov/docs/code/2026/21.pdf).
 
-For a policy idea, use the [DCG policy workspace](policies/README.md) to find the source, draft wording, and track the district’s response.
+For a policy idea, use the [DCG policy workspace](policies/README.md) to find the source and draft wording. Cite a published district decision if one becomes available.

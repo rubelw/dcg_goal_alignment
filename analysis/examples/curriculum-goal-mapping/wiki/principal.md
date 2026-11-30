@@ -1,6 +1,6 @@
 # Wiki draft · Principal
 
-**Independent example for practice.** All case decisions and results are fictional.
+**Independent practice guide. No affiliation with Dallas Center–Grimes Community School District.** All case decisions and results are fictional.
 
 [Start the science practice](../../goal-tracker/README.md#try-the-same-steps-with-science). Use the staff handoff to check class materials and set a makeup time. Use your line in the table and copy the handoff form.
 
