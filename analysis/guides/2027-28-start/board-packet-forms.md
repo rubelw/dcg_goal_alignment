@@ -29,6 +29,25 @@ The Board monitors district goals. The superintendent leads staff work and bring
 | Review progress | [Board scorecard](#one-page-board-scorecard). Add a [progress report](#3-progress-report) when more detail will help. |
 | Review the year and plan what comes next | [Year-end report and follow-up list](#4-year-end-report-and-follow-up-list). Add a decision sheet if a vote is planned. |
 
+## Review a priority when the evidence changes
+
+**Fictional reading example · DEMO-READ-01.** Use this short review beside the Board scorecard. The January check changed the support. The June decision kept the support and asked a new question about access.
+
+| Review | Priority before | Evidence | Decision or direction | What changes for staff | Next check |
+| --- | --- | --- | --- | --- | --- |
+| [January 21, 2028](#january-21-2028--progress-packet) | Focus this year | **231 of 300** met the reading mark. The checkpoint was **237 of 300**. | Keep reading as a focus and review the staff response. This was a progress discussion with no vote. | Teachers move small-group word practice earlier. Principals make time for it. The superintendent reports how it is going. | **March 3, 2028** · Superintendent brings a comparable district reading result and an update on support and participation. |
+| [June 23, 2028](#june-23-2028--decision-packet) | Focus this year | **249 of 300** met the mark on June 16, above the **246 of 300** target. Families asked for help during the school day. Staff still needed to check access by school. | Keep school-day reading help and ask who can attend. Fictional item 5 passed **7–0**. | Teaching and Learning gathers group access counts and barriers by school. The superintendent shares reportable results with the Board. | **September 15, 2028** · Teaching and Learning brings the access report to the superintendent. |
+
+The priority label describes the example. The June vote covers continued help and an access report. A Board can also give a priority more attention or return it to regular checks. Record the evidence, staff work, and next date for whichever choice it makes.
+
+### Copy a blank priority review
+
+- **Goal ID, review date, and priority before the review:**
+- **Evidence:** Target or checkpoint, result, group, date, and source.
+- **Decision or direction:** Keep the focus, give it more attention, or return it to regular checks. Say why. Record the motion and vote reference if there was formal action.
+- **What changes for staff:** Who will do what, and what support will they have?
+- **Next check:** Who brings the evidence, to whom, and by when?
+
 ## Agenda item cover
 
 **Blank.** Meeting date and item number: __. Goal ID and title: __. Item type (discussion, report or action): __. What the Board is asked to do: __. Presenter: __. Attachments: __.

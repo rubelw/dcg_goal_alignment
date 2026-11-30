@@ -71,3 +71,5 @@ The Board sets the result. The superintendent plans district support. The princi
 The three reading counts come from different checks. Keep each with its own group and measure. The Board sees the district count and the staff response. The principal and teachers use school and class results to plan help. The priority label helps decide where to spend time and when to check progress. Use the district’s approved process for formal staff evaluation.
 
 [Copy the goal card and scorecard](board-packet-forms.md#blank-forms-to-copy) · [Follow the tracker goal chain](../../examples/goal-tracker/README.md#follow-the-reading-goal) · [See the science handoff](../../examples/goal-tracker/README.md#try-the-same-steps-with-science) · [See the levy decision](../../examples/goal-tracker/README.md#compare-levy-options-and-record-the-vote)
+
+[See how new evidence changed the reading work in January and June](board-packet-forms.md#review-a-priority-when-the-evidence-changes). Copy the blank review to use with your own scorecard.
