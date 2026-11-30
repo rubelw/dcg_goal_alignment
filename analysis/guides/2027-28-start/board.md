@@ -1,5 +1,7 @@
 # School Board · Pick a goal and check progress
 
+Pick the annual focus. Record what support it gets and when the Board will see results. [Follow the fictional reading handoff](vision-and-annual-goals.md#trace-the-reading-priority-to-the-classroom-and-back).
+
 **Independent example for practice.** The district provides official goals, forms, and decisions.
 
 **Your job:** Pick the result the district should work toward. Ask the superintendent to show what changed.

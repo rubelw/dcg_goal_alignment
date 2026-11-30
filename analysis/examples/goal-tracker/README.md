@@ -6,6 +6,8 @@
 
 ## Follow the reading goal
 
+**Focus this year.** In this practice case, the reading priority gives staff protected time for help and gives the Board dated progress checks. [See how the priority carries through each role](../../guides/2027-28-start/vision-and-annual-goals.md#trace-the-reading-priority-to-the-classroom-and-back).
+
 1. Find **DEMO-READ-01** at the top of the goal chain. **DS-READ** links the superintendent's plan to it. **TL-READ** provides staff support. Follow **SCHOOL-READ-01** to **CLASS-READ-01**.
 2. Select **CLASS-READ-01** and run the checks. The class result is **14 of 20** against **15**. The staff list assigns the teaching response to the teacher and the support check to the principal. Enter a checked fictional result with its source at the March 3 checkpoint to clear that follow-up. The school result remains **74 of 90**, and the Board result remains **231 of 300**.
 3. Change the class group count or clear **Same measure and comparable group**. The tracker asks the Data Analyst to check whether the results can be compared. Try clearing the source or the human review box on the district reading row. The Board result shows **Pending verification**.
@@ -206,7 +208,7 @@ Of ___ eligible students, ___ took the task.
 Staff will ___. The next report is on ___.
 ```
 
-**Separate fictional practice example · PRACTICE-SCI-FALL.** Suppose the Board sets a grade 5 science target of **78 of 100 tested students** by June 14, 2030. A September 13 common task gives the new group a starting number of **64 of 100 tested**, with **105 eligible**. Staff report the five missing tests as a participation count.
+**Separate fictional practice example · PRACTICE-SCI-FALL.** **Watch closely.** Suppose the Board sets a grade 5 science target of **78 of 100 tested students** by June 14, 2030. A September 13 common task gives the new group a starting number of **64 of 100 tested**, with **105 eligible**. Staff report the five missing tests as a participation count.
 
 - By September 20, the superintendent gives the science goal and starting report to Teaching and Learning and principals.
 - By September 27, Teaching and Learning shares a common scoring guide for explaining a claim with evidence. Teachers can ask for help scoring sample work directly.
@@ -251,7 +253,7 @@ Use the [science practice records](../../guides/2027-28-start/tutorial-practice-
 
 **One-page Board packet · April 10, 2028 · Fictional practice.** Use the [completed finance review and meeting record](../annual-cycles/dcg-example-2027-28-year-end-and-2028-29-goals.md#april-10--levy-and-funding-review).
 
-**Choice for 2028–29.** Start the levy change in phases or hold for another year. The proposed phase starts with $3 million in annual pressure and $2.2 million in recurring offsets. At full implementation, pressure rises to $5 million. That leaves an annual base gap of **$800,000 at entry** or **$2.8 million at full implementation**.
+**Review before deciding · Choice for 2028–29.** Start the levy change in phases or hold for another year. The proposed phase starts with $3 million in annual pressure and $2.2 million in recurring offsets. At full implementation, pressure rises to $5 million. That leaves an annual base gap of **$800,000 at entry** or **$2.8 million at full implementation**.
 
 | Enrollment | Hold · annual gap or surplus | Hold · reserve after years 1 and 2 | Phase · annual entry gap | Phase · reserve after years 1 and 2 |
 | --- | --- | --- | --- | --- |

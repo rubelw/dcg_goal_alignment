@@ -9,7 +9,7 @@ permalink: /reading-example/
 
 ## 1. The Board picks a goal
 
-The Board kept reading help in place and asked staff to check who could attend. The practice plan for 2028–29 carried forward a target of **246 of 300** third graders meeting the reading mark by June. The superintendent used that target to plan the year’s work.
+**Focus this year.** The Board kept reading help in place and asked staff to check who could attend. The practice plan for 2028–29 carried forward a target of **246 of 300** third graders meeting the reading mark by June. The superintendent used that target to plan the year’s work.
 
 - **Bring:** The prior June reading result and the Board decision.
 - **Save:** A goal card with the target, dates, and who does the work.
@@ -48,6 +48,7 @@ The fictional Board voted **7–0** to keep third-grade reading as a priority. I
       <dt>Goal and group</dt><dd>___</dd>
       <dt>Starting number and source</dt><dd>___</dd>
       <dt>Target and date</dt><dd>___</dd>
+      <dt>Annual priority and staff support</dt><dd>___</dd>
       <dt>Who leads the work</dt><dd>___</dd>
       <dt>First check</dt><dd>___</dd>
     </dl>
@@ -58,6 +59,7 @@ The fictional Board voted **7–0** to keep third-grade reading as a priority. I
       <dt>Goal and group</dt><dd>DEMO-READ-01 · District grade 3 reading</dd>
       <dt>Starting number and source</dt><dd>Confirm the new group’s starting number. The prior June result was 249 of 300 in the practice reading record.</dd>
       <dt>Target and date</dt><dd>246 of 300 meet the mark by June 15, 2029.</dd>
+      <dt>Annual priority and staff support</dt><dd>Focus this year. Protect school-day reading help and check progress with the Board.</dd>
       <dt>Who leads the work</dt><dd>Superintendent, with principals and Teaching and Learning.</dd>
       <dt>First reading check shown</dt><dd>December 8, 2028. Compare district results with the 240 of 300 checkpoint.</dd>
     </dl>

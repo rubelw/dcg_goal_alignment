@@ -28,6 +28,8 @@ All three examples use made-up results and votes.
 
 [Check progress when students move](analysis/examples/goal-tracker/README.md#check-progress-when-students-move). Try a fictional roster change with the blank progress report.
 
+[Pick annual priorities and pass them on](analysis/guides/2027-28-start/vision-and-annual-goals.md#pick-annual-priorities-and-pass-them-on). See how a Board priority changes staff work and what the Board checks.
+
 [See the one-page Board scorecard and copy packet forms](analysis/guides/2027-28-start/board-packet-forms.md).
 
 **[Try one goal from start to finish](analysis/guides/2027-28-start/one-goal-tutorial.md).** Use the fictional September reading case. See what each person brings, saves and passes on.

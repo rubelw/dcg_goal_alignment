@@ -1,5 +1,7 @@
 # Superintendent · Give schools a clear plan
 
+Carry the Board priority and goal ID into staff assignments. Say what support and checks it calls for. [Follow the fictional reading handoff](vision-and-annual-goals.md#trace-the-reading-priority-to-the-classroom-and-back).
+
 **Independent example for practice.** The district provides official goals, forms, and decisions.
 
 **Your job:** Turn the Board’s goal into work schools can do. Give schools support and show the Board what changed.
