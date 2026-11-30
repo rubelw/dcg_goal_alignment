@@ -6,6 +6,8 @@ Choose the month or the step you need. This July–June example is a planning ai
 
 For the main tutorial, use the separate [September 2027 reading case](../../guides/2027-28-start/one-goal-tutorial.md). The February approval in this calendar belongs to the first-cycle rehearsal.
 
+[Copy Board packet forms and see filled examples](../../guides/2027-28-start/board-packet-forms.md).
+
 Use the [evaluation integration guide](../../guides/integrating-with-current-evaluation.md) and the [fictional SIAC input packet](siac-example.md).
 
 Use the [annual cycle tracker](annual-cycle-tracker.md) to assign owners and dates and carry outputs from one session to the next.
