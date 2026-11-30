@@ -1,34 +1,26 @@
-# Teacher · Pick a goal that fits your class
+# Teacher · Set one classroom goal
 
-**Independent example for practice. Official district documents and decisions are available from the district.**
+**Independent example for practice.** The district provides official goals, forms, and decisions.
 
-1. **Bring:** your school goal, your teaching assignment, and one starting check from your class or service group.
-2. **Pick a skill you can teach.** Write what students will do, what you will try, and what evidence will show improvement.
-3. **Agree on the plan.** Check the measure, target, dates, and support with your evaluator. For a career teacher’s growth plan, connect the goal to the Iowa Teaching Standards and school and district learning goals. Confirm the evaluator, form, criterion, and review cycle.
-4. **Check again.** Bring a comparable result and explain what you changed. Name the help you need and the date of the next check.
+**Your job:** Pick one skill that fits your school goal. Teach it. Check how students do.
 
-| If you teach… | Try this |
-| --- | --- |
-| A grade-level class | Pick one skill, such as reading words with a common sound pattern. |
-| A subject or elective | Use a task from the course, such as explaining a math step or using evidence in a lab. |
-| A one-term class | Check at the start, middle, and end of the term. |
-| At more than one school | Keep the school groups and starting numbers clear. Agree who reviews the work. |
-| A specialized or small group | Use an appropriate progress check and approved supports. Keep identifiable results in district records. |
-| A course taught by you alone | Ask the principal for an approved reviewer or shared scoring examples. |
+## What to do
 
-[Copy a goal record](records.md) · [See the worked French teacher review](../../examples/districtwide-goal-alignment/high-school-singleton-goals.md#worked-review-for-a-singleton-french-teacher)
+1. **Bring two things:** Your school goal and one class result that shows how students do now. If you need a starting check, ask the principal for one.
+2. **Write one goal:** “By ___, I want ___ students to be able to ___.” Write what you will teach. Agree with your reviewer on the check you will use, when to meet, and what help you need.
+3. **Teach and check:** Use the same skill and scoring rule. At each meeting, bring the new count, what you tried, and what you will do next.
+
+**Give your reviewer:** Your goal record and the agreed evidence. Keep student work and individual feedback in the district’s approved records.
 
 ## Worked example · Reading
 
-**Fictional practice · CLASS-READ-01 → SCHOOL-READ-01 → DEMO-READ-01.** All classroom scores are made up.
+**Fictional practice · CLASS-READ-01 → SCHOOL-READ-01.**
 
-| Step | What to bring or do |
-| --- | --- |
-| Bring | The principal’s school goal, the third-grade assignment, and the fall common reading check. **14 of 20** students meet the agreed word-reading standard. |
-| Pick a skill and a plan | Teach students to use taught word sounds and parts to read new words. Use short small-group practice and the common word list. |
-| Agree on the plan | Set a January checkpoint of **15 of 20** and a June target of **16 of 20**. The principal provides time and the common check. Agree on what counts as meeting the standard and where to store student work. |
-| Check again | January: **14 of 20**, one below the checkpoint. Move practice to the first support block with the principal’s help. March 3: **15 of 20**. June: **16 of 20**, meeting the target. Share the result and teaching change with the evaluator. |
+- **Start:** 14 of 20 students can read new words with the sound patterns we taught.
+- **Goal:** By June 16, 2028, 16 of 20 can do it. At the January 21 check, aim for 15 of 20.
+- **Teach:** Give short, small-group lessons using the common word list. The principal sets aside time.
+- **Check:** January was 14 of 20. Move practice earlier in the day and check again. March 3 was 15 of 20. June was 16 of 20.
 
-**Pass on:** In the approved staff record, give the evaluator the goal ID, comparable results, the teaching change, and the support you received. The principal uses safe group results for school reporting. [Copy the goal record](records.md)
+**Use your own subject.** A math teacher could check how students explain an answer. A science teacher could check how students use data to support an idea. If you teach a class alone, ask the principal who can help check your scoring.
 
-[Check Iowa law, IASB guidance, and archived DCG policies](rules-and-guidance.md).
+[Copy the goal record](records.md) · [See goal examples by subject and school](../../examples/districtwide-goal-alignment/README.md) · [Check Iowa and district review rules](rules-and-guidance.md)
