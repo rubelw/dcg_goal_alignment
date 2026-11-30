@@ -1,6 +1,6 @@
 # Wiki Home draft · Map what students learn and set goals
 
-**Independent example for practice.** Iowa sources and district site names are real. Plans, targets, actions, votes, and results are fictional. Teaching maps and assessments still need local confirmation.
+**Independent practice guide. No affiliation with Dallas Center–Grimes Community School District.** Iowa sources and district site names are real. Plans, targets, actions, votes, and results are fictional. Teaching maps and assessments still need local confirmation.
 
 ## Pick a practice example
 

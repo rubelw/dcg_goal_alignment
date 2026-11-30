@@ -1,6 +1,6 @@
 # Wiki draft · School Board
 
-**Independent example for practice.** All case decisions and results are fictional.
+**Independent practice guide. No affiliation with Dallas Center–Grimes Community School District.** All case decisions and results are fictional.
 
 [Start the science practice](../../goal-tracker/README.md#try-the-same-steps-with-science). Write one question about learning and one about the students who missed the task. Use your line in the table and copy the handoff form.
 

@@ -1,6 +1,6 @@
-# DCG policy workspace
+# Community workspace for DCG policy ideas
 
-Read a policy, suggest a change, and see what happens to the idea. This workspace is a community project. The district publishes its official policy manual and meeting records through its School Board page.
+Use public policy copies to discuss and draft ideas. This independent workspace has no affiliation with Dallas Center–Grimes Community School District. GitHub posts are contributions to this project. The district’s policy manual is linked as a source.
 
 [Find a Markdown copy](snapshot/README.md) · [Open the official policy manual](https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36031143) · [Use the Codex prompt](community-proposal-prompt.md) · [Copy the proposal form](proposal-template.md) · [See a practice proposal](proposals/example-103-progress-update.md)
 
