@@ -120,6 +120,28 @@ h1,h2{line-height:1.2}form,section{background:white;border:1px solid #ccd8dd;bor
 </div>
 <p id="novemberBoard" hidden></p>
 </section>
+<section>
+<h2>Check reading after access improves</h2>
+<p id="decemberStatus" role="status"></p>
+<button type="button" id="enterDecember">Enter fictional December reading check</button>
+<div id="decemberDetails" hidden>
+  <p id="decemberSource"></p>
+  <p id="decemberEvidence"></p>
+  <label><input type="checkbox" id="checkedDecember"> Superintendent checked the result, target and staff response.</label>
+  <button type="button" id="closeDecember" disabled>Confirm reading check and assign follow-up</button>
+</div>
+<p id="decemberBoard" hidden>December Board update ready. Ask what changed and receive the update. No vote requested.</p>
+</section>
+<section>
+<h2>See if reading improves in January</h2>
+<p id="januaryReadingStatus" role="status"></p>
+<button type="button" id="enterJanuaryReading">Enter fictional January reading check</button>
+<div id="januaryReadingDetails" hidden>
+  <p id="januaryReadingEvidence"></p>
+  <label><input type="checkbox" id="checkedJanuaryReading"> Superintendent checked both results, the staff response and the next check.</label>
+  <button type="button" id="closeJanuaryReading" disabled>Complete December reading action</button>
+</div>
+</section>
 <script src="tracker.js"></script>
 <script>
 const el = id => document.getElementById(id);
@@ -318,6 +340,61 @@ el("closeNovember").addEventListener("click", () => {
   record.novemberAccess.reviewed = true;
   show();
 });
+function showDecember() {
+  const report = record.decemberReading;
+  el("enterDecember").disabled = !record.novemberAccess?.reviewed || Boolean(report);
+  el("decemberDetails").hidden = !report;
+  el("decemberStatus").textContent = report?.reviewed
+    ? (record.januaryReading?.reviewed ? "December follow-up complete. See the January check below."
+      : "Reading follow-up assigned. The access action stays closed.")
+    : report ? "Reading check awaits Superintendent review."
+    : "Close the November access action first.";
+  el("checkedDecember").checked = Boolean(report?.reviewed);
+  el("checkedDecember").disabled = Boolean(report?.reviewed);
+  el("closeDecember").disabled = true;
+  el("decemberBoard").hidden = !report?.reviewed;
+}
+el("decemberSource").textContent = decemberReading.date + " · " + decemberReading.source;
+el("decemberEvidence").textContent = decemberReadingSummary();
+el("enterDecember").addEventListener("click", () => {
+  if (!record.novemberAccess?.reviewed || record.decemberReading) return;
+  record.decemberReading = {id: decemberReading.id, reviewed: false};
+  show();
+});
+el("checkedDecember").addEventListener("change", () => {
+  el("closeDecember").disabled = !el("checkedDecember").checked;
+});
+el("closeDecember").addEventListener("click", () => {
+  if (!record.decemberReading || !el("checkedDecember").checked || record.decemberReading.reviewed) return;
+  record.decemberReading.reviewed = true;
+  show();
+});
+function showJanuaryReading() {
+  const report = record.januaryReading;
+  el("enterJanuaryReading").disabled = !record.decemberReading?.reviewed || Boolean(report);
+  el("januaryReadingDetails").hidden = !report;
+  el("januaryReadingStatus").textContent = report?.reviewed
+    ? "READ-DEC-NEXT complete. Copy the Board packet to see the update."
+    : report ? "January evidence awaits Superintendent review."
+    : "Confirm the December reading check first.";
+  el("checkedJanuaryReading").checked = Boolean(report?.reviewed);
+  el("checkedJanuaryReading").disabled = Boolean(report?.reviewed);
+  el("closeJanuaryReading").disabled = true;
+}
+el("januaryReadingEvidence").textContent = januaryReading.date + " · " + januaryReading.source + ". " + januaryReadingSummary();
+el("enterJanuaryReading").addEventListener("click", () => {
+  if (!record.decemberReading?.reviewed || record.januaryReading) return;
+  record.januaryReading = {id: januaryReading.id, reviewed: false};
+  show();
+});
+el("checkedJanuaryReading").addEventListener("change", () => {
+  el("closeJanuaryReading").disabled = !el("checkedJanuaryReading").checked;
+});
+el("closeJanuaryReading").addEventListener("click", () => {
+  if (!record.januaryReading || !el("checkedJanuaryReading").checked || record.januaryReading.reviewed) return;
+  record.januaryReading.reviewed = true;
+  show();
+});
 function show() {
   clearPacket();
   showSiac();
@@ -326,6 +403,8 @@ function show() {
   showAccess();
   showOctober();
   showNovember();
+  showDecember();
+  showJanuaryReading();
   const updates = viewRecord(record);
   const {alerts, rows} = runChecks(updates, record.asOf);
   table("history", ["Goal", "Role", "Check date", "Result", "Source", "Review box", "Next action"],
