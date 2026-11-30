@@ -9,29 +9,37 @@ h1,h2{line-height:1.2}form,section{background:white;border:1px solid #ccd8dd;bor
 .fields{display:flex;flex-wrap:wrap;gap:1rem}label{display:block}input,select,button{font:inherit;padding:.4rem;max-width:100%}button{cursor:pointer}button[type=submit]{background:#154d50;color:white;border:0;border-radius:5px} .scroll{overflow:auto}table{border-collapse:collapse;width:100%}td,th{text-align:left;vertical-align:top;padding:.5rem;border-bottom:1px solid #ccd8dd}a{color:#145c69}
 </style>
 <h1>School goal tracker</h1>
-<p><strong>Fictional practice.</strong> Use made-up group records. The page keeps changes until you reload. It previews alerts without sending them.</p>
+<p><strong>Fictional practice.</strong> Use made-up group records. Save a practice file to pick up later or hand it to another person. Alerts appear here for practice.</p>
+<section>
+<h2>Save or open practice work</h2>
+<button type="button" id="download">Save practice record</button>
+<label>Open practice record <input type="file" id="upload" accept=".json,application/json"></label>
+<p id="fileStatus" role="status">Apply an update before saving the file. Open a saved file to replace the practice work shown here.</p>
+</section>
 <form id="editor">
 <h2>Try an update</h2>
 <div class="fields">
 <label>Goal <select id="goal"></select></label>
+<label>Checkpoint <select id="checkpoint"></select></label>
 <label>Met the mark <input id="value" type="number" min="0"></label>
 <label>Group count <input id="total" type="number" min="1"></label>
 <label>Source or report name <input id="source"></label>
-<label>Next check evidence reference <input id="followup"></label>
+<label>Next action <input id="nextAction"></label>
 <label>Check dates as of <input id="asOf" type="date" value="2028-01-21" required></label>
 </div>
-<label><input id="reviewed" type="checkbox"> A person checked the January record against the source</label>
+<label><input id="reviewed" type="checkbox"> A person checked this result against the source</label>
 <label><input id="comparable" type="checkbox"> Same measure and comparable group</label>
 <label><input id="missing" type="checkbox"> Starting number still needed</label>
-<button type="submit">Save update and run checks</button>
+<button type="submit">Apply update and run checks</button>
 </form>
 <section><h2>See how the goals fit</h2><div class="scroll" id="chain"></div></section>
 <section><h2>Staff follow-up list</h2><div class="scroll" id="alerts" aria-live="polite"></div></section>
+<section><h2>Saved check history</h2><p>New entries appear first. Earlier entries stay in the file.</p><div class="scroll" id="history"></div></section>
 <section><h2>Board scorecard draft</h2><p>Reportable district results only. The Superintendent checks the draft before it goes to the Board.</p><div class="scroll" id="board"></div></section>
 <script src="tracker.js"></script>
 <script>
 const el = id => document.getElementById(id);
-const updates = seed();
+let record = practiceRecord();
 const decisionPath = "../../guides/2027-28-start/board-packet-forms.md#decision-sheet-for-the-ride-trial";
 function table(container, headers, records) {
   const table = document.createElement("table");
@@ -54,13 +62,16 @@ function table(container, headers, records) {
   el(container).replaceChildren(table);
 }
 function show() {
-  const {alerts, rows} = runChecks(updates, el("asOf").value);
+  const updates = viewRecord(record);
+  const {alerts, rows} = runChecks(updates, record.asOf);
+  table("history", ["Goal", "Role", "Check date", "Result", "Source", "Review box", "Next action"],
+    record.history.slice().reverse().map(e => [e.goal, e.role, e.date, e.value == null || e.total == null ? "Still needed" : e.value + " of " + e.total, e.source, e.reviewed ? "Checked" : "Pending", e.nextAction]));
   table("chain", ["Goal", "Parent goal", "Role", "Starting point", "June target"], goals.map(g => [
     g.id + " · " + g.label, g.parent || "Board priority", g.role, !g.measure ? "—" : updates[g.id].startMissing || g.start == null ? "Still needed" : g.start + " of " + g.size, g.target == null ? "—" : g.target + " of " + g.size]));
   table("alerts", ["Goal", "Check", "Owner", "Due", "Evidence to bring"], alerts.map(a => [a.goal, a.kind, a.owner, a.due, a.evidence]));
-  table("board", ["Priority", "June target", "Verified January result", "Staff response", "Board request", "Next report"], rows.map(({goal:g, verified, update:u, next}) => {
+  table("board", ["Priority", "June target", "Verified result and date", "Staff response", "Board request", "Next report"], rows.map(({goal:g, verified, update:u, next}) => {
     const result = document.createElement("span");
-    result.textContent = verified ? u.value + " of " + u.total + " against " + g.check + " of " + g.size + ". " : "Pending verification";
+    result.textContent = verified ? u.value + " of " + u.total + " · " + u.date + (u.date === january ? " against " + g.check + " of " + g.size : "") + ". " : "Pending verification";
     if (verified) {
       const link = document.createElement("a");
       link.href = g.id.includes("READ") ? readingPath : sourcePath;
@@ -79,23 +90,65 @@ function show() {
   }));
 }
 function load() {
-  const u = updates[el("goal").value];
-  for (const id of ["value", "total", "source", "followup"]) el(id).value = u[id] ?? "";
-  for (const id of ["reviewed", "comparable"]) el(id).checked = u[id];
-  el("missing").checked = Boolean(u.startMissing);
-  el("missing").disabled = measures.find(g => g.id === el("goal").value).start == null;
+  const goal = measures.find(g => g.id === record.selected);
+  el("goal").value = goal.id;
+  el("checkpoint").replaceChildren(...phases[goal.id].map(date => new Option(date, date)));
+  el("checkpoint").value = record.checkpoint;
+  el("asOf").value = record.asOf;
+  const u = latest(record.history, goal.id, record.checkpoint) || {};
+  for (const id of ["value", "total", "source", "nextAction"]) el(id).value = u[id] ?? "";
+  for (const id of ["reviewed", "comparable"]) el(id).checked = Boolean(u[id]);
+  el("missing").checked = Boolean(u.startMissing || goal.start == null);
+  el("missing").disabled = goal.start == null;
 }
 for (const g of measures) el("goal").add(new Option(g.id + " · " + g.label, g.id));
-el("goal").addEventListener("change", load);
+el("goal").addEventListener("change", () => {
+  record.selected = el("goal").value;
+  record.checkpoint = phases[record.selected][0];
+  load();
+});
+el("checkpoint").addEventListener("change", () => {
+  record.checkpoint = el("checkpoint").value;
+  load();
+});
 for (const id of ["value", "total", "source", "comparable"]) {
   el(id).addEventListener("input", () => { el("reviewed").checked = false; });
 }
 el("editor").addEventListener("submit", event => {
   event.preventDefault();
-  updates[el("goal").value] = {value: el("value").valueAsNumber, total: el("total").valueAsNumber,
-    source: el("source").value, followup: el("followup").value, reviewed: el("reviewed").checked,
+  const goal = measures.find(g => g.id === record.selected);
+  record.asOf = el("asOf").value;
+  const entry = {goal: goal.id, role: goal.role, date: record.checkpoint,
+    value: el("value").value === "" ? null : el("value").valueAsNumber,
+    total: el("total").value === "" ? null : el("total").valueAsNumber,
+    source: el("source").value, nextAction: el("nextAction").value, reviewed: el("reviewed").checked,
     comparable: el("comparable").checked, startMissing: el("missing").checked};
+  const prior = latest(record.history, goal.id, entry.date);
+  if (Object.keys(entry).some(key => entry[key] !== prior?.[key])) record.history.push(entry);
   show();
+});
+el("download").addEventListener("click", () => {
+  const url = URL.createObjectURL(new Blob([JSON.stringify(record, null, 2)], {type: "application/json"}));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = "school-goal-practice.json";
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  el("fileStatus").textContent = "Practice file prepared for download. It contains the applied work.";
+});
+el("upload").addEventListener("change", async () => {
+  const file = el("upload").files[0];
+  if (!file) return;
+  try {
+    record = readPracticeRecord(await file.text());
+    load();
+    show();
+    el("fileStatus").textContent = "Practice file opened. Review the saved history and follow-up list.";
+  } catch {
+    el("fileStatus").textContent = "Could not open this practice file. Your current work is still here.";
+  } finally {
+    el("upload").value = "";
+  }
 });
 load();
 show();

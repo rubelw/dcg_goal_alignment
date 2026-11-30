@@ -17,7 +17,68 @@ const readingPath = "../../guides/2027-28-start/tutorial-practice-records.md#rea
 function seed() {
   return Object.fromEntries(measures.map(g => [g.id, {value: g.result, total: g.size,
     source: g.id.includes("READ") ? readingPath : sourcePath,
-    reviewed: true, comparable: true, followup: "", startMissing: g.start == null}]));
+    reviewed: true, comparable: true, startMissing: g.start == null}]));
+}
+
+const phases = Object.fromEntries(measures.map(g => [g.id, [january, nextReport[g.id] || march]]));
+const stringFields = ["source", "nextAction"];
+const flagFields = ["reviewed", "comparable", "startMissing"];
+
+function practiceRecord() {
+  const initial = seed();
+  return {version: 1, asOf: january, selected: "DEMO-READ-01", checkpoint: january,
+    history: measures.map(g => ({goal: g.id, role: g.role, date: january, ...initial[g.id], nextAction: ""}))};
+}
+
+function readPracticeRecord(text) {
+  const data = JSON.parse(text);
+  if (!data || data.version !== 1 || !Array.isArray(data.history)
+    || !phases[data.selected]?.includes(data.checkpoint)
+    || !validDate(data.asOf)) {
+    throw new Error("Choose a valid version 1 practice record.");
+  }
+  const history = data.history.map(entry => {
+    const goal = measures.find(g => g.id === entry?.goal);
+    if (!goal || entry.role !== goal.role || !phases[goal.id].includes(entry.date)
+      || !["value", "total"].every(key => entry[key] === null || Number.isSafeInteger(entry[key]))
+      || !stringFields.every(key => typeof entry[key] === "string")
+      || !flagFields.every(key => typeof entry[key] === "boolean")) {
+      throw new Error("A saved check has an invalid goal, date or value.");
+    }
+    return Object.fromEntries(["goal", "role", "date", "value", "total", ...stringFields, ...flagFields]
+      .map(key => [key, entry[key]]));
+  });
+  if (!measures.every(g => history.some(e => e.goal === g.id && e.date === january))) {
+    throw new Error("The practice record is missing a starting checkpoint.");
+  }
+  return {version: 1, asOf: data.asOf, selected: data.selected, checkpoint: data.checkpoint, history};
+}
+
+function validDate(date) {
+  if (typeof date !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return false;
+  const parsed = new Date(date + "T00:00:00Z");
+  return Number.isFinite(parsed.valueOf()) && parsed.toISOString().slice(0, 10) === date;
+}
+
+function latest(history, goal, date) {
+  return history.findLast(entry => entry.goal === goal && entry.date === date);
+}
+
+function verifiedResult(update, goal) {
+  return Number.isSafeInteger(update.value) && Number.isSafeInteger(update.total)
+    && update.value >= 0 && update.value <= update.total && update.total === goal.size
+    && update.comparable && update.reviewed && Boolean(update.source?.trim());
+}
+
+function viewRecord(record) {
+  return Object.fromEntries(measures.map(goal => {
+    const [first, second] = phases[goal.id];
+    const original = latest(record.history, goal.id, first);
+    const followup = second <= record.asOf && latest(record.history, goal.id, second);
+    return [goal.id, {...original, followup: followup && verifiedResult(followup, goal) ? followup.source : "",
+      pendingFollowup: followup && !verifiedResult(followup, goal) ? followup : null,
+      latestVerified: followup && verifiedResult(followup, goal) ? followup : null}];
+  }));
 }
 
 function runChecks(updates, asOf) {
@@ -30,7 +91,7 @@ function runChecks(updates, asOf) {
     const valid = Number.isInteger(update.value) && Number.isInteger(update.total)
       && update.total > 0 && update.value >= 0 && update.value <= update.total;
     const comparable = update.comparable && update.total === goal.size;
-    const verified = valid && Boolean(update.source?.trim()) && update.reviewed && comparable;
+    const verified = verifiedResult(update, goal);
     if (goal.start == null || update.startMissing) add("Starting number needed", "Confirm the starting report and which group it counts.", january, "Data Analyst");
     if (!valid || !update.source?.trim()) add("Result or source needed", "Bring valid group counts and the source reference.", january);
     if (valid && !comparable) add("Check comparability", "Confirm the measure, group and a suitable checkpoint before judging progress.", january, "Data Analyst");
@@ -40,8 +101,9 @@ function runChecks(updates, asOf) {
     if (goal.id === "CLASS-READ-01" && verified && update.value < goal.check && !update.followup?.trim()) {
       add("Principal handoff", "Arrange time for earlier word practice and review the class follow-up.", march, "Principal");
     }
+    if (update.pendingFollowup) add("Follow-up review needed", "Check the next result, source and group before closing the follow-up.", next, goal.parent ? "Principal" : "Superintendent");
     if (asOf > next && !update.followup?.trim()) add("Follow-up overdue", "Bring the next result or record why it is still missing.", next);
-    if (!goal.parent) rows.push({goal, verified, update, next});
+    if (!goal.parent) rows.push({goal, verified: Boolean(update.latestVerified) || verified, update: update.latestVerified || update, next});
   }
   return {alerts, rows};
 }
@@ -50,4 +112,4 @@ function rootFor(goal) {
   return goal.parent ? rootFor(goals.find(g => g.id === goal.parent)) : goal.id;
 }
 
-if (typeof module !== "undefined") module.exports = {goals, seed, runChecks, rootFor};
+if (typeof module !== "undefined") module.exports = {goals, seed, runChecks, rootFor, practiceRecord, readPracticeRecord, viewRecord, latest, phases};
