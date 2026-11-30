@@ -12,6 +12,8 @@
 
 [Copy a Codex prompt for your job](../../../guides/2027-28-start/codex-prompts.md#pick-your-role).
 
+[Copy Board packet forms and see filled examples](../../../guides/2027-28-start/board-packet-forms.md).
+
 **[Try one goal from start to finish](../../../guides/2027-28-start/one-goal-tutorial.md).** Use the fictional September reading case. See what each person brings, saves and passes on.
 
 **Choose your role.** Each page shows what to bring, what to do, and who gets the result.

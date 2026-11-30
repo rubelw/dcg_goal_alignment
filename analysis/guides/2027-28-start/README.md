@@ -10,6 +10,8 @@
 
 [Copy a Codex prompt for your job](codex-prompts.md#pick-your-role).
 
+[Copy Board packet forms and see filled examples](board-packet-forms.md).
+
 **[Try one goal from start to finish](one-goal-tutorial.md).** Use the fictional September reading case. See what each person brings, saves and passes on.
 
 [Read the fictional 2051 vision and annual goals for all four roles](vision-and-annual-goals.md) · [See the map by subject](goals-by-subject.md)
