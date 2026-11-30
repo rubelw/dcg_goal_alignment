@@ -4,7 +4,22 @@ This step-by-step guide helps school boards, superintendents, district staff, pr
 
 Dallas Center–Grimes Community School District in Iowa is the worked example. This is an independent community guide for practice. Official district documents and decisions are available from the district. The practice meetings, votes, and results are fictional. Use your district’s policies and verified numbers for real decisions.
 
-[Read the public playbook website](https://rubelw.github.io/dcg_goal_alignment/).
+[Read the public playbook website](https://rubelw.github.io/dcg_goal_alignment/) · [Report a mistake or a broken link](CONTRIBUTING.md#report-a-problem)
+
+## Start here · Map what students learn and set goals
+
+**Independent example for practice.** Find the Iowa rules. Show where students learn each skill and how staff check it. Fix gaps, set a goal, and decide what to do after the next check.
+
+**Choose your role.** Each page shows what to bring, what to do, and who gets the result.
+
+- [School Board](analysis/examples/curriculum-goal-mapping/wiki/school-board.md) · Set direction and ask when staff will report back.
+- [Superintendent](analysis/examples/curriculum-goal-mapping/wiki/superintendent.md) · Give schools support and share group results with the Board.
+- [Principal](analysis/examples/curriculum-goal-mapping/wiki/principal.md) · Check what students learn and help teachers fix gaps.
+- [Teacher](analysis/examples/curriculum-goal-mapping/wiki/teacher.md) · Bring a lesson, a task, and the group results.
+
+[Read the sample Board review](analysis/examples/curriculum-goal-mapping/districtwide-curriculum-review-example.md#filled-board-summary) · [Copy the blank review](analysis/examples/curriculum-goal-mapping/templates.md#districtwide-curriculum-review-board-summary)
+
+[Explore subjects, examples, and Iowa sources](analysis/examples/curriculum-goal-mapping/README.md) · [Open the matching wiki draft](analysis/examples/curriculum-goal-mapping/wiki/README.md)
 
 ## Set your 2027–28 goals
 

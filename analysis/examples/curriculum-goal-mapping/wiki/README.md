@@ -1,0 +1,100 @@
+# Wiki Home draft · Map what students learn and set goals
+
+**Independent example for practice.** Iowa sources and district site names are real. Plans, targets, actions, votes, and results are fictional. Teaching maps and assessments still need local confirmation.
+
+**Choose your role.** Each page shows what to bring, what to do, and who gets the result.
+
+- [School Board](school-board.md) · Set direction and ask when staff will report back.
+- [Superintendent](superintendent.md) · Give schools support and share group results with the Board.
+- [Principal](principal.md) · Check what students learn and help teachers fix gaps.
+- [Teacher](teacher.md) · Bring a lesson, a task, and the group results.
+
+**Follow the work:** Find the Iowa rule or skill → say where students learn it and how staff check it → fix any gaps → set annual goals → check results → decide what to do next.
+
+[Subject index and coverage](../coverage.md) · [Editable map](../standards-and-requirements.csv) · [Worked 2027–28 year](../worked-year.md) · [Blank forms](../templates.md)
+
+**Follow one school example.** The [teacher brings a lesson and a test log](../middle-school-computer-science-gap-example.md#the-completed-one-page-form). The [principal checks who needs help](../middle-school-computer-science-gap-example.md#january-19-2029-check). The [superintendent shares group results](../middle-school-computer-science-gap-example.md#february-16-2029-board-update). At the [June review](../middle-school-computer-science-gap-example.md#june-2029-year-end-review), the Board asks what staff will check next.
+
+[See the fictional districtwide Board review](../districtwide-curriculum-review-example.md) · [Copy the blank review](../templates.md#districtwide-curriculum-review-board-summary)
+
+[Check the four records for each subject](../districtwide-audit-index.md#check-the-four-records-for-each-subject) · [Copy the one-page form](../templates.md#program-rule-and-learning-check) · [See a second example in an elective](../middle-school-elective-gap-example.md)
+
+[See what DCG lists in the high school course book](../catalog-reconciliation.md).
+
+[Open the high school science course map and evidence review](../high-school-science-review.md).
+
+[Open the high school math course map and evidence review](../high-school-math-review.md).
+
+[Open the high school literacy map and evidence review](../high-school-literacy-review.md).
+
+[Open the high school social studies map and evidence review](../high-school-social-studies-review.md).
+
+[Open the high school CTE and Welding evidence review](../high-school-cte-review.md).
+
+[Open the combined high school coverage report and Board example](../high-school-coverage.md).
+
+[Open the health and PE course map and evidence review](../high-school-health-pe-review.md).
+
+[Open the high school fine arts map and evidence review](../high-school-fine-arts-review.md).
+
+[Open the high school world languages map and singleton review](../high-school-world-languages-review.md).
+
+[Open the high school computer science map and evidence review](../high-school-computer-science-review.md).
+
+[Open the high school language and alternate standards maps](../high-school-student-services-review.md).
+
+[Open the career pathway register and Agriculture and Business maps](../high-school-cte-pathways.md).
+
+[Open the Culinary Arts I and II map and evidence review](../high-school-cte-culinary-review.md).
+
+[Open the partner Health Science map and evidence review](../high-school-cte-health-science-review.md).
+
+[Open the Information Solutions career pathway example](../high-school-cte-information-solutions-review.md).
+
+[Open the Construction and Woods pathway example](../high-school-cte-construction-woods-review.md).
+
+[Run the completed high school and Oak View course-path review](../course-path-review-example.md).
+
+[Open the grades 5–6 review and Oak View handoff](../middle-school-course-path-review.md).
+
+[Open the K–4 review and grade 5 handoff](../elementary-course-path-review.md).
+
+[Open the early learning review and kindergarten handoff](../early-learning-handoff.md).
+
+[Follow two skills from preschool to high school](../preschool-to-high-school-review.md).
+
+[Open the districtwide checklist](../districtwide-review-checklist.md) · [Follow K–8 math into Algebra I](../k8-math-review.md).
+
+[Open the Oak View evidence review packet](../oak-view-evidence-packet.md).
+
+[Reuse the completed Oak View review](../course-review-one-page.md).
+
+[Open the K–8 Essential Elements source audit](../k8-essential-elements-audit.md).
+
+[Open the K–8 math source audit](../k8-math-source-audit.md).
+
+[Open the K–8 science source audit](../k8-science-source-audit.md).
+
+[Open the K–8 literacy source audit](../k8-literacy-source-audit.md).
+
+[Open the K–8 social studies source audit and inquiry example](../k8-social-studies-source-audit.md).
+
+[Open the 21st Century Skills source audit and worked example](../21st-century-skills-source-audit.md).
+
+[Open the early learning source audit](../early-learning-source-audit.md).
+
+[Open the districtwide audit index and status table](../districtwide-audit-index.md).
+
+[Open the K–8 computer science audit](../k8-computer-science-source-audit.md).
+
+[Open the K–8 health and PE audit](../k8-health-pe-source-audit.md).
+
+[Open the K–8 fine arts audit](../k8-fine-arts-source-audit.md).
+
+[Open the grades 5–8 career planning and CTE audit](../grades-5-8-career-cte-source-audit.md).
+
+[Open the K–8 English language and alternate proficiency audit](../k8-language-proficiency-source-audit.md).
+
+The repository holds the detailed maps and records. Before placing these pages on GitHub Wiki, convert links to repository records to public repository links and wiki navigation to live wiki page links. Verify both paths after the repository changes are published.
+
+[Check Iowa program rules and see which school records are still needed](../program-rules-source-audit.md).
