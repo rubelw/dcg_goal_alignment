@@ -1,28 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="375" viewBox="0 0 420 375" role="img"><title>How a Board meeting fits in</title>
-<rect width="420" height="375" rx="18" fill="#f4f7fb"/>
-<text x="210" y="34" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#142b49">How a Board meeting fits in</text>
-<rect x="18" y="52" width="384" height="39" rx="9" fill="#fff" stroke="#486581"/>
-<circle cx="42" cy="71" r="12" fill="#164d70"/>
-<text x="42" y="76" text-anchor="middle" font-family="sans-serif" font-size="14" fill="white">1</text>
-<text x="64" y="77" font-family="sans-serif" font-size="17" fill="#142b49">Bring the facts and ideas</text>
-<path d="M210 92v12m-4-4 4 4 4-4" fill="none" stroke="#486581" stroke-width="2"/>
-<rect x="18" y="107" width="384" height="39" rx="9" fill="#fff" stroke="#486581"/>
-<circle cx="42" cy="126" r="12" fill="#164d70"/>
-<text x="42" y="131" text-anchor="middle" font-family="sans-serif" font-size="14" fill="white">2</text>
-<text x="64" y="132" font-family="sans-serif" font-size="17" fill="#142b49">Talk about the choices</text>
-<path d="M210 147v12m-4-4 4 4 4-4" fill="none" stroke="#486581" stroke-width="2"/>
-<rect x="18" y="162" width="384" height="39" rx="9" fill="#fff" stroke="#486581"/>
-<circle cx="42" cy="181" r="12" fill="#164d70"/>
-<text x="42" y="186" text-anchor="middle" font-family="sans-serif" font-size="14" fill="white">3</text>
-<text x="64" y="187" font-family="sans-serif" font-size="17" fill="#142b49">If ready, vote and write down the choice</text>
-<path d="M210 202v12m-4-4 4 4 4-4" fill="none" stroke="#486581" stroke-width="2"/>
-<rect x="18" y="217" width="384" height="39" rx="9" fill="#fff" stroke="#486581"/>
-<circle cx="42" cy="236" r="12" fill="#164d70"/>
-<text x="42" y="241" text-anchor="middle" font-family="sans-serif" font-size="14" fill="white">4</text>
-<text x="64" y="242" font-family="sans-serif" font-size="17" fill="#142b49">Need more facts? Name who will get them</text>
-<path d="M210 257v12m-4-4 4 4 4-4" fill="none" stroke="#486581" stroke-width="2"/>
-<rect x="18" y="272" width="384" height="39" rx="9" fill="#fff" stroke="#486581"/>
-<circle cx="42" cy="291" r="12" fill="#164d70"/>
-<text x="42" y="296" text-anchor="middle" font-family="sans-serif" font-size="14" fill="white">5</text>
-<text x="64" y="297" font-family="sans-serif" font-size="17" fill="#142b49">Staff do the agreed work and report back</text>
-<text x="210" y="359" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#142b49">Use the results at the next review.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="442" viewBox="0 0 440 442" role="img" aria-labelledby="title desc">
+<title id="title">How a Board meeting fits in</title>
+<desc id="desc">Review facts and choose the path that fits the item: progress report, more facts, or a vote. Record the next report.</desc>
+<rect width="440" height="442" rx="16" fill="#f4f7fb"/>
+<g font-family="sans-serif" fill="#142b49">
+<text x="220" y="34" text-anchor="middle" font-size="22" font-weight="700">How a Board meeting fits in</text>
+<rect x="18" y="54" width="404" height="60" rx="8" fill="#fff" stroke="#486581"/>
+<text x="32" y="78" font-size="17" font-weight="700">Bring the facts and choices</text>
+<text x="32" y="100" font-size="15">Check the goal, results, and what staff need.</text>
+<path d="M220 114v14H28v174m0-152h14m-14 76h14m-14 76h14" fill="none" stroke="#486581" stroke-width="2"/>
+<rect x="42" y="138" width="380" height="60" rx="8" fill="#fff" stroke="#486581"/>
+<text x="56" y="162" font-size="17" font-weight="700">Progress report</text>
+<text x="56" y="184" font-size="15">Hear results and feedback. No vote needed.</text>
+<path d="M38 146l4 4-4 4" fill="none" stroke="#486581" stroke-width="2"/>
+<rect x="42" y="214" width="380" height="60" rx="8" fill="#fff" stroke="#486581"/>
+<text x="56" y="238" font-size="17" font-weight="700">More facts needed</text>
+<text x="56" y="260" font-size="15">Name who will get the facts and by when.</text>
+<path d="M38 222l4 4-4 4" fill="none" stroke="#486581" stroke-width="2"/>
+<rect x="42" y="290" width="380" height="60" rx="8" fill="#fff" stroke="#486581"/>
+<text x="56" y="314" font-size="17" font-weight="700">Posted action ready for a vote</text>
+<text x="56" y="336" font-size="15">Vote and record the motion and result.</text>
+<path d="M38 298l4 4-4 4" fill="none" stroke="#486581" stroke-width="2"/>
+<path d="M422 168h8v204h-8M422 244h8M422 320h8m-4 48-4 4 4 4" fill="none" stroke="#486581" stroke-width="2"/>
+<rect x="18" y="366" width="404" height="60" rx="8" fill="#fff" stroke="#486581"/>
+<text x="32" y="390" font-size="17" font-weight="700">Save the next step</text>
+<text x="32" y="412" font-size="15">Write who will report back, when, and what to bring.</text>
+</g>
+</svg>
