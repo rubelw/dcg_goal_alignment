@@ -12,6 +12,8 @@
 
 [Copy a Codex prompt for your job](../../../guides/2027-28-start/codex-prompts.md#pick-your-role).
 
+[Try the fictional goal tracker](../../goal-tracker/README.md). Follow a goal from the Board to the classroom and back.
+
 [See the one-page Board scorecard and copy packet forms](../../../guides/2027-28-start/board-packet-forms.md).
 
 **[Try one goal from start to finish](../../../guides/2027-28-start/one-goal-tutorial.md).** Use the fictional September reading case. See what each person brings, saves and passes on.

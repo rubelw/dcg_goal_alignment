@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>School goal tracker · Fictional demo</title>
+<style>
+body{font:16px/1.5 system-ui,sans-serif;margin:2rem auto;max-width:1050px;padding:0 1rem;color:#183041;background:#f7f9f9}
+h1,h2{line-height:1.2}form,section{background:white;border:1px solid #ccd8dd;border-radius:10px;padding:1rem;margin:1rem 0}
+.fields{display:flex;flex-wrap:wrap;gap:1rem}label{display:block}input,select,button{font:inherit;padding:.4rem;max-width:100%}button{cursor:pointer}button[type=submit]{background:#154d50;color:white;border:0;border-radius:5px} .scroll{overflow:auto}table{border-collapse:collapse;width:100%}td,th{text-align:left;vertical-align:top;padding:.5rem;border-bottom:1px solid #ccd8dd}a{color:#145c69}
+</style>
+<h1>School goal tracker</h1>
+<p><strong>Fictional practice.</strong> Use made-up group records. The page keeps changes until you reload. It previews alerts without sending them.</p>
+<form id="editor">
+<h2>Try an update</h2>
+<div class="fields">
+<label>Goal <select id="goal"></select></label>
+<label>Met the mark <input id="value" type="number" min="0"></label>
+<label>Group count <input id="total" type="number" min="1"></label>
+<label>Source or report name <input id="source"></label>
+<label>Next check evidence reference <input id="followup"></label>
+<label>Check dates as of <input id="asOf" type="date" value="2028-01-21" required></label>
+</div>
+<label><input id="reviewed" type="checkbox"> A person checked the January record against the source</label>
+<label><input id="comparable" type="checkbox"> Same measure and comparable group</label>
+<label><input id="missing" type="checkbox"> Starting number still needed</label>
+<button type="submit">Save update and run checks</button>
+</form>
+<section><h2>See how the goals fit</h2><div class="scroll" id="chain"></div></section>
+<section><h2>Staff follow-up list</h2><div class="scroll" id="alerts" aria-live="polite"></div></section>
+<section><h2>Board scorecard draft</h2><p>Reportable district results only. The Superintendent checks the draft before it goes to the Board.</p><div class="scroll" id="board"></div></section>
+<script src="tracker.js"></script>
+<script>
+const el = id => document.getElementById(id);
+const updates = seed();
+const decisionPath = "../../guides/2027-28-start/board-packet-forms.md#decision-sheet-for-the-ride-trial";
+function table(container, headers, records) {
+  const table = document.createElement("table");
+  const heading = table.createTHead().insertRow();
+  for (const header of headers) {
+    const th = document.createElement("th");
+    th.scope = "col";
+    th.textContent = header;
+    heading.append(th);
+  }
+  const body = table.createTBody();
+  for (const record of records) {
+    const row = body.insertRow();
+    for (const item of record) {
+      const cell = row.insertCell();
+      if (item instanceof Node) cell.append(item);
+      else cell.textContent = item;
+    }
+  }
+  el(container).replaceChildren(table);
+}
+function show() {
+  const {alerts, rows} = runChecks(updates, el("asOf").value);
+  table("chain", ["Goal", "Parent goal", "Role", "Starting point", "June target"], goals.map(g => [
+    g.id + " · " + g.label, g.parent || "Board priority", g.role, !g.measure ? "—" : updates[g.id].startMissing || g.start == null ? "Still needed" : g.start + " of " + g.size, g.target == null ? "—" : g.target + " of " + g.size]));
+  table("alerts", ["Goal", "Check", "Owner", "Due", "Evidence to bring"], alerts.map(a => [a.goal, a.kind, a.owner, a.due, a.evidence]));
+  table("board", ["Priority", "June target", "Verified January result", "Staff response", "Board request", "Next report"], rows.map(({goal:g, verified, update:u, next}) => {
+    const result = document.createElement("span");
+    result.textContent = verified ? u.value + " of " + u.total + " against " + g.check + " of " + g.size + ". " : "Pending verification";
+    if (verified) {
+      const link = document.createElement("a");
+      link.href = g.id.includes("READ") ? readingPath : sourcePath;
+      link.textContent = u.source === link.getAttribute("href") ? "Practice source" : "Original practice case";
+      result.append(link);
+      if (u.source !== link.getAttribute("href")) result.append(" · Entered reference: " + u.source);
+    }
+    let action = g.action;
+    if (g.id === "PRACTICE-ACCESS-01") {
+      const link = document.createElement("a");
+      link.href = decisionPath;
+      link.textContent = g.action;
+      action = link;
+    }
+    return [g.id + " · " + g.label, g.target + " of " + g.size, result, g.response, action, "Superintendent · " + next];
+  }));
+}
+function load() {
+  const u = updates[el("goal").value];
+  for (const id of ["value", "total", "source", "followup"]) el(id).value = u[id] ?? "";
+  for (const id of ["reviewed", "comparable"]) el(id).checked = u[id];
+  el("missing").checked = Boolean(u.startMissing);
+  el("missing").disabled = measures.find(g => g.id === el("goal").value).start == null;
+}
+for (const g of measures) el("goal").add(new Option(g.id + " · " + g.label, g.id));
+el("goal").addEventListener("change", load);
+for (const id of ["value", "total", "source", "comparable"]) {
+  el(id).addEventListener("input", () => { el("reviewed").checked = false; });
+}
+el("editor").addEventListener("submit", event => {
+  event.preventDefault();
+  updates[el("goal").value] = {value: el("value").valueAsNumber, total: el("total").valueAsNumber,
+    source: el("source").value, followup: el("followup").value, reviewed: el("reviewed").checked,
+    comparable: el("comparable").checked, startMissing: el("missing").checked};
+  show();
+});
+load();
+show();
+</script>
+</html>
