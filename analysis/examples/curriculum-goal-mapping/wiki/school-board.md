@@ -4,7 +4,7 @@
 
 [Copy a Codex prompt for your job](../../../guides/2027-28-start/codex-prompts.md#school-board).
 
-[Copy Board packet forms and see filled examples](../../../guides/2027-28-start/board-packet-forms.md).
+[See the one-page Board scorecard and copy packet forms](../../../guides/2027-28-start/board-packet-forms.md).
 
 1. **Bring:** The superintendent’s [subject coverage report](../coverage.md) and [progress report](../worked-year.md#board-progress-report-and-decisions).
 2. **Do:** Ask what is taught, what is checked, and how students do. In the practice case, reading starts at 225 of 300. The Board sets a June goal of 246 of 300. Science needs a shared check. Keep it on the task list.
