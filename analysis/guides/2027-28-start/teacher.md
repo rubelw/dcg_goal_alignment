@@ -1,5 +1,7 @@
 # Teacher · Pick a goal that fits your class
 
+**Independent example for practice. Official district documents and decisions are available from the district.**
+
 1. **Bring:** your school goal, your teaching assignment, and one starting check from your class or service group.
 2. **Pick a skill you can teach.** Write what students will do, what you will try, and what evidence will show improvement.
 3. **Agree on the plan.** Check the measure, target, dates, and support with your evaluator. If it is part of an evaluation, confirm the exact form and criterion first.

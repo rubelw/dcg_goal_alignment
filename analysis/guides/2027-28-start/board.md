@@ -1,5 +1,7 @@
 # School Board · Set direction and check progress
 
+**Independent example for practice. Official district documents and decisions are available from the district.**
+
 1. **Bring the evidence.** Review district results, the prior goal and minutes, family and staff input, and advice from the School Improvement Advisory Committee (SIAC).
 2. **Agree on the district result.** Ask who is counted, what the starting number is, what students should be able to do, and when the Board will see results. Follow the district's process to record any formal action.
 3. **Agree on the superintendent’s part.** With the superintendent, confirm the work, support, evidence, reporting dates, and applicable review form and criteria.

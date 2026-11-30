@@ -1,5 +1,7 @@
 # Test the first handoff with one reading goal
 
+**Independent example for practice. Official district documents and decisions are available from the district.**
+
 **Planning walkthrough.** No district or staff pilot took place. Use this to test the handoff before a formal review.
 
 The existing [baseline register](../../research/dcg-baseline-assignment-register.md) cites the spring 2025 districtwide grade 3 English language arts result, 245 of 293 students (83.6%). That is a verified historical district figure in the repo. Confirm the latest comparable district result and gather the matching school and classroom checks before setting targets.

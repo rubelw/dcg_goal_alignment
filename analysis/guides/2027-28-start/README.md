@@ -1,5 +1,7 @@
 # Set your 2027–28 school goals
 
+**Independent example for practice. Official district documents and decisions are available from the district.**
+
 Pick your role. Bring one goal to your first meeting. Leave with a plan that says who will help, what to check, and when to check again.
 
 This is a community planning guide. Confirm the district's goals, forms, and dates before using it for a formal review.

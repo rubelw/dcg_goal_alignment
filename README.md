@@ -2,7 +2,7 @@
 
 This step-by-step guide helps school boards, superintendents, district staff, principals, and teachers set goals and check their work. Start with a long-term vision. Pick a result for this year. Write down who will do the work, what to check, and when to decide what comes next.
 
-Dallas Center–Grimes Community School District in Iowa is the worked example. This is an independent community guide. The practice meetings, votes, and results are fictional. Use your district’s policies and verified numbers for real decisions.
+Dallas Center–Grimes Community School District in Iowa is the worked example. This is an independent community guide for practice. Official district documents and decisions are available from the district. The practice meetings, votes, and results are fictional. Use your district’s policies and verified numbers for real decisions.
 
 [Read the public playbook website](https://rubelw.github.io/dcg_goal_alignment/).
 

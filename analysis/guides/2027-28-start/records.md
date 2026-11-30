@@ -1,5 +1,7 @@
 # Copy the setup sheet and goal record
 
+**Independent example for practice. Official district documents and decisions are available from the district.**
+
 Keep working copies in district-approved storage. Public versions use group results and approved decisions.
 
 ## One setup sheet
