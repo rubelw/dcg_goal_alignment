@@ -326,27 +326,50 @@ const levyDecision = {
   evidence: "Bring certified levy components, evidence of recurring funding at entry and full implementation, and enrollment tests showing protected services and reserves of at least $6 million."
 };
 
+const levyNovember = {
+  id: "LEVY-2029-APR", due: "2029-04-09",
+  motion: "I move to continue the hold and request an updated recurring-coverage and reserve analysis by April 9, 2029, before any phase is scheduled.",
+  evidence: "Bring updated recurring coverage and reserves under all three enrollment cases. Show whether student services can stay in place."
+};
+
+function levyNovemberUpdate(status) {
+  return [
+    "November 30, 2028 levy review · FICTIONAL PRACTICE",
+    "Finance added $500,000 in annual net energy savings. The base gaps fell to $300,000 at entry and $2.3 million at full implementation.",
+    "Year-three phase reserves: low $3.3 million, base $5.1 million, high $6.3 million. The low and base cases fall below the $6 million floor. The high case still has a $1.9 million annual funding gap at full implementation.",
+    levyDecision.id + ": Complete. Finance delivered the November analysis.",
+    (status === "november-recorded" ? "Recorded motion: " : "Proposed motion: ") + levyNovember.motion,
+    status === "november-recorded" ? levyDecision.vote + " " + levyNovember.id + " · Superintendent · "
+      + levyNovember.due + ". " + levyNovember.evidence : "November vote pending."
+  ].join("\n");
+}
+
 function readLevyStatus(value) {
   if (value == null) return null;
-  if (!["draft", "recorded"].includes(value)) throw new Error("Invalid saved levy decision status.");
+  if (!["draft", "recorded", "november-draft", "november-recorded"].includes(value)) throw new Error("Invalid saved levy decision status.");
   return value;
 }
 
 function levyFollowup(record) {
   const {goal, id, due, evidence} = levyDecision;
+  if (record.levyStatus === "november-recorded") return [{goal, kind: levyNovember.id + " · Update funding and reserves",
+    owner: "Superintendent", due: levyNovember.due, evidence: levyNovember.evidence, recipient: "Board"}];
   return record.levyStatus === "recorded"
     ? [{goal, kind: id + " · Check whether a phase is ready", owner: "Superintendent", due, evidence, recipient: "Board"}]
     : [];
 }
 
 function levyBoardUpdate(status) {
+  const november = status.startsWith("november-");
+  const recorded = status !== "draft";
   return [
     "April 10, 2028 levy and funding review · FICTIONAL PRACTICE",
     "Base case: Holding leaves $8 million in reserve. Starting in phases leaves $7.2 million after year one, with a recurring $800,000 gap at entry and $2.8 million at full implementation.",
     "Low enrollment: Repeating the entry phase for a second year leaves $5.2 million, below the $6 million floor and putting reading help and high school pathways at risk.",
-    (status === "recorded" ? "Recorded motion: " : "Proposed motion: ") + levyDecision.motion,
-    status === "recorded" ? levyDecision.vote + " " + levyDecision.id + " · Superintendent · " + levyDecision.due + ". " + levyDecision.evidence
-      : "Vote pending."
+    (recorded ? "Recorded motion: " : "Proposed motion: ") + levyDecision.motion,
+    recorded ? levyDecision.vote + " " + levyDecision.id + (november ? " · Complete." : " · Superintendent · " + levyDecision.due + ". " + levyDecision.evidence)
+      : "Vote pending.",
+    ...(november ? [levyNovemberUpdate(status)] : [])
   ].join("\n");
 }
 
