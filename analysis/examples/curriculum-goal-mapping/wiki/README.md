@@ -2,6 +2,12 @@
 
 **Independent example for practice.** Iowa sources and district site names are real. Plans, targets, actions, votes, and results are fictional. Teaching maps and assessments still need local confirmation.
 
+## Pick a practice example
+
+- [Follow a reading goal to the classroom](../../goal-tracker/README.md#put-the-june-reading-decision-to-work-in-october). See who helps teachers and what the Board sees.
+- [Find a missing science count](../../goal-tracker/README.md#find-a-missing-science-count). Check a report before sharing it.
+- [Record a levy vote and follow-up](../../goal-tracker/README.md#compare-levy-options-and-record-the-vote). Save the vote and see who brings the next report.
+
 [See which district staff help with school goals](../../../guides/2027-28-start/district-staff-roles.md).
 
 **[Quick start with Codex or Gemini](../../../guides/quick-start-no-git.md).** Try a school goal without Git.

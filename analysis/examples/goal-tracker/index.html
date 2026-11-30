@@ -7,9 +7,17 @@
 body{font:16px/1.5 system-ui,sans-serif;margin:2rem auto;max-width:1050px;padding:0 1rem;color:#183041;background:#f7f9f9}
 h1,h2{line-height:1.2}form,section{background:white;border:1px solid #ccd8dd;border-radius:10px;padding:1rem;margin:1rem 0}
 .fields{display:flex;flex-wrap:wrap;gap:1rem}label{display:block}input,select,button{font:inherit;padding:.4rem;max-width:100%}button{cursor:pointer}button[type=submit]{background:#154d50;color:white;border:0;border-radius:5px} .scroll{overflow:auto}table{border-collapse:collapse;width:100%}td,th{text-align:left;vertical-align:top;padding:.5rem;border-bottom:1px solid #ccd8dd}a{color:#145c69}
+body{overflow-wrap:anywhere} .fields > label{min-width:0;max-width:100%} input,select,button,textarea{box-sizing:border-box;max-width:100%}
 </style>
 <h1>School goal tracker</h1>
 <p><strong>Fictional practice.</strong> Use made-up group records. Save a practice file to pick up later or hand it to another person. Alerts appear here for practice.</p>
+<nav aria-label="Practice examples">
+<ul>
+  <li><a href="#reading-practice">Follow a reading goal to the classroom</a></li>
+  <li><a href="#science-practice">Find a missing science count</a></li>
+  <li><a href="#levy-practice">Record a levy vote and follow-up</a></li>
+</ul>
+</nav>
 <section>
 <h2>Save or open practice work</h2>
 <button type="button" id="download">Save practice record</button>
@@ -68,7 +76,7 @@ h1,h2{line-height:1.2}form,section{background:white;border:1px solid #ccd8dd;bor
 <label id="packetLabel" hidden>Board packet draft
 <textarea id="packetText" rows="12" readonly style="display:block;width:100%;box-sizing:border-box"></textarea>
 </label></section>
-<section>
+<section id="reading-practice">
 <h2>Record a Board decision and send work back to staff</h2>
 <p>Use the fictional June reading meeting record. Saving a packet review leaves this decision record empty.</p>
 <p id="decisionSource"></p>
@@ -172,7 +180,7 @@ h1,h2{line-height:1.2}form,section{background:white;border:1px solid #ccd8dd;bor
   <button type="button" id="closeFallReading" disabled>Close October assignment</button>
 </div>
 </section>
-<section>
+<section id="science-practice">
 <h2>Find a missing science count</h2>
 <p>Fictional grade 5 practice · PRACTICE-SCI-FALL</p>
 <p id="scienceCountStatus" role="status"></p>
@@ -184,7 +192,7 @@ h1,h2{line-height:1.2}form,section{background:white;border:1px solid #ccd8dd;bor
   <button type="button" id="closeScienceCount" disabled>Close the science follow-up</button>
 </div>
 </section>
-<section>
+<section id="levy-practice">
 <h2>Decide when to start a levy change</h2>
 <p><a href="README.md#compare-levy-options-and-record-the-vote">Read the fictional finance packet and meeting record</a>.</p>
 <p id="levyStatus" role="status"></p>
