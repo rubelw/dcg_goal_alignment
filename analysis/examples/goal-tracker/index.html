@@ -152,6 +152,14 @@ h1,h2{line-height:1.2}form,section{background:white;border:1px solid #ccd8dd;bor
   <button type="button" id="closeFebruaryReading" disabled>Complete January reading action</button>
 </div>
 </section>
+<section>
+<h2>Review the year and choose next year's reading goal</h2>
+<p id="readingYearStatus" role="status"></p>
+<button type="button" id="readingYearNext">Record fictional April check</button>
+<p id="readingApril" hidden></p>
+<pre id="readingJune" hidden style="white-space: pre-wrap"></pre>
+<p id="readingJuneVote" hidden></p>
+</section>
 <script src="tracker.js"></script>
 <script>
 const el = id => document.getElementById(id);
@@ -431,6 +439,33 @@ el("closeFebruaryReading").addEventListener("click", () => {
   record.februaryReading.reviewed = true;
   show();
 });
+const readingYearSteps = [
+  "Record fictional April check",
+  "Prepare fictional June summary",
+  "Confirm Superintendent review",
+  "Record the confirmed fictional June motion and vote"
+];
+function showReadingYear() {
+  const stage = readingYearStages.indexOf(record.readingYear);
+  el("readingYearNext").disabled = !record.februaryReading?.reviewed || stage === 3;
+  el("readingYearNext").textContent = readingYearSteps[stage + 1] || "June decision recorded";
+  el("readingApril").hidden = stage < 0;
+  el("readingJune").hidden = stage < 1;
+  el("readingJuneVote").hidden = stage < 2;
+  el("readingJuneVote").textContent = stage === 3 ? "Recorded: " + readingYear.vote
+    : "Fictional meeting record to check before entry: " + readingYear.vote;
+  el("readingYearStatus").textContent = stage === 3
+    ? "The June decision is recorded. The Superintendent owns the October check."
+    : "Use the Principal, Superintendent and Board secretary roles in order.";
+}
+el("readingApril").textContent = readingYear.april;
+el("readingJune").textContent = readingYearSummary();
+el("readingYearNext").addEventListener("click", () => {
+  const next = readingYearStages[readingYearStages.indexOf(record.readingYear) + 1];
+  if (!record.februaryReading?.reviewed || !next) return;
+  record.readingYear = next;
+  show();
+});
 function show() {
   clearPacket();
   showSiac();
@@ -442,6 +477,7 @@ function show() {
   showDecember();
   showJanuaryReading();
   showFebruaryReading();
+  showReadingYear();
   const updates = viewRecord(record);
   const {alerts, rows} = runChecks(updates, record.asOf);
   table("history", ["Goal", "Role", "Check date", "Result", "Source", "Review box", "Next action"],

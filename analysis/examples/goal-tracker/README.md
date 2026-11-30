@@ -142,3 +142,17 @@ The December checkpoint is a new fictional check. The tracker keeps the earlier 
 | [December 8, 2028](#check-reading-after-access-improves) | **234 of 300** met the reading mark. The checkpoint was **240 of 300**. | Teachers added daily practice with unfamiliar two-syllable words. |
 | [January 19, 2029](#see-if-reading-improves-in-january) | **242 of 300** met the mark. There were **86 errors in 600** word attempts, down from **112**. | Staff kept daily practice and added small-group help. |
 | [February 23, 2029](#see-if-the-reading-gains-hold-in-february) | **244 of 300** met the mark. Word errors fell to **81 of 600**. | The superintendent closed the January action. The principal brings the next regular check by **April 20**. |
+| [April 20, 2029](#review-the-year-and-choose-next-years-reading-goal) | **246 of 300** met the mark. Word errors fell to **78 of 600**. | Staff kept daily word practice and adjusted small groups. |
+| [June 15 and 22, 2029](#review-the-year-and-choose-next-years-reading-goal) | **247 of 300** met the mark. The annual target was **246 of 300**. | The Board set next year's goal and asked for an October check. |
+
+## Review the year and choose next year's reading goal
+
+**Fictional practice packet for DEMO-READ-01.** For 2028–29, this example carries forward the previous year's target of **246 of 300** as a practice assumption. The June result uses a comparable district grade 3 reading check. The **40 of 40** access count comes from November schedules and measures who could attend help.
+
+1. **Principal:** Record the April 20 check. **246 of 300** met the mark, up from **244 of 300** in February. Word errors fell from **81 to 78 of 600**. Keep daily practice and adjust small-group lessons using the error tally.
+2. **Superintendent:** Prepare and check the June summary. On June 15, **247 of 300** met the mark, one above the target, and word errors fell to **75 of 600** on comparable items. Students who still miss unfamiliar two-syllable words continue to receive small-group help. Ask the Board to choose between raising the target and keeping it while staff collect another check.
+3. **Board secretary:** Check the fictional June 22 meeting record before recording the action. On item 5, Director 1 moved and Director 2 seconded. Directors 1 through 7 voted yes. The motion passed **7–0**.
+
+> I move to continue grade 3 reading as a priority for 2029–30, set a target of 252 of 300 tested third graders by June 14, 2030, and direct the Superintendent to report the first progress check by October 19, 2029.
+
+4. **Superintendent:** Open the saved practice file. Find **READ-2029-NEXT** and bring the fall starting number, comparable reading results, and a small-group support summary by **October 19, 2029**. The January action is closed. The separate June 2028 decision and its **7–0** vote remain in the record.
