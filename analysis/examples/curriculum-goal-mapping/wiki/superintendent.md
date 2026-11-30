@@ -2,6 +2,8 @@
 
 **Independent example for practice.** All case decisions and results are fictional.
 
+[See which district staff help with school goals](../../../guides/2027-28-start/district-staff-roles.md).
+
 [Copy a Codex prompt for your job](../../../guides/2027-28-start/codex-prompts.md#superintendent).
 
 1. **Bring:** The [Board decision and coverage gaps](../worked-year.md#board-progress-report-and-decisions).

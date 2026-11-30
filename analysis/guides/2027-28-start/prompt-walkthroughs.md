@@ -35,3 +35,16 @@ Use [Check career courses and placements](codex-prompts.md#check-career-courses-
 ## What to check before live use
 
 Confirm the adopted goals and exact meeting records. Check the measure, reporting period, who counts, who took part and whether results can be compared. Confirm school assignments and approved evaluation forms, criteria, reviewers and storage. Verify applicable standards and service procedures, course seats and partner agreements, finance assumptions, and approved technology and privacy rules. Assign open checks to roles with dates before using the results to make a decision.
+
+## Reading · District staff handoffs
+
+**Fictional practice.** These role assignments show how the staff prompts can work. Use the district’s confirmed assignments and approved records for live work.
+
+| Goal ID and role | What came in | What Codex asked and what the role checked | Saved record, recipient and next check |
+| --- | --- | --- | --- |
+| DEMO-READ-01 · District Information Specialist – Data Analyst | Draft priority and fall practice reading report | “Who is counted?” The report counts tested third graders. The starting result is 225 of 300. The practice record gives no separate eligible or missing-score count. | Send the starting count and open participation question to the Director of Teaching and Learning. Check comparable district results and participation at the January 21, 2028 review. |
+| DEMO-READ-01 · Curriculum Facilitator | Staff brief TL-READ and the grade 3 reading priority | “What can the teacher check?” Use a comparable word task to see whether students read new words with the sound patterns they learned. Keep this class task separate from the district reading measure. | Give the principal the task and scoring guide by October 2027. Review class results and scoring questions January 21, 2028. |
+| DEMO-READ-01 · Instructional Coach | CLASS-READ-01 group result of 14 of 20 against the January checkpoint of 15 | “What can the teacher try next?” Help move small-group word practice earlier. Ask the principal to make time for it. | Give the teacher the short practice plan and the principal the group summary. At the March 3 check, 15 of 20 met the class mark. |
+| DEMO-READ-01 · Associate Superintendent of School Improvement | January district result of 231 of 300 against 237 and school result of 74 of 90 against 75 | “What did schools change, and what came back?” The principal protected earlier practice. The March 3 checks reached 237 of 300 districtwide and 75 of 90 at the school. | Send separate group counts and support notes to the superintendent for the June 16 check and June 23 Board review. Keep the June targets in place. |
+
+**Board handoff.** The superintendent reports the June district result of **249 of 300** against **246**. The fictional June 23 item 5 vote was **7–0** to keep school-day help and ask who can take part by school. Teaching and Learning brings the access report to the superintendent by September 15, 2028. [See the original practice record](tutorial-practice-records.md#reading--demo-read-01).
