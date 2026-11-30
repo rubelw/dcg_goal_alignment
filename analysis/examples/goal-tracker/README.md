@@ -77,3 +77,11 @@ The saved review models a local handoff. The demo does not sign, certify or publ
 4. Check that the original reviewed draft is still available and the ride trial still shows **Vote pending**. This demo records the supplied fictional reading decision. The decision remains an open staff follow-up in the demo.
 
 [June practice meeting record](../curriculum-goal-mapping/worked-year.md#board-progress-report-and-decisions) · [Worked reading handoff](../../guides/2027-28-start/tutorial-practice-records.md#reading--demo-read-01)
+
+## Close the September access follow-up
+
+1. After recording the June decision, act as Teaching and Learning. Select **Enter fictional access report**. The new fictional September 15 report shows **38 of 40** eligible students could take part. Two need another time. These counts describe access to reading help.
+2. As Superintendent, compare the two school counts and the barrier. Check the box, then select **Complete September assignment**. **A-ACCESS** is complete. **A-ACCESS-NEXT** stays open until the Principal checks two schedule options and brings updated access counts by **October 13, 2028**.
+3. Save and reopen the practice file. The June vote stays in the decision record. The September 22 Board update appears on screen and in **Copy Board packet draft** after review. The Board is asked to receive the update. No vote is requested. Review the new draft before handing it to the secretary.
+
+The dates and numbers in this closeout extend the earlier fictional case. The earlier case supplies the September assignment and due date. It gives no access results.
