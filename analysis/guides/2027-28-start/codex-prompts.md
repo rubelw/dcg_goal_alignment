@@ -4,7 +4,7 @@
 
 Open Codex in the guide workspace. Pick a task below. Bring the listed records and paste the whole prompt. Start with **practice** to try it safely. For live work, use your district’s approved records and storage.
 
-**Practice on your own.** [Review a missed reading goal](solo-reading-practice.md) · [Find a missing science starting number](solo-science-practice.md)
+**Practice on your own.** [Review a missed reading goal](solo-reading-practice.md) · [Find a missing science starting number](solo-science-practice.md) · [Check access to career courses and placements](solo-career-access-practice.md)
 
 ## What do you need to do?
 
