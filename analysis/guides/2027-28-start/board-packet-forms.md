@@ -6,13 +6,15 @@ Put the **Board scorecard** at the front of the goal section. Use the **agenda i
 
 [Try the fictional goal tracker](../../examples/goal-tracker/README.md). Follow a goal from the Board to the classroom and back.
 
+[See how the annual priority passes from the Board to teachers](vision-and-annual-goals.md#pick-annual-priorities-and-pass-them-on).
+
 ## One-page Board scorecard
 
 **Fictional January 21, 2028 packet summary.** Use one row per adopted district priority. This practice case has one approved priority. Keep school, classroom, and subject details in staff records.
 
 | Board priority | Year-end target | Latest check | What staff are doing | What the Board is asked to do | Who reports back and when |
 | --- | --- | --- | --- | --- | --- |
-| DEMO-READ-01 · Third-grade reading | 246 of 300 tested students by June 16, 2028 | **Below the January checkpoint.** 231 of 300 met the mark against 237 of 300 planned. | Move small-group word practice earlier. Principals set aside time. | Review progress. No vote requested. | Superintendent · March 3, 2028 · Bring a comparable district result and report what is known about participation. |
+| DEMO-READ-01 · Third-grade reading · **Focus this year** | 246 of 300 tested students by June 16, 2028 | **Below the January checkpoint.** 231 of 300 met the mark against 237 of 300 planned. | Move small-group word practice earlier. Principals set aside time. | Review progress. No vote requested. | Superintendent · March 3, 2028 · Bring a comparable district result and report what is known about participation. |
 
 The scorecard can stand on its own for a routine update. Add a short progress report when a goal is off track, a district total may hide a gap, or the Board needs more evidence. Add a decision sheet when the Board is asked to act. Use the [24-area goal map](goals-by-subject.md) to help staff connect school and classroom work to district priorities.
 
@@ -38,6 +40,7 @@ The Board monitors district goals. The superintendent leads staff work and bring
 | Blank field | Filled fictional example |
 | --- | --- |
 | Goal ID, title and status | DEMO-READ-01 · Third-grade reading · Proposed before the September 17 meeting |
+| Annual priority and what it changes | **Focus this year** in the worked example. Protect school-day reading time and schedule Board progress checks. |
 | Starting number, date, group and source | Fall 2027 fictional district reading report. 225 of 300 tested third graders met the mark. The practice record gives no separate eligible count. |
 | Why this goal, and what families or the advisory committee said | Families asked for help during school. The committee asked who can take part. Staff propose school-day help and participation reporting. |
 | Target, date and measure | 246 of 300 by June 16, 2028. Use a comparable district reading check. Report participation alongside results. |
@@ -142,7 +145,8 @@ As of: __
 - Presenter and attachments:
 
 ### Goal card
-- Goal, status and why it matters:
+- Goal ID, status and why it matters:
+- Annual priority, what it changes for staff, and who gets the assignment:
 - Starting number, date, group and source:
 - What families or the advisory committee said:
 - Proposed target, date and way to check:

@@ -47,3 +47,27 @@ The Board sets the result. The superintendent plans district support. The princi
 - **June:** Results reached 249 of 300, 77 of 90 and 16 of 20. The fictional Board voted 7–0 to keep in-school help and asked for a September report on who can take part by school.
 
 [Follow all 24 subject and program examples](goals-by-subject.md) · [See goals by building and teaching role](../../examples/districtwide-goal-alignment/README.md) · [Copy the goal record](records.md)
+
+## Pick annual priorities and pass them on
+
+**Fictional practice labels.** The 2051 vision shows where the district wants to go. An annual priority tells staff what needs attention now. These labels explain the worked examples. They are sample planning choices, and no new Board vote is implied. Keep the priority, parent goal ID, and approval status with each assignment.
+
+| Practice case | Priority and status | What the label changes |
+| --- | --- | --- |
+| **DEMO-READ-01 · Grade 3 reading** | **Focus this year.** The fictional September 17, 2027 Board approved the reading goal, 7–0. | Protect school-day reading time. Review the district result in January and June. After the missed January check, ask staff to bring a comparable result in March. |
+| **PRACTICE-SCI-FALL · Grade 5 science** | **Watch closely.** The exercise assumes a science target for practice. | Teaching and Learning supports common scoring. The principal sets up makeup time. Teachers report who took the task and who met the mark. The superintendent brings both counts to the Board. |
+| **FISCAL-LEVY · Levy timing** | **Review before deciding.** The fictional Board voted to hold in April and again in November 2028. | The superintendent and Business Office bring funding, reserve, and service evidence. The April 2029 report closes the assignment while the hold stays in effect. This work is assigned to district leadership. |
+
+### Trace the reading priority to the classroom and back
+
+| Who | How the priority carries forward | What goes back up |
+| --- | --- | --- |
+| Board · **DEMO-READ-01** | Set the district target at **246 of 300** and ask for progress and participation reports. | Use the district scorecard to decide what support or follow-up to request. |
+| Superintendent · **DS-READ** | Protect school-day help and ask schools to use comparable reading checks. | Report **231 of 300** against **237 of 300** in January. Explain the response and the March check. |
+| Teaching and Learning · **TL-READ** | Give principals and teachers common tasks and scoring support. | Give the superintendent a summary of the tools and support provided. |
+| Principal · **SCHOOL-READ-01** | Protect small-group time and help teachers move word practice earlier. The school target is **77 of 90**. | Review the school’s own January result of **74 of 90** and send group results and support needs to the superintendent. |
+| Grade 3 teacher · **CLASS-READ-01** | Use an earlier word practice and check whether students can read new words. The class target is **16 of 20** on the class word check. | Share **14 of 20** against the January checkpoint of **15 of 20**, plus the planned lesson change, with the principal. |
+
+The three reading counts come from different checks. Keep each with its own group and measure. The Board sees the district count and the staff response. The principal and teachers use school and class results to plan help. The priority label helps decide where to spend time and when to check progress. Use the district’s approved process for formal staff evaluation.
+
+[Copy the goal card and scorecard](board-packet-forms.md#blank-forms-to-copy) · [Follow the tracker goal chain](../../examples/goal-tracker/README.md#follow-the-reading-goal) · [See the science handoff](../../examples/goal-tracker/README.md#try-the-same-steps-with-science) · [See the levy decision](../../examples/goal-tracker/README.md#compare-levy-options-and-record-the-vote)

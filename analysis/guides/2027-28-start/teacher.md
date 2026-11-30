@@ -1,5 +1,7 @@
 # Teacher · Set one classroom goal
 
+Keep the school goal ID with your class goal. Tell the principal what you tried, what the class check showed and what help you need. [Follow the fictional reading handoff](vision-and-annual-goals.md#trace-the-reading-priority-to-the-classroom-and-back).
+
 **Independent example for practice.** The district provides official goals, forms, and decisions.
 
 **Your job:** Pick one skill that fits your school goal. Teach it. Check how students do.

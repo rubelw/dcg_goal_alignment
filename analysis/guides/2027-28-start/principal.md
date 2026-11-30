@@ -1,5 +1,7 @@
 # Principal · Make one school plan
 
+Use the district priority to decide what time, tools and help teachers need. Bring school results and support needs back. [Follow the fictional reading handoff](vision-and-annual-goals.md#trace-the-reading-priority-to-the-classroom-and-back).
+
 **Independent example for practice.** The district provides official goals, forms, and decisions.
 
 **Your job:** Turn the district goal into a school goal. Give teachers time and tools to help reach it.
