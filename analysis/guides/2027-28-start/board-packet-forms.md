@@ -148,6 +148,14 @@ As of: __
 - Proposed target, date and way to check:
 - Staff owner, support and next Board report:
 
+**Agree on the roster rules before the first check.**
+
+- Spring result: Which students are eligible? Count everyone in the group who takes the spring check. Record how many were eligible, how many tested and how many met the mark.
+- Same-student check: Which fall and spring checks measure the same skills? How much time in class is needed? Count students with both comparable scores who meet that rule.
+- Student moves and missed checks: Who keeps the roster? When will new students get a starting check? How will staff record students who joined, left or missed a check?
+- Who checks the roster and scores? Midyear date: ___. Year-end date: ___.
+- Original target and date: ___. If a change is approved, record the new target or rule, reason, approval date and decision reference. Keep the original visible.
+
 ### Decision sheet
 - Meeting item, goal ID and requested action:
 - Staff recommendation, other choices and likely effects:
@@ -176,5 +184,7 @@ Agree on which scores and students count before the review. Keep the original go
 - Staff recommendation and decision reference, if any:
 - Open task, owner, due date, evidence and who gets it:
 ```
+
+[See the filled roster rules and year-end results](../../examples/goal-tracker/README.md#check-progress-when-students-move).
 
 [See the worked reading record and fictional votes](../../examples/curriculum-goal-mapping/worked-year.md#board-progress-report-and-decisions) · [Copy a separate action tracker](../dcg-goal-alignment-playbook.md#action-tracker)

@@ -295,7 +295,22 @@ The fictional Board voted **7–0 to continue the hold**. The November report co
 
 ## Check progress when students move
 
-**Separate fictional practice group · PRACTICE-MOBILITY.** In fall, 16 of 20 students met the mark. Five of those 16 moved away. Two new students joined and took the spring check. Neither met the mark in spring.
+**Separate fictional practice group · PRACTICE-MOBILITY.** Use the same goal ID on the card and the progress report. [Copy the blank goal card](../../guides/2027-28-start/board-packet-forms.md#blank-forms-to-copy).
+
+### Agree on the reading rules in fall
+
+| Goal card field | Filled practice example |
+| --- | --- |
+| Starting number | **16 of 20** met the mark on the September 13, 2029 class reading check. Source is the fictional fall score tally and enrollment roster. |
+| Original target | At least **80% of spring test takers** meet the reading mark by June 14, 2030. This is the agreed practice target. No change was approved. |
+| Spring result | Count everyone on the spring class roster who takes the check, including new students. List the eligible, tested and met-the-mark counts. |
+| Same-student check | Use comparable fall and spring reading tasks with the same scoring guide. Include students enrolled in the class from the fall check through the spring check who have both scores. This time-in-class rule is for this practice case. |
+| Student moves and missed checks | The teacher gives students who join a starting check within 10 school days to plan help. The data lead logs joins and departures and marks missing scores as missing. |
+| Who checks and when | The data lead checks the roster and score tally with the teacher on January 18 and June 14, 2030. The principal reviews the group report and support plan. |
+
+### Report the spring results
+
+Five of the 16 students who met the fall mark moved away. Two new students joined and took the spring check. Neither had reached the mark by spring. The spring group missed the original **80%** target. The same-student check adds context about how the 15 students with both scores did.
 
 | What to report | Filled example |
 | --- | --- |
