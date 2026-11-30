@@ -53,3 +53,9 @@ Open **School Improvement Advisory Committee recommendations**. Each row gives t
 **Try the handoff.** Choose **REC-SCI-01**. Leave the recommendation closed and change the separate action status to “Completed in June 2029.” Select **Apply SIAC update**, then **Save practice record**. Reopen the file and check that the reply and action status were saved separately. Older practice files still open with the three original examples.
 
 The demo lets readers update replies and action status on the three supplied examples. For a live log, confirm DCG's numbering, response dates, and decision and report-back records.
+
+## Copy a Board packet draft
+
+Apply any updates first. Select **Copy Board packet draft**. If the browser cannot copy it, use the selected text in the box. Paste it into the [sample packet](../../guides/2027-28-start/board-packet-forms.md) and review it before sharing.
+
+The draft includes one block per district priority and uses only checked district counts. A result that still needs review shows **Pending verification**. The reading progress attachment is a sample. Replace it with the matching report for an updated result. The ride trial decision sheet remains a proposal. The separate science note shows how **REC-SCI-01** changed the reporting plan and gives **SCI-04** its own status. To demonstrate the June completion, enter **Completed in June 2029** as that separate action status and apply the update. The draft uses the documented science summary and leaves staff notes and individual records in the practice file.
