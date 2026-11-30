@@ -16,7 +16,7 @@ Put the **Board scorecard** at the front of the goal section. Use the **agenda i
 | --- | --- | --- | --- | --- | --- |
 | DEMO-READ-01 · Third-grade reading · **Focus this year** | 246 of 300 tested students by June 16, 2028 | **Below the January checkpoint.** 231 of 300 met the mark against 237 of 300 planned. | Move small-group word practice earlier. Principals set aside time. | Review progress. No vote requested. | Superintendent · March 3, 2028 · Bring a comparable district result and report what is known about participation. |
 
-The scorecard can stand on its own for a routine update. Add a short progress report when a goal is off track, a district total may hide a gap, or the Board needs more evidence. Add a decision sheet when the Board is asked to act. Use the [24-area goal map](goals-by-subject.md) to help staff connect school and classroom work to district priorities.
+The scorecard can stand on its own for a routine update. Use the [staff planning sheet](#why-this-plan-and-how-will-we-know) to check a proposed change. Add a short progress report when a goal is off track, a district total may hide a gap, or the Board needs more evidence. Add a decision sheet when the Board is asked to act. Use the [24-area goal map](goals-by-subject.md) to help staff connect school and classroom work to district priorities.
 
 The Board monitors district goals. The superintendent leads staff work and brings progress updates. [Iowa Association of School Boards roles and responsibilities](https://www.ia-sb.org/docs/default-source/toolbox/board-development/bd-roles-resp/8-key-roles-resp2025.pdf)
 
@@ -47,6 +47,69 @@ The priority label describes the example. The June vote covers continued help an
 - **Decision or direction:** Keep the focus, give it more attention, or return it to regular checks. Say why. Record the motion and vote reference if there was formal action.
 - **What changes for staff:** Who will do what, and what support will they have?
 - **Next check:** Who brings the evidence, to whom, and by when?
+
+## Why this plan, and how will we know?
+
+Use this staff sheet with a missed check or a proposed change. Give the Board the district result, the staff response, and the next decision. Keep detailed school and classroom evidence in approved staff records.
+
+### Blank sheet to copy
+
+| Ask | Write it down |
+| --- | --- |
+| What fell short? | Goal ID, date, starting number or checkpoint, result, who was counted, and source. |
+| What might be in the way? | Likely reason, evidence for it, and what still needs checking. |
+| What will we try, and why? | Change, reason it may help, owner, time or tools needed, and start date. |
+| How will we check? | Student result, work completed, and any effect on time or access. Name the source, reviewer, and due date for each. |
+| What will change our decision? | Agree when to keep, change, expand, or pause. Say what to do if participation is low or results cannot be compared. Keep the original target visible. |
+| Who still needs help? | Review school or group differences. Have the designated reviewer check what can go public, including what readers could infer from other totals. |
+| Who hears back? | Name who brings the district result, response, and next decision to the Board, and when. |
+
+### Filled staff sheet for the January reading check
+
+**Fictional practice · DEMO-READ-01 · January 21, 2028.** The January and March results and staff response come from the worked record. The checks and decision rules below are new practice additions. The worked record gives no session totals or core lesson counts.
+
+| Ask | Filled practice entry |
+| --- | --- |
+| What fell short? | **231 of 300** tested third graders met the district reading mark. The checkpoint was **237 of 300**. The June 16 target stays **246 of 300**. |
+| What might be in the way? | The class word check was **14 of 20** against **15 of 20** expected. Staff suspect the later practice time may make it harder to give steady help. The class result alone cannot tell why the district missed its check. The principal will compare the schedule, attendance, and word errors. |
+| What will we try, and why? | Move small-group word practice earlier. The principal protects the time and Teaching and Learning helps staff use a common task and scoring guide. Earlier time could give students a steadier chance to practice. |
+| Student result | The data lead checks the March district count against **237 of 300** and confirms whether the measure and student group can be compared. Report eligible, tested, and missing counts when available. |
+| Work completed | By March 3, the principal compares sessions held with sessions planned and checks who could attend. Use the schedule and a group session log. |
+| Effect on time or access | By March 3, the principal checks whether earlier practice displaced core reading lessons or other scheduled support. Use the timetable and staff notes. |
+| What will change our decision? | Keep the change if the comparable result reaches the checkpoint, practice took place as planned, and staff see no loss of core time or access. If practice was missed, fix the schedule and check again. If practice took place and results still fall short, review word errors and revise the lesson. Pause or move the time if students lose needed instruction or support. Consider expansion after another comparable check supports it. If participation or comparability is uncertain, say what is missing, name who will check it, and set a return date before judging the change. |
+| Who hears back? | The superintendent brings the district result and staff response to the Board on **March 3, 2028**. The worked record reached **237 of 300** and kept the revised practice. Session delivery and effects on other instruction were not confirmed in that record. The result alone cannot show what caused the gain. |
+
+**Practice privacy check.** The principal and data lead check who still needs help in approved staff records. If a small group could be identified, combine groups or withhold the figure under the district’s rules. For example, if a school has just two students in a group and the public total plus all other rows would reveal their result, withhold or combine enough rows to prevent that subtraction. Bring the reportable district result and say what staff will do about the access gap. [U.S. Department of Education privacy guidance](https://studentprivacy.ed.gov/resources/frequently-asked-questions-disclosure-avoidance)
+
+**One row for the Board · March 3, 2028 · Fictional**
+
+| District result | Staff response | Next decision |
+| --- | --- | --- |
+| **237 of 300** met the reading mark, up from **231 of 300** in January. | Keep earlier small-group practice. Check who can attend and how much practice took place. | Review the June 16 result against **246 of 300**. Decide whether to keep or change support. |
+
+[See the original reading checks](tutorial-practice-records.md#reading--demo-read-01) · [Continuous improvement toolkit for schools and districts](https://ies.ed.gov/use-work/resource-library/resource/other-resource/continuous-improvement-education-toolkit-schools-and-districts)
+
+### Filled staff sheet for science makeup time
+
+**Fictional practice · PRACTICE-SCI-FALL · February 1, 2030.** This extra practice check starts from the January tracker. The February figures and March plan are made up for this sheet. [January tracker record](../../examples/goal-tracker/README.md#find-a-missing-science-count)
+
+| Ask | Filled practice entry |
+| --- | --- |
+| What fell short? | In January, **103 of 105** eligible fifth graders took the task. **72 of 103** met the mark. The June 14 target stays **78% of tested students (78 of 100)**. |
+| What might be in the way? | The first makeup time overlapped an art lesson. The principal checked the timetable and the makeup log. |
+| What will we try, and why? | Starting February 4, the principal moves future makeups to a flexible school-day block. The science teacher uses the same task and scoring guide. The principal checks that the new time also protects other needed support. |
+| How will we check? | Both missing January tasks were finished by February 1, so **105 of 105** took the task. **73 of 105** met the mark after the makeup scores were added. The school log shows two missed art periods. This is the same January check with more scores, so the change in counts shows added results. On March 1 the principal checks schedules and missed lesson or support time. The data lead checks how many were eligible, took the task, and met the mark. |
+| What will change our decision? | Keep the new time if it lets students finish without missing lessons or needed support. If a conflict remains, move the time again. If no makeups happen before March 1, check the schedule and leave the result of the change open. |
+| Who still needs help? | The principal checks who needs help with explaining claims using evidence. Staff keep small-group results in approved records and check whether adjacent public reports would reveal an individual result. |
+| Who hears back? | The superintendent brings the group update and next step to the Board on March 8. This example calls for a progress report. |
+
+**One row for the Board · February 1 update · Fictional**
+
+| District result | Staff response | Next decision |
+| --- | --- | --- |
+| More fifth graders took the January science task after makeup time. Staff will bring the next reportable learning and participation results together. | Move makeup time to protect other lessons. Check for conflicts on March 1. | Hear the March 8 report. Staff will keep or move the new time based on access and missed lesson checks. June 14 remains the target date. |
+
+The sample public row leaves out the updated exact counts and the name of the affected class. With the prior report in hand, readers could subtract the old totals from the new ones to learn a result for a small group. Before release, check the row alongside other public records and apply the district’s reporting rules.
 
 ## Agenda item cover
 
