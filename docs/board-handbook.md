@@ -3,8 +3,10 @@ title: A draft school board handbook
 description: See who leads meetings, votes on goals, keeps the record, and carries out the district plan.
 permalink: /board-handbook/
 ---
-The Board sets district direction and checks results. The president leads the meeting. The secretary keeps the official record. The superintendent leads the daily work.
+**Independent practice example.** This guide has no affiliation with Dallas Center–Grimes Community School District.
 
-Before a meeting, give members the goal, evidence, choices, and any action they are being asked to take. After a vote, record what the Board decided, who will act, and when they will report back. Use your district’s meeting and policy process.
+The Board picks what needs extra attention and sets the target and check dates. The superintendent passes the goal and support plan to staff. Principals help teachers carry out the work. The Board checks district results and asks what support is needed.
+
+At a meeting, hear a progress report, ask for more facts, or vote on a posted item. Write down who will do the next step, what they will bring, and when.
 
 [Read the draft Board handbook](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/dcg-board-handbook.md)

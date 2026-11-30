@@ -1,6 +1,6 @@
-# Dallas Center–Grimes Board handbook
+# Sample school board handbook · Dallas Center–Grimes example
 
-**Discussion draft | November 27, 2026.** This is a proposed guide for the DCG Board of Directors. Board adoption and the existence of any separate internal handbook remain unverified. Use the district’s current policies, approved records, and applicable law to resolve procedural questions. Policy numbers below identify reviewed DCG policy copies. The Board secretary should confirm each number, title, and current version before this draft goes to the Board.
+**Independent community example. This project has no affiliation with Dallas Center–Grimes Community School District.** This discussion draft uses public district records as sources. Practice decisions and results are fictional. For real Board work, confirm policy numbers, titles, and current wording against the district’s published records.
 
 ## Find what you need
 
@@ -24,9 +24,9 @@
 
 1. **Listen and find the starting point.** The superintendent brings current results, gaps, and community input. Ask SIAC what the numbers and lived experience suggest. Read city and county plans for shared needs such as growth, safe routes, or career learning. Record each partner’s role and separately document any agreement.
 2. **Set the long view.** Consider a **25-year vision** for what students and the district should be able to do. The [proposed 2051 framework](../research/proposed-dcg-board-long-range-goal-framework.md) is a discussion starting point. Include learning, student support, staff, finances, and operations. Use the 3–5-year facilities plan as one input. Revisit assumptions and set nearer milestones the Board can measure.
-3. **Pick this year’s goals.** For each goal, write the starting number, target, date, evidence, and reporting schedule. Ask staff to bring options, costs, and tradeoffs. Confirm the Board’s direction through its applicable meeting and decision process, then record the decision in the minutes.
-4. **Plan the work.** The Board and superintendent agree on annual superintendent goals that support the Board’s district goals. Record them using the steps in [How to review the superintendent](#how-to-review-the-superintendent). The superintendent assigns work to district leaders and principals. Each leader records what they will do, how they will measure progress, and when their supervisor will review it.
-5. **Check and adjust.** Use the same measure throughout the year or disclose any change. If a goal falls behind, ask what changed, what support is needed, who will act, and when the Board will next see evidence. Record any formal change to Board direction.
+3. **Pick this year’s priorities.** Compare student needs, how soon help is needed, staff time, costs, and services to protect. Say what gets extra attention, what needs a dated check, and what waits for more facts. For each goal, write the goal ID, starting number, target, support, and review dates. Record formal Board action in the minutes. [Try the priority workshop](2027-28-start/vision-and-annual-goals.md#choose-priorities-when-staff-time-is-tight).
+4. **Pass the work on.** The Board and superintendent agree on annual superintendent goals that support district priorities. Carry the priority and goal ID into the superintendent’s plan. District staff provide tools and support. Principals make time for the work and help teachers carry out classroom assignments where they apply. Give each assignment an owner, support, evidence, and check date. Teachers bring group results and support needs to principals. The superintendent brings district results and the staff response to the Board. [Follow the reading goal through each role](2027-28-start/vision-and-annual-goals.md#trace-the-reading-priority-to-the-classroom-and-back).
+5. **Check and adjust.** Agree early on who counts and which checks can be compared. When students move, report the current group result, the fall-to-spring result for students with both comparable scores who meet the agreed roster rule, and who joined, left, or missed a check. Keep the original target visible. If the goal falls behind, record what staff will change, who will act, and when evidence comes back. Record any formal change to Board direction. [See the roster example](../examples/goal-tracker/README.md#check-progress-when-students-move).
 6. **Report back.** Share aggregate results and next steps. Tell SIAC what the district did with each recommendation. Carry unfinished work into the next cycle with an owner and date.
 
 ### Suggested yearly schedule
@@ -48,15 +48,18 @@ These are planning windows. The [month-by-month meeting packets](../examples/boa
 
 1. **Before the meeting.** The president and superintendent identify the purpose. The secretary checks the meeting type, notice, agenda, access, and record requirements. Give members the recommendation, evidence, choices, proposed motion if needed, and any public-input instructions.
 2. **Open the meeting.** The president follows the approved order of business. Confirm attendance and quorum. Use the district’s public participation rules. Explain what the Board is being asked to do.
-3. **Discuss or act.** For discussion, state the questions and capture staff follow-up. For an action item, use the district’s rules for motions, seconds if required, debate, and voting. Ask about conflicts early and get guidance from the secretary or district counsel when needed.
-4. **Announce and record.** The president states the result. The secretary records the action, vote, and other required details. Staff transfer follow-up to the action tracker. Use the applicable process to approve and make minutes available.
+3. **Choose the path that fits the agenda item.**
+   - **Hear a progress report.** Discuss the result and capture staff follow-up when the item calls for no vote.
+   - **Ask for more facts.** Name who will bring the missing evidence and by when.
+   - **Vote on a posted action item.** Use the district’s rules for motions, debate, and voting. Ask about conflicts early and seek guidance from the secretary or district counsel when needed.
+4. **Announce and record.** The secretary records the result and any motion and vote. For each follow-up, write who acts, what evidence they bring, who gets it, and when. Use the action tracker and the applicable minutes process. [Compare the January discussion and June vote](2027-28-start/board-packet-forms.md#review-a-priority-when-the-evidence-changes).
 5. **Handle sensitive items through the proper process.** Before proposing a closed session, ask the secretary and district counsel to confirm the legal basis and the required procedure. Use approved district channels to handle restricted records.
 
 **DCG policy check** — 210.01–210.04, 210.06–210.09, 211–213, and 215. Use the [monthly scripts and examples](../examples/board-calendar/README.md).
 
 ## How to review the superintendent
 
-- **Start of cycle.** For each annual goal, the Board and superintendent write down the district priority it supports, the superintendent’s role, the starting result, the target, the evidence they will review, the support needed, and the review dates. Confirm the evaluation form, criteria, relevant Iowa Standards for School Leaders, and professional growth plan before the review period. The superintendent identifies who will review each administrator’s or principal’s work.
+- **Start of cycle.** For each annual goal, the Board and superintendent write down the district priority it supports, the superintendent’s role, the starting result, the target, the evidence they will review, the support needed, and the review dates. Confirm the evaluation form, criteria, relevant Iowa Standards for School Leaders, and professional growth plan before the review period. The superintendent identifies who will review each administrator’s or principal’s work. A priority label guides staff support and Board check dates. Use the approved evaluation process for any formal scoring or weights.
 - **Informal check-ins.** Review districtwide results, evidence of the superintendent’s work, and progress on professional growth. IASB suggests shared feedback from the whole Board one to three times a year. Record the feedback, support, and next check date.
 - **Early spring.** Confirm the evaluation form, Board policy, schedule, and how all Board members will contribute. Ask the superintendent to prepare a self-reflection.
 - **Formal year-end review.** Use the superintendent’s self-reflection, agreed criteria, district results, evidence of the leader’s work, and professional growth. Combine members’ input into shared Board feedback. Carry growth priorities into the next goal-setting cycle. Designated supervisors follow the applicable process for other administrators.
@@ -103,7 +106,7 @@ These are planning windows. The [month-by-month meeting packets](../examples/boa
 | --- | --- | --- | --- | --- | --- |
 | | | | | | |
 
-See the [working packet](live-cycle-working-packet.md) for the full set of forms.
+See the [working packet](live-cycle-working-packet.md) for the full set of forms. Use the [blank goal card and progress report](2027-28-start/board-packet-forms.md#blank-forms-to-copy) to agree on roster rules and report the results. Use the [blank priority review](2027-28-start/board-packet-forms.md#copy-a-blank-priority-review) to record changes in support or check dates.
 
 ## Sources and design examples
 
