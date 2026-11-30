@@ -27,6 +27,15 @@ Dallas Center–Grimes Community School District in Iowa is the worked example. 
 
 **See what to bring.** Follow one fictional reading goal from the Board meeting to the classroom. Each role page shows a completed example and what to pass on.
 
+**Fictional goal chain for 2027–28.** [See how goals fit in every subject](analysis/guides/2027-28-start/goals-by-subject.md).
+
+- **School Board:** Raise district grade 3 reading from 225 of 300 to 246 of 300. The Board approved the practice goal 7–0.
+- **Superintendent:** Help reach that district result by protecting reading time and giving schools common tasks.
+- **Principal:** Move one school from 72 of 90 to 77 of 90. Give the teacher time and a common word check.
+- **Teacher:** Help 14 of 20 students become 16 of 20 who can read new words using the sounds they learned.
+
+**What changed:** The district missed its January checkpoint. Staff moved word practice earlier. In June, the district reached 249 of 300, the school reached 77 of 90, and the class reached 16 of 20 on its word check. The fictional Board voted 7–0 to keep the help and ask who can take part. [Follow the changes and votes](analysis/guides/2027-28-start/goals-by-subject.md#see-what-changed-in-reading).
+
 | Role | Worked example |
 | --- | --- |
 | School Board | [Review the evidence, record a vote, and ask for a progress check](analysis/guides/2027-28-start/board.md#worked-example--reading) |
@@ -138,8 +147,8 @@ We want to make an AI guide that asks one question at a time. It would help the 
 - **Evaluation:** A check of how the work went.
 - **SIAC:** The School Improvement Advisory Committee. This group gives the Board ideas about what schools need.
 
+[Rules for writing this guide and using facts](AGENTS.md)
 
-
-See .
+See [how to review this guide and report a problem](PUBLIC-REVIEW.md).
 
 [See a full example of how the Board checks the superintendent’s work](analysis/examples/board-calendar/06-june/superintendent-evaluation-example.md).
