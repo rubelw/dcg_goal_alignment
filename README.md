@@ -8,7 +8,7 @@ Dallas Center–Grimes Community School District in Iowa is the worked example. 
 
 [See which district staff help with school goals](analysis/guides/2027-28-start/district-staff-roles.md).
 
-**Practice on your own.** [Review a missed reading goal](analysis/guides/2027-28-start/solo-reading-practice.md) · [Find a missing science starting number](analysis/guides/2027-28-start/solo-science-practice.md)
+**Practice on your own.** [Review a missed reading goal](analysis/guides/2027-28-start/solo-reading-practice.md) · [Find a missing science starting number](analysis/guides/2027-28-start/solo-science-practice.md) · [Check access to career courses and placements](analysis/guides/2027-28-start/solo-career-access-practice.md)
 
 [Copy a Codex prompt for your job](analysis/guides/2027-28-start/codex-prompts.md#pick-your-role).
 
