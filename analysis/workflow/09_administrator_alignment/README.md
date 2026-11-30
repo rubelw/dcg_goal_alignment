@@ -97,3 +97,5 @@ For the 25-year vision, legal answers, financial caveats, and unresolved source 
 ## Carry a building goal into the classroom
 
 See the [worked principal and teacher goal example](../../examples/teacher-goal-alignment.md). It follows one Board priority into elementary reading, middle school math and science, and high school math and science. It includes a blank record for an individual teacher goal.
+
+For every school and program, use the [districtwide goal index](../../examples/districtwide-goal-alignment/README.md). It maps all three superintendent objectives and includes classroom examples and the high-school singleton teacher workflow.
