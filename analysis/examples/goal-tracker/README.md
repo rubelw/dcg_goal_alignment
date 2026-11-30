@@ -59,3 +59,12 @@ The demo lets readers update replies and action status on the three supplied exa
 Apply any updates first. Select **Copy Board packet draft**. If the browser cannot copy it, use the selected text in the box. Paste it into the [sample packet](../../guides/2027-28-start/board-packet-forms.md) and review it before sharing.
 
 The draft includes one block per district priority and uses only checked district counts. A result that still needs review shows **Pending verification**. The reading progress attachment is a sample. Replace it with the matching report for an updated result. The ride trial decision sheet remains a proposal. The separate science note shows how **REC-SCI-01** changed the reporting plan and gives **SCI-04** its own status. To demonstrate the June completion, enter **Completed in June 2029** as that separate action status and apply the update. The draft uses the documented science summary and leaves staff notes and individual records in the practice file.
+
+## Review the packet before handing it off
+
+1. Read **Review before handoff**. Check any result marked **Pending verification**, any missing source, and the decision sheet for the proposed ride trial. Correct missing details or leave them clearly marked for the secretary.
+2. Select **Show packet draft**. In the fictional Superintendent role, read the exact text, enter a review date and select **Save review of this draft**. Then use **Save practice record** to make the file to hand off.
+3. Reopen that file as the Board secretary. Check the review status and open **See the last reviewed draft**. An applied change to a district result or a committee record marks the new draft **Needs review**. The tracker keeps the old reviewed text for comparison.
+4. Try the reading update with an unverified count. The new draft holds it as **Pending verification**. The ride trial stays a proposal. Use the confirmed meeting record to record an official decision in the packet process.
+
+The saved review models a local handoff. The demo does not sign, certify or publish a packet.

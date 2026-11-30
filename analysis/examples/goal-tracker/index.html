@@ -52,6 +52,17 @@ h1,h2{line-height:1.2}form,section{background:white;border:1px solid #ccd8dd;bor
 </section>
 <section><h2>Saved check history</h2><p>New entries appear first. Earlier entries stay in the file.</p><div class="scroll" id="history"></div></section>
 <section><h2>Board scorecard draft</h2><p>Reportable district results only. The Superintendent checks the draft before it goes to the Board.</p><div class="scroll" id="board"></div>
+<h3>Review before handoff</h3>
+<p id="reviewStatus" role="status"></p>
+<ul id="packetAttention"></ul>
+<button type="button" id="previewPacket">Show packet draft</button>
+<label>Superintendent review date <input type="date" id="reviewDate"></label>
+<button type="button" id="reviewPacket" disabled>Save review of this draft</button>
+<p id="reviewMessage" role="status"></p>
+<details id="reviewedPacket" hidden>
+<summary>See the last reviewed draft</summary>
+<pre id="reviewedText" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre>
+</details>
 <button type="button" id="copyPacket">Copy Board packet draft</button>
 <p id="packetStatus" role="status"></p>
 <label id="packetLabel" hidden>Board packet draft
@@ -113,14 +124,28 @@ el("siacEditor").addEventListener("submit", event => {
     sent: el("siacSent").value, actionStatus: el("siacAction").value};
   clearPacket();
   showSiac();
+  showPacketReview();
 });
+function showPacketReview() {
+  el("reviewStatus").textContent = packetReviewState(record);
+  el("reviewedPacket").hidden = !record.packetReview;
+  el("reviewedText").textContent = record.packetReview?.draft || "";
+  el("packetAttention").replaceChildren(...packetAttention(record).map(text => {
+    const item = document.createElement("li");
+    item.textContent = text;
+    return item;
+  }));
+}
 function clearPacket() {
+  el("reviewPacket").disabled = true;
+  el("reviewMessage").textContent = "";
   el("packetLabel").hidden = true;
   el("packetStatus").textContent = "";
 }
 function show() {
   clearPacket();
   showSiac();
+  showPacketReview();
   const updates = viewRecord(record);
   const {alerts, rows} = runChecks(updates, record.asOf);
   table("history", ["Goal", "Role", "Check date", "Result", "Source", "Review box", "Next action"],
@@ -186,9 +211,23 @@ el("editor").addEventListener("submit", event => {
   if (Object.keys(entry).some(key => entry[key] !== prior?.[key])) record.history.push(entry);
   show();
 });
-el("copyPacket").addEventListener("click", async () => {
+function previewPacket() {
   el("packetText").value = boardPacketDraft(record);
   el("packetLabel").hidden = false;
+  el("reviewPacket").disabled = false;
+}
+el("previewPacket").addEventListener("click", previewPacket);
+el("reviewPacket").addEventListener("click", () => {
+  try {
+    record.packetReview = savePacketReview(record, el("reviewDate").value, el("packetText").value);
+    showPacketReview();
+    el("reviewMessage").textContent = "Review saved in this practice record. Save the file before handing it off.";
+  } catch (error) {
+    el("reviewMessage").textContent = error.message;
+  }
+});
+el("copyPacket").addEventListener("click", async () => {
+  previewPacket();
   try {
     await navigator.clipboard.writeText(el("packetText").value);
     el("packetStatus").textContent = "Draft copied. Check it before sharing.";
@@ -214,6 +253,7 @@ el("upload").addEventListener("change", async () => {
     record = readPracticeRecord(await file.text());
     load();
     loadSiac();
+    el("reviewDate").value = record.packetReview?.date || "";
     show();
     el("fileStatus").textContent = "Practice file opened. Review the saved history and follow-up list.";
   } catch {

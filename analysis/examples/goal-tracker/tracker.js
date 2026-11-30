@@ -96,7 +96,7 @@ function readPracticeRecord(text) {
   if (!measures.every(g => history.some(e => e.goal === g.id && e.date === january))) {
     throw new Error("The practice record is missing a starting checkpoint.");
   }
-  return {version: 1, asOf: data.asOf, selected: data.selected, checkpoint: data.checkpoint, history, siac: readSiac(data.siac)};
+  return {version: 1, asOf: data.asOf, selected: data.selected, checkpoint: data.checkpoint, history, siac: readSiac(data.siac), packetReview: readPacketReview(data.packetReview)};
 }
 
 function validDate(date) {
@@ -205,4 +205,67 @@ function boardPacketDraft(record) {
   ].join("\n\n");
 }
 
-if (typeof module !== "undefined") module.exports = {goals, seed, runChecks, rootFor, practiceRecord, readPracticeRecord, viewRecord, latest, phases, siacExamples, boardPacketDraft};
+function readPacketReview(value) {
+  if (value == null) return null;
+  if (value.role !== "Superintendent" || !validDate(value.date)
+    || typeof value.draft !== "string" || typeof value.inputs !== "string") {
+    throw new Error("Invalid packet review record.");
+  }
+  return {role: value.role, date: value.date, draft: value.draft, inputs: value.inputs};
+}
+
+function packetInputs(record) {
+  const district = new Set(goals.filter(goal => !goal.parent).map(goal => goal.id));
+  return JSON.stringify({
+    checks: record.history.filter(entry => district.has(entry.goal) && entry.date <= record.asOf)
+      .map(entry => Object.fromEntries(["goal", "role", "date", "value", "total", ...stringFields, ...flagFields]
+        .map(key => [key, entry[key]]))),
+    siac: siacExamples.map(({id}) => siacFields.map(key => record.siac[id][key]))
+  });
+}
+
+function packetReviewState(record) {
+  const review = record.packetReview;
+  if (!review) return "Needs review · No review saved";
+  const current = packetInputs(record);
+  if (review.draft === boardPacketDraft(record) && review.inputs === current) {
+    return "Reviewed · " + review.role + " · " + review.date;
+  }
+  let reason = "Packet text changed";
+  if (review.inputs !== current) {
+    try {
+      const old = JSON.parse(review.inputs);
+      const now = JSON.parse(current);
+      const changed = goals.filter(g => !g.parent &&
+        JSON.stringify(old.checks.filter(e => e.goal === g.id)) !==
+        JSON.stringify(now.checks.filter(e => e.goal === g.id))).map(g => g.id);
+      siacExamples.forEach(({id}, i) => {
+        if (JSON.stringify(old.siac[i]) !== JSON.stringify(now.siac[i])) changed.push(id);
+      });
+      if (changed.length) reason = "Changed: " + changed.join(", ");
+    } catch {
+      reason = "Review evidence changed";
+    }
+  }
+  return "Needs review · " + reason + " · Last review " + review.date;
+}
+
+function savePacketReview(record, date, draft) {
+  if (!validDate(date) || draft !== boardPacketDraft(record)) {
+    throw new Error("Open the current draft and enter a valid review date.");
+  }
+  return {role: "Superintendent", date, draft, inputs: packetInputs(record)};
+}
+
+function packetAttention(record) {
+  const {rows, alerts} = runChecks(viewRecord(record), record.asOf);
+  const district = new Set(rows.map(({goal}) => goal.id));
+  return [
+    ...rows.filter(row => !row.verified).map(({goal}) => goal.id + " · Pending verification"),
+    ...alerts.filter(a => district.has(a.goal) && ["Result or source needed", "Follow-up review needed",
+      "Check comparability"].includes(a.kind)).map(a => a.goal + " · " + a.kind + ". " + a.evidence),
+    "PRACTICE-ACCESS-01 · Confirm the proposed ride-trial decision sheet. Use the meeting record for any decision."
+  ];
+}
+
+if (typeof module !== "undefined") module.exports = {goals, seed, runChecks, rootFor, practiceRecord, readPracticeRecord, viewRecord, latest, phases, siacExamples, boardPacketDraft, packetReviewState, savePacketReview, packetAttention};
