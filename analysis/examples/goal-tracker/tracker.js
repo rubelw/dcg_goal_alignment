@@ -333,20 +333,27 @@ const levyNovember = {
 };
 
 function levyNovemberUpdate(status) {
+  const aprilReceived = status === "april-received";
+  const recorded = status === "november-recorded" || aprilReceived;
   return [
     "November 30, 2028 levy review · FICTIONAL PRACTICE",
     "Finance added $500,000 in annual net energy savings. The base gaps fell to $300,000 at entry and $2.3 million at full implementation.",
     "Year-three phase reserves: low $3.3 million, base $5.1 million, high $6.3 million. The low and base cases fall below the $6 million floor. The high case still has a $1.9 million annual funding gap at full implementation.",
     levyDecision.id + ": Complete. Finance delivered the November analysis.",
-    (status === "november-recorded" ? "Recorded motion: " : "Proposed motion: ") + levyNovember.motion,
-    status === "november-recorded" ? levyDecision.vote + " " + levyNovember.id + " · Superintendent · "
-      + levyNovember.due + ". " + levyNovember.evidence : "November vote pending."
+    (recorded ? "Recorded motion: " : "Proposed motion: ") + levyNovember.motion,
+    recorded ? levyDecision.vote + " " + levyNovember.id + (aprilReceived ? " · Complete."
+      : " · Superintendent · " + levyNovember.due + ". " + levyNovember.evidence) : "November vote pending.",
+    ...(aprilReceived ? [
+      "April 9, 2029 finance report · FICTIONAL PRACTICE",
+      "Finance reported no further supported recurring offsets. The November hold remains in effect.",
+      "The Superintendent delivered the report. " + levyNovember.id + " is closed. April records receipt of the report. See the June 29 meeting record for the next vote."
+    ] : [])
   ].join("\n");
 }
 
 function readLevyStatus(value) {
   if (value == null) return null;
-  if (!["draft", "recorded", "november-draft", "november-recorded"].includes(value)) throw new Error("Invalid saved levy decision status.");
+  if (!["draft", "recorded", "november-draft", "november-recorded", "april-received"].includes(value)) throw new Error("Invalid saved levy decision status.");
   return value;
 }
 
@@ -360,7 +367,7 @@ function levyFollowup(record) {
 }
 
 function levyBoardUpdate(status) {
-  const november = status.startsWith("november-");
+  const november = status.startsWith("november-") || status === "april-received";
   const recorded = status !== "draft";
   return [
     "April 10, 2028 levy and funding review · FICTIONAL PRACTICE",
