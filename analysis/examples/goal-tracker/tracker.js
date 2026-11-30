@@ -69,9 +69,44 @@ function readSiac(data) {
   return Object.fromEntries(entries.map(([id, row]) => [id, Object.fromEntries(siacFields.map(key => [key, row[key]]))]));
 }
 
+const readingDecision = {
+  goal: "DEMO-READ-01",
+  date: "2028-06-23",
+  item: "5",
+  outcome: "Approved · 7–0. Continue in-school reading practice and request a school-by-school access report.",
+  source: "../../examples/curriculum-goal-mapping/worked-year.md#board-progress-report-and-decisions",
+  role: "Board Secretary",
+  followup: {
+    owner: "Teaching and Learning",
+    due: "2028-09-15",
+    evidence: "Reportable school-by-school reading support access counts and barriers.",
+    recipient: "Superintendent"
+  }
+};
+
+function recordReadingDecision(record) {
+  if (record.boardDecision) return record.boardDecision;
+  return structuredClone(readingDecision);
+}
+
+function readBoardDecision(data) {
+  if (data == null) return null;
+  if (Object.keys(readingDecision).some(key => key !== "followup" && data[key] !== readingDecision[key])
+    || Object.keys(readingDecision.followup).some(key => data.followup?.[key] !== readingDecision.followup[key])) {
+    throw new Error("The saved Board decision does not match the fictional meeting record.");
+  }
+  return structuredClone(readingDecision);
+}
+
+function decisionFollowup(record) {
+  if (!record.boardDecision) return [];
+  const {goal, item, date, followup} = record.boardDecision;
+  return [{goal, kind: "Board follow-up · " + date + " item " + item, ...followup}];
+}
+
 function practiceRecord() {
   const initial = seed();
-  return {version: 1, asOf: january, selected: "DEMO-READ-01", checkpoint: january, siac: initialSiac(),
+  return {version: 1, asOf: january, selected: "DEMO-READ-01", checkpoint: january, siac: initialSiac(), boardDecision: null,
     history: measures.map(g => ({goal: g.id, role: g.role, date: january, ...initial[g.id], nextAction: ""}))};
 }
 
@@ -96,7 +131,7 @@ function readPracticeRecord(text) {
   if (!measures.every(g => history.some(e => e.goal === g.id && e.date === january))) {
     throw new Error("The practice record is missing a starting checkpoint.");
   }
-  return {version: 1, asOf: data.asOf, selected: data.selected, checkpoint: data.checkpoint, history, siac: readSiac(data.siac), packetReview: readPacketReview(data.packetReview)};
+  return {version: 1, asOf: data.asOf, selected: data.selected, checkpoint: data.checkpoint, history, siac: readSiac(data.siac), packetReview: readPacketReview(data.packetReview), boardDecision: readBoardDecision(data.boardDecision)};
 }
 
 function validDate(date) {
@@ -268,4 +303,4 @@ function packetAttention(record) {
   ];
 }
 
-if (typeof module !== "undefined") module.exports = {goals, seed, runChecks, rootFor, practiceRecord, readPracticeRecord, viewRecord, latest, phases, siacExamples, boardPacketDraft, packetReviewState, savePacketReview, packetAttention};
+if (typeof module !== "undefined") module.exports = {goals, seed, runChecks, rootFor, practiceRecord, readPracticeRecord, viewRecord, latest, phases, siacExamples, boardPacketDraft, packetReviewState, savePacketReview, packetAttention, readingDecision, recordReadingDecision, decisionFollowup};
