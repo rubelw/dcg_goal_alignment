@@ -24,9 +24,54 @@ const phases = Object.fromEntries(measures.map(g => [g.id, [january, nextReport[
 const stringFields = ["source", "nextAction"];
 const flagFields = ["reviewed", "comparable", "startMissing"];
 
+const siacLog = "../board-calendar/siac-example.md";
+const siacExamples = [
+  {id: "SIAC-01", received: "Before January 13, 2027. Exact date not supplied.", request: "Protect reading intervention time and report participation.",
+    source: siacLog + "#recommendation-log", goal: "February reading case · 77% district target",
+    goalSource: "../board-calendar/02-february/README.md", staff: "Added participation to the scorecard.",
+    board: "February 12, 2027 · adopted the reading target 7–0; participation remains reporting evidence.",
+    owner: "SIAC Liaison", due: "Next SIAC session; exact date not supplied.",
+    reply: "Prepared June summary for the next SIAC session. Delivery date not supplied.", sent: "", status: "Addressed in reporting",
+    action: "Principal and Teaching and Learning · review participation and student work at the next six-week check.",
+    actionSource: siacLog + "#sample-report-back-after-the-june-review", actionStatus: "Open"},
+  {id: "SIAC-02", received: "Before February 12, 2027. Exact date not supplied.", request: "Check tested grades and participation before setting math and science targets.",
+    source: siacLog + "#recommendation-log", goal: "February case · math and science proposals",
+    goalSource: "../board-calendar/02-february/README.md", staff: "Prepare comparable starting numbers and measure definitions.",
+    board: "February 12, 2027 · requested proposals after assessment and SIAC review. No new target vote in June.",
+    owner: "SIAC Liaison", due: "Next SIAC session; exact date not supplied.",
+    reply: "Bring the pending status and measure definitions to the committee.", sent: "", status: "Open",
+    action: "Teaching and Learning · bring tested grades, participation definitions and source reports before the next SIAC agenda closes.",
+    actionSource: siacLog + "#sample-report-back-after-the-june-review", actionStatus: "Open"},
+  {id: "REC-SCI-01", received: "Before September 16, 2027. Exact date not supplied.", request: "Report science participation alongside proficiency and offer makeups.",
+    source: siacLog + "#recurring-science-case--rec-sci-01", goal: "Recurring science case · 84% spring target",
+    goalSource: "../board-calendar/09-september/early-approval-example.md", staff: "Added participation and makeup access to the reporting plan.",
+    board: "September 16, 2027 · adopted the science goal and requested participation and makeup reports, 7–0.",
+    owner: "SIAC Liaison", due: "October 2028 report back; exact date not supplied.",
+    reply: "October 2028: 35 makeup offers, 20 completions, 15 remained untested. Closed at the November review.", sent: "October 2028",
+    status: "Closed", action: "SCI-04 · Teaching and Learning and Principal trial a second makeup window. Report at June 2029 review.",
+    actionSource: "../board-calendar/06-june/README.md#june-2029-makeup-review--sci-04", actionStatus: "Open at November 2028 review"}
+];
+const siacFields = ["reply", "sent", "status", "actionStatus"];
+
+function initialSiac() {
+  return Object.fromEntries(siacExamples.map(e => [e.id, Object.fromEntries(siacFields.map(key => [key, e[key]]))]));
+}
+
+function readSiac(data) {
+  if (data === undefined) return initialSiac();
+  if (!data || typeof data !== "object" || Array.isArray(data)) throw new Error("Invalid SIAC log.");
+  const entries = Object.entries(data);
+  if (entries.length !== siacExamples.length || entries.some(([id, row]) =>
+    !siacExamples.some(e => e.id === id) || !row
+    || !siacFields.every(key => typeof row[key] === "string"))) {
+    throw new Error("Invalid SIAC log.");
+  }
+  return Object.fromEntries(entries.map(([id, row]) => [id, Object.fromEntries(siacFields.map(key => [key, row[key]]))]));
+}
+
 function practiceRecord() {
   const initial = seed();
-  return {version: 1, asOf: january, selected: "DEMO-READ-01", checkpoint: january,
+  return {version: 1, asOf: january, selected: "DEMO-READ-01", checkpoint: january, siac: initialSiac(),
     history: measures.map(g => ({goal: g.id, role: g.role, date: january, ...initial[g.id], nextAction: ""}))};
 }
 
@@ -51,7 +96,7 @@ function readPracticeRecord(text) {
   if (!measures.every(g => history.some(e => e.goal === g.id && e.date === january))) {
     throw new Error("The practice record is missing a starting checkpoint.");
   }
-  return {version: 1, asOf: data.asOf, selected: data.selected, checkpoint: data.checkpoint, history};
+  return {version: 1, asOf: data.asOf, selected: data.selected, checkpoint: data.checkpoint, history, siac: readSiac(data.siac)};
 }
 
 function validDate(date) {
@@ -112,4 +157,4 @@ function rootFor(goal) {
   return goal.parent ? rootFor(goals.find(g => g.id === goal.parent)) : goal.id;
 }
 
-if (typeof module !== "undefined") module.exports = {goals, seed, runChecks, rootFor, practiceRecord, readPracticeRecord, viewRecord, latest, phases};
+if (typeof module !== "undefined") module.exports = {goals, seed, runChecks, rootFor, practiceRecord, readPracticeRecord, viewRecord, latest, phases, siacExamples};

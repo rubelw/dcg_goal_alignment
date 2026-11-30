@@ -34,6 +34,22 @@ h1,h2{line-height:1.2}form,section{background:white;border:1px solid #ccd8dd;bor
 </form>
 <section><h2>See how the goals fit</h2><div class="scroll" id="chain"></div></section>
 <section><h2>Staff follow-up list</h2><div class="scroll" id="alerts" aria-live="polite"></div></section>
+<section>
+<h2>School Improvement Advisory Committee recommendations</h2>
+<p>These fictional records come from separate cases. The reading goal DEMO-READ-01 records committee input without a recommendation ID. This log shows the selected case records, independent of the goal checker date.</p>
+<div class="scroll" id="siacLog"></div>
+<form id="siacEditor">
+  <h3>Practice a committee reply or staff follow-up</h3>
+  <div class="fields">
+    <label>Recommendation <select id="siacId"></select></label>
+    <label>Recommendation status <input id="siacStatus"></label>
+    <label>Reply shared on, if known <input id="siacSent" placeholder="Date or month from the record"></label>
+    <label>Reply or draft <input id="siacReply"></label>
+    <label>Separate staff action status <input id="siacAction"></label>
+  </div>
+  <button type="submit">Apply SIAC update</button>
+</form>
+</section>
 <section><h2>Saved check history</h2><p>New entries appear first. Earlier entries stay in the file.</p><div class="scroll" id="history"></div></section>
 <section><h2>Board scorecard draft</h2><p>Reportable district results only. The Superintendent checks the draft before it goes to the Board.</p><div class="scroll" id="board"></div></section>
 <script src="tracker.js"></script>
@@ -61,7 +77,39 @@ function table(container, headers, records) {
   }
   el(container).replaceChildren(table);
 }
+function recordLink(label, href) {
+  const a = document.createElement("a");
+  a.textContent = label;
+  a.href = href;
+  return a;
+}
+function showSiac() {
+  table("siacLog", ["ID and source", "Request and when received", "Goal or proposal", "Staff response", "Board record",
+    "Committee reply and status", "Separate staff action"], siacExamples.map(e => {
+    const change = record.siac[e.id];
+    return [recordLink(e.id, e.source), e.request + " " + e.received, recordLink(e.goal, e.goalSource), e.staff,
+      recordLink(e.board, e.goalSource),
+      e.owner + " · Due: " + e.due + " " + change.status + ". " + change.reply
+        + (change.sent ? " Shared: " + change.sent : " Delivery date not recorded."),
+      recordLink(e.action + " " + change.actionStatus, e.actionSource)];
+  }));
+}
+function loadSiac() {
+  const entry = record.siac[el("siacId").value];
+  for (const [control, key] of Object.entries({siacStatus: "status", siacReply: "reply", siacSent: "sent", siacAction: "actionStatus"})) {
+    el(control).value = entry[key];
+  }
+}
+for (const e of siacExamples) el("siacId").add(new Option(e.id, e.id));
+el("siacId").addEventListener("change", loadSiac);
+el("siacEditor").addEventListener("submit", event => {
+  event.preventDefault();
+  record.siac[el("siacId").value] = {status: el("siacStatus").value, reply: el("siacReply").value,
+    sent: el("siacSent").value, actionStatus: el("siacAction").value};
+  showSiac();
+});
 function show() {
+  showSiac();
   const updates = viewRecord(record);
   const {alerts, rows} = runChecks(updates, record.asOf);
   table("history", ["Goal", "Role", "Check date", "Result", "Source", "Review box", "Next action"],
@@ -142,6 +190,7 @@ el("upload").addEventListener("change", async () => {
   try {
     record = readPracticeRecord(await file.text());
     load();
+    loadSiac();
     show();
     el("fileStatus").textContent = "Practice file opened. Review the saved history and follow-up list.";
   } catch {
@@ -151,6 +200,7 @@ el("upload").addEventListener("change", async () => {
   }
 });
 load();
+loadSiac();
 show();
 </script>
 </html>

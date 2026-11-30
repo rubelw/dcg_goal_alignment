@@ -27,6 +27,8 @@ Use this to show how the School Improvement Advisory Committee (SIAC) can review
 
 **October rehearsal · 30 minutes.** The liaison introduces the question and population (5 minutes), Teaching and Learning presents aggregate baselines and participation limits (8), members discuss barriers (12), and the liaison reads back recommendations and next steps (5). Bring the 75% district and 70% local example reading baselines, the reported scheduling barrier, and a note explaining why math and science need comparable cohorts. These figures are simulation inputs.
 
+[Try these recommendation handoffs in the goal tracker](../goal-tracker/README.md#audit-the-committee-recommendation-trail).
+
 ## Recommendation log
 
 | ID | Committee recommendation | Staff response and due date | Board disposition | Report back |
