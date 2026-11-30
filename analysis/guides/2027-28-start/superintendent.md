@@ -1,25 +1,23 @@
-# Superintendent · Turn Board direction into a district plan
+# Superintendent · Give schools a clear plan
 
-**Independent example for practice. Official district documents and decisions are available from the district.**
+**Independent example for practice.** The district provides official goals, forms, and decisions.
 
-1. **Bring:** the Board priority and action or draft status, district starting numbers and source dates, and the district’s evaluation form, criteria, and calendar.
-2. **Write:** what you will do, what principals will receive, the district result you will report, and what evidence will show your work. Agree on the goal and support with the Board.
-3. **Hand off:** send each principal a short priority brief with the measure, group counted, timeline, help available, and what to report back.
-4. **Check:** compare group results with the agreed measure. Tell the Board what changed, what support schools received, and what decision or next check is needed. Use the district’s process for your evaluation. Prepare a self-reflection and evidence of your work and professional growth for the Board’s annual review.
+**Your job:** Turn the Board’s goal into work schools can do. Give schools support and show the Board what changed.
 
-[Copy the priority brief and goal record](records.md) · [See one handoff](first-handoff.md)
+## What to do
+
+1. **Bring two things:** The Board’s recorded goal or draft and the district’s starting result. If the goal is still a draft, say so.
+2. **Write your part:** Agree with the Board on what you will do, what evidence you will bring, and when to check. Give principals a short brief with the target, support, and reporting date.
+3. **Report what changed:** Bring district results and show what help schools received. Ask for a decision or agree on the next check.
+
+**Give each principal:** The district goal, how to count results, what help is available, and what to bring back. For your formal review, also bring your self-reflection and evidence of your work.
 
 ## Worked example · Reading
 
-**Fictional practice · DEMO-READ-01.** All numbers, dates, and actions are made up.
+**Fictional practice · DEMO-READ-01.**
 
-| Step | What to bring or do |
-| --- | --- |
-| Bring | The fictional September 17 Board record, item 4, and the spring practice reading report. The 225 of 300 (75%) starting result counts tested third graders who meet the shared reading standard. Bring the reporting calendar and the form and criteria to confirm. |
-| Write | “I will protect time for reading help during school and ask Teaching and Learning for common tasks and group participation counts. I will report comparable results in January and June.” Evidence includes the support schedule and school participation summary. |
-| Hand off | Send the principal the brief below. Ask the principal to name the building starting number and show how students will get practice during the school day. |
-| Check | Report 231 of 300 (77%) against 79% in January. Tell the Board which support changed and that staff will check again on March 3. Report 249 of 300 (83%) in June. Following the fictional June vote, assign the Teaching and Learning Director to report school-by-school group access by September 15. |
+> **Brief to principals:** The district starts at 225 of 300 tested third graders (75%). The goal is 82% by June 16, 2028. The January 21 check is 79%. Keep time for reading help during school. Teaching and Learning will provide common tasks. Bring your school’s results and group participation.
 
-**Example brief for the principal:** “DEMO-READ-01. District target 82% by June 16, with a 79% check on January 21. Use the common reading measure and track participation. Protect time during school. Bring your building result, who could take part, and any help needed.” [Principal’s example](principal.md#worked-example--reading)
+**Report back:** January was 231 of 300 (77%). Staff moved word-sound practice earlier. June was 249 of 300 (83%). Following the fictional June vote, ask Teaching and Learning for a school-by-school access report by September 15.
 
-[Check Iowa law, IASB guidance, and archived DCG policies](rules-and-guidance.md).
+[Copy the brief](records.md) · [See the principal’s next step](principal.md#worked-example--reading) · [Check Iowa and district review rules](rules-and-guidance.md)

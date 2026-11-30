@@ -1,25 +1,24 @@
-# Principal · Make a school plan teachers can use
+# Principal · Make one school plan
 
-**Independent example for practice. Official district documents and decisions are available from the district.**
+**Independent example for practice.** The district provides official goals, forms, and decisions.
 
-1. **Bring:** the superintendent’s brief, school results, actual teaching assignments, and the goal and review dates. Confirm the administrator review schedule and approved form with the superintendent.
-2. **Write:** one school result with a starting number, target, and date. Agree on what your school will do. Name the time, tools, or coaching teachers will need.
-3. **Hand off:** tell each teacher which part of the school goal fits their assignment. With the designated evaluator, confirm what evidence is fair to use and when to check it. For a sole-course teacher, arrange an approved second scorer or agree on examples the evaluator can use to check scoring.
-4. **Check:** compare school results with the school target. Record who gets more help and what to bring next time. Pass group results, support provided, and barriers to the superintendent. Keep individual feedback in the approved process.
+**Your job:** Turn the district goal into a school goal. Give teachers time and tools to help reach it.
 
-[Copy the goal record](records.md) · [Find your school](../../examples/districtwide-goal-alignment/README.md)
+## What to do
+
+1. **Bring two things:** The superintendent’s goal brief and your school’s starting result. Check who was counted and how.
+2. **Write the school goal:** Give it a target and a date. Show each teacher how their subject or grade can help. Agree on what they will check and what support you will give them.
+3. **Check and help:** Ask teachers what they tried and what changed. If progress is slow, agree on one change and the next date to check.
+
+**Give the superintendent:** The school result, which support you gave, and what help or decision you need next. Keep individual teacher reviews in district records.
 
 ## Worked example · Reading
 
-**Fictional practice · DEMO-READ-01 / SCHOOL-READ-01.** The school and classroom figures are separate example groups within the district exercise.
+**Fictional practice · SCHOOL-READ-01 → DEMO-READ-01.**
 
-| Step | What to bring or do |
-| --- | --- |
-| Bring | The superintendent’s brief, school reading results, the third-grade schedule, and the list of teaching assignments. The school starts at **72 of 90 (80%)** using the common reading check. |
-| Write | “By June 16, reach **77 of 90** tested third graders. Set aside school-day practice, give teachers time to look at student work, and check both results and participation.” |
-| Hand off | Ask the third-grade teacher to focus on word sounds. Offer small-group time and a common check. Confirm the evaluator and the dates to review work. |
-| Check | At the January check the school reaches **74 of 90**, one below its practice checkpoint of 75. Move word-sound practice to the first support block. Check again on March 3, when **75 of 90** meet the standard. In June, **77 of 90** meet it. Send the school result and support provided to the superintendent. |
+- **Start:** 72 of 90 tested third graders meet the school’s reading standard.
+- **Goal:** By June 16, 2028, reach 77 of 90. At the January 21 check, aim for 75 of 90.
+- **Help teachers:** Set aside time for reading groups. Give the third-grade teacher a common word check and a date to bring results.
+- **Check:** January was 74 of 90. Move word-sound practice to an earlier support block. March 3 was 75 of 90. June was 77 of 90. Send the school result and the support you provided to the superintendent.
 
-**Pass on to the teacher:** School goal SCHOOL-READ-01, room in the schedule for small groups, common word-reading tasks, and dates for January, March, and June. [Teacher’s example](teacher.md#worked-example--reading)
-
-[Check Iowa law, IASB guidance, and archived DCG policies](rules-and-guidance.md).
+[Copy the goal record](records.md) · [See the teacher’s next step](teacher.md#worked-example--reading) · [Check Iowa and district review rules](rules-and-guidance.md)
