@@ -17,3 +17,16 @@
 | A course taught by you alone | Ask the principal for an approved reviewer or shared scoring examples. |
 
 [Copy a goal record](records.md) · [See the worked French teacher review](../../examples/districtwide-goal-alignment/high-school-singleton-goals.md#worked-review-for-a-singleton-french-teacher)
+
+## Worked example · Reading
+
+**Fictional practice · CLASS-READ-01 → SCHOOL-READ-01 → DEMO-READ-01.** All classroom scores are made up.
+
+| Step | What to bring or do |
+| --- | --- |
+| Bring | The principal’s school goal, the third-grade assignment, and the fall common reading check. **14 of 20** students meet the agreed word-reading standard. |
+| Pick a skill and a plan | Teach students to use taught word sounds and parts to read new words. Use short small-group practice and the common word list. |
+| Agree on the plan | Set a January checkpoint of **15 of 20** and a June target of **16 of 20**. The principal provides time and the common check. Agree on what counts as meeting the standard and where to store student work. |
+| Check again | January: **14 of 20**, one below the checkpoint. Move practice to the first support block with the principal’s help. March 3: **15 of 20**. June: **16 of 20**, meeting the target. Share the result and teaching change with the evaluator. |
+
+**Pass on:** In the approved staff record, give the evaluator the goal ID, comparable results, the teaching change, and the support you received. The principal uses safe group results for school reporting. [Copy the goal record](records.md)
