@@ -21,6 +21,7 @@ Dallas Center–Grimes Community School District in Iowa is the worked example. 
 - [Follow the reading example from Board vote to classroom work and back](analysis/examples/goal-tracker/README.md#put-the-june-reading-decision-to-work-in-october).
 - [Try the same steps with science](analysis/examples/goal-tracker/README.md#try-the-same-steps-with-science). Pick your role, fill in one handoff, then compare your work with the answers.
 - [Find a missing science count](analysis/examples/goal-tracker/README.md#find-a-missing-science-count). Practice checking a report before sharing it with the Board.
+- [Compare levy options and record the vote](analysis/examples/goal-tracker/README.md#compare-levy-options-and-record-the-vote). See what the Board considers in April and what Finance brings back in November.
 
 [See the one-page Board scorecard and copy packet forms](analysis/guides/2027-28-start/board-packet-forms.md).
 
