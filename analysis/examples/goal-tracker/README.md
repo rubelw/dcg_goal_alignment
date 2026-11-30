@@ -292,3 +292,17 @@ The fictional Board voted **7–0 to continue the hold**. The November report co
 1. After recording the November vote, select **Record receipt of the April 9 finance report**. This closes **LEVY-2029-APR**.
 2. Copy the Board draft, then save and reopen the practice file. Check that the April report shows as received, the assignment stays closed, and both earlier **7–0** votes remain.
 3. Use the [June 29 meeting record](../annual-cycles/dcg-example-2028-29-review-and-2029-30-goals.md#read-aloud-scripts-and-recorded-actions) for the next formal vote. The April step records receipt of the report.
+
+## Check progress when students move
+
+**Separate fictional practice group · PRACTICE-MOBILITY.** In fall, 16 of 20 students met the mark. Five of those 16 moved away. Two new students joined and took the spring check. Neither met the mark in spring.
+
+| What to report | Filled example |
+| --- | --- |
+| Spring result | **13 of 17** tested met the mark. All 17 eligible students took the check. |
+| Same students in fall and spring | **11 of 15** met the mark in fall and **13 of 15** in spring. These 15 have both comparable scores. |
+| Roster changes | **5 left, 2 joined.** The two new students have no fall score for this group. No spring scores are missing. |
+
+The spring group rate was about **76%**, down from **80%** in fall. For the same 15 students, the rate rose from **73% to 87%**. To see how much each student learned, compare their individual scores where available. Give new students an entry check to plan help. Agree on the rules for the full-year measure early, and keep the original target visible.
+
+[Copy the blank progress report](../../guides/2027-28-start/board-packet-forms.md#blank-forms-to-copy). In the tracker, find **Check progress when students move**. Check the fictional roster and scores, then select the review box. Copy the Board packet draft to see the three group counts. Save and reopen the practice file to confirm the review stayed checked. Use the district's approved process for individual reviews and state definitions for official state reports. [Iowa School Performance Profiles Technical Guide](https://www.iaschoolperformance.gov/ECP/Home/TechGuide)

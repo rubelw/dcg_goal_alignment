@@ -207,6 +207,11 @@ body{overflow-wrap:anywhere} .fields > label{min-width:0;max-width:100%} input,s
   </div>
 </div>
 </section>
+<section>
+<h2>Check progress when students move</h2>
+<pre id="mobilityExample" style="white-space: pre-wrap"></pre>
+<label><input type="checkbox" id="mobilityReviewed"> I checked the fictional roster and both sets of scores. Include the group results in the Board draft.</label>
+</section>
 <script src="tracker.js"></script>
 <script>
 const el = id => document.getElementById(id);
@@ -619,6 +624,11 @@ el("recordLevy").addEventListener("click", () => {
   else return;
   show();
 });
+el("mobilityExample").textContent = mobilityExample;
+el("mobilityReviewed").addEventListener("change", () => {
+  record.mobilityReviewed = el("mobilityReviewed").checked;
+  show();
+});
 function show() {
   clearPacket();
   showSiac();
@@ -634,6 +644,7 @@ function show() {
   showFallReading();
   showScienceCount();
   showLevyDecision();
+  el("mobilityReviewed").checked = record.mobilityReviewed;
   const updates = viewRecord(record);
   const {alerts, rows} = runChecks(updates, record.asOf);
   table("history", ["Goal", "Role", "Check date", "Result", "Source", "Review box", "Next action"],

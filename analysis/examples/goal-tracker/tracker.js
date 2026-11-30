@@ -431,7 +431,7 @@ function decisionFollowup(record) {
 
 function practiceRecord() {
   const initial = seed();
-  return {version: 1, asOf: january, selected: "DEMO-READ-01", checkpoint: january, siac: initialSiac(), boardDecision: null, accessReport: null, octoberAccess: null, novemberAccess: null, decemberReading: null, januaryReading: null, februaryReading: null, readingYear: null, fallReading: null, scienceCountStatus: null, levyStatus: null,
+  return {version: 1, asOf: january, selected: "DEMO-READ-01", checkpoint: january, siac: initialSiac(), boardDecision: null, accessReport: null, octoberAccess: null, novemberAccess: null, decemberReading: null, januaryReading: null, februaryReading: null, readingYear: null, fallReading: null, scienceCountStatus: null, levyStatus: null, mobilityReviewed: false,
     history: measures.map(g => ({goal: g.id, role: g.role, date: january, ...initial[g.id], nextAction: ""}))};
 }
 
@@ -464,7 +464,7 @@ function readPracticeRecord(text) {
   const januaryCheck = readJanuaryReading(data.januaryReading, december);
   const february = readFebruaryReading(data.februaryReading, januaryCheck);
   const year = readReadingYear(data.readingYear, february);
-  return {version: 1, asOf: data.asOf, selected: data.selected, checkpoint: data.checkpoint, history, siac: readSiac(data.siac), packetReview: readPacketReview(data.packetReview), boardDecision, accessReport: september, octoberAccess: october, novemberAccess: november, decemberReading: december, januaryReading: januaryCheck, februaryReading: february, readingYear: year, fallReading: readFallReading(data.fallReading, year), scienceCountStatus: readScienceCountStatus(data.scienceCountStatus), levyStatus: readLevyStatus(data.levyStatus)};
+  return {version: 1, asOf: data.asOf, selected: data.selected, checkpoint: data.checkpoint, history, siac: readSiac(data.siac), packetReview: readPacketReview(data.packetReview), boardDecision, accessReport: september, octoberAccess: october, novemberAccess: november, decemberReading: december, januaryReading: januaryCheck, februaryReading: february, readingYear: year, fallReading: readFallReading(data.fallReading, year), scienceCountStatus: readScienceCountStatus(data.scienceCountStatus), levyStatus: readLevyStatus(data.levyStatus), mobilityReviewed: data.mobilityReviewed === true};
 }
 
 function validDate(date) {
@@ -524,6 +524,14 @@ function runChecks(updates, asOf) {
 function rootFor(goal) {
   return goal.parent ? rootFor(goals.find(g => g.id === goal.parent)) : goal.id;
 }
+
+const mobilityExample = [
+  "Roster changes · PRACTICE-MOBILITY · Separate fictional group",
+  "Spring result: 13 of 17 tested met the mark. All 17 eligible students took the check.",
+  "Same students: 11 of 15 met the mark in fall and 13 of 15 in spring.",
+  "Roster: 20 in fall, 5 left, 2 joined, and 0 of the 17 remaining students lacked a spring score. The two new students had no fall score for this group.",
+  "Next: Give new students an entry check and use the results to plan support."
+].join("\n");
 
 function boardPacketDraft(record) {
   const {rows} = runChecks(viewRecord(record), record.asOf);
@@ -622,6 +630,7 @@ function boardPacketDraft(record) {
     ].join("\n")] : []),
     ...(record.scienceCountStatus ? [scienceCountBoardUpdate(record.scienceCountStatus)] : []),
     ...(record.levyStatus ? [levyBoardUpdate(record.levyStatus)] : []),
+    ...(record.mobilityReviewed ? [mobilityExample] : []),
     [
       "SIAC context · Separate fictional science case",
       "REC-SCI-01: Staff added participation and makeup access to the reporting plan. The Board requested both reports in the recorded 7–0 decision. The recommendation closed after the committee report-back.",
