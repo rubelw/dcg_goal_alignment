@@ -4,6 +4,8 @@ This step-by-step guide helps school boards, superintendents, district staff, pr
 
 Dallas Center–Grimes Community School District in Iowa is the worked example. This is an independent community guide. The practice meetings, votes, and results are fictional. Use your district’s policies and verified numbers for real decisions.
 
+[Read the public playbook website](https://rubelw.github.io/dcg_goal_alignment/).
+
 ## Start here
 
 - [Run an annual school district goal-setting cycle](analysis/examples/board-calendar/README.md)
