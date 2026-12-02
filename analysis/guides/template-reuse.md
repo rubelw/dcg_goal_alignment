@@ -1,5 +1,7 @@
 # Start a copy for another school district
 
+[Copy the new-district starter folder](../../examples/new-district-starter/README.md). Start with one goal and four editable files.
+
 This independent guide uses Dallas Center–Grimes, Iowa, as a practice example. Start with the blank forms and use your district’s own name, public records, policies, and dates.
 
 ## Check what you can reuse

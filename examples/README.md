@@ -1,5 +1,7 @@
 # Follow a completed goal
 
+[Copy the new-district starter folder](new-district-starter/README.md). Start with one goal and four editable files.
+
 [See how each high school course fits its goals](../analysis/examples/curriculum-goal-mapping/high-school-course-goal-crosswalk.md).
 
 [Find a course, learning check and teacher role](../analysis/examples/curriculum-goal-mapping/high-school-course-index.md).
