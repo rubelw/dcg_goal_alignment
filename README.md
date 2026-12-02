@@ -22,6 +22,16 @@ Pick a school goal. Write down who will do the work. Check what changed and deci
 | [Teachers](roles/teachers.md) | Try one teaching change and check that skill again. |
 | [Families and community](roles/community.md) | Read a Board update and see how to share an idea. |
 
+## See how it works
+
+![School goal workflow showing who takes part, what they bring, how decisions are made, and what happens next](analysis/guides/diagrams/codex-simulation-flow.svg)
+
+### Watch a fictional practice run
+
+[![Looping preview of the fictional Codex goal-setting practice run](analysis/examples/media/goal-helper-loop.webp)](analysis/examples/media/goal-helper-simulation.mp4)
+
+[Open the MP4 with playback controls](analysis/examples/media/goal-helper-simulation.mp4).
+
 ## Find more
 
 [Open the playbook index](analysis/guides/playbook-index.md) for monthly packets, blank forms, policy links, diagrams, the video, and more examples.
