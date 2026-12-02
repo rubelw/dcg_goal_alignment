@@ -2,9 +2,9 @@
 title: K–12 School Board Goal-Setting Playbook
 description: Set K–12 school district goals with Board packet templates, AI planning prompts, and a worked example from the Board to the classroom.
 permalink: /
+last_modified: 2026-12-02
 ---
 {% assign examples = 'https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md' %}
-{% assign forms = 'https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#blank-forms-to-copy' %}
 
 <section class="hero" aria-labelledby="start-title">
   <div class="hero-copy">
@@ -13,7 +13,7 @@ permalink: /
     <p>A K–12 school board goal-setting playbook with blank forms, AI planning prompts, and a fictional example set in Dallas Center–Grimes, Iowa.</p>
     <div class="actions">
       <a class="button primary" href="{{ '/reading-example/' | relative_url }}">Follow the reading example</a>
-      <a class="button secondary" href="{{ forms }}">Copy a blank goal card</a>
+      <a class="button secondary" href="{{ '/forms/' | relative_url }}">Copy a blank goal card</a>
       <a class="button secondary" href="{{ '/codex-goal-helper/' | relative_url }}">Try an AI goal prompt</a>
     </div>
   </div>
