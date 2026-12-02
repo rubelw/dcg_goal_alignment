@@ -305,3 +305,25 @@ What goes to the principal and what can be shared publicly:
 | What the Board sees | Superintendent reports 237 of 300 at the district level. Keep the June 16 target of 246 of 300. Review participation and the next result. [Public practice row](#why-this-plan-and-how-will-we-know) |
 
 Keep the PLC Matrix score, student learning results and individual teacher feedback in separate records. Use approved school records for student work. [See the DCG draft targets](../../research/2026-27-dcg-goal-map.md)
+
+## Staff learning and classroom practice plan
+
+Use this beside the improvement worksheet. Agree on what staff will try, then check the work and the student result separately.
+
+| Goal ID and student need | What staff will learn and try | Coach, time and tools | How and when to check staff practice, student learning and access | What to keep or change and who reports back |
+| --- | --- | --- | --- | --- |
+| | | | | |
+
+### Filled staff learning plan
+
+**Fictional · DEMO-READ-01.** The support and evidence checks below show how to follow up on the existing reading example.
+
+| Check | What staff save and pass on |
+| --- | --- |
+| Student need · January 21, 2028 | The district reached 231 of 300 tested students against 237 planned. The class word check reached 14 of 20 against 15. The teacher team reviews errors in reading unfamiliar words. Keep class and district measures separate. |
+| Staff practice and support | Teachers rehearse short word-reading lessons and move small-group time earlier. The principal protects that time. The instructional coach helps teachers rehearse the lesson, and Teaching and Learning helps the team score a shared task. |
+| Check the work · March 3 | Principal checks sessions held against sessions planned and reviews the timetable for missed instruction. Session delivery, student access and effects on other instruction remain open in the worked record. Save group evidence and pass it to the superintendent before June. |
+| Check learning · March 3 | The district reached 237 of 300 and the class reached 15 of 20 on its own check. Use comparable tasks. Staff keep the revised practice and the June target. Review delivery and access before deciding whether to expand. |
+| Report back · June | Principal sends the superintendent the school results, support response and open evidence. Teaching and Learning owns the school-by-school access report due September 15, 2028. |
+
+[Iowa professional development guide](https://educate.iowa.gov/media/1401/download?inline=#page=8) · [Shared Board feedback record](../integrating-with-current-evaluation.md#shared-board-feedback-and-superintendent-review)

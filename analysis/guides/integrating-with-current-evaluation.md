@@ -1,5 +1,7 @@
 # Integrate goal alignment with your current evaluation framework
 
+[See the Iowa guidance review](../research/iowa-evaluation-and-staff-learning-alignment.md).
+
 Use this as a companion to the district’s existing evaluation instruments, forms, professional growth plans, and calendar. If a field already exists in a district form, use that field. Otherwise, keep a one-page crosswalk and reference it from the form.
 
 ## 1. Identify the instruments and review dates
@@ -94,3 +96,43 @@ For the full superintendent review, see the [fictional year-end evaluation](../e
 At the year-end conference, talk about the district’s long-range direction, agree on what the superintendent should improve, and set next year’s two or three proposed leadership goals and the evidence of success. Confirm the instrument and criteria before the period they cover. Use regular superintendent updates and schedule a quarterly or midyear conversation for feedback and needed Board support.
 
 When a new Board member joins, the president and superintendent review the goals, leadership standards, forms and review dates with them. In early spring, confirm the year-end process and contract timeline. The full review includes self-assessment, individual Board input, review of all ten leadership standards and goal progress, and a written Board summary discussed with the superintendent. Use the district’s process for the final evaluation and personnel record. [IASB sample calendar](https://www.ia-sb.org/docs/default-source/learning-hub/_suptevalfeb25_26-resources.pdf#page=21)
+
+## Shared Board feedback and superintendent review
+
+**Copy one line per check.** Use the same goal ID at agreement, during the year, and at the formal review. Record shared Board feedback through the district’s approved process.
+
+| Goal ID and Board decision | Date and purpose | Evaluator, instrument and exact criterion | Evidence and shared feedback | Support, next owner and date |
+| --- | --- | --- | --- | --- |
+| | | | | |
+
+### Filled superintendent review record
+
+**Fictional · DEMO-READ-01.** The goal, votes and results follow the [worked reading record](2027-28-start/tutorial-practice-records.md#reading--demo-read-01). Feedback wording, the spring preparation date and the formal review steps are practice additions. The Board is the superintendent’s evaluator. Confirm the local instrument, version and exact criterion before use. These examples give no personnel rating.
+
+| Date and purpose | What the Board and superintendent record | Next handoff |
+| --- | --- | --- |
+| September 17, 2027 · Agreement | Item 4 passed 7–0. District goal is 246 of 300 by June 16. Superintendent will protect school-day reading help and report progress and participation. Confirm the criterion and any separate professional growth goal. | Board secretary gives the superintendent the decision and reporting dates. |
+| January 21, 2028 · Progress discussion | District result was 231 of 300 against 237 planned. Sample shared feedback asks how schools will protect earlier help and check who can attend. Keep the annual target. | Superintendent works with principals and Teaching and Learning and brings a group update March 3. |
+| March 3, 2028 · Follow-up | District result reached 237 of 300. Sample shared feedback asks staff to keep the practice and check sessions held, access and effects on core lessons. Those records are still open. | Principals and Teaching and Learning bring practice evidence to the superintendent before the June check. |
+| April 2028 · Early preparation | Board confirms the evidence list and agreed criterion. Superintendent prepares self-reflection on support to principals, scoring help and actions after January. Record missing evidence and who will find it. | Superintendent gives the self-reflection to the Board through the approved process before the formal review. Board prepares shared feedback. |
+| June 2028 · Review and next year | June 16 result was 249 of 300. At the June 23 public meeting, item 5 passed 7–0 to continue in-school help and ask about access by school. In the separate practice evaluation step, the Board reviews the superintendent’s contribution and self-reflection against the agreed criterion. | Teaching and Learning gives the access report to the superintendent by September 15, 2028. Record feedback, support and next-year expectations in the approved evaluator record. |
+
+Use district results, support and next steps in the public packet. Keep the individual evaluation evidence, self-reflection and formal feedback in the district’s approved records. [IASB evaluation cycle](https://www.ia-sb.org/docs/default-source/learning-hub/_suptevalfeb25_26-resources.pdf#page=3)
+
+### March-to-June Board rehearsal
+
+**Fictional · DEMO-READ-01.** Use the following sample assignments and dialogue with the existing reading record. The assignments are practice additions. Keep the established results and votes.
+
+| Open March 3 check | Owner and due date | Evidence to bring to the superintendent |
+| --- | --- | --- |
+| How often did earlier practice take place? | Elementary principal · April 14, 2028 | Sessions held and planned by school, with gaps noted. |
+| Who could take part? | Teaching and Learning lead · April 14, 2028 | Group counts for eligible students, students offered help and students who attended. Record missing information. |
+| Did students miss other instruction? | Elementary principal · April 14, 2028 | Compare school timetables with practice logs and note conflicts with core lessons or other support. |
+
+**March 3 · Hear an update.** Superintendent: “The district reached 237 of 300 at this check. We will keep earlier practice. In April I’ll bring what we know about time, access and other lessons.” Board president: “Tell us what the records show and what is still open.” Save the assignments in the [staff learning plan](2027-28-start/board-packet-forms.md#staff-learning-and-classroom-practice-plan). This progress discussion requests no vote.
+
+**April · Prepare the formal review.** Sample superintendent self-reflection: “After January’s missed check, I asked principals to protect earlier practice and asked Teaching and Learning to help with scoring. The March goal was met. The worked case gives no confirmed session, access or timetable review results. I would check those records before recommending an expansion.” The Board uses that reflection and any available implementation evidence to discuss the superintendent’s contribution under the confirmed local criterion. If a record is missing, carry it into June with the same owner. Store the reflection and shared feedback in the approved evaluator record.
+
+**June 23 · Public progress and posted action.** “On June 16, 249 of 300 tested third graders met the reading mark. The target was 246 of 300. The Board voted 7–0 on item 5 to continue school-day reading help and ask how students can take part at each school. Teaching and Learning will bring the access report to the superintendent by September 15.” The worked record gives no confirmed figures for session delivery, access or missed lessons. For this rehearsal, the principal also brings any remaining session and timetable evidence to the superintendent by September 15. The superintendent reports what can be shared at the next Board check. [Work and vote record](2027-28-start/tutorial-practice-records.md#reading--demo-read-01)
+
+**Separate evaluation step.** Review the superintendent’s communication, help to principals and response to gaps against the confirmed criterion. Save the Board’s shared feedback, agreed support and next evaluation check through the approved process. The public update carries the group result, staff response and next check.

@@ -1,5 +1,7 @@
 # Find a rule, number, or plan
 
+[See the Iowa guidance review and proposed updates](../analysis/research/iowa-evaluation-and-staff-learning-alignment.md).
+
 - [DCG draft goal map](../analysis/research/2026-27-dcg-goal-map.md). Check what is still a draft.
 - [Iowa starting numbers for DCG](../analysis/research/dcg-state-data-baseline.md). Check the year, group and source before using a number.
 - [Iowa law, school board guidance and DCG policies](../analysis/guides/2027-28-start/rules-and-guidance.md).

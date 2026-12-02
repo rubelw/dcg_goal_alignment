@@ -1,5 +1,7 @@
 # March · Review school implementation and barriers
 
+**Separate 2027–28 reading case.** Check learning and record what staff still need to verify. [evaluation and Board feedback record](../../../guides/integrating-with-current-evaluation.md#shared-board-feedback-and-superintendent-review) · [staff learning and classroom practice plan](../../../guides/2027-28-start/board-packet-forms.md#staff-learning-and-classroom-practice-plan).
+
 **Workshop · Fictional rehearsal.** [Monthly index](../README.md)
 
 ## Session handoff and preparation

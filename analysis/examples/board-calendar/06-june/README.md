@@ -1,5 +1,7 @@
 # June · Review results and close the evaluation cycle
 
+**Separate 2027–28 reading case.** Record public outcomes and complete the formal evaluator review through the approved process. [evaluation and Board feedback record](../../../guides/integrating-with-current-evaluation.md#shared-board-feedback-and-superintendent-review) · [staff learning and classroom practice plan](../../../guides/2027-28-start/board-packet-forms.md#staff-learning-and-classroom-practice-plan).
+
 **Posted action and separate evaluator review · Fictional rehearsal.** [Monthly index](../README.md)
 
 ## Session handoff and preparation
