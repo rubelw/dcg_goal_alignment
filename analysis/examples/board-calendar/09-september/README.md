@@ -11,6 +11,10 @@
 - [ ] Confirm who presents, who records, and whether the item is posted for action or discussion.
 - [ ] Save the output and carry the assignment to the [next packet](../10-october/README.md).
 
+## Practice a singleton teacher team handoff
+
+**Separate fictional 2027–28 example.** The principal matches the French teacher with an approved subject team or peer, sets January and March check dates, and confirms what work may be shared. The teacher brings the starting result of 11 of 20 and the speaking guide. Save the plan with HS-T-FRE and give it to the teacher and peer. [See the filled French team note](../../districtwide-goal-alignment/high-school-singleton-goals.md#filled-teacher-team-note-for-french).
+
 ## Timed agenda · 35 minutes
 
 | Time | Lead and activity |
