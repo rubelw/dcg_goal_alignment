@@ -4,6 +4,14 @@
 
 **Recurring cycle:** If goals were already approved, use this month for a progress report and any separately posted actions. The motions below belong to the first fictional case. [Dated recurring calendar](../annual-cycle-tracker.md#recurring-calendar-with-an-early-approval-date)
 
+> **Board secretary.** [Checklist and forms](../../../guides/2027-28-start/board-secretary.md) · [Tracker](../annual-cycle-tracker.md).
+>
+> **Before the meeting.** Bring the posted return item and proposed motion.
+>
+> **At the meeting.** Record the motion as made, mover, seconder, votes and outcome.
+>
+> **After the meeting.** Give the superintendent the item and decision reference. Update the tracker from the meeting record.
+
 ## Session handoff and preparation
 
 **Incoming:** January return packet and SIAC register. **Lead:** Board president and secretary. **Output:** adopted actions and reporting assignments. **Due:** June 2027 report, with March practice check.

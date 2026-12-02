@@ -1,5 +1,7 @@
 # Try one school goal from start to finish
 
+[Board secretary · Follow the six steps](board-secretary.md).
+
 **Independent example for practice.** The September reading case uses fictional results and votes. Run it with the sample numbers first. For real work, use your district's confirmed records, meeting dates and evaluation process.
 
 **2027–28 starting case. Follow one goal ID: `DEMO-READ-01`.** Keep it on each record. Staff can add their own IDs for the work they lead. Plan to leave each step with one record to give the next person.

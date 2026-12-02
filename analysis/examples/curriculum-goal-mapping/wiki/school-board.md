@@ -1,5 +1,7 @@
 # Wiki draft · School Board
 
+[Board secretary · Follow the six steps](../../../guides/2027-28-start/board-secretary.md).
+
 [Start with the school board role guide](../../../../roles/school-board.md).
 
 [See how the 2026–27 DCG draft goals fit](../../../research/2026-27-dcg-goal-map.md). Check the plan status, school assignments and evidence before using a goal in live work.

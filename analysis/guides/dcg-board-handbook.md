@@ -1,5 +1,7 @@
 # Sample school board handbook · Dallas Center–Grimes example
 
+[Board secretary · Follow the six steps](2027-28-start/board-secretary.md).
+
 **Independent community example. This project has no affiliation with Dallas Center–Grimes Community School District.** This discussion draft uses public district records as sources. Practice decisions and results are fictional. For real Board work, confirm policy numbers, titles, and current wording against the district’s published records.
 
 ## Find what you need

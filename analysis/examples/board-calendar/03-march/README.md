@@ -4,6 +4,14 @@
 
 **Workshop · Fictional rehearsal.** [Monthly index](../README.md)
 
+> **Board secretary.** [Checklist and forms](../../../guides/2027-28-start/board-secretary.md) · [Tracker](../annual-cycle-tracker.md).
+>
+> **Before the meeting.** Bring January’s open items and the group progress update.
+>
+> **At the meeting.** Record which checks improved and which evidence is still due.
+>
+> **After the meeting.** Send the open questions, owners and dates to the superintendent for the next review.
+
 ## Session handoff and preparation
 
 **Incoming:** February reading and pilot decisions. **Lead:** Teaching and Learning and principals. **Output:** school implementation notes. **Due:** April practice review.

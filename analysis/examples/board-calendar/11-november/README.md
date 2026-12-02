@@ -2,6 +2,14 @@
 
 **Board discussion · Fictional rehearsal.** [Monthly index](../README.md)
 
+> **Board secretary.** [Checklist and forms](../../../guides/2027-28-start/board-secretary.md) · [Tracker](../annual-cycle-tracker.md).
+>
+> **Before the meeting.** Bring the finance options and group results.
+>
+> **At the meeting.** Record questions about costs, student services and reserves.
+>
+> **After the meeting.** Send the questions and return date to the superintendent for the next packet.
+
 ## Session handoff and preparation
 
 **Incoming:** October intake and enrollment and levy assumptions. **Lead:** Business office. **Output:** finance comparison. **Due:** November discussion.

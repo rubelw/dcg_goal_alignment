@@ -2,6 +2,14 @@
 
 **Workshop · Fictional rehearsal.** [Monthly index](../README.md)
 
+> **Board secretary.** [Checklist and forms](../../../guides/2027-28-start/board-secretary.md) · [Tracker](../annual-cycle-tracker.md).
+>
+> **Before the meeting.** Bring July’s calendar and the draft goal and evidence list.
+>
+> **At the meeting.** Note changes to the proposed goals and review dates.
+>
+> **After the meeting.** Send revised drafts to the president and superintendent for September.
+
 ## Session handoff and preparation
 
 **Incoming:** July calendar and Board priorities. **Lead:** Superintendent and evaluator. **Output:** draft evaluation crosswalk. **Due:** August workshop.

@@ -1,5 +1,7 @@
 # Monthly Board and leadership rehearsal
 
+[Board secretary · Follow the six steps](../../guides/2027-28-start/board-secretary.md).
+
 [See how the 2026–27 DCG draft goals fit](../../research/2026-27-dcg-goal-map.md). Check the plan status, school assignments and evidence before using a goal in live work.
 
 Choose the month or the step you need. This July–June example is a planning aid. Adapt dates, agenda and evaluation procedures to DCG’s current calendar and adopted instruments. All filled examples are fictional. December, February and June follow the first-cycle record. Other months are practice checkpoints and do not add votes to that record.

@@ -4,6 +4,14 @@
 
 **Posted action and separate evaluator review · Fictional rehearsal.** [Monthly index](../README.md)
 
+> **Board secretary.** [Checklist and forms](../../../guides/2027-28-start/board-secretary.md) · [Tracker](../annual-cycle-tracker.md).
+>
+> **Before the meeting.** Bring the final group scorecard, tracker and posted action.
+>
+> **At the meeting.** Record the vote from the meeting record. Use the designated route for individual review.
+>
+> **After the meeting.** Give the president and superintendent the closeout and keep next-year work in the tracker.
+
 ## Session handoff and preparation
 
 **Incoming:** February decisions, May evidence and June scorecard. **Lead:** Board president, superintendent and designated evaluator. **Output:** public decisions, tracker and separate evaluation record. **Due:** Next July planning workshop.

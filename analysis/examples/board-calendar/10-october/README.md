@@ -2,6 +2,14 @@
 
 **Workshop · Fictional rehearsal.** [Monthly index](../README.md)
 
+> **Board secretary.** [Checklist and forms](../../../guides/2027-28-start/board-secretary.md) · [Tracker](../annual-cycle-tracker.md).
+>
+> **Before the meeting.** Bring the school progress update and the SIAC input record.
+>
+> **At the meeting.** Note which requests need a staff response. Keep the SIAC ID.
+>
+> **After the meeting.** Add an owner and due date and give the request to the superintendent.
+
 ## Session handoff and preparation
 
 **Incoming:** September crosswalk and intervention logs. **Lead:** SIAC liaison. **Output:** recommendation intake. **Due:** October workshop.

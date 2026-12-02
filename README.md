@@ -1,5 +1,7 @@
 # K–12 School Board Goal-Setting Playbook
 
+[Board secretary · Follow the six steps](analysis/guides/2027-28-start/board-secretary.md).
+
 [Copy the new-district starter folder](examples/new-district-starter/README.md). Start with one goal and four editable files. [Download the starter ZIP](https://raw.githubusercontent.com/rubelw/dcg_goal_alignment/main/docs/new-district-starter.zip).
 
 This step-by-step guide helps school boards, superintendents, district staff, principals, and teachers set goals and check their work. Start with a long-term vision. Pick a result for this year. Write down who will do the work, what to check, and when to decide what comes next.

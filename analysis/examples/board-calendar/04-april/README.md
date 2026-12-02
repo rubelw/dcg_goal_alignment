@@ -4,6 +4,14 @@
 
 **Board discussion · Fictional rehearsal.** [Monthly index](../README.md)
 
+> **Board secretary.** [Checklist and forms](../../../guides/2027-28-start/board-secretary.md) · [Tracker](../annual-cycle-tracker.md).
+>
+> **Before the meeting.** Bring the requested finance evidence. Use the separate reading link for superintendent review.
+>
+> **At the meeting.** Record public questions and keep individual review materials in the designated process.
+>
+> **After the meeting.** Give the superintendent the return requests and dates for the next packet.
+
 ## Session handoff and preparation
 
 **Incoming:** March service and implementation notes plus fiscal model. **Lead:** Business office. **Output:** budget advice for future action. **Due:** May practice workshop.

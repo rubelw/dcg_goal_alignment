@@ -4,6 +4,14 @@
 
 **Board discussion · Fictional rehearsal.** [Monthly index](../README.md)
 
+> **Board secretary.** [Checklist and forms](../../../guides/2027-28-start/board-secretary.md) · [Tracker](../annual-cycle-tracker.md).
+>
+> **Before the meeting.** Bring the draft goals and confirm discussion or posted action for the case in use.
+>
+> **At the meeting.** Save draft feedback in this rehearsal. Use the separate reading case for the September vote.
+>
+> **After the meeting.** Give the superintendent the relevant feedback or decision reference and next date.
+
 ## Session handoff and preparation
 
 **Incoming:** August draft and existing Board records. **Lead:** Superintendent. **Output:** goal and assignment crosswalk. **Due:** September review.
