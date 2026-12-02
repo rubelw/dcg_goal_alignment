@@ -1,10 +1,16 @@
 ---
 layout: null
+permalink: /sitemap.xml
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-{% assign guides = site.pages | where_exp: "page", "page.description" %}
+{% assign guides = site.pages | where_exp: "page", "page.description" | sort: "url" %}
 {% for guide in guides %}
-  <url><loc>{{ guide.url | absolute_url | xml_escape }}</loc></url>
+{% unless guide.sitemap == false %}
+  <url>
+    <loc>{{ guide.url | absolute_url | xml_escape }}</loc>
+    {% if guide.last_modified %}<lastmod>{{ guide.last_modified | date: "%Y-%m-%d" }}</lastmod>{% endif %}
+  </url>
+{% endunless %}
 {% endfor %}
 </urlset>
