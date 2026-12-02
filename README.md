@@ -6,6 +6,8 @@ This step-by-step guide helps school boards, superintendents, district staff, pr
 
 Use the [school board goal templates](https://rubelw.github.io/dcg_goal_alignment/forms/) or try the [AI prompts for school board and district goals](https://rubelw.github.io/dcg_goal_alignment/codex-goal-helper/). The guide follows one goal from the Board to the classroom and back to the Board.
 
+[See how the 2026–27 DCG draft goals fit](analysis/research/2026-27-dcg-goal-map.md). Check the plan status, school assignments and evidence before using a goal in live work.
+
 [Read the public playbook website](https://rubelw.github.io/dcg_goal_alignment/) · [Report a mistake or a broken link](CONTRIBUTING.md#report-a-problem)
 
 **[Start a copy for another district](analysis/guides/template-reuse.md).** [Copy the blank CC BY 4.0 worksheet](analysis/guides/district-starter-worksheet.md) · [See it filled in for fictional Meadow Creek](analysis/guides/district-starter-worksheet-example.md).

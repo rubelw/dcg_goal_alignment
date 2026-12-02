@@ -28,6 +28,8 @@ permalink: /
   </aside>
 </section>
 
+<p><a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/2026-27-dcg-goal-map.md">See how the DCG draft goals fit</a>. Follow a teacher team, a high school teacher, and a career readiness check.</p>
+
 <section class="home-section" aria-labelledby="start-with-your-own-district">
   <h2 id="start-with-your-own-district">Start with your own district</h2>
   <p>Pick one goal. Write who does the work and when the Board will hear back.</p>

@@ -1,5 +1,7 @@
 # 2026–2027 Superintendent Goals: Board Alignment and Gap Analysis
 
+**December 2 source update.** Two supplied drafts document district and school improvement targets and proposed readiness goals. Final versions and Board action remain unverified. [See the goal map](2026-27-dcg-goal-map.md).
+
 **Prepared:** November 24, 2026  
 **Scope:** Compare the superintendent’s 2026–2027 goal areas with DCG’s published strategic direction and relevant board policies.
 

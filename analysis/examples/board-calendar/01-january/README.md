@@ -1,5 +1,7 @@
 # January · Hold the interim check and review criteria
 
+[See how the 2026–27 DCG draft goals fit](../../../research/2026-27-dcg-goal-map.md). Check the plan status, school assignments and evidence before using a goal in live work.
+
 **Workshop · Fictional rehearsal.** [Monthly index](../README.md)
 
 ## Session handoff and preparation

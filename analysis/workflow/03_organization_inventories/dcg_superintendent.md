@@ -1,5 +1,7 @@
 # Step 3E — DCG superintendent goals inventory
 
+[See how the 2026–27 DCG draft goals fit](../../research/2026-27-dcg-goal-map.md). Check the plan status, school assignments and evidence before using a goal in live work.
+
 **Reviewed:** November 26, 2026  
 **Source:** User-supplied [2026–2027 Superintendent Goal Areas PDF (district records index)](https://dcgschools.com/school-board/), pp. 1–4. User identified this as the current goals document; approval date is not stated in the PDF.
 

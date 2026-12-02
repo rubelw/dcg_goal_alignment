@@ -11,6 +11,8 @@
 - [ ] Confirm who presents, who records, and whether the item is posted for action or discussion.
 - [ ] Save the output and carry the assignment to the [next packet](../06-june/README.md).
 
+For a live readiness review, bring the [three draft measures and their status](../../../research/2026-27-dcg-goal-map.md#district-targets-and-who-carries-them-out). Carry any missing count forward with an owner and date. [Try the fictional evidence handoff](../../goal-tracker/README.md#practice-the-readiness-check).
+
 ## Timed agenda · 35 minutes
 
 | Time | Lead and activity |

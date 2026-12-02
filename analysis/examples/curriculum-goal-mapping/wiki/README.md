@@ -1,5 +1,7 @@
 # Wiki Home draft · Map what students learn and set goals
 
+[See how the 2026–27 DCG draft goals fit](../../../research/2026-27-dcg-goal-map.md). Check the plan status, school assignments and evidence before using a goal in live work.
+
 **Independent practice guide. No affiliation with Dallas Center–Grimes Community School District.** Iowa sources and district site names are real. Plans, targets, actions, votes, and results are fictional. Teaching maps and assessments still need local confirmation.
 
 ## Pick a practice example

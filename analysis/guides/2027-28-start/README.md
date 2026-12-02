@@ -1,5 +1,7 @@
 # Set your 2027–28 school goals
 
+[See how the 2026–27 DCG draft goals fit](../../research/2026-27-dcg-goal-map.md). Check the plan status, school assignments and evidence before using a goal in live work.
+
 [See which district staff help with school goals](district-staff-roles.md).
 
 **[Quick start with Codex or Gemini](../quick-start-no-git.md).** Try a school goal without Git.
