@@ -22,12 +22,18 @@ Use job titles in public examples. Keep individual feedback in the district’s 
 | School, grade, subject or course, and teacher and evaluator positions | |
 | Teacher goal ID, principal goal ID, and superintendent objective ID | |
 | Skill, who is counted, starting number, source, and date | |
-| Target and deadline | |
+| Starting check due, including any makeup date | |
+| Status: Pending starting check / Starting check overdue / Ready to agree / Class target agreed on | |
+| Date to agree on the target, teacher and reviewer | |
+| Class target agreed on: number, group, deadline, date agreed, and why it fits | |
+| Roster changes or missing results, original target, and any change with date and reason | |
 | Teaching action and support needed | |
 | Evidence, scoring rule, review dates, and approved second scorer if needed | |
 | Result, response, and next date | |
 | Public group report, if safe to share, and approved location for individual records | |
 | Evaluation form and criteria to confirm, if applicable | |
+
+Before school starts, keep the parent goal IDs and agree on the skill, check and support. Leave the class number open until the starting check. If a due date passes, record who will finish the check and the new date. Use the district’s agreed review process. [See the filled fall example](../board-calendar/annual-cycle-tracker.md#when-the-class-target-waits-for-a-starting-check).
 
 [Back to the districtwide index](README.md)
 

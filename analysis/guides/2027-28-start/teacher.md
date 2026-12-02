@@ -6,6 +6,8 @@ Keep the school goal ID with your class goal. Tell the principal what you tried,
 
 **Your job:** Pick one skill that fits your school goal. Teach it. Check how students do.
 
+Before school starts, save the goal IDs, skill and starting check date. After the check and any makeup, bring the results to your principal and agree on a target, support and the next check. [See the fall example](../../examples/board-calendar/annual-cycle-tracker.md#when-the-class-target-waits-for-a-starting-check).
+
 ## What to do
 
 1. **Bring two things:** Your school goal and one class result that shows how students do now. If you need a starting check, ask the principal for one.
