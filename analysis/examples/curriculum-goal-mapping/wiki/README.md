@@ -1,5 +1,7 @@
 # Wiki Home draft · Map what students learn and set goals
 
+[Start with DEMO-READ-01 · 2027–28](../../../../analysis/guides/2027-28-start/one-goal-tutorial.md) · [Families and community](../../../../roles/community.md)
+
 [Choose your role](../../../../README.md#choose-your-role) · [Pick a month](../../../../annual-cycle/README.md) · [Copy a form](../../../../forms/README.md) · [Follow a completed goal](../../../../examples/README.md)
 
 [See how the 2026–27 DCG draft goals fit](../../../research/2026-27-dcg-goal-map.md). Check the plan status, school assignments and evidence before using a goal in live work.

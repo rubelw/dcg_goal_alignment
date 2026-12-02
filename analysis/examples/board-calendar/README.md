@@ -6,7 +6,7 @@ Choose the month or the step you need. This July–June example is a planning ai
 
 **Two ways to use this calendar:** In a recurring cycle, use summer workshops to draft goals and schedule approval when your Board and evaluators are ready. For the first fictional case, treat summer and fall pages as rehearsal inputs. The December request leads to January review and February approval. September is a draft review in that case.
 
-For the main tutorial, use the separate [September 2027 reading case](../../guides/2027-28-start/one-goal-tutorial.md). The February approval in this calendar belongs to the first-cycle rehearsal.
+For the main tutorial, use the separate [September 2027 reading case](../../guides/2027-28-start/one-goal-tutorial.md). **Try a later approval.** The February approval in this calendar belongs to the separate first-cycle rehearsal.
 
 [Copy Board packet forms and see filled examples](../../guides/2027-28-start/board-packet-forms.md).
 
