@@ -1,5 +1,7 @@
 # Copy a form
 
+Copy these alongside the goal card. [evaluation and Board feedback record](../analysis/guides/integrating-with-current-evaluation.md#shared-board-feedback-and-superintendent-review) · [staff learning and classroom practice plan](../analysis/guides/2027-28-start/board-packet-forms.md#staff-learning-and-classroom-practice-plan).
+
 [Copy the new-district starter folder](../examples/new-district-starter/README.md). Start with one goal and four editable files. [Download the starter ZIP](https://raw.githubusercontent.com/rubelw/dcg_goal_alignment/main/docs/new-district-starter.zip).
 
 - [Goal card and Board scorecard](../analysis/guides/2027-28-start/board-packet-forms.md#blank-forms-to-copy)

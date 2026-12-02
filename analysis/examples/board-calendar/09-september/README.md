@@ -1,5 +1,7 @@
 # September · Review annual goals and draft school assignments
 
+**Separate 2027–28 reading case.** Agree on the goal, evidence and support. [evaluation and Board feedback record](../../../guides/integrating-with-current-evaluation.md#shared-board-feedback-and-superintendent-review) · [staff learning and classroom practice plan](../../../guides/2027-28-start/board-packet-forms.md#staff-learning-and-classroom-practice-plan).
+
 **Board discussion · Fictional rehearsal.** [Monthly index](../README.md)
 
 ## Session handoff and preparation

@@ -1,5 +1,7 @@
 # April · Review the budget recommendation
 
+**Separate 2027–28 reading case.** Prepare the evidence and superintendent self-reflection for the formal review. [evaluation and Board feedback record](../../../guides/integrating-with-current-evaluation.md#shared-board-feedback-and-superintendent-review).
+
 **Board discussion · Fictional rehearsal.** [Monthly index](../README.md)
 
 ## Session handoff and preparation

@@ -1,5 +1,7 @@
 # January · Hold the interim check and review criteria
 
+**Separate 2027–28 reading case.** Save the feedback and staff response after reviewing progress. [evaluation and Board feedback record](../../../guides/integrating-with-current-evaluation.md#shared-board-feedback-and-superintendent-review) · [staff learning and classroom practice plan](../../../guides/2027-28-start/board-packet-forms.md#staff-learning-and-classroom-practice-plan).
+
 [See how the 2026–27 DCG draft goals fit](../../../research/2026-27-dcg-goal-map.md). Check the plan status, school assignments and evidence before using a goal in live work.
 
 **Workshop · Fictional rehearsal.** [Monthly index](../README.md)
