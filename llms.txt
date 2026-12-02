@@ -1,0 +1,30 @@
+# K–12 School Board Goal-Setting Playbook
+
+> A step-by-step guide for school boards, superintendents, district staff, principals, teachers, and families. Pick a goal, plan the work, check progress, and decide what comes next.
+
+This independent community project has no affiliation with Dallas Center–Grimes Community School District. The guide uses Iowa sources and fictional practice cases. Practice goals, results, meeting actions, and votes are labeled in their records. For live work, use your district's confirmed goals, policies, dates, and group data.
+
+## Start here
+
+- [Public playbook](https://rubelw.github.io/dcg_goal_alignment/): Start with a role, form, or worked example.
+- [Choose your role](https://github.com/rubelw/dcg_goal_alignment#choose-your-role): See what to bring, do, save, and pass on.
+- [Annual cycle](https://rubelw.github.io/dcg_goal_alignment/annual-cycle/): See how planning, progress checks, and year-end review fit together.
+
+## Templates and prompts
+
+- [New district starter](https://github.com/rubelw/dcg_goal_alignment/tree/main/examples/new-district-starter): Four blank Markdown templates and a filled fictional example.
+- [Download the starter ZIP](https://raw.githubusercontent.com/rubelw/dcg_goal_alignment/main/docs/new-district-starter.zip): Use the starter files without Git.
+- [Goal and Board progress templates](https://rubelw.github.io/dcg_goal_alignment/forms/): Copy a goal card or a short progress report.
+- [Codex prompt library](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/codex-prompts.md): Copy a prompt for a specific job or task.
+- [AI goal helper](https://rubelw.github.io/dcg_goal_alignment/codex-goal-helper/): Try a short workshop prompt.
+
+## Worked examples
+
+- [2027–28 reading walkthrough](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/one-goal-tutorial.md): Follow fictional goal DEMO-READ-01 from the Board to the classroom and back.
+- [Families and community](https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/community.md): Read a sample Board update and see how staff use feedback.
+- [Examples index](https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/README.md): Find examples by topic.
+
+## Optional
+
+- [Reference index](https://github.com/rubelw/dcg_goal_alignment/blob/main/reference/README.md): Find state data, policy references, and draft plans.
+- [Contribute](https://github.com/rubelw/dcg_goal_alignment/blob/main/CONTRIBUTING.md): Report a confusing step or a broken link.
