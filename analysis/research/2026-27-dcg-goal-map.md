@@ -1,5 +1,7 @@
 # How the DCG planning drafts fit
 
+[See the proposed superintendent goals and Board scorecard](superintendent-oversight-scorecard.md).
+
 **Independent guide. Review dated December 2, 2026.** Start here to connect a district target to the work at each school. The targets below are from supplied drafts. The practice records use made-up results. Confirm the final plan and Board record before using a target in live work.
 
 | Record | Status and evidence | Who checks next |

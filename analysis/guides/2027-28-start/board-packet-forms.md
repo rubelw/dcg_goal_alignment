@@ -1,5 +1,7 @@
 # Build a Board packet for one school goal
 
+[See the proposed superintendent goals and Board scorecard](../../research/superintendent-oversight-scorecard.md).
+
 **Independent example for practice.** The results, agenda items and votes below are fictional. [Copy the blank forms](#blank-forms-to-copy) for your own packet. Use confirmed district records and the district’s meeting process for real work.
 
 Put the **Board scorecard** at the front of the goal section. Use the **agenda item cover** before any detailed attachment. The superintendent checks the numbers and recommendation. The Board secretary checks the agenda item and adds the decision reference after the meeting. Use reportable group counts in the public packet. Keep student records and individual staff reviews in the district’s approved records.
