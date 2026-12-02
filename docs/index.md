@@ -1,6 +1,6 @@
 ---
-title: School District Goal-Setting Playbook
-description: Learn how a school board sets district goals, how staff carry them out, and how the Board checks progress.
+title: K–12 School Board Goal-Setting Playbook
+description: Set K–12 school district goals with Board packet templates, AI planning prompts, and a worked example from the Board to the classroom.
 permalink: /
 ---
 {% assign examples = 'https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md' %}
@@ -10,10 +10,11 @@ permalink: /
   <div class="hero-copy">
     <p class="eyebrow">Independent guide · No district affiliation</p>
     <h1 id="start-title">Set one school goal.<br>See if it helped.</h1>
-    <p>Pick a goal, plan the work, and check what changed. Follow a fictional example using Dallas Center–Grimes, Iowa.</p>
+    <p>A K–12 school board goal-setting playbook with blank forms, AI planning prompts, and a fictional example set in Dallas Center–Grimes, Iowa.</p>
     <div class="actions">
       <a class="button primary" href="{{ '/reading-example/' | relative_url }}">Follow the reading example</a>
       <a class="button secondary" href="{{ forms }}">Copy a blank goal card</a>
+      <a class="button secondary" href="{{ '/codex-goal-helper/' | relative_url }}">Try an AI goal prompt</a>
     </div>
   </div>
   <aside class="example-preview" aria-labelledby="preview-title">
