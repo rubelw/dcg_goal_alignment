@@ -1,0 +1,12 @@
+# Teachers
+
+Independent practice guide. The examples use made-up goals, results and votes.
+
+- **Bring.** The school goal, a skill you teach, and a starting result.
+- **Do.** Try one teaching change and check that skill again.
+- **Save.** A classroom goal and a group result.
+- **Pass it on.** Your principal. Use approved school records for student work.
+
+**[See a completed classroom goal](../analysis/guides/2027-28-start/teacher.md#worked-example--reading).**
+
+[Open the full role guide](../analysis/guides/2027-28-start/teacher.md) · [Copy a form](../forms/README.md) · [Pick a month](../annual-cycle/README.md) · [Follow a worked goal](../examples/README.md)

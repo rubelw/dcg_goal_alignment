@@ -1,5 +1,7 @@
 # Wiki draft · Superintendent
 
+[Start with the superintendent role guide](../../../../roles/superintendent.md).
+
 [See how the 2026–27 DCG draft goals fit](../../../research/2026-27-dcg-goal-map.md). Check the plan status, school assignments and evidence before using a goal in live work.
 
 **Independent practice guide. No affiliation with Dallas Center–Grimes Community School District.** All case decisions and results are fictional.
