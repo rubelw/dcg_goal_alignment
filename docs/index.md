@@ -6,6 +6,8 @@ last_modified: 2026-12-02
 ---
 {% assign examples = 'https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md' %}
 
+<p><a href="https://github.com/rubelw/dcg_goal_alignment#choose-your-role">Choose your role</a> · <a href="{{ '/annual-cycle/' | relative_url }}">Pick a month</a> · <a href="{{ '/forms/' | relative_url }}">Copy a form</a> · <a href="{{ '/reading-example/' | relative_url }}">Follow a completed goal</a></p>
+
 <section class="hero" aria-labelledby="start-title">
   <div class="hero-copy">
     <p class="eyebrow">Independent guide · No district affiliation</p>
@@ -23,7 +25,7 @@ last_modified: 2026-12-02
     <dl>
       <div><dt>Practice target</dt><dd>246 of 300 third graders meet the reading mark by June.</dd></div>
       <div><dt>What teachers tried</dt><dd>Daily practice with unfamiliar two-syllable words.</dd></div>
-      <div><dt>What staff saw</dt><dd><strong>247 of 300</strong> met the mark in June.</dd></div>
+      <div><dt>What staff saw</dt><dd><strong>247 of 300</strong> met the mark in June 2029.</dd></div>
     </dl>
   </aside>
 </section>

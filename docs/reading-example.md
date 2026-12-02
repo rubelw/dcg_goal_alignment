@@ -25,7 +25,7 @@ In December, **234 of 300** students met the reading mark. The checkpoint was **
 
 ## 3. Staff check the numbers
 
-In June, **247 of 300** students met the reading mark. The group reached its goal by one student. Word errors fell from **112 to 75 out of 600 attempts** from December to June. The separate November access check showed that **40 of 40** eligible students could attend reading help.
+In June 2029, **247 of 300** students met the reading mark. The group reached its goal by one student. Word errors fell from **112 to 75 out of 600 attempts** from December to June. The separate November access check showed that **40 of 40** eligible students could attend reading help.
 
 - **Bring:** Reading results, word errors, and the separate access count.
 - **Save:** A short report that shows the target, result, and what staff did.
@@ -57,7 +57,7 @@ The fictional Board voted **7–0** to keep third-grade reading as a priority. I
     <h3 id="filled-title">Filled goal card · Fictional</h3>
     <dl>
       <dt>Goal and group</dt><dd>DEMO-READ-01 · District grade 3 reading</dd>
-      <dt>Starting number and source</dt><dd>Confirm the new group’s starting number. The prior June result was 249 of 300 in the practice reading record.</dd>
+      <dt>Starting number and source</dt><dd>Confirm the new group’s starting number. The prior group’s June 2028 result was 249 of 300.</dd>
       <dt>Target and date</dt><dd>246 of 300 meet the mark by June 15, 2029.</dd>
       <dt>Annual priority and staff support</dt><dd>Focus this year. Protect school-day reading help and check progress with the Board.</dd>
       <dt>Who leads the work</dt><dd>Superintendent, with principals and Teaching and Learning.</dd>

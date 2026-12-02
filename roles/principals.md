@@ -1,0 +1,12 @@
+# Principals
+
+Independent practice guide. The examples use made-up goals, results and votes.
+
+- **Bring.** The superintendent’s brief and your school’s starting number.
+- **Do.** Set a school target, help teachers plan, and check the results.
+- **Save.** A school goal and a group update with the help teachers need.
+- **Pass it on.** Teachers receive the plan. The superintendent receives the school update.
+
+**[Copy a school goal record](../analysis/examples/districtwide-goal-alignment/goal-records.md).**
+
+[Open the full role guide](../analysis/guides/2027-28-start/principal.md) · [Copy a form](../forms/README.md) · [Pick a month](../annual-cycle/README.md) · [Follow a worked goal](../examples/README.md)

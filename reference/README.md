@@ -1,0 +1,9 @@
+# Find a rule, number, or plan
+
+- [DCG draft goal map](../analysis/research/2026-27-dcg-goal-map.md). Check what is still a draft.
+- [Iowa starting numbers for DCG](../analysis/research/dcg-state-data-baseline.md). Check the year, group and source before using a number.
+- [Iowa law, school board guidance and DCG policies](../analysis/guides/2027-28-start/rules-and-guidance.md).
+- [Browse policy copies and suggest a change](../policies/README.md).
+- [Compare city, county and school district plans](../analysis/workflow/04_cross_organization_alignment/README.md).
+
+[Choose your role](../README.md#choose-your-role)

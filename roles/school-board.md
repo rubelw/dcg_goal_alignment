@@ -1,0 +1,12 @@
+# School Board
+
+Independent practice guide. The examples use made-up goals, results and votes.
+
+- **Bring.** District results, family input, and prior Board decisions.
+- **Do.** Pick the district result and set the next report date.
+- **Save.** A goal card or a record of the Board decision.
+- **Pass it on.** The superintendent.
+
+**[Open the one-page Board scorecard](../analysis/guides/2027-28-start/board-packet-forms.md).**
+
+[Open the full role guide](../analysis/guides/2027-28-start/board.md) · [Copy a form](../forms/README.md) · [Pick a month](../annual-cycle/README.md) · [Follow a worked goal](../examples/README.md)

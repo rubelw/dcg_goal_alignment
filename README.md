@@ -4,6 +4,18 @@ This step-by-step guide helps school boards, superintendents, district staff, pr
 
 **This guide has no affiliation with Dallas Center–Grimes Community School District.** It is an independent community project and uses the Iowa district as a worked example. The district’s public records are sources for the guide. The practice meetings, votes, and results are fictional. Use your district’s policies and verified numbers for real decisions.
 
+## Choose your role
+
+| I am a… | What I do |
+| --- | --- |
+| [School Board](roles/school-board.md) | Pick the district result and set the next report date. |
+| [Superintendent](roles/superintendent.md) | Set the district work, give principals support, and set check dates. |
+| [District staff](roles/district-staff.md) | Check who was counted. Explain what changed and what help schools need. |
+| [Principals](roles/principals.md) | Set a school target, help teachers plan, and check the results. |
+| [Teachers](roles/teachers.md) | Try one teaching change and check that skill again. |
+
+[Pick a month](annual-cycle/README.md) · [Copy a form](forms/README.md) · [Follow a completed goal](examples/README.md) · [Find a rule or number](reference/README.md)
+
 Use the [school board goal templates](https://rubelw.github.io/dcg_goal_alignment/forms/) or try the [AI prompts for school board and district goals](https://rubelw.github.io/dcg_goal_alignment/codex-goal-helper/). The guide follows one goal from the Board to the classroom and back to the Board.
 
 [See how the 2026–27 DCG draft goals fit](analysis/research/2026-27-dcg-goal-map.md). Check the plan status, school assignments and evidence before using a goal in live work.
@@ -70,7 +82,7 @@ All three examples use made-up results and votes.
 - **Principal:** Move one school from 72 of 90 to 77 of 90. Give the teacher time and a common word check.
 - **Teacher:** Help 14 of 20 students become 16 of 20 who can read new words using the sounds they learned.
 
-**What changed:** The district missed its January checkpoint. Staff moved word practice earlier. In June, the district reached 249 of 300, the school reached 77 of 90, and the class reached 16 of 20 on its word check. The fictional Board voted 7–0 to keep the help and ask who can take part. [Follow the changes and votes](analysis/guides/2027-28-start/goals-by-subject.md#see-what-changed-in-reading).
+**What changed:** The district missed its January checkpoint. Staff moved word practice earlier. In June 2028, the district reached 249 of 300, the school reached 77 of 90, and the class reached 16 of 20 on its word check. The fictional Board voted 7–0 to keep the help and ask who can take part. [Follow the changes and votes](analysis/guides/2027-28-start/goals-by-subject.md#see-what-changed-in-reading).
 
 | Role | Worked example |
 | --- | --- |
@@ -82,7 +94,9 @@ All three examples use made-up results and votes.
 
 [See the Iowa laws, IASB guidance, and DCG policies behind these examples](analysis/guides/2027-28-start/rules-and-guidance.md).
 
-## Start here
+<a name="start-here"></a>
+
+## More ways to start
 
 - [Run an annual school district goal-setting cycle](analysis/examples/board-calendar/README.md)
 - [Read the draft school board handbook](analysis/guides/dcg-board-handbook.md)
