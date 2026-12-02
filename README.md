@@ -13,6 +13,9 @@ This step-by-step guide helps school boards, superintendents, district staff, pr
 | [District staff](roles/district-staff.md) | Check who was counted. Explain what changed and what help schools need. |
 | [Principals](roles/principals.md) | Set a school target, help teachers plan, and check the results. |
 | [Teachers](roles/teachers.md) | Try one teaching change and check that skill again. |
+| [Families and community](roles/community.md) | Read a Board update and see how to share an idea. |
+
+**[Start with one goal · DEMO-READ-01 · 2027–28](analysis/guides/2027-28-start/one-goal-tutorial.md).** Follow it from the first talk to the next decision.
 
 [Pick a month](annual-cycle/README.md) · [Copy a form](forms/README.md) · [Follow a completed goal](examples/README.md) · [Find a rule or number](reference/README.md)
 

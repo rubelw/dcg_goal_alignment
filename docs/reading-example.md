@@ -7,6 +7,8 @@ permalink: /reading-example/
 
 **Independent practice guide · Fictional example.** Follow one third-grade reading goal from a Board decision to classroom work and back. All results and votes on this page are made up for practice.
 
+**DEMO-READ-01 · Continue into 2028–29.** [Start with the 2027–28 walkthrough](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/one-goal-tutorial.md).
+
 ## 1. The Board picks a goal
 
 **Focus this year.** The Board kept reading help in place and asked staff to check who could attend. The practice plan for 2028–29 carried forward a target of **246 of 300** third graders meeting the reading mark by June. The superintendent used that target to plan the year’s work.
