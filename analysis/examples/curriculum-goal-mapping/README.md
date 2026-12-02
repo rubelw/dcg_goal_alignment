@@ -1,5 +1,7 @@
 # Map what students learn and set goals
 
+[Find a course, learning check and teacher role](high-school-course-index.md).
+
 [See how the 2026–27 DCG draft goals fit](../../research/2026-27-dcg-goal-map.md). Check the plan status, school assignments and evidence before using a goal in live work.
 
 **Independent example for practice.** Iowa sources and district site names are real. The plans, targets, actions, votes, and student results are fictional. This is a **partial standards-level inventory** with a subject-wide scope register. It does not establish what DCG has taught or measured.
