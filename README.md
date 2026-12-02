@@ -8,6 +8,8 @@ This step-by-step guide helps school boards, superintendents, district staff, pr
 
 **This guide has no affiliation with Dallas Center–Grimes Community School District.** It is an independent community project and uses the Iowa district as a worked example. The district’s public records are sources for the guide. The practice meetings, votes, and results are fictional. Use your district’s policies and verified numbers for real decisions.
 
+**[Try one Board review](analysis/research/superintendent-oversight-packet-example.md#try-one-board-review).** Use two fictional meetings to practice what the president, superintendent and secretary do.
+
 ## Choose your role
 
 | I am a… | What I do |
