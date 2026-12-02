@@ -23,3 +23,9 @@ Issues, pull requests, and commits are public. Use public sources and group resu
 A merge publishes a change to this guide. For a change to official district policy or procedure, link the proposal to the district’s process and cite the official decision if one is made. Board deliberation and official votes follow the applicable meeting process. [Iowa Code Chapter 21](https://www.legis.iowa.gov/docs/code/2026/21.pdf).
 
 For a policy idea, use the [DCG policy workspace](policies/README.md) to find the source and draft wording. Cite a published district decision if one becomes available.
+
+## Share the guide with educators
+
+Use the [public playbook](https://rubelw.github.io/dcg_goal_alignment/) as the link when sharing the guide. Here is a short note you can adapt for an education group or resource list.
+
+> I’m sharing an independent K–12 school board goal-setting playbook. It has blank forms, copyable AI prompts, and a fictional example that follows a goal from the Board to the classroom and back. If you try it, I’d like to know which step was easy to follow and where you got stuck. https://rubelw.github.io/dcg_goal_alignment/

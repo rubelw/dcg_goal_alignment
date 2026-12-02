@@ -1,8 +1,10 @@
-# School District Goal-Setting Playbook | Dallas Center–Grimes Example
+# K–12 School Board Goal-Setting Playbook
 
 This step-by-step guide helps school boards, superintendents, district staff, principals, and teachers set goals and check their work. Start with a long-term vision. Pick a result for this year. Write down who will do the work, what to check, and when to decide what comes next.
 
 **This guide has no affiliation with Dallas Center–Grimes Community School District.** It is an independent community project and uses the Iowa district as a worked example. The district’s public records are sources for the guide. The practice meetings, votes, and results are fictional. Use your district’s policies and verified numbers for real decisions.
+
+Use the [school board goal templates](https://rubelw.github.io/dcg_goal_alignment/forms/) or try the [AI prompts for school board and district goals](https://rubelw.github.io/dcg_goal_alignment/codex-goal-helper/). The guide follows one goal from the Board to the classroom and back to the Board.
 
 [Read the public playbook website](https://rubelw.github.io/dcg_goal_alignment/) · [Report a mistake or a broken link](CONTRIBUTING.md#report-a-problem)
 
