@@ -16,6 +16,17 @@
 
 The decision wording above summarizes the worked record. For live work, copy the motion and vote details from confirmed meeting records into the minutes. [Blank packet forms](board-packet-forms.md)
 
+## Filled sample minutes · September and June
+
+**Fictional practice entries.** The [original reading record](../../examples/socratic-reading-goal.md#draft-minutes-record) supplies the exact motions and votes. It leaves the mover and seconder open. Seats 1 and 2 are added here as fictional examples for both items.
+
+| Meeting and item | Exact motion | Mover and seconder | Individual votes and result |
+| --- | --- | --- | --- |
+| September 17, 2027 · item 4 | “Move to approve the DEMO-READ-01 target of 82% by June 16, 2028, with midyear progress and participation reporting.” | Seat 1 moved. Seat 2 seconded. | Seats 1, 2, 3, 4, 5, 6 and 7 each voted yes. Passed 7–0. |
+| June 23, 2028 · item 5 | “Move to continue in-school reading practice and request a school-by-school aggregate access report in September.” | Seat 1 moved. Seat 2 seconded. | Seats 1, 2, 3, 4, 5, 6 and 7 each voted yes. Passed 7–0. |
+
+The secretary gives item 4 to the superintendent with the January check date. For item 5, the secretary carries the September 15 access report into the next tracker. These are sample entries for the two items. In live minutes, use the confirmed meeting record and follow district procedures.
+
 ## January to April packet notes
 
 | When | What the secretary puts in the public packet | What goes next |

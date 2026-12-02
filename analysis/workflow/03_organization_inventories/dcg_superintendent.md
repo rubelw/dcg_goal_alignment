@@ -1,5 +1,7 @@
 # Step 3E — DCG superintendent goals inventory
 
+[See the proposed superintendent goals and Board scorecard](../../research/superintendent-oversight-scorecard.md).
+
 [See how the 2026–27 DCG draft goals fit](../../research/2026-27-dcg-goal-map.md). Check the plan status, school assignments and evidence before using a goal in live work.
 
 **Reviewed:** November 26, 2026  
