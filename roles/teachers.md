@@ -10,3 +10,5 @@ Independent practice guide. The examples use made-up goals, results and votes.
 **[See a completed classroom goal](../analysis/guides/2027-28-start/teacher.md#worked-example--reading).**
 
 [Open the full role guide](../analysis/guides/2027-28-start/teacher.md) · [Copy a form](../forms/README.md) · [Pick a month](../annual-cycle/README.md) · [Follow a worked goal](../examples/README.md)
+
+[Check AI use and independent work](../analysis/examples/districtwide-goal-alignment/goal-records.md#check-ai-use-and-independent-work).

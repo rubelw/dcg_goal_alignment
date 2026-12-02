@@ -10,3 +10,5 @@ Independent practice guide. The examples use made-up goals, results and votes.
 **[Find a starting number or an open data task](../analysis/research/dcg-baseline-assignment-register.md).**
 
 [Open the full role guide](../analysis/guides/2027-28-start/district-staff-roles.md) · [Copy a form](../forms/README.md) · [Pick a month](../annual-cycle/README.md) · [Follow a worked goal](../examples/README.md)
+
+[Check attendance rules](../analysis/pilots/dcg-attendance-pilot-discussion-packet.md#check-the-attendance-rules) · [Check pathway access and results](../analysis/examples/goal-tracker/README.md#check-pathway-access-and-results).

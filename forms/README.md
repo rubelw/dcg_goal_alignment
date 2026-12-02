@@ -7,3 +7,5 @@
 - [Full working packet](../analysis/guides/live-cycle-working-packet.md)
 
 [Choose your role](../README.md#choose-your-role) · [See completed examples](../examples/README.md)
+
+[Copy the four student handbook checks](../analysis/research/2026-27-dcg-student-handbook-review.md#copy-the-checks-and-try-them).
