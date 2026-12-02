@@ -1,5 +1,7 @@
 # Start a school goal in your district
 
+[Download the starter ZIP](https://raw.githubusercontent.com/rubelw/dcg_goal_alignment/main/docs/new-district-starter.zip).
+
 Copy this folder into your own workspace. The files are editable Markdown. You can open them in any text editor. Start with one goal and use the same goal ID in every file.
 
 1. **Board and superintendent.** Fill in the [goal card](01-goal-card.md). Bring one starting number and what you heard from families or staff.
