@@ -39,3 +39,11 @@ This is the September reading case. The separate monthly rehearsal has a Februar
 | | | Proposed / discussed / acted on | | | | |
 
 [Open the filled secretary records](board-secretary-rehearsal.md).
+
+## Copy a minutes entry
+
+| Meeting date and item | Exact motion | Mover | Seconder | Each member’s vote | Result | Next report and owner |
+| --- | --- | --- | --- | --- | --- | --- |
+| | | | | | | |
+
+For live work, fill this entry from the confirmed meeting record and follow the district’s minutes process.

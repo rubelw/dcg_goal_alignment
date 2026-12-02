@@ -11,6 +11,18 @@
 
 The example ends in fall 2037 with the Board setting 2037–38 targets. The final tracker shows what staff would bring to later meetings.
 
+## Try one Board review
+
+**Independent practice example.** Use the June and October 2037 records. One person can play all three roles. Copy a blank form, fill it from the record, and compare your result with the sample.
+
+| Role | June 19 · Check the results | October 16 · Set next year’s targets |
+| --- | --- | --- |
+| Superintendent | Read the [filled scorecard](#june-19-2037--results-against-the-boards-targets). Record 133 of 144 for reading, 103 credential earners, and 111 of 113 for testing access. All three met their marks. Give the group report to the president. | Read the [filled decision material](#fall-board-packet--october-16-2037). Bring both staff plans and propose 93% reading, 105 earners, and 98% testing access. Give the decision sheet to the president and secretary. |
+| Board president | Read the question before item 7. Ask what helped students test and what barriers remain. Read the motion and announce the fictional 7–0 result. Pass the action to the secretary. | Ask what stays in place and which targets rise. Read item 6 and announce the fictional 7–0 result. Pass the action to the secretary. |
+| Board secretary | Use the [June closeout](#secretarys-tracker--june-2037-closeout). Record item 7 and the vote. Close five reporting tasks and send the three dated follow-ups to the superintendent. | Use the [October tracker](#secretarys-tracker--after-october-16). Record item 6 and the vote. Close the three June follow-ups and give the superintendent the five new tasks with dates and evidence. |
+
+**Solo walkthrough result.** The June scores meet all three thresholds. June item 7 requests plans and proposed targets. October item 6 approves the new targets. Both records have seven yes votes. The tracker carries the two missed tests and eight testers without a credential into the credential review. The next report starts with November 13 outreach.
+
 ## First discussion · March 2027
 
 **Board question.** What should staff change before the next check? This example is a discussion. The superintendent brings options. The secretary records any follow-up from the meeting. A change to an adopted goal would return through the Board’s applicable action process.
@@ -891,6 +903,8 @@ By June, 104 of 113 eligible students had attended prep, including 15 who attend
 
 ### June 19, 2037 · Results against the Board’s targets
 
+[Copy the blank Board scorecard](../guides/2027-28-start/board-packet-forms.md#blank-forms-to-copy).
+
 | October target | Final evidence | Status |
 | --- | --- | --- |
 | SU-01A · At least 92% of tested fourth graders meet the spring state English language arts mark | 133 of 144 tested met the mark (92.4%), up from 130 of 142 (91.5%). One of 145 eligible had no result. Staff held all 25 planned sessions in the final check period. | **Met.** |
@@ -899,13 +913,17 @@ By June, 104 of 113 eligible students had attended prep, including 15 who attend
 
 ### Sample Board action and minutes
 
+[Copy a blank minutes entry](../guides/2027-28-start/board-secretary.md#copy-a-minutes-entry).
+
 **President’s read-aloud.** “All three targets were met. One student used the extra test slot and two still did not test. What should staff keep, and where do students still need help?”
 
 **Fictional motion · June 19, item 7.** “Continue school-day reading help, backup times and shared checks with new passages. Keep credential prep, both makeups, an alternate school-day test slot when needed, ride help and support for eligible retests. Direct the superintendent to bring a reading plan, a review of remaining testing and earning barriers, and proposed 2037–38 targets to the fall Board review.”
 
 **Sample minutes.** Board member A moved item 7. Board member B seconded. Members A, B, C, D, E, F and G voted yes. Motion passed **7–0**. The Board kept the supports and requested plans and proposed targets for fall.
 
-### Secretary’s tracker · June closeout and fall handoff
+### Secretary’s tracker · June 2037 closeout
+
+[Copy a blank tracker row](../guides/2027-28-start/board-secretary.md#copy-one-row-for-each-handoff).
 
 | Goal and reference | Status | Owner and date | Evidence and next handoff |
 | --- | --- | --- | --- |
@@ -936,6 +954,8 @@ Within two school weeks of receiving scores, pathway teachers will offer a short
 
 ### 2037–38 targets
 
+[Copy the blank decision sheet](../guides/2027-28-start/board-packet-forms.md#blank-forms-to-copy).
+
 | Measure | Prior result | Approved practice target |
 | --- | --- | --- |
 | SU-01A · Grade 4 state English language arts | 133 of 144 tested (92.4%) | At least **93%** of tested fourth graders meet the spring state mark. Report eligible, tested and proficient counts. Use shared local tasks to guide teaching. |
@@ -944,6 +964,8 @@ Within two school weeks of receiving scores, pathway teachers will offer a short
 
 ### Sample Board action and minutes
 
+[Copy a blank minutes entry](../guides/2027-28-start/board-secretary.md#copy-a-minutes-entry).
+
 **President’s read-aloud.** “All three targets were met. Two students still needed a first test, and eight tested without earning a credential. What help will staff offer, and what will we see at the next check?”
 
 **Fictional motion · October 16, item 6.** “Approve the 2037–38 practice targets of at least 93% of tested fourth graders meeting the spring state English language arts mark, at least 105 unique students earning an industry-recognized credential, and at least 98% of eligible students taking a credential test. Continue school-day reading help, test preparation, both makeup times, alternate slots and ride help as needed, and support for eligible retests. Direct the superintendent to report progress in February and final results at year-end or when spring state results are available.”
@@ -951,6 +973,8 @@ Within two school weeks of receiving scores, pathway teachers will offer a short
 **Sample minutes.** Board member A moved item 6. Board member B seconded. Members A, B, C, D, E, F and G voted yes. Motion passed **7–0**. The Board raised the reading and earning targets and kept testing access at 98%. The superintendent assigns the work and reports group results.
 
 ### Secretary’s tracker · After October 16
+
+[Copy a blank tracker row](../guides/2027-28-start/board-secretary.md#copy-one-row-for-each-handoff).
 
 | Goal and reference | Status | Owner and date | Evidence and next handoff |
 | --- | --- | --- | --- |
