@@ -2,6 +2,17 @@
 
 **Independent practice example.** This March 2027 meeting and every count below are fictional. The reading and career measures illustrate the [proposed oversight scorecard](superintendent-oversight-scorecard.md). Use confirmed district records for live work.
 
+## Start here
+
+- [See a fall vote and the targets it sets](#fall-board-packet--october-17-2036).
+- [Read the November outreach, February check and makeup reports](#203637-progress-and-year-end-review).
+- [See what the Board decided when all three targets were met](#june-19-2037--results-against-the-boards-targets).
+- [Follow the final fall decision](#fall-board-packet--october-16-2037) and [the secretary’s handoff](#secretarys-tracker--after-october-16).
+
+The example ends in fall 2037 with the Board setting 2037–38 targets. The final tracker shows what staff would bring to later meetings.
+
+## First discussion · March 2027
+
 **Board question.** What should staff change before the next check? This example is a discussion. The superintendent brings options. The secretary records any follow-up from the meeting. A change to an adopted goal would return through the Board’s applicable action process.
 
 | What the Board sees | Starting number and target | March report | Staff response and next check |
@@ -863,3 +874,91 @@ Use the spring state test to judge the annual reading goal. Use the shared tasks
 | SU-01C · October item 6 · morning makeup | Open | Career and Technical Education lead · March 20, 2037 | Report March 13 first tests, retests and new earners. Offer April seats to students still needing a first test. |
 | SU-01C · October item 6 · afternoon makeup | Open | Career and Technical Education and data leads · April 24, 2037 | Report April 17 first tests, retests and new earners. Show remaining barriers and any alternate slots offered. |
 | SU-01A and SU-01C · October item 6 · annual return | Open | Superintendent · June 19, 2037 | Compare group results with all three targets and report remaining gaps. If state results are pending, record who checks release and when the Board will hear the result. |
+
+## 2036–37 progress and year-end review
+
+**Independent practice example.** All new dates, counts, dialogue and votes below are fictional. This continues October 2036 item 6. Assume the credential roster stayed at 113 after November and the spring state results were available by June 19.
+
+| Date and check | What staff found | What staff did next |
+| --- | --- | --- |
+| November 14, 2036 · Outreach and prep | Staff confirmed 113 eligible students, up from 112 last year. They sent test and prep dates to all families on November 7. By the review, 106 students had a confirmed test time. Five needed a different time and two needed rides. | Counselors checked class and bus schedules, arranged both rides and offered other times. Pathway teachers used practice tasks to plan prep and backup sessions. |
+| February 20, 2037 · Reading | On a new passage, 135 of 142 students chose supporting evidence (95.1%). Of the same 142, 127 explained how it supported their answer (89.4%), below the 92% local trigger. Three of 145 eligible had no result. Staff held 24 of 25 planned help sessions. | The principal used a backup session and offered a makeup check. Teachers moved from worked examples to independent answers on unfamiliar passages. Six weeks later, 132 of 143 tested explained the link (92.3%). |
+| February 20 · Credentials | Of 113 eligible, 105 registered, 97 tested and 86 earned a credential. Prep was offered to all 113, and 96 attended. Of the 11 testers without a credential, nine were eligible to retest. All nine received an offer within two school weeks of scores arriving and seven booked. | Staff kept both makeup dates and checked class and bus times. The Board asked for first-test, retest and barrier counts. No motion or vote took place. |
+| March 13 and 20 · Morning makeup | Nine students took a first test and five retested. Seven first-time testers and three retesters became new earners. By March 20, 111 had registered, 106 had tested and 96 had earned a credential. | Staff offered April seats first to the seven who still needed a first test. Counselors checked rides and offered a separate school-day slot when both makeup times conflicted. |
+| April 17 and 24 · Afternoon makeup | Four students took a first test and four retested. Three first-time testers and two retesters became new earners. By April 24, 112 had registered, 110 had tested and 101 had earned a credential. | Staff offered the three remaining students a date. One used the separate slot and earned a credential. One still had a class conflict and one reason was unknown. |
+
+By June, 104 of 113 eligible students had attended prep, including 15 who attended only at the backup time. After February, 11 students earned a first credential on a first test and six did so on a retest, including one at a later session. The total rose from 86 to 103. These counts show who used support and when students earned their first credential. The exercise has no comparison group to estimate the effect of prep alone.
+
+### June 19, 2037 · Results against the Board’s targets
+
+| October target | Final evidence | Status |
+| --- | --- | --- |
+| SU-01A · At least 92% of tested fourth graders meet the spring state English language arts mark | 133 of 144 tested met the mark (92.4%), up from 130 of 142 (91.5%). One of 145 eligible had no result. Staff held all 25 planned sessions in the final check period. | **Met.** |
+| SU-01C · At least 102 unique students earn an industry-recognized credential | 103 earned at least one, up from 100. Eight of the 111 testers earned no credential by year-end. | **Met.** |
+| SU-01C · At least 98% of eligible students take a credential test | 111 of 113 tested (98.2%). The separate slot added the first test needed to reach 98%. One of 112 registered students did not test, and one eligible student did not register. | **Met.** |
+
+### Sample Board action and minutes
+
+**President’s read-aloud.** “All three targets were met. One student used the extra test slot and two still did not test. What should staff keep, and where do students still need help?”
+
+**Fictional motion · June 19, item 7.** “Continue school-day reading help, backup times and shared checks with new passages. Keep credential prep, both makeups, an alternate school-day test slot when needed, ride help and support for eligible retests. Direct the superintendent to bring a reading plan, a review of remaining testing and earning barriers, and proposed 2037–38 targets to the fall Board review.”
+
+**Sample minutes.** Board member A moved item 7. Board member B seconded. Members A, B, C, D, E, F and G voted yes. Motion passed **7–0**. The Board kept the supports and requested plans and proposed targets for fall.
+
+### Secretary’s tracker · June closeout and fall handoff
+
+| Goal and reference | Status | Owner and date | Evidence and next handoff |
+| --- | --- | --- | --- |
+| SU-01C · October item 6 · outreach and prep | Closed November 14 | Career and Technical Education lead and counselors · reported November 14 | File the roster, notices, bookings and open needs. |
+| SU-01A and SU-01C · October item 6 · interim report | Closed February 20 | Superintendent · reported February 20 | File both reading skill counts, participation, support logs and credential counts. Add the six-week reading check to the same record. |
+| SU-01C · October item 6 · morning makeup | Closed March 20 | Career and Technical Education lead · reported March 20 | File first tests, retests, new earners and April offers. |
+| SU-01C · October item 6 · afternoon makeup | Closed April 24 | Career and Technical Education and data leads · reported April 24 | File session counts and the offers for alternate slots. |
+| SU-01A and SU-01C · October item 6 · annual return | Closed June 19 | Superintendent · reported June 19 | Link the final scorecard and June item 7. File the result from the alternate test slot. |
+| SU-01A · June item 7 · reading plan | Open | Teaching and Learning lead and principal · September 11, 2037 | Give the superintendent the state and local results, shared check dates, backup schedule and proposed target. |
+| SU-01C · June item 7 · testing and earning barriers | Open | Career and Technical Education and data leads · October 9, 2037 | Give the superintendent group counts on prep, first tests and retests. Review the two missed tests and the eight testers who did not earn a credential. Keep unconfirmed reasons marked unknown. Bring proposed supports and targets. |
+| SU-01A and SU-01C · June item 7 · fall Board return | Open | Superintendent · October 16, 2037 | Bring both plans and proposed targets. The secretary records the decision and links the minutes when approved. |
+
+## Fall Board packet · October 16, 2037
+
+**Independent practice example.** All new findings, plans, dates and votes are fictional. This continues June 2037 item 7.
+
+| Carryover item | What staff brought | What staff proposed |
+| --- | --- | --- |
+| SU-01A · September 11 reading plan | In spring, 133 of 144 tested fourth graders met the state English language arts mark (92.4%). One of 145 eligible students had no result. The local explanation check improved after teachers gave students more practice answering independently on new passages. | Keep school-day reading help, backup times and makeup checks. Every six weeks, score choosing evidence and explaining it separately on a new passage. If the explanation score falls below 92%, the principal reviews sample answers with teachers, adjusts support and checks the next task. |
+| SU-01C · October 9 testing and earning barriers | Of 113 eligible students, 111 tested and 103 earned a credential. A separate school-day slot added the first test needed to meet the access target. Of the two who did not test, one had a class conflict and one reason remained unknown. Of the eight who tested without earning, three retested without earning, three could have retested but did not, and two could not retest within exam rules before year-end. | Check class and bus schedules before booking and confirm a backup slot for students with a conflict. Keep early notices, both makeup times and ride help. Use score reports to guide prep and help students book the earliest retest allowed. |
+| SU-01A and SU-01C · October 16 Board return | The superintendent brought both plans, the June scorecard and proposed targets. | Raise reading to 93% and credential earning to 105. Keep testing access at 98%. |
+
+### How staff will help students test and earn
+
+Counselors will check in with each eligible student who has yet to book a first test. Staff will offer a morning or afternoon makeup and arrange an alternate school-day slot or a ride when needed. If staff cannot confirm a reason for a missed test, they will record it as unknown.
+
+Within two school weeks of receiving scores, pathway teachers will offer a short practice task based on the skills a student missed. The Career and Technical Education lead will check retest rules and book the earliest allowed date with the student. Staff will report how many students qualified to retest, got an offer, booked, tested and earned a first credential. They will keep prep attendance and first-test access counts separate.
+
+### 2037–38 targets
+
+| Measure | Prior result | Approved practice target |
+| --- | --- | --- |
+| SU-01A · Grade 4 state English language arts | 133 of 144 tested (92.4%) | At least **93%** of tested fourth graders meet the spring state mark. Report eligible, tested and proficient counts. Use shared local tasks to guide teaching. |
+| SU-01C · Industry-recognized credentials | 103 unique earners | At least **105** unique students earn one or more credentials by year-end. Show first credentials earned on first tests and retests separately. |
+| SU-01C · Credential testing access | 111 of 113 eligible tested (98.2%) | At least **98%** of the confirmed eligible roster takes a credential test by year-end. If 113 are eligible again, at least 111 must test. Report roster changes and remaining barriers. |
+
+### Sample Board action and minutes
+
+**President’s read-aloud.** “All three targets were met. Two students still needed a first test, and eight tested without earning a credential. What help will staff offer, and what will we see at the next check?”
+
+**Fictional motion · October 16, item 6.** “Approve the 2037–38 practice targets of at least 93% of tested fourth graders meeting the spring state English language arts mark, at least 105 unique students earning an industry-recognized credential, and at least 98% of eligible students taking a credential test. Continue school-day reading help, test preparation, both makeup times, alternate slots and ride help as needed, and support for eligible retests. Direct the superintendent to report progress in February and final results at year-end or when spring state results are available.”
+
+**Sample minutes.** Board member A moved item 6. Board member B seconded. Members A, B, C, D, E, F and G voted yes. Motion passed **7–0**. The Board raised the reading and earning targets and kept testing access at 98%. The superintendent assigns the work and reports group results.
+
+### Secretary’s tracker · After October 16
+
+| Goal and reference | Status | Owner and date | Evidence and next handoff |
+| --- | --- | --- | --- |
+| SU-01A · June item 7 · reading plan | Closed October 16 | Teaching and Learning lead and principal · delivered September 11 | File the state and local results, shared-check dates and backup plan with October item 6. |
+| SU-01C · June item 7 · testing and earning barriers | Closed October 16 | Career and Technical Education and data leads · delivered October 9 | File the group counts and support plan. Keep the unknown reason in the prior evidence record and track new support below. |
+| SU-01A and SU-01C · June item 7 · fall Board return | Closed October 16 | Superintendent · reported October 16 | Link both plans and October item 6. Add the minutes link when approved. |
+| SU-01C · October item 6 · outreach and booking | Open | Career and Technical Education lead and counselors · November 13, 2037 | Give the superintendent the roster, notice dates, confirmed bookings and open schedule or ride needs. |
+| SU-01A and SU-01C · October item 6 · interim report | Open | Superintendent · February 19, 2038 | Bring both reading skill counts, participation and session logs. For credentials, show prep, testing and earning counts, retest offers and bookings, and remaining barriers. |
+| SU-01C · October item 6 · morning makeup | Open | Career and Technical Education lead · March 19, 2038 | Report March 12 first tests, retests and new earners. Offer April seats first to students who still need a first test. |
+| SU-01C · October item 6 · afternoon makeup | Open | Career and Technical Education and data leads · April 23, 2038 | Report April 16 first tests, retests and new earners. Give the superintendent the count still needing a test and alternate slots or rides offered. |
+| SU-01A and SU-01C · October item 6 · annual return | Open | Superintendent · June 18, 2038 | Compare final group results with all three targets and show remaining barriers. If state results are pending, record who checks the release and when the Board will hear the result. |
