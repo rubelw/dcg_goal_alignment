@@ -11,6 +11,10 @@
 - [ ] Confirm who presents, who records, and whether the item is posted for action or discussion.
 - [ ] Save the output and carry the assignment to the [next packet](../04-april/README.md).
 
+## Practice a singleton teacher team handoff
+
+**Separate fictional 2027–28 example.** The teacher brings 13 of 20 on a similar task. The peer and teacher agree on 5 of 5 sample ratings. Save the group result and the decision to keep practicing. Send the principal the note and the June check date. [See the filled French team note](../../districtwide-goal-alignment/high-school-singleton-goals.md#filled-teacher-team-note-for-french).
+
 ## Timed agenda · 35 minutes
 
 | Time | Lead and activity |

@@ -290,6 +290,8 @@ Next check, owner, and what we will keep or change:
 What goes to the principal and what can be shared publicly:
 ```
 
+[See a filled note for a teacher who teaches a course alone](../../examples/districtwide-goal-alignment/high-school-singleton-goals.md#filled-teacher-team-note-for-french).
+
 ### Filled teacher team note
 
 **Fictional practice · January 21, 2028.** The PLC meeting note and scoring check are example additions to the [existing reading record](tutorial-practice-records.md#reading--demo-read-01).

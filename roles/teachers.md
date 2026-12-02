@@ -12,3 +12,5 @@ Independent practice guide. The examples use made-up goals, results and votes.
 [Open the full role guide](../analysis/guides/2027-28-start/teacher.md) · [Copy a form](../forms/README.md) · [Pick a month](../annual-cycle/README.md) · [Follow a worked goal](../examples/README.md)
 
 [Check AI use and independent work](../analysis/examples/districtwide-goal-alignment/goal-records.md#check-ai-use-and-independent-work).
+
+[See the French teacher team example](../analysis/examples/districtwide-goal-alignment/high-school-singleton-goals.md#filled-teacher-team-note-for-french). [Copy the blank meeting note](../analysis/guides/2027-28-start/board-packet-forms.md#copy-a-teacher-team-meeting-note).

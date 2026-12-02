@@ -39,3 +39,18 @@ The five-sample scoring check helps clarify the guide. More evidence would be ne
 ## Try a unit learning check
 
 **Fictional practice using HS-T-FRE.** The [high school draft](../../research/2026-27-dcg-goal-map.md#what-each-school-or-program-would-do) asks for learning checks in each unit. The French teacher saves the unit, speaking task, scoring guide, how many took it, how many met the mark and the teaching change. In the January example, 12 of 20 met the mark. The teacher adds follow-up question practice and checks it again in March. Repeat the record for each unit using its skill and task. The cross-school peer check is proposed support. The principal arranges it and reviews the March evidence. Use the existing [worked review](#worked-review-for-a-singleton-french-teacher) to follow the results through June.
+
+## Filled teacher team note for French
+
+**Fictional January 2028 meeting.** This example adds a way to join a professional learning community (PLC) to the existing French case. It assumes the principal arranges a cross-school world languages team with an approved French peer. Confirm the actual team, meeting time, and rules for sharing work before using it. [Copy the blank teacher team note](../../guides/2027-28-start/board-packet-forms.md#copy-a-teacher-team-meeting-note)
+
+| Note field | What the team saves |
+| --- | --- |
+| Parent goal and student skill | SU-01 → HS-P1 → HS-T-FRE. Students answer a question in French and ask a follow-up. |
+| What the teacher brings | January speaking task, scoring guide, and group count. **12 of 20** met the mark against a check of **13 of 20**. The September starting number was **11 of 20**. |
+| What the team saw | The teacher and French peer agreed on **4 of 5** ratings in a permitted sample. They differed on what counts as a follow-up question. |
+| What the team will try | The French teacher adds short follow-up practice twice a week. The team picks two examples that show what counts. The principal sets aside time for planning and a second scoring check. |
+| Next check and decision | In March, use a similar speaking task and the same scoring guide. **13 of 20** meet the mark and the two scorers agree on **5 of 5** sample ratings. Keep the practice and check again in June. The small scoring sample helps the team clarify the guide. |
+| What gets passed on | The teacher sends the principal group counts, the teaching change, and the next check. In June, **15 of 20** meet the mark against the target of **14 of 20**. The principal saves the scoring guide and plans peer support for fall. The superintendent can report group progress where safe to share. Keep student work and individual feedback in approved records. |
+
+At the start of the year, the team agrees on the skill, task, and scoring guide. Between scheduled checks, the teacher brings one unit result and one question for the team. The teacher uses the team's feedback to plan the next unit. Track classroom results separately from the team's own work and any formal teacher review.
