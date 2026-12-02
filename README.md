@@ -94,6 +94,8 @@ All three examples use made-up results and votes.
 
 [See the Iowa laws, IASB guidance, and DCG policies behind these examples](analysis/guides/2027-28-start/rules-and-guidance.md).
 
+<a name="start-here"></a>
+
 ## More ways to start
 
 - [Run an annual school district goal-setting cycle](analysis/examples/board-calendar/README.md)
