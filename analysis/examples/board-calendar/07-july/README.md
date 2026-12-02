@@ -2,6 +2,14 @@
 
 **Workshop · Fictional rehearsal.** [Monthly index](../README.md)
 
+> **Board secretary.** [Checklist and forms](../../../guides/2027-28-start/board-secretary.md) · [Tracker](../annual-cycle-tracker.md).
+>
+> **Before the meeting.** Pull last year’s goals, minutes and open items.
+>
+> **At the meeting.** Log proposed dates and records to confirm.
+>
+> **After the meeting.** Give the draft calendar and open items to the August workshop leads.
+
 ## Session handoff and preparation
 
 **Incoming:** prior June scorecard and carryovers. **Lead:** Superintendent. **Output:** review calendar and carryover list. **Due:** July workshop.

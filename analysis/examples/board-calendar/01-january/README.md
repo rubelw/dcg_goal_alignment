@@ -6,6 +6,14 @@
 
 **Workshop · Fictional rehearsal.** [Monthly index](../README.md)
 
+> **Board secretary.** [Checklist and forms](../../../guides/2027-28-start/board-secretary.md) · [Tracker](../annual-cycle-tracker.md).
+>
+> **Before the meeting.** Bring the group scorecard and the December request if using the February case.
+>
+> **At the meeting.** Record missed checks, staff response and requested evidence.
+>
+> **After the meeting.** Log who brings the next report and when. Use March for the separate reading example.
+
 ## Session handoff and preparation
 
 **Incoming:** December request and draft scorecard. **Lead:** Superintendent. **Output:** revised return packet. **Due:** February 12, 2027 action.

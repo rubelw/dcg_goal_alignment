@@ -2,6 +2,14 @@
 
 **Workshop · Fictional rehearsal.** [Monthly index](../README.md)
 
+> **Board secretary.** [Checklist and forms](../../../guides/2027-28-start/board-secretary.md) · [Tracker](../annual-cycle-tracker.md).
+>
+> **Before the meeting.** Bring the SIAC log, staff responses and the list of year-end records still due.
+>
+> **At the meeting.** Record what changed and which replies still need to go back to SIAC.
+>
+> **After the meeting.** Give the June packet team the open items, owners and due dates.
+
 ## Session handoff and preparation
 
 **Incoming:** April notes and SIAC evidence. **Lead:** SIAC liaison and designated evaluator. **Output:** recommendation disposition and evidence inventory. **Due:** June 2027 review.

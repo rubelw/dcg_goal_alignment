@@ -1,5 +1,7 @@
 # Wiki Home draft · Map what students learn and set goals
 
+[Board secretary · Follow the six steps](../../../guides/2027-28-start/board-secretary.md).
+
 [Start with DEMO-READ-01 · 2027–28](../../../../analysis/guides/2027-28-start/one-goal-tutorial.md) · [Families and community](../../../../roles/community.md)
 
 [Choose your role](../../../../README.md#choose-your-role) · [Pick a month](../../../../annual-cycle/README.md) · [Copy a form](../../../../forms/README.md) · [Follow a completed goal](../../../../examples/README.md)

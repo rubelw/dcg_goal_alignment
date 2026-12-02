@@ -2,6 +2,14 @@
 
 **Workshop · Fictional rehearsal.** [Monthly index](../README.md)
 
+> **Board secretary.** [Checklist and forms](../../../guides/2027-28-start/board-secretary.md) · [Tracker](../annual-cycle-tracker.md).
+>
+> **Before the meeting.** Bring the open requests and proposed return packet.
+>
+> **At the meeting.** Record what the Board wants staff to bring back.
+>
+> **After the meeting.** Give staff the requested records and dates for January review and February action.
+
 ## Session handoff and preparation
 
 **Incoming:** November finance comparison and priorities. **Lead:** Board president and superintendent. **Output:** work session notes and 60-day request. **Due:** January 13, 2027 checkpoint.
