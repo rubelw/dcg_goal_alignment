@@ -10,6 +10,8 @@
 >
 > **After the meeting.** Send revised drafts to the president and superintendent for September.
 
+**Class handoff.** Give teachers the school goal ID, skill, shared check and support. Record the starting check due date and leave the class target pending. The principal carries this draft into September. [See the fall example](../annual-cycle-tracker.md#when-the-class-target-waits-for-a-starting-check).
+
 ## Session handoff and preparation
 
 **Incoming:** July calendar and Board priorities. **Lead:** Superintendent and evaluator. **Output:** draft evaluation crosswalk. **Due:** August workshop.

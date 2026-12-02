@@ -6,6 +6,8 @@ Use the district priority to decide what time, tools and help teachers need. Bri
 
 **Your job:** Turn the district goal into a school goal. Give teachers time and tools to help reach it.
 
+Agree on the task, scoring guide and check date before school starts. After the check and any makeup, review the counts with the teacher and record the agreed target and support. Follow up on late checks with an owner and new date. [See the fall example](../../examples/board-calendar/annual-cycle-tracker.md#when-the-class-target-waits-for-a-starting-check).
+
 ## What to do
 
 1. **Bring two things:** The superintendent’s goal brief and your school’s starting result. Check who was counted and how.

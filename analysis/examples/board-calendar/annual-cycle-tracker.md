@@ -12,6 +12,19 @@ Historical status tables show the record at each checkpoint. For the latest stat
 
 Use statuses such as proposed, approved, reported, deferred and closed. At each meeting, review overdue items, confirm what is ready to decide and record new assignments. If an item is deferred, record the missing evidence and the next review date.
 
+## When the class target waits for a starting check
+
+**Independent fictional example.** This is a class practice record, separate from the Board votes in the monthly examples. Use the same goal IDs on the [teacher form](../districtwide-goal-alignment/goal-records.md#individual-teacher-record). Before the due date, mark the target **Pending starting check**. If the check is late, mark it **Starting check overdue** and record an owner and next date. When evidence is ready, use **Ready to agree** until the reviewer and teacher record **Class target agreed on**.
+
+| Goal IDs and date | Status and evidence | Owner, support and next check |
+| --- | --- | --- |
+| Superintendent DEMO-FALL-READ → school DEMO-FALL-READ-S → class DEMO-FALL-READ-T · August 25, 2027 | Pending starting check. Grade 4 skill: explain how a detail supports a reading answer. Shared passage and scoring guide agreed. Starting check due September 17. | Teacher gives the check. Principal provides the guide and time to score it together. |
+| Same IDs · September 17 | 9 of 22 tested met the mark. Two of 24 still need a makeup. Class target stays open. | Teacher owns the September 22 makeup. Principal provides a backup slot. |
+| Same IDs · September 22 | Ready to agree. After makeup, 10 of 24 met the mark on the shared task. | Teacher brings counts and proposed support to the principal on September 24. |
+| Same IDs · September 24 | Class target agreed on. By May 19, 2028, 18 of the starting group of 24 will meet the explanation mark. The teacher and principal chose the target after reviewing the class work and available support. | Principal protects small-group time and shared scoring. Teacher brings a comparable task to the November 5 six-week check. |
+
+If students move or miss a later check, report the current class result and the result for students in the starting group with comparable scores. Show how many are missing from each count. Keep the original 18-of-24 target visible and log any agreed change with its date, reason and reviewer. The principal sends safe group summaries and support needs to the superintendent. The Board sees school or district results.
+
 ## Suggested July–June handoffs
 
 | ID | Session | Owner | Output and next checkpoint |
