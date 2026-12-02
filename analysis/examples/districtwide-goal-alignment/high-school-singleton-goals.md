@@ -35,3 +35,7 @@ The five-sample scoring check helps clarify the guide. More evidence would be ne
 - **Superintendent to Board:** A public update on district and building work with no individual teacher rating. In the example, the next question is whether other sole-course teachers need reviewer time.
 
 **Practice result:** Each role has evidence to bring and a next step. In a real run, confirm the course assignment, approved evaluator, access to a second scorer, and the rules for sharing student work before the fall agreement.
+
+## Try a unit learning check
+
+**Fictional practice using HS-T-FRE.** The [high school draft](../../research/2026-27-dcg-goal-map.md#what-each-school-or-program-would-do) asks for learning checks in each unit. The French teacher saves the unit, speaking task, scoring guide, how many took it, how many met the mark and the teaching change. In the January example, 12 of 20 met the mark. The teacher adds follow-up question practice and checks it again in March. Repeat the record for each unit using its skill and task. The cross-school peer check is proposed support. The principal arranges it and reviews the March evidence. Use the existing [worked review](#worked-review-for-a-singleton-french-teacher) to follow the results through June.

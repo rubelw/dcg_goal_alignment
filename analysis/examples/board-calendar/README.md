@@ -1,5 +1,7 @@
 # Monthly Board and leadership rehearsal
 
+[See how the 2026–27 DCG draft goals fit](../../research/2026-27-dcg-goal-map.md). Check the plan status, school assignments and evidence before using a goal in live work.
+
 Choose the month or the step you need. This July–June example is a planning aid. Adapt dates, agenda and evaluation procedures to DCG’s current calendar and adopted instruments. All filled examples are fictional. December, February and June follow the first-cycle record. Other months are practice checkpoints and do not add votes to that record.
 
 **Two ways to use this calendar:** In a recurring cycle, use summer workshops to draft goals and schedule approval when your Board and evaluators are ready. For the first fictional case, treat summer and fall pages as rehearsal inputs. The December request leads to January review and February approval. September is a draft review in that case.

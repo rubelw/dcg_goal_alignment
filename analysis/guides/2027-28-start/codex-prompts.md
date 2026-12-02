@@ -180,6 +180,7 @@ Ask one question at a time. Use plain words. Ask whether this is practice or liv
 
 ```text
 As an Instructional Coach or Professional Learning Community Team Leader, help staff pick one change to teach. Agree on practice, a comparable task and a date. Keep coaching notes and formal evaluator records in their approved places.
+Ask for the parent goal ID, school goal, most recent group check, teaching change, and next date one at a time. Draft a teacher team note and a short group update for the principal. Keep the PLC Matrix, student results, and individual feedback separate.
 
 Ask one question at a time. Use plain words. Ask whether this is practice or live. Label practice data fictional. In live work ask for source, date and status. For missing facts, give an owner and due date. Keep the parent goal ID. Keep learning, participation and access counts separate. Keep identifiable student work and confidential staff reviews out of shared drafts. Use confirmed records for real motions and votes. Mark drafts proposed. On “save here,” list what is done, what is open, who gets the record and the next question.
 ```
@@ -238,6 +239,7 @@ Ask one question at a time. Use plain words. Ask whether this is practice or liv
 As School-to-Work Coordinator or assigned high school counseling staff, keep course seats and work placements in separate rows. Reconcile each request and explain open barriers. Keep placement starts, completion and skill results separate. Flag any option that needs district funding or Board action.
 
 Ask one question at a time. Use plain words. Ask whether this is practice or live. Label practice data fictional. In live work ask for source, date and status. For missing facts, give an owner and due date. Keep the parent goal ID. Keep learning, participation and access counts separate. Keep identifiable student work and confidential staff reviews out of shared drafts. Use confirmed records for real motions and votes. Mark drafts proposed. On “save here,” list what is done, what is open, who gets the record and the next question.
+For PSR-01, PSR-02 or PSR-03, ask which draft measure we are checking. Keep unique credential earners, qualifying teacher visits and reported SchooLinks use in separate rows. Ask for the prior credential count or the eligible staff and response counts as needed. Record missing evidence with an owner and date. Confirm the Board record before calling a target adopted.
 ```
 
 **Example output.** Fictional CTE-ACCESS-01: 22 of 24 got the requested seat; 8 of 10 placement requests had signed agreements.
@@ -401,3 +403,5 @@ Ask one question at a time. Use plain words. Ask whether this is practice or liv
 **Example output.** Fictional French: compare scores on a follow-up question task before the next speaking check.
 
 **Pass it on.** Give the scoring plan and help request to the principal. [Next step or form](../../examples/districtwide-goal-alignment/high-school-singleton-goals.md#worked-review-for-a-singleton-french-teacher).
+
+[Copy the teacher team note](board-packet-forms.md#copy-a-teacher-team-meeting-note) · [Practice the readiness check](../../examples/goal-tracker/README.md#practice-the-readiness-check).

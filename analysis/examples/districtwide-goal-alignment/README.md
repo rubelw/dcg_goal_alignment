@@ -1,5 +1,7 @@
 # From superintendent goals to every school
 
+[See how the 2026–27 DCG draft goals fit](../../research/2026-27-dcg-goal-map.md). Check the plan status, school assignments and evidence before using a goal in live work.
+
 The superintendent makes a district plan. Each principal picks what their school will do. Each teacher gets a goal that fits what they teach. Use the school links below to find the starting number, target, and dates to check again.
 
 The school and program names come from district sources. All 2027–28 goals, counts, dates, and results below are **fictional practice**. Teaching rows model individual assignments and use job titles only. They are examples for planning, with actual staffing still to confirm.

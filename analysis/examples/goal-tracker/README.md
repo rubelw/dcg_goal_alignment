@@ -323,3 +323,15 @@ Five of the 16 students who met the fall mark moved away. Two new students joine
 The spring group rate was about **76%**, down from **80%** in fall. For the same 15 students, the rate rose from **73% to 87%**. To see how much each student learned, compare their individual scores where available. Give new students an entry check to plan help. Agree on the rules for the full-year measure early, and keep the original target visible.
 
 [Copy the blank progress report](../../guides/2027-28-start/board-packet-forms.md#blank-forms-to-copy). In the tracker, find **Check progress when students move**. Check the fictional roster and scores, then select the review box. Copy the Board packet draft to see the three group counts. Save and reopen the practice file to confirm the review stayed checked. Use the district's approved process for individual reviews and state definitions for official state reports. [Iowa School Performance Profiles Technical Guide](https://www.iaschoolperformance.gov/ECP/Home/TechGuide)
+
+## Practice the readiness check
+
+**Fictional practice · PSR-01, PSR-02 and PSR-03.** These IDs point to the [DCG draft goal map](../../research/2026-27-dcg-goal-map.md#district-targets-and-who-carries-them-out). Use the evidence handoff below with the tracker. Keep these as proposed measures unless a final decision is confirmed.
+
+| Goal and sample evidence | Tracker status and next handoff |
+| --- | --- |
+| PSR-01. The practice current-year extract shows 28 unique earners. The prior-year count is missing. | Open. Data lead checks the prior submission, duplicates and the same credential rules by May 14, 2027 in the rehearsal. CTE lead checks the comparison and hands it to the superintendent for the May readiness review. Keep growth unknown until both counts match the same definition. |
+| PSR-02. Seven of eight eligible CTE teachers have a qualifying visit logged. | Open. CTE lead confirms the outstanding log at the May review. Record advisory committee feedback separately. |
+| PSR-03. Spring survey had 85 of 100 eligible teacher responses, with 80 reporting use. The other 15 eligible staff did not respond. | Open. Counseling checks the fall survey and spring gaps at the May review. Report 80 confirmed users out of 100 eligible and 80 of 85 among respondents. 100% use is unconfirmed. |
+
+**What the Board sees in the rehearsal.** Staff have a credential count and are checking the prior year, so growth is open. Visits and tool use show staff actions. Work placement, observed employment, further study and student learning need their own evidence.

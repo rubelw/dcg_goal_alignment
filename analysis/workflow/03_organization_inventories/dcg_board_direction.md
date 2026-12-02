@@ -1,5 +1,7 @@
 # Step 3D — DCG Board direction inventory
 
+**December 2 source update.** Two supplied drafts document district and school improvement targets and proposed readiness goals. Final versions and Board action remain unverified. [See the goal map](../../research/2026-27-dcg-goal-map.md).
+
 **Reviewed:** November 26, 2026  
 **Sources:** DCG [Strategic Plan / Roadmap](https://dcgschools.com/dallas-center-grimes-csd-strategic-plan/) and [roadmap PDF](https://dcgschools.com/wp-content/uploads/2025/06/Final-DCG-Roadmap.pdf); user-provided local policies [103 (district policy index)](https://dcgschools.com/school-board/), [200.03 (district policy index)](https://dcgschools.com/school-board/), and [302.05 (district policy index)](https://dcgschools.com/school-board/).
 

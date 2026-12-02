@@ -274,3 +274,32 @@ Agree on which scores and students count before the review. Keep the original go
 [See the filled roster rules and year-end results](../../examples/goal-tracker/README.md#check-progress-when-students-move).
 
 [See the worked reading record and fictional votes](../../examples/curriculum-goal-mapping/worked-year.md#board-progress-report-and-decisions) · [Copy a separate action tracker](../dcg-goal-alignment-playbook.md#action-tracker)
+
+## Copy a teacher team meeting note
+
+Use the same goal ID in the school and teacher records. A professional learning community (PLC) is a team that plans teaching and checks student work together.
+
+```text
+Parent goal ID and school or class goal IDs:
+Meeting date and student skill:
+Check date, source, target, met the mark, tested, and other counts still needed:
+What the team saw in student work:
+What teachers will try and who will help:
+How the team will use the same task and scoring guide:
+Next check, owner, and what we will keep or change:
+What goes to the principal and what can be shared publicly:
+```
+
+### Filled teacher team note
+
+**Fictional practice · January 21, 2028.** The PLC meeting note and scoring check are example additions to the [existing reading record](tutorial-practice-records.md#reading--demo-read-01).
+
+| Field | What the team saves |
+| --- | --- |
+| Goal and skill | DEMO-READ-01 → DS-READ and TL-READ → SCHOOL-READ-01 → CLASS-READ-01. Check word reading in grade 3. |
+| January check | District 231 of 300 against 237. School 74 of 90 against 75. Class 14 of 20 against 15. These are separate checks. Eligible counts still need confirmation. |
+| Team response | PLC leader asks teachers to sort word errors using approved records. Teachers move small-group practice earlier. Principal protects the time. Instructional coach and Teaching and Learning help the team agree what counts on the task. |
+| March 3 check | Teachers compare word-reading tasks and pass group counts to the principal. Class 15 of 20 and school 75 of 90. Principal keeps earlier practice and passes school evidence and support needs to the superintendent. |
+| What the Board sees | Superintendent reports 237 of 300 at the district level. Keep the June 16 target of 246 of 300. Review participation and the next result. [Public practice row](#why-this-plan-and-how-will-we-know) |
+
+Keep the PLC Matrix score, student learning results and individual teacher feedback in separate records. Use approved school records for student work. [See the DCG draft targets](../../research/2026-27-dcg-goal-map.md)
