@@ -30,3 +30,17 @@ Use job titles in public examples. Keep individual feedback in the district’s 
 | Evaluation form and criteria to confirm, if applicable | |
 
 [Back to the districtwide index](README.md)
+
+## Check AI use and independent work
+
+**Teacher and principal form.** Task and goal ID: __. When the teacher allows AI: __. Approved tool, access and accommodations: __. Independent task and scoring rule: __. Principal review date: __.
+
+**Fictional walkthrough.** In a science unit, the teacher permits an approved tool for draft questions. Students explain a claim independently on a separate task, with approved accommodations. The principal checks access and confirms the task rules before the October 2027 trial. The teacher sends the principal group counts for each task separately.
+
+## Check the preschool assessment
+
+**Goal card add-on.** Age group and skill: __. Tool, date, and scoring rule: __. Starting number or missing evidence: __. Owner and review date: __.
+
+**Fictional walkthrough.** For four-year-olds, the draft asks for a letter-name and number check. The program lead has a Teaching Strategies GOLD summary but cannot confirm it is the report-card check named in the draft. By September 2027 the lead checks the two tools, roster, and scoring guide before entering a starting number. The lead sends the confirmed measure to Teaching and Learning.
+
+[Handbook review](../../research/2026-27-dcg-student-handbook-review.md)
