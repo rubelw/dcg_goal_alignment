@@ -1,5 +1,11 @@
 # High school coverage · Can every student learn and show the skills?
 
+[Start with a goal and check its course evidence](high-school-goal-coverage-check.md).
+
+[Trace each course to its goal and next check](high-school-course-goal-crosswalk.md).
+
+[Find a course, learning check and teacher role](high-school-course-index.md).
+
 **Independent example for practice.** The course names come from the 2026–27 DCG catalog. The placements, evidence gaps, assignments, and Board discussion below are fictional practice examples or questions for DCG to check.
 
 **Start here.** Pick a course path. Check what students are taught. Check what work shows they learned it. Give any gap to someone to fix.

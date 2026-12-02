@@ -1,5 +1,9 @@
 # Follow a completed goal
 
+[See how each high school course fits its goals](../analysis/examples/curriculum-goal-mapping/high-school-course-goal-crosswalk.md).
+
+[Find a course, learning check and teacher role](../analysis/examples/curriculum-goal-mapping/high-school-course-index.md).
+
 These are independent practice examples. Their results and votes are fictional.
 
 | Case | Start here |

@@ -1,5 +1,7 @@
 # What DCG lists in its high school course book
 
+[Find a course, learning check and teacher role](high-school-course-index.md).
+
 **Independent example for practice.** The course book is a district source. The example goals, assignments, and results in this guide are fictional.
 
 Checked November 30, 2026. Both the [DCG High School page](https://dcgschools.com/high-school/) and [High School Counseling](https://dcgschools.com/high-school-counseling-office/) point to the [2026–27 Course Description Book](https://docs.google.com/document/d/1PoaDDo1xT8w56EKpCNXV0H_09lunqu49SUWfT-rqaWE/edit). This is the most recent public book found in this review. Use it to see what students can request. Confirm current sections, teachers, and course access with the school. For the fictional 2027–28 year, treat these listings as prior-year evidence.
