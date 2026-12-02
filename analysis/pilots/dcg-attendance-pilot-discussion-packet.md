@@ -56,3 +56,11 @@ At interim review, report same-date counts, support delivery and unresolved barr
 Use the [draft return packet and follow-up tracker](dcg-attendance-pilot-return-packet.md) to record the workshop, capture SIAC feedback, and prepare the posted action.
 
 Use the [scheduling request and Day 0 worksheet](dcg-attendance-pilot-scheduling-request.md) to prepare the workshop and assign the follow-up dates.
+
+## Check the attendance rules
+
+**Copy this.** Family notice route: __. School notice rule, period and exceptions to confirm: __. State measure, year and group: __. Owner and next date: __.
+
+**Fictional walkthrough.** A family reports an absence through Infinite Campus Parent Portal. The school office checks the quarter record before sending a notice. At the October 2027 check, the data lead reports a separate fictional annual result of 12 of 100 under the state reporting rules. The principal brings barriers and planned help to the superintendent. The Board sees group results.
+
+[Handbook review](../research/2026-27-dcg-student-handbook-review.md)

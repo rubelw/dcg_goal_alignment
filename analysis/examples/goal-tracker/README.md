@@ -335,3 +335,11 @@ The spring group rate was about **76%**, down from **80%** in fall. For the same
 | PSR-03. Spring survey had 85 of 100 eligible teacher responses, with 80 reporting use. The other 15 eligible staff did not respond. | Open. Counseling checks the fall survey and spring gaps at the May review. Report 80 confirmed users out of 100 eligible and 80 of 85 among respondents. 100% use is unconfirmed. |
 
 **What the Board sees in the rehearsal.** Staff have a credential count and are checking the prior year, so growth is open. Visits and tool use show staff actions. Work placement, observed employment, further study and student learning need their own evidence.
+
+## Check pathway access and results
+
+**Copy this.** Pathway and cohort: __. Who verified current eligibility and credit rules, and when: __. Available seats: __. Starts: __. Unique credential earners: __. Observed employment and follow-up period: __. Open action, owner and due date: __.
+
+**Fictional walkthrough.** At the May 2027 check, Counseling verifies sample pathway and credit rules with the high school. The placement record shows 12 seats and 9 starts. A separate credential extract shows 5 unique earners from that group. Observed employment is open. The career education lead checks an authorized aggregate follow-up by November 2027 and sends the superintendent a group report. The Board sees each measure separately.
+
+[Handbook review](../../research/2026-27-dcg-student-handbook-review.md)

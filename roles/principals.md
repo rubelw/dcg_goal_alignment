@@ -10,3 +10,5 @@ Independent practice guide. The examples use made-up goals, results and votes.
 **[Copy a school goal record](../analysis/examples/districtwide-goal-alignment/goal-records.md).**
 
 [Open the full role guide](../analysis/guides/2027-28-start/principal.md) · [Copy a form](../forms/README.md) · [Pick a month](../annual-cycle/README.md) · [Follow a worked goal](../examples/README.md)
+
+[Check AI use and independent work](../analysis/examples/districtwide-goal-alignment/goal-records.md#check-ai-use-and-independent-work) · [Check the preschool assessment](../analysis/examples/districtwide-goal-alignment/goal-records.md#check-the-preschool-assessment).

@@ -1,0 +1,22 @@
+# How the DCG student handbook fits the goal guide
+
+**Independent review · December 2, 2026.** The supplied 58-page proposal says approval was pending July 16, 2026. The district's 57-page published handbook says the Board approved it August 12, 2026. Use the published edition for the procedures below. The approving motion and vote were not verified independently. The archived 2025–26 handbook stays available as a record of that year. [Published 2026–27 handbook](https://dcgschools.com/wp-content/uploads/2026/08/Final-DCG-Student-Handbook-2026-27.pdf) · [Archived 2025–26 edition](https://dcgschools.com/wp-content/uploads/2025/08/Final-DCG-Student-Handbook-2025-26-1.pdf)
+
+The handbook tells families and staff how school works. It provides rules and procedures to check when writing goals. The [improvement and readiness goal map](2026-27-dcg-goal-map.md) tracks those plans and their separate approval status.
+
+| Area and pages in the published handbook | What to update or realign |
+| --- | --- |
+| Attendance, pp. 4–6 | Use Infinite Campus Parent Portal for absence notices as described in the published edition. The proposal still refers to voicemail. Student Services and the data lead should keep quarter-based notices and exceptions under Policy 501.09 separate from the state's annual chronic absence measure. Check live policy and regulation 501.09-R(1) before using procedures with individual students. The source's annual rate and fictional pilot targets stay as recorded. |
+| Devices and academic integrity, pp. 8–9, 11–12 | The personal-device limits carry forward. The academic integrity section adds an expectation of direct teacher consent for AI use compared with the supplied 2025–26 archive. For the inquiry pilot, the principal, teacher and Technology should check the approved tools, write when AI is allowed on each task, and score unaided reasoning on its own. Check device exceptions and approved accommodations with Student Services. Review Policies 503.09 and 605.06 before rollout. |
+| Transportation, p. 16 | The new edition describes Stopfinder for families assigned to a bus. In a transportation or attendance case, Operations can record whether families could get timely information and what help was available. Keep access and app use separate from attendance and student outcomes. |
+| High school pathways and graduation, pp. 37–40 | Counseling should use the published edition and Policy 505.05 with its regulation when checking graduation plans, placement conditions and credit rules. Central Campus, DMACC Career Academy and Waukee APEX also appear in the older archive. Confirm current offerings, seats, eligibility, transportation and actual starts separately. The handbook supplies no credential, placement or employment counts. Confirm any separate civics exam procedure with the district before adding it to a graduation checklist. |
+| Preschool assessment, pp. 44–46 | Preserve the handbook's Teaching Strategies GOLD reference in the early learning evidence inventory. Ask the preschool lead whether it supplies the proposed letter and number counts or whether those come from a separate report-card check. Keep the instruments and cohorts distinct until confirmed. |
+| Family communication and access, pp. 6–7 | Principals and district staff can use the handbook's ParentSquare and conference routes when planning how to tell families about school goals. Track family feedback separately from formal advisory committee recommendations and public Board action. |
+
+## Before using this in a live cycle
+
+At summer setup, the Board secretary checks for later revisions and the recorded action. The superintendent confirms the current policy references. Before each activity begins, the relevant lead confirms the counting rules, approved tools, accommodations, and the next review date. Report group results in public. Use approved school records for individual student information.
+
+## Copy the checks and try them
+
+[Attendance worksheet](../pilots/dcg-attendance-pilot-discussion-packet.md#check-the-attendance-rules) · [Teacher and principal AI form](../examples/districtwide-goal-alignment/goal-records.md#check-ai-use-and-independent-work) · [Career readiness tracker](../examples/goal-tracker/README.md#check-pathway-access-and-results) · [Preschool goal card](../examples/districtwide-goal-alignment/goal-records.md#check-the-preschool-assessment)
