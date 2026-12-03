@@ -6,6 +6,8 @@ Set goals for the next few years. Pick what to check this year. Write down who w
 
 ## Start here
 
+**[Start here if your team is small](analysis/guides/small-district-quick-start.md).** Use one page to plan, check progress, and show new Board members what comes next. [Blank plan](analysis/guides/small-district-quick-start.md#blank-one-page-plan) · [Filled example](analysis/guides/small-district-quick-start.md#filled-fictional-example).
+
 **[Plan several years of district goals](analysis/guides/board-goal-portfolio.md).** Hear from families and staff, pick a few student results, and set limits to protect what matters. Use one goal to practice. Keep all required reports on the calendar.
 
 - **[Try one Board review](analysis/research/superintendent-oversight-packet-example.md#try-one-board-review).** See what the president, superintendent, and secretary do in two sample meetings.
