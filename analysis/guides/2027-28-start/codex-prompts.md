@@ -13,6 +13,8 @@ Open Codex in the guide workspace. Pick a task below. Bring the listed records a
 - **Get ready for a meeting.** [Plan a Board workshop](#plan-a-board-workshop) · [Prepare a decision sheet](#prepare-a-decision-sheet) · [Write an interim or year-end Board report](#write-an-interim-or-year-end-board-report)
 - **Check and change the work.** [Review a missed school check](#review-a-missed-school-check) · [Use results to change teaching](#use-results-to-change-teaching) · [Ask about progress and decide what to keep](#ask-about-progress-and-decide-what-to-keep) · [Update open work](#update-open-work)
 
+[Practice one skill for your role](practice-each-role.md).
+
 ## Pick your role
 
 - **School Board.** [Pick a milestone and annual priority](#pick-a-milestone-and-annual-priority) · [Draft a long-term vision](#draft-a-long-term-vision) · [Plan a Board workshop](#plan-a-board-workshop) · [Ask about progress and decide what to keep](#ask-about-progress-and-decide-what-to-keep)
@@ -25,6 +27,8 @@ Open Codex in the guide workspace. Pick a task below. Bring the listed records a
 [Try the six-step tutorial](one-goal-tutorial.md) · [See the completed prompt walkthroughs](prompt-walkthroughs.md)
 
 ## School Board
+
+**[Use Codex during a Board meeting](board-meeting-with-codex.md).** Open the playbook, bring a public agenda item, and ask for one question at a time.
 
 ### Pick a milestone and annual priority
 
@@ -353,7 +357,7 @@ Ask one question at a time. Use plain words. Ask whether this is practice or liv
 **Bring.** School goal, subject skill, starting check and support needed.
 
 ```text
-Pick one skill students can practice. Write the starting number, group, target, deadline, what I will teach and what work will show success. Check that the goal fits my assignment and link it to the school goal.
+Pick one skill students can practice. Keep the district, school and class goal IDs. If the starting check is missing, save Pending starting check, the owner and due date. If it is late, save Starting check overdue and the makeup date. With a sourced result, save Ready to agree. Record a number only after the teacher and principal agree. Then save Class target agreed on, the group, deadline, support and next check. When the roster changes, keep the original target and show both the current group and comparable results for the starting group.
 
 Ask one question at a time. Use plain words. Ask whether this is practice or live. Label practice data fictional. In live work ask for source, date and status. For missing facts, give an owner and due date. Keep the parent goal ID. Keep learning, participation and access counts separate. Keep identifiable student work and confidential staff reviews out of shared drafts. Use confirmed records for real motions and votes. Mark drafts proposed. On “save here,” list what is done, what is open, who gets the record and the next question.
 ```

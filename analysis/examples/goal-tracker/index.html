@@ -13,6 +13,7 @@ body{overflow-wrap:anywhere} .fields > label{min-width:0;max-width:100%} input,s
 <p><strong>Fictional practice.</strong> Use made-up group records. Save a practice file to pick up later or hand it to another person. Alerts appear here for practice.</p>
 <nav aria-label="Practice examples">
 <ul>
+  <li><a href="#fall-classroom-check">Try a fall classroom check</a></li>
   <li><a href="#reading-practice">Follow a reading goal to the classroom</a></li>
   <li><a href="#science-practice">Find a missing science count</a></li>
   <li><a href="#levy-practice">Record a levy vote and follow-up</a></li>
@@ -212,10 +213,27 @@ body{overflow-wrap:anywhere} .fields > label{min-width:0;max-width:100%} input,s
 <pre id="mobilityExample" style="white-space: pre-wrap"></pre>
 <label><input type="checkbox" id="mobilityReviewed"> I checked the fictional roster and both sets of scores. Include the group results in the Board draft.</label>
 </section>
+<form id="fall-classroom-check">
+<h2>Try a fall classroom check</h2>
+<p>Fictional DEMO-READ-01 → DEMO-READ-01-S → DEMO-READ-01-T. The teacher owns the September 17 starting check. In this rehearsal the makeup is September 22, and the teacher and principal agree on the target September 24.</p>
+<label>Review date <input id="fallDate" type="date" value="2027-09-16" required></label>
+<button type="submit">Check the status</button>
+<p id="fallStatus" role="status"></p>
+<p><a href="../districtwide-goal-alignment/goal-records.md#individual-teacher-record">Save the handoff in the teacher goal form</a>.</p>
+</form>
 <script src="tracker.js"></script>
 <script>
 const el = id => document.getElementById(id);
 let record = practiceRecord();
+function showFallStatus() {
+  const asOf = el("fallDate").value;
+  el("fallStatus").textContent = fallClassroomCheck(asOf);
+}
+el("fall-classroom-check").addEventListener("submit", event => {
+  event.preventDefault();
+  showFallStatus();
+});
+showFallStatus();
 const decisionPath = "../../guides/2027-28-start/board-packet-forms.md#decision-sheet-for-the-ride-trial";
 function table(container, headers, records) {
   const table = document.createElement("table");

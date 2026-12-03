@@ -30,6 +30,8 @@
 | 15–27 min | Members discuss the questions below. |
 | 27–35 min | Recorder captures public decisions, tracker and separate evaluation record and confirms the owner and next review. |
 
+Check the shared Board follow-through goal if used. Record the final count and the habit to carry into July. [Filled June closeout](../annual-cycle-tracker.md#board-follow-through-example).
+
 ## Prepare the input
 
 Staff complete one row per item and attach the source, reporting period and evidence limits. Use the [example SIAC packet](../siac-example.md) where committee input applies.

@@ -25,6 +25,15 @@ Use statuses such as proposed, approved, reported, deferred and closed. At each 
 
 If students move or miss a later check, report the current class result and the result for students in the starting group with comparable scores. Show how many are missing from each count. Keep the original 18-of-24 target visible and log any agreed change with its date, reason and reviewer. The principal sends safe group summaries and support needs to the superintendent. The Board sees school or district results.
 
+## Board follow-through example
+
+**Fictional shared Board record.** The secretary uses the meeting record to check each distinct request for an owner, due date, and evidence. This tracker holds the Board’s shared result. Members use their own [learning cards](../../guides/2027-28-start/board-learning-check.md#copy-a-board-member-learning-card).
+
+| ID | Starting count and goal | January check and response | Owner, next date and evidence |
+| --- | --- | --- | --- |
+| DEMO-BOARD-FOLLOWUP-01 | Prior July–June: 3 of 5 requests had all three fields. By June, every request in the current cycle has all three. | July–December: 4 of 5. A fictional attendance request gave a reporter and return date but omitted what to bring. At the January workshop, the Board asks for group attendance counts and barriers. The secretary adds that request to the tracker and preserves the January count. | President leads. Secretary recounts all requests at the June review using the tracker and meeting records. Report total requests, count with all fields, and any gaps. |
+| DEMO-BOARD-FOLLOWUP-01 · June closeout | Same goal. | Fictional June result: 9 of 9 requests complete, including the January item clarified after the check. The Board keeps the read-back habit. | Secretary files the June tally with the meeting record. President carries the habit and a repeat check onto the July calendar. |
+
 ## Suggested July–June handoffs
 
 | ID | Session | Owner | Output and next checkpoint |
@@ -94,7 +103,7 @@ See the [completed September approval example](09-september/early-approval-examp
 
 | ID | Latest status | Owner and next evidence |
 |---|---|---|
-| REC-SCI-01 | Makeup counts reconciled in the fictional August workshop. Report back pending. | Liaison receives aggregate figures by August 31 and reports them at the next SIAC session. |
+| REC-SCI-01 | Makeup counts reconciled in the fictional August workshop. Report back pending. | By August 31, 2028, liaison receives the aggregate figures and confirms the SIAC report-back date. Save the delivery date and meeting note after the report. |
 | SCI-03 | Open. Fifteen students remained untested after receiving makeup offers. | Teaching and Learning summarizes known barriers for the October evidence workshop. |
 | SCI-02 | Open. New cohort baseline collected and instructional checkpoint proposed. | High school principal takes proposal to September planning and brings parallel task evidence by November 16, 2028. |
 

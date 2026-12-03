@@ -29,7 +29,7 @@
 
 Use the group report to ask what changed, who still needs help and when staff will report back. Record shared feedback and the next check. [When goal setting gets stuck](../../../guides/dcg-board-handbook.md#when-goal-setting-gets-stuck).
 
-## Timed agenda · 35 minutes
+## Timed agenda · 35 minutes, plus 5 for the Board self-check
 
 | Time | Lead and activity |
 |---|---|
@@ -37,6 +37,9 @@ Use the group report to ask what changed, who still needs help and when staff wi
 | 5–15 min | Superintendent presents the completed input and its limits. |
 | 15–27 min | Members discuss the questions below. |
 | 27–35 min | Recorder captures revised return packet and confirms the owner and next review. |
+| 35–40 min, if scheduled | President leads the Board’s shared self-check. Secretary records the count, one change and the June recheck. |
+
+**Before the workshop.** Reopen your personal card and try a new case without looking at the answer. Save it yourself. Bring one practice question if you want help. The Board uses the last five minutes for its shared follow-up goal. Keep this separate from superintendent evaluation. [Personal card handoff](../../../guides/2027-28-start/board-learning-check.md#january-learning-card-handoff) · [Filled Board tracker](../annual-cycle-tracker.md#board-follow-through-example).
 
 ## Prepare the input
 

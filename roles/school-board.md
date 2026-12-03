@@ -2,6 +2,8 @@
 
 Independent practice guide. The examples use made-up goals, results and votes.
 
+**[Use Codex during a Board meeting](../analysis/guides/2027-28-start/board-meeting-with-codex.md).** Open the playbook, bring a public agenda item, and ask for one question at a time.
+
 - **Bring.** District results, family input, and prior Board decisions.
 - **Do.** Pick the district result and set the next report date.
 - **Save.** A goal card or a record of the Board decision.
