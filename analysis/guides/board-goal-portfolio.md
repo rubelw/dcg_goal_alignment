@@ -33,16 +33,24 @@ Try one goal to learn the steps. For district use, keep a short list of priority
 
 **Fictional proposed plan for Meadow Creek.** Counts, dates and limits are for practice. The 2051 vision is that students read well, solve problems, and leave school ready for their next step.
 
-| ID and district result | Spring 2027 starting number and sample source | June 2031 target | June 2028 target | Checks and evidence |
-| --- | --- | --- | --- | --- |
-| MC-R · Grade 3 reading | 62 of 100 meet the mark, district spring reading check | 80% | 70% | Teaching and Learning checks fall, winter, and spring reading evidence with the same skill and scoring definition. |
-| MC-M · Grade 8 math | 65 of 100 meet the mark, district spring math check | 82% | 72% | Teaching and Learning checks fall, winter, and spring math evidence. |
-| MC-C · Seniors earn an approved credential | 40 of 100 eligible seniors, credential records | 65% | 48% | Career education lead checks access and testing each term. June report counts credentials earned among all eligible seniors. |
+| Goal ID and student result | Starting number, who counts, source and date | Three- to five-year target and date | This year's target and date | Interim checks, owner, and evidence | Group gaps and follow-up |
+| --- | --- | --- | --- | --- | --- |
+| MC-R · Grade 3 reading | 62 of 100 grade 3 students met the mark on the district reading check, spring 2027. | 80% by June 2031 | 70% by June 2028 | Teaching and Learning reviews fall, winter, and spring reading checks with the same skill and scoring rules. | 10 of 25 students facing economic hardship met the mark, compared with 52 of 75 other students. Teaching and Learning checks participation and compares the gap again at the winter check. |
+| MC-M · Grade 8 math | 65 of 100 grade 8 students met the mark on the district math check, spring 2027. | 82% by June 2031 | 72% by June 2028 | Teaching and Learning reviews fall, winter, and spring math checks. | Group results are pending. Teaching and Learning checks who was counted and reviews group gaps at the fall check. |
+| MC-C · Seniors earn an approved credential | 40 of 100 eligible seniors earned a credential, spring 2027 credential records. | 65% by June 2031 | 48% by June 2028 | Career education lead checks access and testing each term. June report counts credentials earned among all eligible seniors. | Group results are pending. Career education lead checks for barriers at the fall term review. |
 
-- **Group check.** On the fictional reading check, 10 of 25 students in the economic hardship group met the mark, compared with 52 of 75 other students. Ask Teaching and Learning to check participation and explain whether the gap narrows at the next comparable check. Set a group target if the evidence supports it and the measure can be tracked safely. Keep results with restricted counts in approved internal records.
-- **Proposed limit MC-L1.** Keep the projected year-end general fund balance at or above 8% of annual general fund spending under the example Board’s proposed budget rule. Finance checks each quarter. If the forecast drops below the floor, the superintendent reports the gap, service impacts, and choices before requesting a budget change. The example figure is a local proposal.
-- **Input MC-SIAC-01.** In August 2027, families tell SIAC that after-school rides limit access to reading help. Staff add help during the school day and track how many students receive it separately from how many meet the reading mark. The September example packet asks the Board to request an access update. Decision remains proposed. The SIAC liaison will share the recorded disposition and next check in October.
-- **Required work.** The data lead keeps Iowa accountability reporting on the district calendar even for measures outside these three priorities. For live use, confirm the current reporting list, source and due dates. In the example, the data lead brings that confirmed list to the September planning review before anyone treats the local scorecard as complete.
+| Limit ID and Board authority or proposal status | What must be protected and breach trigger | Evidence, owner and review dates | What staff bring if at risk |
+| --- | --- | --- | --- |
+| MC-L1 · Proposed Board budget rule | Protect a projected year-end general fund balance of at least 8% of annual general fund spending. A forecast below 8% triggers a report. | Finance lead checks the general fund forecast each quarter. | Superintendent brings the size of the gap, effects on services, and options before requesting a budget change. |
+
+| Input ID, date and who spoke | Advice and evidence | Staff response and change to draft | Board disposition and official record | Who reports back and when |
+| --- | --- | --- | --- | --- |
+| MC-SIAC-01 · Families at the August 2027 SIAC meeting | Families say rides home make it hard to stay for reading help after school. | Staff add help during the school day to the draft and track who gets help separately from who meets the reading mark. | Pending. The September 2027 example packet asks the Board to request an access update. Enter the decision and minutes reference after action. | SIAC liaison shares the recorded decision and next check with the committee in October 2027. |
+
+| Required measure or duty | Rule or official source | Owner and due date | Where filed or reported |
+| --- | --- | --- | --- |
+| Iowa school accountability reporting | [Iowa Department of Education · Every Student Succeeds Act](https://educate.iowa.gov/pk-12/essa). Confirm the current measures and filing dates. | Data lead brings the confirmed list and dates to the September 2027 planning review. State filing dates are pending confirmation. | Keep dates and filing records on the district reporting calendar. Confirm the submission location for each measure and link the public Iowa School Performance Profiles where applicable. |
+
 - **Send the work on.** The secretary sends the superintendent the confirmed priority, limit, dates and decision reference after Board action. Use the [working packet](live-cycle-working-packet.md) to assign and review the work for each priority and bring district results back to the Board.
 
 ## Guidance behind the plan
