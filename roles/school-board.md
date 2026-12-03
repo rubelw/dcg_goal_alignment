@@ -7,6 +7,8 @@ Independent practice guide. The examples use made-up goals, results and votes.
 - **Save.** A goal card or a record of the Board decision.
 - **Pass it on.** The superintendent.
 
+Use the checklist when the Board has little time, needs clearer evidence or is unsure who sets the goal. [When goal setting gets stuck](../analysis/guides/dcg-board-handbook.md#when-goal-setting-gets-stuck).
+
 **[Open the one-page Board scorecard](../analysis/guides/2027-28-start/board-packet-forms.md).**
 
 [Open the full role guide](../analysis/guides/2027-28-start/board.md) · [Copy a form](../forms/README.md) · [Pick a month](../annual-cycle/README.md) · [Follow a worked goal](../examples/README.md)

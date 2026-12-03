@@ -19,6 +19,8 @@
 - [ ] Confirm who presents, who records, and whether the item is posted for action or discussion.
 - [ ] Save the output and carry the assignment to the [next packet](../08-august/README.md).
 
+For orientation, trace one old decision to its later report. Pick one step to improve this year and name who owns it. [When goal setting gets stuck](../../../guides/dcg-board-handbook.md#when-goal-setting-gets-stuck).
+
 ## Timed agenda · 35 minutes
 
 | Time | Lead and activity |
