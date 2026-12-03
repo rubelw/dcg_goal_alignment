@@ -27,6 +27,8 @@
 
 **Separate fictional 2027–28 example.** The teacher brings 12 of 20 against a check of 13 of 20. The peer and teacher agree on 4 of 5 sample ratings. Save the new examples for the scoring guide and the plan to practice follow-up questions twice a week. Send the principal the group result, support needed, and March check. [See the filled French team note](../../districtwide-goal-alignment/high-school-singleton-goals.md#filled-teacher-team-note-for-french).
 
+Use the group report to ask what changed, who still needs help and when staff will report back. Record shared feedback and the next check. [When goal setting gets stuck](../../../guides/dcg-board-handbook.md#when-goal-setting-gets-stuck).
+
 ## Timed agenda · 35 minutes
 
 | Time | Lead and activity |
