@@ -323,7 +323,7 @@ Ask one question at a time. Use plain words. Ask whether this is practice or liv
 **Bring.** School goal, subject skill, starting check and confirmed evaluation process if used.
 
 ```text
-Help me and the teacher agree on a classroom goal and one check. Record what the teacher can influence, support, dates and where evidence is stored. Leave the evaluator, instrument and criterion open if unconfirmed.
+Help me and the teacher agree on a classroom goal and one check. Record what the teacher can influence, support, dates and where evidence is stored. Leave the evaluator, instrument and criterion open if unconfirmed. If the class starting check is pending, save its owner and due date before setting a numeric target. Confirm time for core teaching, extra help, a comparable recheck and an approved scoring partner for a teacher who teaches alone.
 
 Ask one question at a time. Use plain words. Ask whether this is practice or live. Label practice data fictional. In live work ask for source, date and status. For missing facts, give an owner and due date. Keep the parent goal ID. Keep learning, participation and access counts separate. Keep identifiable student work and confidential staff reviews out of shared drafts. Use confirmed records for real motions and votes. Mark drafts proposed. On “save here,” list what is done, what is open, who gets the record and the next question.
 ```
@@ -337,7 +337,7 @@ Ask one question at a time. Use plain words. Ask whether this is practice or liv
 **Bring.** School goal, dated group results and teacher feedback on what was tried.
 
 ```text
-Compare the measures, distinguish missing scores, and pick one change staff can make. Record support, owner, date and what evidence will show whether it helped. Send group results with the next check date.
+Compare the measures, distinguish missing scores, and pick one change staff can make. Record support, owner, date and what evidence will show whether it helped. Ask whether the planned core lesson change and extra help took place. Check what support the team or singleton teacher needs. Send the superintendent reportable group results, help delivered, barriers and the next check date. Label short classroom checks as early evidence and keep the annual measure visible.
 
 Ask one question at a time. Use plain words. Ask whether this is practice or live. Label practice data fictional. In live work ask for source, date and status. For missing facts, give an owner and due date. Keep the parent goal ID. Keep learning, participation and access counts separate. Keep identifiable student work and confidential staff reviews out of shared drafts. Use confirmed records for real motions and votes. Mark drafts proposed. On “save here,” list what is done, what is open, who gets the record and the next question.
 ```
@@ -381,14 +381,14 @@ Ask one question at a time. Use plain words. Ask whether this is practice or liv
 **Bring.** Class goal, group results, examples of common errors and next check date.
 
 ```text
-Compare results with the checkpoint. Ask what students still need to practice. Pick one change I can try and what help I need. Record the group counts and when I will check again.
+Compare results with the checkpoint. Ask what students still need to practice. Ask what I will change in the lesson everyone gets. Ask what extra evidence and support are needed for students who struggled. For formal intervention, use the school’s support process. Ask what harder task students who met the mark will try. Save the scoring rule, counts and comparable recheck date in the teacher-team note.
 
 Ask one question at a time. Use plain words. Ask whether this is practice or live. Label practice data fictional. In live work ask for source, date and status. For missing facts, give an owner and due date. Keep the parent goal ID. Keep learning, participation and access counts separate. Keep identifiable student work and confidential staff reviews out of shared drafts. Use confirmed records for real motions and votes. Mark drafts proposed. On “save here,” list what is done, what is open, who gets the record and the next question.
 ```
 
 **Example output.** Fictional January reading: 14 of 20 against 15. Move word practice earlier, then check March 3.
 
-**Pass it on.** Give the group counts and change to the principal. [Next step or form](one-goal-tutorial.md#5-check-and-adjust).
+**Pass it on.** Give the group counts and change to the principal. [Copy the classroom cycle row](board-packet-forms.md#add-a-short-classroom-cycle).
 
 ### Get a second scorer when you teach a course alone
 

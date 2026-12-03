@@ -54,3 +54,13 @@ The five-sample scoring check helps clarify the guide. More evidence would be ne
 | What gets passed on | The teacher sends the principal group counts, the teaching change, and the next check. In June, **15 of 20** meet the mark against the target of **14 of 20**. The principal saves the scoring guide and plans peer support for fall. The superintendent can report group progress where safe to share. Keep student work and individual feedback in approved records. |
 
 At the start of the year, the team agrees on the skill, task, and scoring guide. Between scheduled checks, the teacher brings one unit result and one question for the team. The teacher uses the team's feedback to plan the next unit. Track classroom results separately from the team's own work and any formal teacher review.
+
+### Short classroom cycle for French
+
+**Fictional practice.** The principal arranges an approved cross-school French peer and time to compare scores on permitted work. The January, March and June results in the worked review still apply. This adds one short check between January and March. [Copy the classroom cycle row](../../guides/2027-28-start/board-packet-forms.md#add-a-short-classroom-cycle).
+
+| Goal IDs and skill | Starting check, date and counts | Lesson change for all (Tier 1) | Extra help and evidence | More challenge | Recheck date, counts and next step |
+| --- | --- | --- | --- | --- | --- |
+| SU-01 → HS-P1 → HS-T-FRE · answer and ask a follow-up in French | January 2028 · 12 of 20 met the mark, with all 20 tested. The scorers agreed on 4 of 5 sample ratings. | Model follow-up questions and give short practice twice a week. The peer and teacher agree on two examples for the scoring guide. | Use the speaking task and lesson work to choose students for extra rehearsal during school. | Ask students who met the mark to ask a new follow-up that fits an unexpected answer. | Three weeks later · 13 of 20 met the mark on a comparable speaking task. All 20 tested. Give the principal the group count and keep the scheduled March check. |
+
+Keep scorer agreement separate from the learning count. In March, 13 of 20 met the mark and scorers agreed on 5 of 5 samples. The principal sends the superintendent reportable trends and support needs. Use approved records for student work and individual feedback.
