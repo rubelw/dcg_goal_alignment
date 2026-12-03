@@ -16,6 +16,8 @@ Pick a school goal. Write down who will do the work. Check what changed and deci
 
 [Practice one skill for your role](analysis/guides/2027-28-start/practice-each-role.md).
 
+[From Board goals to classroom practice](analysis/guides/2027-28-start/board-to-classroom-practice.md). Follow a reading goal, a short class check, and the report back.
+
 ## Choose your role
 
 | I am a… | What I do |

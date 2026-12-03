@@ -14,6 +14,7 @@ last_modified: 2026-12-02
     <h1 id="start-title">Set one school goal.<br>See if it helped.</h1>
     <p><a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/community.md">Families and community</a> · See what a Board update tells you.</p>
     <p>A K–12 school board goal-setting playbook with blank forms, AI planning prompts, and a fictional example set in Dallas Center–Grimes, Iowa.</p>
+    <p><a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-to-classroom-practice.md">From Board goals to classroom practice</a> · See how teachers check learning and report back.</p>
     <div class="actions">
       <a class="button primary" href="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/one-goal-tutorial.md">Start the 2027–28 reading goal</a>
       <a class="button secondary" href="{{ '/forms/' | relative_url }}">Copy a blank goal card</a>
