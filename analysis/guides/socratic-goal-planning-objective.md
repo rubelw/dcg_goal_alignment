@@ -24,6 +24,18 @@ For example, if a Board member says, “We want more kids to read well,” the g
 2. **Try each role.** Ask a Board member, superintendent, district administrator, and principal to take their part. Carry the goal and its evidence from one person to the next. Use the [monthly meeting examples](../examples/board-calendar/README.md) to test the handoffs.
 3. **Test a full year.** Include an incomplete starting number, a goal that falls behind, and a Board choice about what to change. Check that the saved drafts and records tell the same story from start to finish.
 
+## Objectives for improving the playbook
+
+| Objective | How to check it |
+| --- | --- |
+| Make it easy to start | From the README, a reader in each role can find a filled example and blank form. They can say what to bring, save, and pass on. |
+| Make goals easy to trace | Follow the linked goal IDs from the Board decision to staff work and back to the latest report. Give any missing record an owner and date. |
+| Show what to do when plans change | Practice with a missing starting number, students joining or leaving, a missed target, or help that did not take place. Keep the original target and record any change, who agreed, and when to check again. |
+| Make Board reports lead to follow-up | A reader can tell whether the item is for information, discussion, or a vote. Each request has an owner, due date, and evidence to bring. |
+| Keep the guide easy to maintain and reuse | Check that the README, wiki, forms, and Codex prompts point to the same records before publishing. Check links and keep source facts, proposals, and practice results labeled. A district can use the starter files with its own rules and numbers. |
+
+[Try a starting check and a missed goal](2027-28-start/solo-starting-check-and-missed-goal.md).
+
 ## How we will know it helps
 
 - A first-time user in each role can finish their part and tell who acts next.

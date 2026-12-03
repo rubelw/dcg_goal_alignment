@@ -8,6 +8,8 @@
 
 **[Try this with your own district](try-your-own-district.md).** Start with a blank form and practice with a fictional district.
 
+**[Try a starting check and a missed goal](solo-starting-check-and-missed-goal.md).** Practice as a Board member, teacher, and secretary.
+
 **Practice on your own.** [Review a missed reading goal](solo-reading-practice.md) · [Find a missing science starting number](solo-science-practice.md) · [Check access to career courses and placements](solo-career-access-practice.md)
 
 [Copy a Codex prompt for your job](codex-prompts.md#pick-your-role).
