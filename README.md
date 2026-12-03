@@ -10,6 +10,8 @@ Pick a school goal. Write down who will do the work. Check what changed and deci
 - **[Follow one school goal](analysis/guides/2027-28-start/one-goal-tutorial.md).** See how a reading goal goes from the Board to the classroom and back.
 - **[Start in your own district](examples/new-district-starter/README.md).** Copy four editable files and begin with one goal.
 
+**[Try a starting check and a missed goal](analysis/guides/2027-28-start/solo-starting-check-and-missed-goal.md).** Practice as a Board member, teacher, and secretary.
+
 ## Choose your role
 
 | I am a… | What I do |
