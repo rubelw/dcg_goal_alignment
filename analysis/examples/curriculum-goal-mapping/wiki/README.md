@@ -1,5 +1,7 @@
 # Wiki Home draft · Map what students learn and set goals
 
+[From Board goals to classroom practice](../../../guides/2027-28-start/board-to-classroom-practice.md). Follow a reading goal, a short class check, and the report back.
+
 [Board secretary · Follow the six steps](../../../guides/2027-28-start/board-secretary.md).
 
 [Start with DEMO-READ-01 · 2027–28](../../../../analysis/guides/2027-28-start/one-goal-tutorial.md) · [Families and community](../../../../roles/community.md)

@@ -4,6 +4,8 @@ Independent practice guide. The examples use made-up goals, results and votes.
 
 Before school starts, agree on a skill and a date to check it. Set the class target with your principal after you see the starting results. [See the fall example](../analysis/examples/board-calendar/annual-cycle-tracker.md#when-the-class-target-waits-for-a-starting-check).
 
+[From Board goals to classroom practice](../analysis/guides/2027-28-start/board-to-classroom-practice.md). Follow a reading goal, a short class check, and the report back.
+
 - **Bring.** The school goal, a skill you teach, and a starting result.
 - **Do.** Try one teaching change and check that skill again.
 - **Save.** A classroom goal and a group result.

@@ -4,6 +4,8 @@ Independent practice guide. The examples use made-up goals, results and votes.
 
 Give teachers a shared task, scoring guide and makeup time. Set a fall meeting to agree on targets after teachers see their new classes. [See the fall example](../analysis/examples/board-calendar/annual-cycle-tracker.md#when-the-class-target-waits-for-a-starting-check).
 
+[From Board goals to classroom practice](../analysis/guides/2027-28-start/board-to-classroom-practice.md). Follow a reading goal, a short class check, and the report back.
+
 - **Bring.** The superintendent’s brief and your school’s starting number.
 - **Do.** Set a school target, help teachers plan, and check the results.
 - **Save.** A school goal and a group update with the help teachers need.
