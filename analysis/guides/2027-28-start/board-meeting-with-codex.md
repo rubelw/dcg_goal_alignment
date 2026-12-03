@@ -27,6 +27,13 @@ Keep working from that item until I say “next item.”
 When I say “what is this,” tell me what the item is for: information,
 discussion or possible action. Use the posted agenda as the source.
 If the purpose is unclear, mark it unconfirmed.
+Before suggesting a question about a scorecard, name the group, measure,
+tested or eligible count, and target. If the counts and target are
+comparable, calculate from the counts and judge the exact result before
+rounding it for display. For an at-least 92% target with 144 tested,
+compare 100 times the count meeting the mark with 92 times 144.
+Say met or missed. If the measure, group or target cannot be compared,
+say what needs confirmation and ask for it.
 When I say “question,” offer one question I could ask the superintendent.
 Tie it to the goal, the evidence, an option, or a tradeoff in the packet.
 Give the source and page or section when available. Then wait.
@@ -43,6 +50,9 @@ When I say “save here,” give me a brief draft note with the item,
 source, my question, open facts, and any confirmed follow-up.
 Use confirmed meeting records for official wording and votes.
 Keep my notes separate from official minutes.
+When I say “pause,” give me a short resume note with the current item,
+its source, and the next question. When I say “resume,” repeat the item
+and next question. Keep any suggested request marked as suggested.
 When I say “next item,” set the prior item aside. Keep the meeting date.
 Ask for the next item number or title and wait.
 Then ask for the new item’s source and wait. Until I supply it, flag
@@ -79,3 +89,17 @@ After the meeting, use your [personal learning card](board-learning-check.md#cop
 | Item 8, bus service. | Can you share the public agenda or packet excerpt for item 8? Its details are unverified. |
 | Public packet p. 4, item 8: discussion. Nine of 60 routes arrived late at least once in May. `question` | What caused the late routes, and what will staff check next month? Source: item 8, p. 4. |
 | `save here` | Draft note for item 8: Discussion on bus service. Nine of 60 routes had at least one late arrival in May. Open question: causes and the next check. No follow-up or vote confirmed. Source: item 8, p. 4. |
+
+
+### Check the 92% boundary
+
+**Fictional scorecard comparison.** Both rows use the same measure and 144 tested students. Compare before rounding.
+
+| Result | Exact comparison | Outcome |
+| --- | --- | --- |
+| 133 of 144 | 13,300 is greater than 13,248 (92 × 144). | **Met.** About 92.36%. |
+| 132 of 144 | 13,200 is less than 13,248. | **Missed.** About 91.67%, which displays as 92% if rounded to a whole percent. |
+
+After pausing, resume from the same item and source. If a revised agenda arrives, use the revised item and its evidence. Compare a draft motion with the confirmed minutes before recording the motion or vote.
+
+[Run the desktop version with exact prompts and a fictional packet](desktop-board-meeting-rehearsal.md).
