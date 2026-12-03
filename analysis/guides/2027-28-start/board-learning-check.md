@@ -25,6 +25,26 @@ The result was above the sample target. Ask, “Where are students missing the m
 
 For a practice case with a spelled-out motion and vote, use the [fictional missed reading goal](solo-starting-check-and-missed-goal.md#2-board-member--ask-what-will-change). For a live reading review, confirm the current measure before comparing results across different state tests. [DCG data notes](../../research/dcg-state-data-baseline.md)
 
+## Hand off a goal to a new member
+
+Use this checklist before the member’s first goal review. Open the latest scorecard and tracker during the handoff. [Board handbook procedure](../dcg-board-handbook.md#hand-off-board-work-when-members-change).
+
+- [ ] **Secretary:** Open the scorecard, tracker, and official decision. Show why the Board chose the goal and where to find any input that shaped it. Check that each open item has an owner, due date, and evidence to bring.
+- [ ] **Superintendent:** Explain the starting number, target, latest result, and what staff will do next. Point to any limits the Board has adopted for the work.
+- [ ] **President:** Ask the member to explain the result, ask one Board question, and say who reports back, when, and with what evidence. Give feedback and pick a date to try again.
+- [ ] **Secretary:** After the next goal review, update the same scorecard and tracker. Link any recorded Board action. Use the member’s learning card for individual practice feedback.
+
+### Filled handoff · Fictional reading example
+
+A new member joins after the January 21, 2028 review. The handoff is fictional and uses the existing **DEMO-READ-01** practice record.
+
+| Who | What they show or do |
+| --- | --- |
+| Secretary | Opens the [one-page scorecard](board-packet-forms.md#one-page-board-scorecard), the [September 17, 2027 decision](../../examples/curriculum-goal-mapping/worked-year.md#board-progress-report-and-decisions), and the [open tracker row](../../examples/board-calendar/annual-cycle-tracker.md#new-member-handoff--fictional-reading). January was a report. No vote was requested. |
+| Superintendent | Shows that **231 of 300** met the mark in January against the checkpoint of **237 of 300**. The June target stays at **246 of 300**. Staff will move small-group word practice earlier. |
+| New member | “The January check was six students short. Did moving reading help earlier let more students take part? What did the next reading check show?” |
+| President | “You read the result and asked a Board question. Add who reports back and when.” The member tries again: “On **March 3, 2028**, the superintendent brings a comparable district reading count and what staff know about participation.” Practice again at the next goal review. |
+
 ## Shared Board goal and January self-check
 
 **One habit to practice.** Before moving on, the president reads back **who will report, when, and what they will bring**. The secretary writes it down. The practice goal is for every new Board goal-review request to have all three by June.

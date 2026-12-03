@@ -122,6 +122,14 @@ These are planning windows. The [month-by-month meeting packets](../examples/boa
 
 Use the 12-minute Board learning check during orientation. Revisit the shared Board habit at midyear. [Board learning check](2027-28-start/board-learning-check.md).
 
+### Hand off Board work when members change
+
+Use this proposed procedure after an election, appointment, or change of Board officer. The president leads the handoff. The secretary keeps the current [one-page Board scorecard](2027-28-start/board-packet-forms.md#one-page-board-scorecard) and [annual tracker](../examples/board-calendar/annual-cycle-tracker.md#copyable-cycle-record) with the Board’s records. The superintendent checks the results and explains what staff will do next. A small district can use the same records it brings to regular meetings.
+
+When officers change, the secretary also points the incoming officer to open agenda items and the duties in the Board’s policies. Use the district’s process for filling seats and choosing officers. Keep student details and confidential evaluation records in the district’s approved systems.
+
+Use the [orientation checklist and filled handoff](2027-28-start/board-learning-check.md#hand-off-a-goal-to-a-new-member). After each goal review, update the scorecard and tracker so the next member can pick up the work even if the outgoing member is unavailable.
+
 ### Try a new-member walkthrough
 
 1. **Who can act?** The Board acts as a body. The president chairs, the superintendent carries out Board decisions, and committees advise. Start with [Who does what](#who-does-what).

@@ -62,6 +62,14 @@ If students move or miss a later check, report the current class result and the 
 
 [Original fictional minutes and tracker](../first-cycle/dcg-example-board-minutes-and-action-tracker.md) · [Evaluation crosswalk](../../guides/integrating-with-current-evaluation.md#copyable-evaluation-record) · [SIAC recommendation log](siac-example.md#recommendation-log)
 
+## New-member handoff · Fictional reading
+
+This row shows what the incoming member sees after the January review. It uses the existing [one-page scorecard](../../guides/2027-28-start/board-packet-forms.md#one-page-board-scorecard). [Orientation checklist and practice](../../guides/2027-28-start/board-learning-check.md#hand-off-a-goal-to-a-new-member).
+
+| ID | Session and date | Incoming evidence or decision | Output and status | Named owner | Due date | Recipient or next session |
+|---|---|---|---|---|---|---|
+| DEMO-READ-01 | January 21, 2028 progress report | 231 of 300 met the mark against 237 of 300 planned. | Open at handoff. Bring a comparable district reading count and an update on support and participation. | Superintendent | March 3, 2028 | Board progress review |
+
 ## Recurring calendar with an early approval date
 
 This is a separate scheduling example for a team that wants goals in place near the start of the school year. Dates below are fictional planning dates for 2027–28. They do not change the first case’s February 12, 2027 approval. The schedule assumes the Board and evaluators have confirmed their current processes and can prepare the evidence and consultation in time.
