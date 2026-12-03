@@ -1,5 +1,7 @@
 # Playbook index
 
+[Plan and check several years of district goals](board-goal-portfolio.md). Use the blank plan and filled practice example.
+
 [Back to Start here](../../README.md#start-here) · [Choose your role](../../README.md#choose-your-role)
 
 ## Pick a practice example

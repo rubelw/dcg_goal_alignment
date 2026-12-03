@@ -1,10 +1,12 @@
 # K–12 School Board Goal-Setting Playbook
 
-Pick a school goal. Write down who will do the work. Check what changed and decide what comes next.
+Set goals for the next few years. Pick what to check this year. Write down who will do the work and when the Board will hear back.
 
 **Independent practice guide.** This project has no affiliation with Dallas Center–Grimes Community School District. Practice meetings, votes, and results are fictional. Use your district’s rules and verified numbers for real decisions.
 
 ## Start here
+
+**[Plan several years of district goals](analysis/guides/board-goal-portfolio.md).** Hear from families and staff, pick a few student results, and set limits to protect what matters. Use one goal to practice. Keep all required reports on the calendar.
 
 - **[Try one Board review](analysis/research/superintendent-oversight-packet-example.md#try-one-board-review).** See what the president, superintendent, and secretary do in two sample meetings.
 - **[Follow one school goal](analysis/guides/2027-28-start/one-goal-tutorial.md).** See how a reading goal goes from the Board to the classroom and back.
