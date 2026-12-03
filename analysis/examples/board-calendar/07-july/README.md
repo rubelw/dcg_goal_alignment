@@ -30,6 +30,8 @@ For orientation, trace one old decision to its later report. Pick one step to im
 | 15–27 min | Members discuss the questions below. |
 | 27–35 min | Recorder captures review calendar and carryover list and confirms the owner and next review. |
 
+Use the 15–27 minute discussion slot for the Board learning check during orientation. Save one skill and a January practice date on each member’s own card. Record the shared Board improvement goal when capturing the review calendar. [Board learning check](../../../guides/2027-28-start/board-learning-check.md#july-orientation--practice-get-feedback-try-again).
+
 ## Prepare the input
 
 Staff complete one row per item and attach the source, reporting period and evidence limits. Use the [example SIAC packet](../siac-example.md) where committee input applies.

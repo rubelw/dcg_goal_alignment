@@ -55,6 +55,22 @@ STEPS = (
         ("principal_due", "When will the principal check that work?"),
         ("principal_evidence", "What shared evidence will show the work happened?"),
     )),
+    ("Teacher", "Check the classroom starting point", (
+        ("class_id", "What is the classroom goal ID?"),
+        ("class_school_id", "What is the parent school goal ID?"),
+        ("class_skill", "What skill will you check?"),
+        ("class_start_due", "When is the starting check due?"),
+        ("class_owner", "Who owns the check and any makeup?"),
+        ("class_as_of_date", "What is the date of this check-in?"),
+        ("class_makeup_due", "What is the new check date? Keep the original date in the record."),
+        ("class_start_date", "When was the starting check completed?"),
+        ("class_start_evidence", "What was the starting count, who was counted and what shared task did you use?"),
+        ("class_agreed_date", "When did the teacher and principal agree on the target?"),
+        ("class_target", "What target did you agree on? Include the group and deadline."),
+        ("class_support", "What help will the principal provide?"),
+        ("class_recheck_due", "When will the teacher and principal check again?"),
+        ("class_report", "What happened at the recheck? Name any roster change, comparable results and what staff will do next."),
+    )),
     ("Superintendent", "Lead the midyear check", (
         ("interim_date", "When did you check progress?"),
         ("interim_status", "Can you compare this result with the target?", "comparable / changed / missing"),
@@ -112,6 +128,9 @@ COMPARISONS = {
     "interim_evidence_due": ("interim_date", ">="),
     "year_evidence_due": ("year_date", ">="),
     "report_due": ("last_date", ">="),
+    "class_makeup_due": ("class_as_of_date", ">="),
+    "class_agreed_date": ("class_start_date", ">="),
+    "class_recheck_due": ("class_agreed_date", ">"),
 }
 
 
@@ -129,6 +148,8 @@ def questions(index, answers, mode):
         return
 
     for key, prompt, *example in STEPS[index][2]:
+        if key == "class_makeup_due" and answers.get("class_as_of_date", "") <= answers.get("class_start_due", ""):
+            continue
         missing = answers.get("start_status") == "missing"
         if key in {"start_owner", "start_due", "resolved"} and not missing:
             continue
@@ -177,9 +198,24 @@ def check_answer(key, value, answers, example):
                     raise ValueError(f"Check the date against {other.replace('_', ' ')} ({prior}).")
 
 
+def active_steps(state):
+    return [(i, role, stage) for i, (role, stage, _) in enumerate(STEPS)
+            if role != "Teacher" or state.get("classroom")]
+
+
+def classroom_status(a):
+    if "class_target" in a:
+        return "Class target agreed on"
+    if "class_start_evidence" in a:
+        return "Ready to agree"
+    if a.get("class_as_of_date", "") > a.get("class_start_due", "") and a.get("class_start_due"):
+        return "Starting check overdue"
+    return "Pending starting check"
+
+
 def next_step(state):
     answers = state["answers"]
-    for index, (role, stage, _) in enumerate(STEPS):
+    for index, role, stage in active_steps(state):
         if any(key not in answers for key, _, _ in questions(index, answers, state["mode"])):
             return index, role, stage
     return None
@@ -258,9 +294,21 @@ def packet(state):
               if state["mode"] == "practice" else
               "**Working draft. Check user-entered sources and meeting records before relying on them.**")
     destination = f"{handoff[1]} — {handoff[2]}" if handoff else get("next_owner")
-    completed = len(STEPS) if handoff is None else handoff[0]
-    handoff_log = "\n".join(f"{index}. {role} — {stage}." for index, (role, stage, _) in
-                             enumerate(STEPS[:completed], start=1)) or "No steps complete yet."
+    completed = [step for step in active_steps(state) if handoff is None or step[0] < handoff[0]]
+    handoff_log = "\n".join(f"{number}. {role} — {stage}."
+                            for number, (_, role, stage) in enumerate(completed, start=1)) or "No steps complete yet."
+    classroom = ""
+    if state.get("classroom"):
+        classroom = f"""
+### Classroom handoff
+
+- IDs: {state['goal_id']} → {get('class_school_id')} → {get('class_id')}
+- Skill: {get('class_skill')}. Status: **{classroom_status(a)}**.
+- Starting check: {get('class_start_due')}. Owner: {get('class_owner')}. Makeup: {get('class_makeup_due')}. Last checked: {get('class_as_of_date')}.
+- Starting evidence: {get('class_start_evidence')} · {get('class_start_date')}.
+- Target: {get('class_target')} · agreed {get('class_agreed_date')}. Support: {get('class_support')}.
+- Next check: {get('class_recheck_due')}. Group result and response: {get('class_report')}.
+"""
     work_status = "Planning only. Validate Board direction before acting."
     if a.get("first_status") == "confirmed":
         work_status = "Check these assignments against the recorded direction."
@@ -314,7 +362,7 @@ def packet(state):
 {work_status}
 
 {assignments}
-
+{classroom}
 ## Progress scorecard
 
 - Midyear on {get('interim_date')}: {get('interim_actual')} against {get('interim_target')}. {review('interim', 'interim_target')}. Evidence: {get('interim_source')}
@@ -351,6 +399,7 @@ def packet(state):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("record", type=Path, help="JSON file to start or resume")
+    parser.add_argument("--classroom", action="store_true", help="include a teacher handoff in a new record")
     parser.add_argument("--export", type=Path, help="write a Markdown packet and exit")
     args = parser.parse_args()
     path = args.record
@@ -371,6 +420,8 @@ def main():
             if not re.fullmatch(r"[A-Za-z0-9-]{1,40}", goal_id):
                 raise ValueError("Use 1–40 letters, digits, or dashes for the goal ID.")
             state = {"version": 1, "mode": mode, "goal_id": goal_id, "answers": {}}
+            if args.classroom:
+                state["classroom"] = True
             write_atomic(path, json.dumps(state, indent=2) + "\n")
         if args.export:
             write_atomic(args.export, packet(state))
@@ -389,7 +440,7 @@ def main():
             return
         if index == 2 and "start" not in state["answers"]:
             print("The starting number is still missing. Consider deferring the goal until staff bring it back.")
-        if index in {2, 8}:
+        if stage in {"Record the first decision", "Record the next decision"}:
             print("Choose confirmed only after checking the official meeting record, or the fictional record in practice mode.")
         answers = state["answers"]
         for key, question, example in questions(index, answers, state["mode"]):

@@ -343,3 +343,12 @@ The spring group rate was about **76%**, down from **80%** in fall. For the same
 **Fictional walkthrough.** At the May 2027 check, Counseling verifies sample pathway and credit rules with the high school. The placement record shows 12 seats and 9 starts. A separate credential extract shows 5 unique earners from that group. Observed employment is open. The career education lead checks an authorized aggregate follow-up by November 2027 and sends the superintendent a group report. The Board sees each measure separately.
 
 [Handbook review](../../research/2026-27-dcg-student-handbook-review.md)
+
+
+## Try the classroom handoff
+
+In the [browser tracker](index.html#fall-classroom-check), try September 17, 18, 22 and 24, 2027. That practice panel uses sample facts and the four statuses in the [teacher goal form](../districtwide-goal-alignment/goal-records.md#individual-teacher-record). Save actual handoff notes in a copy of the form. This panel shows the sample statuses and does not edit the downloadable tracker record.
+
+To rehearse with the local command-line assistant, start a new record with `python3 scripts/goal_assistant.py practice-reading.json --classroom`. Use DEMO-READ-01 for the district, DEMO-READ-01-S for the school, and DEMO-READ-01-T for the class. The Board starts the goal. The superintendent, district lead and principal assign support. The teacher records the starting check and agrees on a class target with the principal. Save with `/save` and open the same record again to resume. The superintendent brings aggregate results back to the Board. Export with `--export packet.md`. The teacher step is optional for new records. Existing records keep their prior workflow.
+
+The full-cycle test in `tests/test_goal_assistant.py` checks this handoff with fictional data. Run `python3 -B -m unittest discover -s tests` and `node --check analysis/examples/goal-tracker/tracker.js` from the repository root.

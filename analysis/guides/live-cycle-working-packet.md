@@ -28,6 +28,14 @@ Enter the district’s existing instrument and criterion in the appropriate eval
 
 [Evaluation mapping and filled examples](integrating-with-current-evaluation.md#copyable-evaluation-record)
 
+### Pass the school goal to a teacher and back
+
+| District → school → class IDs | Skill and check due | Starting result or pending status | Agreed target, support and next check | Group result and who gets it next |
+| --- | --- | --- | --- | --- |
+| | | | | |
+
+The principal gives the [teacher goal form](../examples/districtwide-goal-alignment/goal-records.md#individual-teacher-record) to the teacher. Before the starting check, leave the class target pending. If the check is late, name the owner and makeup date. When the class evidence is ready, agree on a target, support and next date. For a teacher who teaches a course alone, arrange an approved [scoring partner](../examples/districtwide-goal-alignment/high-school-singleton-goals.md#short-classroom-cycle-for-french). Use the [teacher-team note](2027-28-start/board-packet-forms.md#add-a-short-classroom-cycle) to record the next teaching change and comparable check. The teacher gives group results to the principal. The principal sends reportable trends and support needs to the superintendent. The Board gets the district result and the next decision or report date.
+
 ## 3. Record the meeting and decision
 
 | Field | Enter the actual record |

@@ -12,6 +12,10 @@ Pick a school goal. Write down who will do the work. Check what changed and deci
 
 **[Try a starting check and a missed goal](analysis/guides/2027-28-start/solo-starting-check-and-missed-goal.md).** Practice as a Board member, teacher, and secretary.
 
+**[Use Codex during a Board meeting](analysis/guides/2027-28-start/board-meeting-with-codex.md).** Open the playbook, bring a public agenda item, and ask for one question at a time.
+
+[Practice one skill for your role](analysis/guides/2027-28-start/practice-each-role.md).
+
 ## Choose your role
 
 | I am a… | What I do |

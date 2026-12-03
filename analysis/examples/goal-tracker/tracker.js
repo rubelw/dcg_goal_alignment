@@ -706,4 +706,11 @@ function packetAttention(record) {
   ];
 }
 
-if (typeof module !== "undefined") module.exports = {goals, seed, runChecks, rootFor, practiceRecord, readPracticeRecord, viewRecord, latest, phases, siacExamples, boardPacketDraft, packetReviewState, savePacketReview, packetAttention, readingDecision, recordReadingDecision, decisionFollowup, accessReport, accessSummary};
+function fallClassroomCheck(asOf) {
+  if (asOf >= "2027-09-24") return "Class target agreed on. Aim for 16 of the starting 20 by June 16. Principal protects practice time.";
+  if (asOf >= "2027-09-22") return "Ready to agree. Starting check: 12 of 20. Teacher and principal meet September 24.";
+  if (asOf > "2027-09-17") return "Starting check overdue. Teacher completes the makeup by September 22.";
+  return "Pending starting check. Teacher checks the class by September 17.";
+}
+
+if (typeof module !== "undefined") module.exports = {fallClassroomCheck, goals, seed, runChecks, rootFor, practiceRecord, readPracticeRecord, viewRecord, latest, phases, siacExamples, boardPacketDraft, packetReviewState, savePacketReview, packetAttention, readingDecision, recordReadingDecision, decisionFollowup, accessReport, accessSummary};

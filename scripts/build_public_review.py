@@ -1,0 +1,117 @@
+"""Build a curated review bundle without copying the working source archive."""
+from pathlib import Path
+import argparse
+import re
+from urllib.parse import unquote
+
+ROOT = Path(__file__).resolve().parents[1]
+OMIT = {"analysis/guides/codex-goal-alignment-guide.md"}
+
+def slug(heading):
+    return re.sub(r"[^\w\s-]", "", heading.lower()).replace(" ", "-")
+
+def build(out):
+    out.mkdir(parents=True)
+    policy_dir = ROOT / "policies"
+    snapshot = policy_dir / "snapshot"
+    policy_copies = sorted(p for p in snapshot.glob("*.md") if p.name != "README.md")
+    docs = [ROOT / "README.md", ROOT / "CONTRIBUTING.md",
+            *sorted((ROOT / "analysis").rglob("*.md")),
+            *sorted(p for folder in ("roles", "annual-cycle", "forms", "examples", "reference")
+                    for p in (ROOT / folder).rglob("*.md")),
+            *sorted(p for p in policy_dir.rglob("*.md") if p not in policy_copies)]
+    docs = [p for p in docs if p.relative_to(ROOT).as_posix() not in OMIT]
+    diagram_files = sorted((ROOT / "analysis/guides/diagrams").glob("*.svg"))
+    assistant = ROOT / "scripts/goal_assistant.py"
+    media = ROOT / "analysis/examples/media"
+    simulation_files = [media / name for name in (
+        "goal-helper-loop.webp", "goal-helper-simulation.mp4")]
+    curriculum_dir = ROOT / "analysis/examples/curriculum-goal-mapping"
+    curriculum_maps = [curriculum_dir / name for name in (
+        "standards-and-requirements.csv", "high-school-science-map.csv",
+        "high-school-math-map.csv", "high-school-literacy-map.csv",
+        "high-school-social-studies-map.csv", "high-school-cte-welding-map.csv",
+        "high-school-health-pe-map.csv", "high-school-fine-arts-map.csv",
+        "high-school-world-languages-map.csv", "high-school-computer-science-map.csv",
+        "high-school-english-language-map.csv", "high-school-alternate-language-map.csv",
+        "high-school-essential-elements-map.csv", "high-school-cte-agriculture-map.csv",
+        "high-school-cte-business-map.csv", "high-school-cte-culinary-map.csv",
+        "high-school-cte-health-science-map.csv",
+        "high-school-cte-information-solutions-map.csv",
+        "high-school-cte-construction-woods-map.csv", "k8-essential-elements-audit.csv",
+        "k8-math-source-audit.csv", "k8-science-source-audit.csv",
+        "k8-literacy-source-audit.csv", "k8-social-studies-source-audit.csv",
+        "21st-century-skills-source-audit.csv", "early-learning-source-audit.csv",
+        "districtwide-audit-status.csv", "program-rules-source-audit.csv",
+        "k8-computer-science-source-audit.csv",
+        "k8-health-pe-source-audit.csv", "k8-fine-arts-source-audit.csv",
+        "grades-5-8-career-cte-source-audit.csv", "k8-language-proficiency-source-audit.csv")]
+    tracker_dir = ROOT / "analysis/examples/goal-tracker"
+    tracker = [tracker_dir / "index.html", tracker_dir / "tracker.js"]
+    assets = [*diagram_files, assistant, *simulation_files, *curriculum_maps, *tracker]
+    included = set(docs + assets + policy_copies)
+
+    def adapt(doc, match):
+        label, target = match.groups()
+        file, sep, anchor = target.partition("#")
+        if re.match(r"\w+:", target) or not file:
+            return match[0]
+        resolved = (doc.parent / unquote(file)).resolve()
+        if resolved in included or any(resolved in p.parents for p in included):
+            return match[0]
+        relative = resolved.relative_to(ROOT).as_posix()
+        if relative.startswith("sources/") or relative in OMIT or relative in {"AGENTS.md", "PUBLIC-REVIEW.md"}:
+            if "/dcg_school_board_policies/" in relative:
+                return f"[{label} (district policy index)](https://dcgschools.com/school-board/)"
+            if relative in OMIT or relative in {"AGENTS.md", "PUBLIC-REVIEW.md"}:
+                return ""
+            return f"[{label} (district records index)](https://dcgschools.com/school-board/)"
+        raise ValueError(f"Unresolved file reference in {doc.name}: {target}")
+
+    for doc in docs:
+        text = doc.read_text()
+        if doc.name == "README.md" and doc.parent == ROOT:
+            text = text.replace("# DCG school goals\n", "# DCG school goals\n\n**Community review draft.** The DCG goal-alignment project maintains this guide. It is separate from official district publications. The meetings, votes and future results are practice examples.\n", 1)
+        text = re.sub(r"\[([^\[\]\n]+)\]\(([^)]+)\)", lambda m: adapt(doc, m), text)
+        if re.search(r"/Users/|/private/tmp/|/var/folders/|[\w.+-]+@dcgschools\.com", text):
+            raise ValueError(f"Local path or direct staff email in {doc.name}")
+        dest = out / doc.relative_to(ROOT)
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(text)
+    for asset in assets:
+        dest = out / asset.relative_to(ROOT)
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes(asset.read_bytes())
+
+    for copy in policy_copies:
+        body = copy.read_text()
+        dest = out / copy.relative_to(ROOT)
+        if re.search(r"[\w.+-]+@dcgschools\.com|^\*\*OCR transcript", body, re.I | re.M):
+            metadata = body.split("## PDF page 1", 1)[0]
+            body = (metadata + "This transcript needs review for named contact information or scanned pages. "
+                    "Use the official manual linked above for the source.\n")
+        dest.write_text(body)
+
+    (out / ".gitignore").write_text((ROOT / ".gitignore").read_text())
+    count = 0
+    for doc in out.rglob("*.md"):
+        # Extracted policy blocks contain source text, including Markdown-like characters.
+        content = re.sub(r"(?ms)^~~~text\n.*?^~~~$", "", doc.read_text())
+        for target in re.findall(r"\]\(([^)]+)\)", content):
+            if re.match(r"\w+:", target):
+                continue
+            file, _, anchor = target.partition("#")
+            resolved = (doc.parent / unquote(file)).resolve() if file else doc
+            if not resolved.is_relative_to(out) or not resolved.exists():
+                raise ValueError(f"Broken public link in {doc.relative_to(out)}: {target}")
+            if anchor and resolved.is_file() and resolved.suffix == ".md":
+                headings = re.findall(r"^#+ (.+)$", resolved.read_text(), re.M)
+                if unquote(anchor) not in {slug(h) for h in headings}:
+                    raise ValueError(f"Broken public section in {doc.relative_to(out)}: {target}")
+            count += 1
+    print(f"Public copy: {len(included)} files, {count} local links checked")
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("destination", type=Path, help="New directory for the public copy")
+    build(parser.parse_args().destination.resolve())

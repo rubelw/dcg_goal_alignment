@@ -80,6 +80,42 @@ class GoalAssistantTest(unittest.TestCase):
                 DEMO.write_text(body)
             self.assertEqual(DEMO.read_text(), body)
 
+    def test_classroom_handoff_resumes_and_returns_to_board(self):
+        with TemporaryDirectory() as temp:
+            record = Path(temp) / "case.json"
+            output = Path(temp) / "packet.md"
+            run(record, SESSIONS[0], "--classroom")
+            for session in SESSIONS[1:7]:
+                run(record, session)
+            run(record, ["Teacher", "DEMO-READ-01-T", "DEMO-READ-01-S",
+                         "Read unfamiliar words", "2027-09-17", "Grade 3 teacher", "/save"])
+            for answers, status in [
+                (None, "Pending starting check"),
+                (["Teacher", "2027-09-18", "2027-09-22", "/save"], "Starting check overdue"),
+                (["Teacher", "2027-09-22", "12 of 20 on the common word-reading task.", "/save"], "Ready to agree"),
+                (["Teacher", "2027-09-24", "16 of the starting 20 by June 16",
+                  "Principal protects small-group time.", "2027-11-05",
+                  "One student left and one joined. Current class: 14 of 20. "
+                  "Same students with comparable scores: 13 of 19. Keep the original target."],
+                 "Class target agreed on"),
+            ]:
+                if answers:
+                    self.assertNotIn("Try again", run(record, answers))
+                run(record, (), "--export", str(output))
+                self.assertIn(status, output.read_text())
+            for session in SESSIONS[7:]:
+                self.assertNotIn("Try again", run(record, session))
+            run(record, (), "--export", str(output))
+            body = output.read_text()
+            self.assertIn("DEMO-READ-01 → DEMO-READ-01-S → DEMO-READ-01-T", body)
+            self.assertIn("Same students with comparable scores: 13 of 19", body)
+            self.assertIn("77 against 79. Target missed", body)
+            self.assertIn("83 against 82. Target met", body)
+            self.assertIn("8. Superintendent — Lead the midyear check.", body)
+            self.assertEqual(body.count("Fictional recorded action"), 2)
+            self.assertIn("Committee liaison by 2028-08-18", body)
+
+
     def test_missing_and_changed_evidence(self):
         with TemporaryDirectory() as temp:
             record = Path(temp) / "case.json"
