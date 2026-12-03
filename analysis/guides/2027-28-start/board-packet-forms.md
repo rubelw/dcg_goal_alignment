@@ -10,6 +10,12 @@ Put the **Board scorecard** at the front of the goal section. Use the **agenda i
 
 [See how the annual priority passes from the Board to teachers](vision-and-annual-goals.md#pick-annual-priorities-and-pass-them-on).
 
+## Early signs and annual results
+
+Teachers and principals use short learning checks to decide what to teach next. Counts such as sessions held versus planned show whether help took place. Keep these counts separate from learning results. A benchmark can be an early sign or the annual measure. Its role depends on the goal and the date.
+
+The principal sends the superintendent reportable group results, whether planned help took place, barriers and the next check. The superintendent selects what belongs on the Board scorecard: the annual target, the latest comparable group result, an early sign if useful, and any decision or support the Board needs to consider. Label local checks by source and date. Compare the annual result with the measure chosen for that goal. Keep classroom work and individual records in the approved staff system. [See the classroom cycle below](#copy-a-teacher-team-meeting-note).
+
 ## One-page Board scorecard
 
 **Fictional January 21, 2028 packet summary.** Use one row per adopted district priority. This practice case has one approved priority. Keep school, classroom, and subject details in staff records.
@@ -293,6 +299,24 @@ What goes to the principal and what can be shared publicly:
 ```
 
 [See a filled note for a teacher who teaches a course alone](../../examples/districtwide-goal-alignment/high-school-singleton-goals.md#filled-teacher-team-note-for-french).
+
+### Add a short classroom cycle
+
+A common formative assessment is a short learning check staff give and score in a consistent way. Plan a recheck when it fits the skill. Two to three weeks is one example. Use a comparable task and the same scoring rule. Record who was eligible, tested, missing and met the mark each time.
+
+| Goal IDs and skill | Starting check, date and counts | Lesson change for all (Tier 1) | Extra help and evidence | More challenge | Recheck date, counts and next step |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
+
+Tier 2 adds targeted support to core teaching. Use several sources and the school’s process to decide on formal support. Tier 3 is intensive, individual support. Give students who already meet the mark a harder task as enrichment. [National Center on Intensive Intervention](https://intensiveintervention.org/special-topics/mtss)
+
+**Filled example · Fictional Grade 4 reading.** This adds a short check to the [fall class target example](../../examples/board-calendar/annual-cycle-tracker.md#when-the-class-target-waits-for-a-starting-check). The agreed spring target stays 18 of the starting 24 students by May 19, 2028.
+
+| Goal IDs and skill | Starting check, date and counts | Lesson change for all (Tier 1) | Extra help and evidence | More challenge | Recheck date, counts and next step |
+| --- | --- | --- | --- | --- | --- |
+| DEMO-FALL-READ → DEMO-FALL-READ-S → DEMO-FALL-READ-T · explain how a detail supports an answer | September 22, 2027 · 10 of 24 met the mark after makeups. All 24 tested. | Model how to connect a detail to the answer, then ask students to try it alone. | Use the task and lesson work to choose extra guided practice. Principal protects small-group time. Keep formal intervention decisions in the school’s support process. | Ask students who met the mark to compare two details and defend the stronger one. | October 15 · 14 of 24 met the mark. All 24 tested. Use a new passage and the same guide. Teacher brings group results and requests support at the planned November 5 check. |
+
+The class count is an early sign. It stays with the classroom and school records. The principal shares reportable group trends and support needs with the superintendent. The Board gets an aggregate update when the evidence is comparable and useful for its review.
 
 ### Filled teacher team note
 
