@@ -36,7 +36,7 @@ last_modified: 2026-12-02
 
 <section class="home-section" aria-labelledby="start-with-your-own-district">
   <h2 id="start-with-your-own-district">Start with your own district</h2>
-  <p>Pick one goal. Write who does the work and when the Board will hear back.</p>
+  <p>Try one goal to learn the steps. For district use, <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/board-goal-portfolio.md">plan several years of goals</a>. Hear from families and staff, decide what to protect, and keep all required reports on the calendar.</p>
   <div class="goal-card-pair">
     <section aria-labelledby="starter-blank">
       <h3 id="starter-blank"><a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/district-starter-worksheet.md">Copy the blank worksheet</a></h3>

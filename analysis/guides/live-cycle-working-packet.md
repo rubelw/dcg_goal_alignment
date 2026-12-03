@@ -1,6 +1,6 @@
 # DCG live-cycle working packet
 
-Copy this file for one priority and one evaluation year. Use the [readiness checklist](live-cycle-readiness.md) to confirm inputs and the [monthly calendar](../examples/board-calendar/README.md) to find the matching session script. Use aggregate evidence in the Board packet and keep individual evaluation material in the district’s authorized system.
+Start with the [Board’s multi-year plan](board-goal-portfolio.md). Copy this file for each priority you will check this year. Keep each goal linked to its longer target and the Board’s limits. Use the [readiness checklist](live-cycle-readiness.md) to confirm inputs and the [monthly calendar](../examples/board-calendar/README.md) to find the matching session script. Use aggregate evidence in the Board packet and keep individual evaluation material in the district’s authorized system.
 
 ## 1. Set up the priority
 
@@ -11,7 +11,9 @@ Copy this file for one priority and one evaluation year. Use the [readiness chec
 | Annual target, deadline and status | |
 | Baseline, reporting period, population and source | |
 | Numerator, denominator and comparability limits | |
-| SIAC recommendation ID, staff response and report-back date | |
+| Related Board limit ID, trigger, evidence and next review | |
+| Group results, missing counts and public reporting limits | |
+| SIAC or community input ID, change made, Board disposition and report-back date | |
 | Evidence still open, accountable owner and due date | |
 
 ## 2. Align leadership contributions
