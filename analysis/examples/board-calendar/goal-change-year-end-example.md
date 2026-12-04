@@ -104,6 +104,21 @@ The secretary adds the rows below to the [annual tracker](annual-cycle-tracker.m
 
 [September packet](09-september/README.md) · [Back to the small-district quick start](../../guides/small-district-quick-start.md)
 
+## Solo follow-up test
+
+**Fictional practice · Tested December 4, 2026.** Start with the [June handoff](#what-the-new-board-member-receives). Try an incomplete delivery first. Then use the [September evidence and report](#september-board-review) to decide what to close. Stop before the October report. **Codex desktop save and resume remains unverified.**
+
+The replay uses two follow-up labels under the same goal ID. These labels are for practice. The first two rows test an incomplete delivery. They do not change the fictional case, in which both pieces arrived on September 17.
+
+| Goal and follow-up | Session and date | Incoming evidence or decision | Output and status | Named owner | Due date | Recipient or next session |
+| --- | --- | --- | --- | --- | --- | --- |
+| DEMO-BEH-01 · June follow-up | June 18, 2029 handoff | June v2 met at 74 points. The principal owes the fall inventory score and confirmation of the measure. [June handoff](#what-the-new-board-member-receives) | **Open.** Keep both pieces on the row. | High school principal | September 17, 2029 | Superintendent, then the next Board progress review. |
+| DEMO-BEH-01 · June follow-up | September 17, 2029 · partial test only | Fall score of 70 received. The principal’s confirmation of the Tier 1 section, scope, and scoring rules is missing in this test. | **Open · partial evidence.** Ask for the measure confirmation. Keep the original due date. | High school principal | September 17, 2029 | Superintendent. The comparison is still unconfirmed. |
+| DEMO-BEH-01 · June follow-up | September 24, 2029 Board report | Full case: principal delivered the dated 70-point inventory and confirmed the measure on September 17. Superintendent reported both to the Board on September 24. [Delivery](#september-17--what-the-principal-brings) · [Board report](#september-24--what-the-superintendent-reports) | **Closed.** The 70-point score starts the new cycle. June v2 stays met. | High school principal | September 17, 2029 · delivered | Superintendent and September 24 Board review. |
+| DEMO-BEH-01 · October follow-up | September 24, 2029 Board report | The fall score and routine check show where staff should look next. The year-end target is still pending. [September tracker](#what-the-secretary-saves) | **New item open.** Bring the group summary of office follow-up checks and the proposed year-end target. | High school principal | October 15, 2029 | Superintendent, then the October 22 Board review. |
+
+**Reopen check passed.** The tracker shows what was missing, what closed the June work, and what the principal owes next. The September deadline and Board report are separate dates. The October request has its own row even though it uses the same goal ID.
+
 ## October 22 Board review
 
 **Fictional continuation.** The high school principal sends the fall evidence and proposed target to the superintendent on October 15, 2029. The Board hears the update on October 22 as a progress item. No motion or vote is requested.

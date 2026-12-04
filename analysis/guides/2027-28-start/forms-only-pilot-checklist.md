@@ -8,6 +8,8 @@ Try the [wrong-match test](public-dcg-wrong-match-test.md) when two goals sound 
 
 Try the [solo goal-version test](../../examples/board-calendar/goal-change-year-end-example.md#solo-goal-version-test) when one goal changes midyear.
 
+Try the [solo follow-up test](../../examples/board-calendar/goal-change-year-end-example.md#solo-follow-up-test) when evidence arrives in parts.
+
 ## Copy this checklist
 
 **Meeting date and item:** ___ · **Goal ID and version:** ___ · **Packet page or section:** ___

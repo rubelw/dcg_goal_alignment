@@ -12,6 +12,8 @@ Historical status tables show the record at each checkpoint. For the latest stat
 
 Use statuses such as proposed, approved, reported, deferred and closed. At each meeting, review overdue items, confirm what is ready to decide and record new assignments. If an item is deferred, record the missing evidence and the next review date.
 
+When only part of the evidence arrives, record what arrived and what is missing. Keep the follow-up open and keep its original due date in the record. Close it when the records meet the original request, including any promised report back. Give new work its own row under the same goal ID. [Try the solo follow-up test](goal-change-year-end-example.md#solo-follow-up-test).
+
 ## Record goal changes and evidence
 
 Use the existing tracker. Give each row the same goal ID. Keep the starting number, measure, group counted, original target, and source in the first row. At each check, add a dated row for the group result and source. If you cannot compare the result or evidence is missing, record what is needed, who will bring it, and by when.
