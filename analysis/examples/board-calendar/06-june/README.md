@@ -12,6 +12,8 @@
 >
 > **After the meeting.** Give the president and superintendent the closeout and keep next-year work in the tracker.
 
+**Goal and evidence check.** Use the version in effect to mark each goal met, missed, or unverified. Carry missing evidence into July with an owner and date. [Use the change and evidence rows](../annual-cycle-tracker.md#record-goal-changes-and-evidence).
+
 ## Session handoff and preparation
 
 **Incoming:** February decisions, May evidence and June scorecard. **Lead:** Board president, superintendent and designated evaluator. **Output:** public decisions, tracker and separate evaluation record. **Due:** Next July planning workshop.

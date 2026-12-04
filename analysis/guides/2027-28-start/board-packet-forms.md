@@ -37,6 +37,17 @@ The Board monitors district goals. The superintendent leads staff work and bring
 | Review progress | [Board scorecard](#one-page-board-scorecard). Add a [progress report](#3-progress-report) when more detail will help. |
 | Review the year and plan what comes next | [Year-end report and follow-up list](#4-year-end-report-and-follow-up-list). Add a decision sheet if a vote is planned. |
 
+### Record the goal version and evidence
+
+Use this companion row on the same scorecard when a target changes or the Board needs to see what will settle the result. Keep the original goal in the tracker. The Board sees district or school group results as appropriate. Keep individual records in the district’s approved system.
+
+| Goal ID and version in effect | What changed, who decided, and decision link | Evidence to judge the goal, owner, and date | Latest result, who was counted, and evidence link | Status and next check |
+| --- | --- | --- | --- | --- |
+| | | | | |
+
+At year-end, use **met**, **missed**, or **unverified**. Use unverified if the measure, count, or source is missing or cannot be compared. Give missing evidence an owner and a due date. [Copy a change or evidence row](../../examples/board-calendar/annual-cycle-tracker.md#record-goal-changes-and-evidence).
+
+
 ## Review a priority when the evidence changes
 
 **Fictional reading example · DEMO-READ-01.** Use this short review beside the Board scorecard. The January check changed the support. The June decision kept the support and asked a new question about access.

@@ -10,6 +10,8 @@
 >
 > **After the meeting.** Add an owner and due date and give the request to the superintendent.
 
+**Goal and evidence check.** Check who was counted and whether the starting number or fall result is ready. Give missing evidence an owner and date. [Use the change and evidence rows](../annual-cycle-tracker.md#record-goal-changes-and-evidence).
+
 ## Session handoff and preparation
 
 **Incoming:** September crosswalk and intervention logs. **Lead:** SIAC liaison. **Output:** recommendation intake. **Due:** October workshop.

@@ -34,6 +34,8 @@ Use this checklist before the member’s first goal review. Open the latest scor
 - [ ] **President:** Ask the member to explain the result, ask one Board question, and say who reports back, when, and with what evidence. Give feedback and pick a date to try again.
 - [ ] **Secretary:** After the next goal review, update the same scorecard and tracker. Link any recorded Board action. Use the member’s learning card for individual practice feedback.
 
+Use the [change and evidence rows](../../examples/board-calendar/annual-cycle-tracker.md#record-goal-changes-and-evidence) to show which goal is in effect and what evidence is still due. [See a filled midyear change and June review](../../examples/board-calendar/goal-change-year-end-example.md).
+
 ### Filled handoff · Fictional reading example
 
 A new member joins after the January 21, 2028 review. The handoff is fictional and uses the existing **DEMO-READ-01** practice record.

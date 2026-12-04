@@ -14,6 +14,8 @@
 >
 > **After the meeting.** Log who brings the next report and when. Use March for the separate reading example.
 
+**Goal and evidence check.** Compare the interim result with the goal in effect. Save any proposed change and who will decide. [Use the change and evidence rows](../annual-cycle-tracker.md#record-goal-changes-and-evidence). [See the fictional midyear-to-June example](../goal-change-year-end-example.md).
+
 ## Session handoff and preparation
 
 **Incoming:** December request and draft scorecard. **Lead:** Superintendent. **Output:** revised return packet. **Due:** February 12, 2027 action.

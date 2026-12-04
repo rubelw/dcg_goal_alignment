@@ -12,6 +12,8 @@
 
 **Class handoff.** Give teachers the school goal ID, skill, shared check and support. Record the starting check due date and leave the class target pending. The principal carries this draft into September. [See the fall example](../annual-cycle-tracker.md#when-the-class-target-waits-for-a-starting-check).
 
+**Goal and evidence check.** Write down the measure, group, starting number if ready, and who will bring the year-end evidence. [Use the change and evidence rows](../annual-cycle-tracker.md#record-goal-changes-and-evidence).
+
 ## Session handoff and preparation
 
 **Incoming:** July calendar and Board priorities. **Lead:** Superintendent and evaluator. **Output:** draft evaluation crosswalk. **Due:** August workshop.

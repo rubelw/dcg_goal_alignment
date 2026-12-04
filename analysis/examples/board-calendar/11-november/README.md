@@ -10,6 +10,8 @@
 >
 > **After the meeting.** Send the questions and return date to the superintendent for the next packet.
 
+**Goal and evidence check.** Add the dated result and source. Record staff changes separately from proposed target changes. [Use the change and evidence rows](../annual-cycle-tracker.md#record-goal-changes-and-evidence).
+
 ## Session handoff and preparation
 
 **Incoming:** October intake and enrollment and levy assumptions. **Lead:** Business office. **Output:** finance comparison. **Due:** November discussion.

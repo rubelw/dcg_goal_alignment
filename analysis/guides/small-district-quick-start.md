@@ -8,6 +8,8 @@
 
 If the plan changes pay, hours, or duties, add one line to the tracker to show who checks it and what staff can do now. [Copy the staffing check and see a fictional example](../../reference/iowa-teacher-bargaining.md#fictional-example--check-staffing-before-making-a-promise).
 
+Use the [change and evidence rows](../examples/board-calendar/annual-cycle-tracker.md#record-goal-changes-and-evidence) to show which goal is in effect and what evidence is still due. [See a filled midyear change and June review](../examples/board-calendar/goal-change-year-end-example.md).
+
 ## Blank one-page plan
 
 Copy this page for your focus goal. Add a progress row at each check. Close an open item when you have the evidence, or record who will bring it next and when. Share group results. Keep individual records in the district’s approved system.
