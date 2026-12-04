@@ -44,10 +44,41 @@ These are system scores. The January teacher checklist counts people and stays i
 
 ### What the new Board member receives
 
-**Fictional handoff after June 18, 2029.** The secretary opens the [June scorecard](#what-the-board-sees-in-june) and reads back the open item below. The principal gives the evidence to the superintendent. The superintendent brings a group update to the Board at the next scheduled progress review. The example does not set a Board meeting date.
+**Fictional handoff after June 18, 2029.** The secretary opens the [June scorecard](#what-the-board-sees-in-june) and reads back the open item below. The principal gives the evidence to the superintendent. The superintendent brings a group update to the Board at the next scheduled progress review. At this handoff, the Board review date is still open. The [September continuation](#september-board-review) shows when it takes place and what the secretary closes.
 
 | ID | Session and date | Incoming evidence or decision | Output and status | Named owner | Due date | Recipient or next session |
 | --- | --- | --- | --- | --- | --- | --- |
 | DEMO-BEH-01 | June 18, 2029 year-end report | v2 met. The same inventory rose from 52 to 74, a gain of 22 points against a target gain of 20. | **Open.** Bring the fall Tier 1 inventory score and confirm the measure for the next cycle. | High school principal | September 17, 2029 | Superintendent, then the next scheduled Board progress review. |
 
 **Check your work.** The February row should show v2 taking effect February 1 and a target of **72**. The June row should show **74 − 52 = 22 points**, so v2 was **met**. The January check remains **missed** under v1. A new member should be able to say, “The high school principal brings the fall score and confirms the measure by September 17. The superintendent reports back to the Board at the next scheduled review.”
+
+## September Board review
+
+**Fictional continuation.** The principal sends the evidence on September 17, 2029. The Board hears the report on September 24, 2029. This is a progress item with no motion or vote.
+
+### September 17 · What the principal brings
+
+| Evidence | What it shows |
+| --- | --- |
+| Fall inventory score sheet and scoring notes dated September 14, 2029 | The high school scored **70 of 100** using the same Tier 1 section, scope, and scoring rules as the spring inventory. See the [June evidence](#practice-evidence-for-the-june-check) for the prior scores. |
+| School team’s fall routine check | The shared lesson is in use. Office follow-up records still vary by team. This observation helps staff decide what to work on. It is separate from the inventory score. |
+| Principal’s note on the measure | Keep the Tier 1 inventory for 2029–30 and use **70 of 100** as the fall starting score. Keep the shared lesson and check office follow-up weekly. A new year-end target is pending staff agreement. |
+
+### September 24 · What the superintendent reports
+
+> We received and checked the high school inventory on September 17. The fall score is 70 of 100, four points below May’s 74 on the same measure. Last year’s goal remains met. This fall score starts the next cycle. The principal will bring an October group summary of the weekly office follow-up checks and a proposed year-end target.
+
+**New member’s check.** “What did the school learn about office follow-up, and when will we hear what staff plan to do?” The superintendent offers to report back on October 22. The president reads back who will bring the evidence and when.
+
+### What the secretary saves
+
+The secretary adds the rows below to the [annual tracker](annual-cycle-tracker.md#copyable-cycle-record). Keep the original June row as the record of what was open at handoff. The September closeout shows that both pieces of evidence arrived and the Board heard the report. Record the October work as a separate action under the same goal ID.
+
+| ID | Session and date | Incoming evidence or decision | Output and status | Named owner | Due date | Recipient or next session |
+| --- | --- | --- | --- | --- | --- | --- |
+| DEMO-BEH-01 | September 24, 2029 Board progress report | Principal submitted a dated 70 of 100 inventory and confirmed continued use of the same measure on September 17. | **June follow-up closed.** Superintendent reported the fall starting score and measure. No vote requested. | High school principal | September 17, 2029 · delivered | Superintendent and September 24 Board review |
+| DEMO-BEH-01 | September 24, 2029 Board progress report | Fall inventory and school team’s routine check. The next target is pending. | **New follow-up open.** Bring the group summary of office follow-up checks and the proposed year-end target. | High school principal | October 15, 2029 | Superintendent, who reports to the Board on October 22, 2029 |
+
+**Check your work.** The June result stays **met**. The fall score is a new starting number. The secretary closes the June request when the Board receives the promised evidence and keeps the October follow-up open.
+
+[September packet](09-september/README.md) · [Back to the small-district quick start](../../guides/small-district-quick-start.md)
