@@ -8,7 +8,7 @@
 
 If the plan changes pay, hours, or duties, add one line to the tracker to show who checks it and what staff can do now. [Copy the staffing check and see a fictional example](../../reference/iowa-teacher-bargaining.md#fictional-example--check-staffing-before-making-a-promise).
 
-Use the [change and evidence rows](../examples/board-calendar/annual-cycle-tracker.md#record-goal-changes-and-evidence) to show which goal is in effect and what evidence is still due. [See a filled midyear change and June review](../examples/board-calendar/goal-change-year-end-example.md).
+Use the [change and evidence rows](../examples/board-calendar/annual-cycle-tracker.md#record-goal-changes-and-evidence) to show which goal is in effect and what evidence is still due. [Try the midyear change and June handoff on your own](../examples/board-calendar/goal-change-year-end-example.md#try-it-on-your-own). Use the fictional behavior goal and compare your work with the filled rows.
 
 ## Blank one-page plan
 
