@@ -6,6 +6,8 @@ Open the playbook once. Use the same Codex chat as the Board moves from item to 
 
 Use the [one-page pilot checklist](forms-only-pilot-checklist.md) to try this with one goal and record what needs work.
 
+Try the [two-link fall handoff](../../examples/board-calendar/goal-change-year-end-example.md#two-link-handoff-for-the-incoming-board-member) if you are picking up a goal after the June review.
+
 1. **Before the meeting.** The president and secretary bring the posted agenda and public packet. The superintendent fills in the [scorecard](board-packet-forms.md#record-the-goal-version-and-evidence). Include the goal ID, version in effect, target, result, date, and where the evidence is in the packet.
 2. **At the meeting.** The president says whether the item is for information, discussion, or possible action. The superintendent explains what changed and how staff checked it. The president reads back the next step, who owns it, and when it is due.
 3. **After the meeting.** The secretary saves the group result and next step in the [tracker](../../examples/board-calendar/annual-cycle-tracker.md#copyable-cycle-record). If the Board acts, link the confirmed motion and vote when the minutes are available. Send the tracker row and the scorecard to the next person. Use district-approved records for individual staff reviews.
