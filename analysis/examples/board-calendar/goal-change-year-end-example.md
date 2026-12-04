@@ -8,9 +8,9 @@
 
 [Back to the small-district quick start](../../guides/small-district-quick-start.md). Copy a [blank tracker row](annual-cycle-tracker.md#record-goal-changes-and-evidence) and a [blank scorecard row](../../guides/2027-28-start/board-packet-forms.md#record-the-goal-version-and-evidence). Use the practice facts below before reading the filled records.
 
-1. **Act as the principal in February.** Save the original goal of 36 of 40 teachers. Keep January’s result of 29 of 40 against 32 of 40. On February 1, the principal and superintendent confirm a switch to a 20-point gain on the schoolwide behavior inventory by May 18. Record the reason, who decided, the date it takes effect, and who will bring the score sheets.
+1. **Act as the principal in January and February.** First fill the January row and mark it missed. Then open the February decision and add a new row for v2. Save the original goal of 36 of 40 teachers. Keep January’s result of 29 of 40 against 32 of 40. On February 1, the principal and superintendent confirm a switch to a 20-point gain on the schoolwide behavior inventory by May 18. Record the reason, who decided, the date it takes effect, and who will bring the score sheets.
 2. **Act as the superintendent in June.** Check the two practice score sheets below. Calculate the gain and mark the revised goal met, missed, or unverified on the scorecard. Keep the January result with the old goal.
-3. **Act as the secretary at the handoff.** Copy the open follow-up into the [annual tracker](annual-cycle-tracker.md#copyable-cycle-record). Give the new member the June scorecard and that tracker row. Ask them to say who does the work, when it is due, and what the Board expects to hear next. Check your work against the filled handoff below.
+3. **Act as the secretary at the handoff.** Copy the open follow-up into the [annual tracker](annual-cycle-tracker.md#copyable-cycle-record). Give the new member the June scorecard, January and February tracker rows, and the open follow-up row. Keep the principal’s due date separate from the next Board review date. Ask them to say who does the work, when it is due, and what the Board expects to hear next. Check your work against the filled handoff below.
 
 ### Practice evidence for the June check
 
@@ -51,6 +51,27 @@ These are system scores. The January teacher checklist counts people and stays i
 | DEMO-BEH-01 | June 18, 2029 year-end report | v2 met. The same inventory rose from 52 to 74, a gain of 22 points against a target gain of 20. | **Open.** Bring the fall Tier 1 inventory score and confirm the measure for the next cycle. | High school principal | September 17, 2029 | Superintendent, then the next scheduled Board progress review. |
 
 **Check your work.** The February row should show v2 taking effect February 1 and a target of **72**. The June row should show **74 − 52 = 22 points**, so v2 was **met**. The January check remains **missed** under v1. A new member should be able to say, “The high school principal brings the fall score and confirms the measure by September 17. The superintendent reports back to the Board at the next scheduled review.”
+
+## Solo goal-version test
+
+**Fictional practice · Tested December 4, 2026.** Use the [blank scorecard](../../guides/2027-28-start/board-packet-forms.md#record-the-goal-version-and-evidence) and [blank tracker](annual-cycle-tracker.md#record-goal-changes-and-evidence). Open [January and February](#filled-change-and-progress-tracker) one row at a time. Then open the [June evidence](#practice-evidence-for-the-june-check) and stop after the June handoff. Leave the September continuation closed until the check is done. **Codex desktop save and resume remains unverified.**
+
+### Filled scorecard for the test
+
+| Goal ID and version in effect | What changed, who decided, and decision link | Evidence to judge the goal, owner, and date | Latest result, who was counted, and evidence link | Status and next check |
+| --- | --- | --- | --- | --- |
+| DEMO-BEH-01 · v1 at January 22, 2029 check | Principal set the teacher-use goal. [Original goal and January check](#filled-change-and-progress-tracker) | High school teacher checklist. January target 32 of 40. Original May target 36 of 40. | 29 of 40 teachers documented use. Principal checked the January list. | **January missed.** v1 was replaced before its May deadline. No year-end finding under v1. |
+| DEMO-BEH-01 · v2 effective February 1, 2029 | Principal recorded the change with superintendent confirmation. The checklist did not cover schoolwide routines and office follow-up well enough. [February decision](#filled-change-and-progress-tracker) | Tier 1 schoolwide inventory. Behavior support lead brings comparable September and May score sheets. Target 72 of 100 by May 18, a 20-point gain. | September 18, 2028 score 52. May 18, 2029 score 74. Gain 22 points on the same inventory. [Dated score sheets](#practice-evidence-for-the-june-check) | **June met under v2.** See the open handoff below. |
+
+### Filled tracker for the test
+
+| Goal ID and record date | Version and change type or check | Old and new wording or result and who counted | Why, who decided, and decision or evidence link | Owner, due date, and what they will bring | Status |
+| --- | --- | --- | --- | --- | --- |
+| DEMO-BEH-01 · January 22, 2029 | v1 · Interim check | 29 of 40 teachers against 32 of 40. | Principal reviewed the [January checklist result](#filled-change-and-progress-tracker). | Principal · February 1, 2029 · Confirm the schoolwide measure. | Missed |
+| DEMO-BEH-01 · February 1, 2029 | v2 · Goal change | Keep v1 history. Replace the spring teacher-use target with a 20-point inventory gain from 52 to 72 by May 18. | [Principal recorded the change with superintendent confirmation](#filled-change-and-progress-tracker). The inventory covers schoolwide support. | Behavior support lead · May 18, 2029 · Bring both score sheets and scoring notes. | v2 in effect |
+| DEMO-BEH-01 · June 18, 2029 | v2 · Year-end report and handoff | 74 − 52 = 22 points. The Board received the group result. | Superintendent checked the [same-tool score sheets](#practice-evidence-for-the-june-check). [June handoff](#what-the-new-board-member-receives) | High school principal · September 17, 2029 · Bring the fall score and confirm the next cycle’s measure with the superintendent. Next Board review date still open at handoff. | v2 met. Follow-up open. |
+
+**Reopen check passed.** The filled forms recover which goal version applied, why the measure changed, who confirmed it, both results, and who owes what next. The original handoff directed the secretary to pass only the June scorecard and open row. It now includes the January and February rows so the reader can follow the change. The principal’s September deadline is shown separately from the then-open Board review date.
 
 ## September Board review
 
