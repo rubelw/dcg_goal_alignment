@@ -8,11 +8,30 @@ Set goals for the next few years. Pick what to check this year. Write down who w
 
 ## Start with AI or Codex
 
-1. **Open a chat.** In Codex, open the folder that holds this README and start a chat there. If you need the folder, use **Code → Download ZIP** on GitHub and unzip it. For a quick try in another AI chat, paste the first prompt as it is. [Setup without Git](analysis/guides/quick-start-no-git.md).
-2. **Try one prompt.** Start with the made-up reading example. Answer one question at a time.
-3. **Check the draft.** Look at the numbers, who does the work, and the next date. Use only public or district-approved information. Keep student names and private staff records out of shared chats.
+### Get the playbook and open it in Codex
+
+1. **Get the files.** On the GitHub repo page, choose **Code → Download ZIP**, then open the ZIP to unpack it. [Download the ZIP directly](https://github.com/rubelw/dcg_goal_alignment/archive/refs/heads/main.zip).
+2. **Open the folder.** Open the ChatGPT desktop app, sign in, and select **Codex**. Add a local project and choose the unpacked folder that contains `README.md` and the `analysis` folder.
+3. **Start in that project.** Select the project and start a new chat. Copy the **First prompt for Codex** below and send it. Codex should find the tutorial and ask its first question. If it cannot find the tutorial, check which folder you opened.
+
+[More setup help without Git](analysis/guides/quick-start-no-git.md).
+
+**First prompt for Codex**
+
+```text
+Use the playbook folder open in this Codex project. Read README.md
+and analysis/guides/2027-28-start/one-goal-tutorial.md.
+If you cannot find those files, tell me which folder to open.
+Help me practice as a Board member using the fictional reading goal.
+Ask one short question at a time. Start by asking me to name the
+district result I want to improve. When I say “save here,” show
+what is done, what is still open, and who gets the draft next.
+Show the draft in chat.
+```
 
 **Try it in any AI chat**
+
+Paste this prompt into a new chat. It includes all the facts you need. Start with the fictional example. For school work, use district-approved tools and records. Keep student names and private staff records out of shared chats.
 
 ```text
 Help me practice as a school principal. This example is fictional.
@@ -27,17 +46,6 @@ Keep the March result open.
 ```
 
 Check that the draft says the school missed the target by one student and shows March 3 as the next check.
-
-**Try it in Codex with the playbook open**
-
-```text
-Read analysis/guides/2027-28-start/one-goal-tutorial.md.
-Help me practice as a Board member using its fictional reading goal.
-Ask one short question at a time. Start by asking me to name the
-district result I want to improve. When I say “save here,” show
-what is done, what is still open, and who gets the draft next.
-Show the draft in chat.
-```
 
 [Pick a prompt for your job](analysis/guides/2027-28-start/codex-prompts.md#pick-your-role) · [Use Codex during a Board meeting](analysis/guides/2027-28-start/board-meeting-with-codex.md)
 
