@@ -1,21 +1,21 @@
-# How the DCG planning drafts fit
+# How the 2026–27 DCG goals fit
 
 [See the proposed superintendent goals and Board scorecard](superintendent-oversight-scorecard.md).
 
-**Independent guide. Review dated December 2, 2026.** Start here to connect a district target to the work at each school. The targets below are from supplied drafts. The practice records use made-up results. Confirm the final plan and Board record before using a target in live work.
+**Independent guide. Reviewed December 4, 2026.** The school improvement targets below come from the July draft. The readiness targets also appear in the September attachment labeled FINAL. The November minutes record approval of the superintendent’s goals. Practice records use fictional results. [Source and progress audit](2026-27-dcg-plan-record-check.md#what-the-newly-archived-attachments-add)
 
-| Record | Status and evidence | Who checks next |
+| Record | Status and evidence | What still needs checking |
 | --- | --- | --- |
-| District and Building School Improvement Plans, pp. 3–11 | Supplied draft. The July 16 agenda lead identifies proposed action. Official packet content and the vote could not be retrieved from the [Simbli meeting page](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=31376). | Board secretary checks signed minutes, motion, vote, and final attachment by January 15, 2027 (suggested). |
-| Postsecondary Readiness Goals Proposal, p. 1 | Supplied proposal. The July 16 agenda lead describes a presentation. The [district readiness page](https://dcgschools.com/postsecondary-planning/) describes programming. A vote, final target set, or later revision could not be verified. | Board secretary and Teaching and Learning check any July action and later revisions by January 15, 2027 (suggested). |
-| [2025 Strategic Road Map](https://dcgschools.com/dallas-center-grimes-csd-strategic-plan/) and [superintendent inventory](../workflow/03_organization_inventories/dcg_superintendent.md) | Published direction and supplied superintendent goals, respectively. Formal approval references remain open. | Board secretary checks both decision references by January 15, 2027 (suggested). |
+| District and Building School Improvement Plans, pp. 3–11 | July draft. Staff requested approval. Minutes record a report. [July packet and minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=31376&T=1) | Confirm final wording and date. Use dated results for the same school and measure. |
+| Postsecondary Readiness Goals, p. 1 | September copy labeled FINAL. Target text matches the July draft. September minutes record a SchooLinks update. [Final attachment](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=615430&MID=32842) · [September minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=32842&T=1) | Separate adoption action and comparable result for each target. |
+| [2025 Strategic Road Map](https://dcgschools.com/dallas-center-grimes-csd-strategic-plan/) and [superintendent inventory](../workflow/03_organization_inventories/dcg_superintendent.md) | July 2025 roadmap approval and November 2026 superintendent goal approval are recorded. | Confirm dated school-level measures and reporting dates under the related superintendent goal. |
 | [25-year vision and annual examples](../guides/2027-28-start/vision-and-annual-goals.md) | Proposed vision and fictional practice goals. | Board considers its own priorities through its local process. |
 
 ## District targets and who carries them out
 
 IDs are added here for tracing. Owners and January 29, 2027 starting-number checks are suggested handoffs. The plan does not supply the matching starting results in its district goal table. Check actual progress at the May deadline, and use a comparable series through May 2029. A draft target is distinct from a result.
 
-| Draft ID and source | Target and measure | How it fits and who checks |
+| ID and source | Target and measure | How it fits and who checks |
 | --- | --- | --- |
 | SIP-A27 · p. 3 | By May 2027, each grade 4–11 increases the percentage meeting or exceeding on ISASP English language arts and math over the previous year. | Learning → SU-01 → Teaching and Learning and principals. Data lead brings prior and current eligible, tested and proficient counts by grade and subject. |
 | SIP-A29 · p. 3 | By May 2029, 100% of students in grades 3–11 demonstrate proficiency on each ISASP test. | Learning → SU-01. Data lead confirms tested grades, science coverage and participation. The annual district row supplies no explicit science target. A separate annual science target would be a proposal. |
@@ -25,9 +25,9 @@ IDs are added here for tracing. Owners and January 29, 2027 starting-number chec
 | SIP-CC29 · p. 3 | By May 2029, 100% of schools improve favorable responses in all five survey categories. | Student supports and community → SU-01. Student Services confirms comparison period and category definitions. |
 | SIP-TE27 · p. 3 | By May 2027, all schools improve their average fall-to-spring “Focus on Results” score on the Professional Learning Communities (PLC) Matrix. | Workforce and learning → SU-01. Teaching and Learning checks the scoring guide and fall score. Principals, PLC leaders, teachers and coaches use the results to choose support. |
 | SIP-TE29 · p. 3 | By May 2029, 100% of district staff use the Stronge Instructional Framework to set annual performance goals and take part in feedback. | Workforce → SU-01. Teaching and Learning and Human Resources confirm applicable roles and approved records. |
-| PSR-01 · p. 1 | By end of 2026–27, increase the number of unique students earning at least one industry-recognized credential over the prior year. | Learning, workforce and community → SU-01. Career and Technical Education (CTE) lead and data lead reconcile both years to district state reporting. |
-| PSR-02 · p. 1 | By May 2027, each CTE teacher visits at least one local or Greater Des Moines business or industry aligned to their subject. | Workforce and community → SU-01. CTE lead checks eligible staff and reflection logs. The advisory meeting is a proposed strategy and has its own record. |
-| PSR-03 · p. 1 | By May 2027, 100% of grade 6–12 teachers use SchooLinks to support career-connected learning, measured by surveys before and after the year. | Learning and community → SU-01. Counseling and principals count eligible staff, responses, users and missing responses separately. |
+| PSR-01 · September final, p. 1 | By end of 2026–27, increase the number of unique students earning at least one industry-recognized credential over the prior year. | Learning, workforce and community → SU-01. Career and Technical Education (CTE) lead and data lead reconcile both years to district state reporting. |
+| PSR-02 · September final, p. 1 | By May 2027, each CTE teacher visits at least one local or Greater Des Moines business or industry aligned to their subject. | Workforce and community → SU-01. CTE lead checks eligible staff and reflection logs. The advisory meeting is a proposed strategy and has its own record. |
+| PSR-03 · September final, p. 1 | By May 2027, 100% of grade 6–12 teachers use SchooLinks to support career-connected learning, measured by surveys before and after the year. | Learning and community → SU-01. Counseling and principals count eligible staff, responses, users and missing responses separately. |
 
 SU-02 (facilities) and SU-03 (finance) support environments, systems and operations. Operations and the Business Office lead those goals. Principals flag changes to instruction time, rooms, interventions, electives and career courses. Keep those checks with the project and budget records. The drafts establish no new construction, staffing, reserve or levy targets. [School contributions for all three superintendent goals](../examples/districtwide-goal-alignment/README.md#find-your-school-or-program)
 

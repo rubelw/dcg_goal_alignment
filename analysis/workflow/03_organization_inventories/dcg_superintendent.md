@@ -4,10 +4,7 @@
 
 [See how the 2026–27 DCG draft goals fit](../../research/2026-27-dcg-goal-map.md). Check the plan status, school assignments and evidence before using a goal in live work.
 
-**Reviewed:** November 26, 2026  
-**Source:** User-supplied [2026–2027 Superintendent Goal Areas PDF (district records index)](https://dcgschools.com/school-board/), pp. 1–4. User identified this as the current goals document; approval date is not stated in the PDF.
-
-**Source metadata:** School-year horizon 2026–2027. The three goal areas include objectives and measures in the PDF, but the Board adoption/approval action is not stated. Several indicators, baselines, targets, owners, and reporting thresholds are described only generally or are not stated; the local crosswalk below records the key information gaps without replacing the supplied wording.
+**Reviewed December 4, 2026.** The November 23 minutes record unanimous approval of the superintendent’s 2026–27 goals. Use the November attachment, pp. 1–4. It updates the October facilities wording to name the high school addition and renovation milestones. The approval record and attachment establish the goals. Several measures still need starting numbers, owners, or report dates. [November attachment](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=632711&MID=33620) · [November minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620&T=1)
 
 | Goal area | Stated work | Time / evidence | Gaps for alignment and evaluation |
 |---|---|---|---|
