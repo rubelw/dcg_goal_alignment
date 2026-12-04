@@ -51,7 +51,7 @@ Staff complete one row per item and attach the source, reporting period and evid
 ## Read-aloud script
 
 1. **President or workshop facilitator:** “Today’s purpose is to review results and close the evaluation cycle. Let’s start with the evidence.”
-2. **President or facilitator:** “Report results against the original targets, then take up any posted action. The designated evaluator uses the adopted instrument in a separate evaluation process as applicable.”
+2. **President or facilitator:** “Report each result against the goal version in effect and its matching measure. Keep the original target and any earlier missed check in the record. Then take up any posted action. The designated evaluator uses the adopted instrument in a separate evaluation process as applicable.”
 3. **Superintendent:** “District reading reached 77%. The example school reached 73% against 74%. Finance still shows a $2 million gap. The inquiry evidence supports considering the posted motion for a second limited pilot.”
 4. **Board member:** “What should continue, change or return for a later decision?”
 5. **President or facilitator:** “What should go into the record, who owns it, and when will we see it again?”

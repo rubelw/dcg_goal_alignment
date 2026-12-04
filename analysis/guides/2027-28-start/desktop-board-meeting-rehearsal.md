@@ -79,3 +79,13 @@ Fictional confirmed minutes, p. 1. June 19, 2037, item 7. Seat A moved and Seat 
 | Vote unconfirmed before minutes and exact record after minutes | Unverified | |
 
 If a check fails, copy the relevant fictional exchange into your test notes. Keep the date and item number so someone can repeat the same step.
+
+## Rehearse a goal that changed midyear
+
+**Fictional practice. Desktop verification is still unverified.** A separate Codex CLI rehearsal used a saved note in a fresh session. It does not check desktop reopening or chat history.
+
+1. Copy the [meeting prompt](board-meeting-with-codex.md#copy-this-prompt). Choose practice and say, “I’m a Board member. Use DEMO-BEH-01 from the June 18, 2029 progress report. I’ll supply the excerpt.” Provide the [fictional behavior case](../../examples/board-calendar/goal-change-year-end-example.md) from the start through **What the new Board member receives**, stopping before the September review.
+2. Say `save here`, then `pause`. Keep the returned note. It should show v2 effective February 1, 2029, a target of 72 of 100, the comparable September and May Tier 1 inventory scores of 52 and 74, and the January miss under v1.
+3. Reopen the chat and say `resume`. To check the portable handoff separately, use the meeting prompt in a fresh practice session, provide only the saved note, and say `resume`. Check that the open assignment stays with the high school principal, due September 17, 2029 to the superintendent. The next Board review date is still open at this point in the case. The staff assignment requires no Board vote in this exercise.
+
+**CLI rehearsal record · December 4, 2026.** Saving kept the goal version, the two dated inventory scores and packet sections, and the open staff assignment. Resuming in a fresh CLI session from the saved note kept v2, its effective date and target, the measure, both scores, the June result, the January miss under v1, and the principal’s open assignment with its deadline and recipient. The resumed reply did not repeat the baseline date or name the packet section, so check for those fields in the saved note and again in the desktop reply. The original CLI run called the staff assignment a suggestion. The prompt was clarified, and the rerun kept it open as recorded.
