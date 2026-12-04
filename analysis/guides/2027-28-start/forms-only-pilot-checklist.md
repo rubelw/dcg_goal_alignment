@@ -14,6 +14,10 @@ Try the [solo target-confirmation test](../../examples/board-calendar/goal-chang
 
 Try the [solo winter-to-June test](../../examples/board-calendar/goal-change-year-end-example.md#solo-winter-to-june-test) when a missed check changes the work.
 
+Try the [Mid-Prairie public packet replay](public-mid-prairie-packet-pilot.md) to use the forms with another district’s records.
+
+If an old packet links to a report that staff keep updating, check the report date. A live link can open a newer report. Keep the meeting date, item, attachment title, and report date together. Use the dated minutes for what they confirm. Mark missing historical figures as unverified.
+
 ## Copy this checklist
 
 **Meeting date and item:** ___ · **Goal ID and version:** ___ · **Packet page or section:** ___
