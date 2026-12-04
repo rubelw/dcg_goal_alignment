@@ -12,6 +12,8 @@ Try the [solo follow-up test](../../examples/board-calendar/goal-change-year-end
 
 Try the [solo target-confirmation test](../../examples/board-calendar/goal-change-year-end-example.md#solo-target-confirmation-test) when a report includes a proposed target.
 
+Try the [solo winter-to-June test](../../examples/board-calendar/goal-change-year-end-example.md#solo-winter-to-june-test) when a missed check changes the work.
+
 ## Copy this checklist
 
 **Meeting date and item:** ___ · **Goal ID and version:** ___ · **Packet page or section:** ___

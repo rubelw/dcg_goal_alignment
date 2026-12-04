@@ -192,3 +192,25 @@ The referral checks use the same rule each time. Count each referral requiring f
 **Read-back for the next handoff.** The secretary points to the September and May inventory sheets and the June report. The incoming member can say what the school met, what staff changed after January, and who brings the next score. The May 2029 result of 74 stays with v2. The May 2030 result of 81 belongs to v3.
 
 [November packet](11-november/README.md) · [June packet](06-june/README.md) · [Copy the tracker](annual-cycle-tracker.md#copyable-cycle-record)
+
+## Solo winter-to-June test
+
+**Fictional practice · Tested December 4, 2026.** Copy the [blank scorecard](../../guides/2027-28-start/board-packet-forms.md#record-the-goal-version-and-evidence) and [blank tracker](annual-cycle-tracker.md#record-goal-changes-and-evidence). Start with the [confirmed November target](#solo-target-confirmation-test). Read the [winter-to-June source rows](#december-through-the-may-milestone-and-june-closeout) in order. Stop at January and record the miss and staff response before opening the later results. **Codex desktop save and resume remains unverified.**
+
+### Filled scorecard
+
+| Goal ID and version in effect | What changed, who decided, and decision link | Evidence to judge the goal, owner, and date | Latest result, who was counted, and evidence link | Status and next check |
+| --- | --- | --- | --- | --- |
+| DEMO-BEH-01 · v3 · January 22, 2030 review | Principal scheduled a refresher and assigned backup coverage for office follow-up. [January report and response](#december-through-the-may-milestone-and-june-closeout) | High school Tier 1 inventory. January checkpoint 75 of 100. Spring target stays 80 of 100 by May 17. | January 18 inventory scored 74 of 100. | **Winter checkpoint missed.** Spring goal pending. Principal brings the next referral count and coverage record to the superintendent February 15. |
+| DEMO-BEH-01 · v3 · June 24, 2030 review | Principal keeps the shared lesson and weekly sign-off. Superintendent reports the result to the Board. [May and June records](#december-through-the-may-milestone-and-june-closeout) | High school Tier 1 inventory. Behavior support lead brings fall and spring evidence. Same section, school scope, and scoring rules. | May 17 score 81 of 100, up 11 points from the September 2029 starting score of 70. | **v3 met.** January miss stays on record. Fall check due September 16, 2030. |
+
+### Filled tracker
+
+| Goal ID and record date | Version and change type or check | Old and new wording or result and who counted | Why, who decided, and decision or evidence link | Owner, due date, and what they will bring | Status |
+| --- | --- | --- | --- | --- | --- |
+| DEMO-BEH-01 · January 22, 2030 | v3 · Missed check and work change | January inventory: 74 against 75. Principal adds a refresher and backup coverage. The May target stays 80. | [January Board progress report](#december-through-the-may-milestone-and-june-closeout). Superintendent reports the miss. | Principal · February 15, 2030 · Referral count and coverage record to the superintendent. | Winter evidence received. Staff response open. |
+| DEMO-BEH-01 · February 15, 2030 | v3 · Staff-response check | 29 of 32 eligible referrals had both fields. Principal confirms backup coverage and reviews three gaps. | [February staff check](#december-through-the-may-milestone-and-june-closeout). This count checks how staff do the work. | Principal · March 15, 2030 · Next four-week count and recurring gaps. | February request closed. March check open. |
+| DEMO-BEH-01 · May 17, 2030 | v3 · Spring inventory | 81 − 70 = 11 points against a 10-point goal. | [May school check](#december-through-the-may-milestone-and-june-closeout). Same inventory, scope, and scoring. | Superintendent · June 24, 2030 · Verified comparison to the Board. | Inventory collected. Board report pending. |
+| DEMO-BEH-01 · June 24, 2030 | v3 · Year-end report and fall handoff | Board hears that v3 met the target. January still shows a miss. Principal keeps the shared lesson and weekly sign-off. | [June Board report](#december-through-the-may-milestone-and-june-closeout). Report received without a vote. | High school principal · September 16, 2030 · Fall inventory and proposed 2030–31 measure and target to the superintendent. Next scheduled fall Board review follows. | Year-end report closed. Fall follow-up open. |
+
+**Reopen check passed.** The tables recovered the warning, the principal’s response, and the spring score that settled the goal. The January and June rows use the same goal version. The February referral count has its own label so it cannot be mistaken for the spring inventory result.
