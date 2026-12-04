@@ -2,6 +2,8 @@
 
 **Independent replay · December 4, 2026.** One person used the public record. No district staff or Board members took part. The replay ID and suggested follow-up are for this guide. **Codex desktop save and resume remains unverified.**
 
+[Compare this high school goal with the districtwide goal](public-dcg-wrong-match-test.md#filled-scorecard).
+
 ## Filled checklist
 
 **Meeting and item:** June 22, 2026 · 9.c.ii, School Improvement Process Update. **Goal:** High school Tier 1 behavior support · replay ID DCG-PILOT-BEH-01. **Packet locator:** Final 2025–26 School Improvement Plan, page 10, Building Annual Goals. [Posted packet](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=30199) · [Plan attachment](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=588804&MID=30199)

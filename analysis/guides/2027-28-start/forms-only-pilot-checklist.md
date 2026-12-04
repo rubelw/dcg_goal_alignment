@@ -4,6 +4,8 @@
 
 See the [filled replay of a public DCG packet](public-dcg-packet-pilot.md) and the [approval-to-result replay](public-dcg-follow-through-pilot.md).
 
+Try the [wrong-match test](public-dcg-wrong-match-test.md) when two goals sound alike.
+
 ## Copy this checklist
 
 **Meeting date and item:** ___ · **Goal ID and version:** ___ · **Packet page or section:** ___

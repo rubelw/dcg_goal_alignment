@@ -45,6 +45,8 @@ Use this companion row on the same scorecard when a target changes or the Board 
 | --- | --- | --- | --- | --- |
 | | | | | |
 
+**Check the match before marking the result.** In the evidence cell, write who or what the goal covers, the name of the tool, what its numbers mean, and the dates. In the result cell, write those same details for the result you found. If they differ, say what differs and keep the goal unverified until matching evidence arrives. A reported met or missed result can be recorded with its source even when the public count is unavailable. [See two goals that sound alike](public-dcg-wrong-match-test.md#filled-scorecard).
+
 At year-end, use **met**, **missed**, or **unverified**. Use unverified if the measure, count, or source is missing or cannot be compared. Give missing evidence an owner and a due date. [Copy a change or evidence row](../../examples/board-calendar/annual-cycle-tracker.md#record-goal-changes-and-evidence).
 
 
