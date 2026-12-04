@@ -6,6 +6,8 @@ Set goals for the next few years. Pick what to check this year. Write down who w
 
 [Public source records](sources/README.md) includes official agendas, minutes, and plan links.
 
+**I’d like your feedback.** If you try the guide, tell me what helped and where you got stuck. [Open a GitHub issue](https://github.com/rubelw/dcg_goal_alignment/issues/new) if a step is hard to follow, a form or example is missing, or something is wrong. Ideas for new forms or examples are welcome too. Tell me what you were trying to do and link to the page or step if you can. Issues are public. Keep student names and private staff details out.
+
 ## Start with AI or Codex
 
 [Use Codex](#get-the-playbook-and-open-it-in-codex) · [Use Gemini](#open-the-playbook-in-gemini)
