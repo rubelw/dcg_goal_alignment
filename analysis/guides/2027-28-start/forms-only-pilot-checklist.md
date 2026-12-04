@@ -2,7 +2,7 @@
 
 **Independent practice guide.** Start with one goal and one public Board packet. For real use, follow your district’s meeting and records process. Use group results. Codex desktop save and resume is **unverified**.
 
-See the [filled replay of a public DCG packet](public-dcg-packet-pilot.md).
+See the [filled replay of a public DCG packet](public-dcg-packet-pilot.md) and the [approval-to-result replay](public-dcg-follow-through-pilot.md).
 
 ## Copy this checklist
 
