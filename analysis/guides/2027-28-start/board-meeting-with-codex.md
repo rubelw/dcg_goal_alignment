@@ -4,19 +4,21 @@ Open the playbook once. Use the same Codex chat as the Board moves from item to 
 
 ## Run a meeting with the forms
 
+Use the [one-page pilot checklist](forms-only-pilot-checklist.md) to try this with one goal and record what needs work.
+
 1. **Before the meeting.** The president and secretary bring the posted agenda and public packet. The superintendent fills in the [scorecard](board-packet-forms.md#record-the-goal-version-and-evidence). Include the goal ID, version in effect, target, result, date, and where the evidence is in the packet.
 2. **At the meeting.** The president says whether the item is for information, discussion, or possible action. The superintendent explains what changed and how staff checked it. The president reads back the next step, who owns it, and when it is due.
 3. **After the meeting.** The secretary saves the group result and next step in the [tracker](../../examples/board-calendar/annual-cycle-tracker.md#copyable-cycle-record). If the Board acts, link the confirmed motion and vote when the minutes are available. Send the tracker row and the scorecard to the next person. Use district-approved records for individual staff reviews.
 
 ### Try the fictional June handoff
 
-Open the [June packet](../../examples/board-calendar/06-june/README.md) and the [fictional behavior case](../../examples/board-calendar/goal-change-year-end-example.md#try-it-on-your-own). Start with the case through the June scorecard. Fill a tracker row before checking the answer below.
+Use the [June meeting script](../../examples/board-calendar/06-june/README.md) to run the review. Use the [fictional behavior case](../../examples/board-calendar/goal-change-year-end-example.md#try-it-on-your-own) as the practice packet. Start with the case through the June scorecard. Fill a tracker row before checking the answer below.
 
 The June 18, 2029 progress report uses v2, effective February 1. On the same schoolwide Tier 1 inventory, the score went from 52 on September 18, 2028 to 74 on May 18, 2029. That is a gain of 22 points against a goal of 20. Mark **v2 met**. Keep the January miss under v1, when 29 of 40 teachers met the check against a target of 32 of 40. The Board heard a progress report. The principal owns the school follow-up.
 
 | ID | Session and date | Incoming evidence or decision | Output and status | Named owner | Due date | Recipient or next session |
 | --- | --- | --- | --- | --- | --- | --- |
-| DEMO-BEH-01 | June 18, 2029 progress report | [June scorecard](../../examples/board-calendar/goal-change-year-end-example.md#what-the-board-sees-in-june). v2 met at 74 of 100 against 72. The January miss stays under v1. | **Open.** Bring the fall Tier 1 inventory score and confirm the measure for the next cycle. | High school principal | September 17, 2029 | Superintendent, then the next Board progress review. The Board date is still open at the June handoff. |
+| DEMO-BEH-01 | June 18, 2029 progress report | [June scorecard](../../examples/board-calendar/goal-change-year-end-example.md#what-the-board-sees-in-june). v2 met at 74 of 100 against 72. See the [dated score sheets](../../examples/board-calendar/goal-change-year-end-example.md#practice-evidence-for-the-june-check). The January miss stays under v1. | **Open.** Bring the fall Tier 1 inventory score and confirm the measure for the next cycle. | High school principal | September 17, 2029 | Superintendent, then the next Board progress review. The Board date is still open at the June handoff. |
 
 **Check the handoff.** The next reader can find the current version, both dated scores, the result, and what the principal owes from the tracker and scorecard. The [September record](../../examples/board-calendar/goal-change-year-end-example.md#what-the-secretary-saves) shows how the secretary closes this item and records the next one.
 
