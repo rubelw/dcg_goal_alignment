@@ -6,6 +6,41 @@ Set goals for the next few years. Pick what to check this year. Write down who w
 
 [Public source records](sources/README.md) includes official agendas, minutes, and plan links.
 
+## Start with AI or Codex
+
+1. **Open a chat.** In Codex, open the folder that holds this README and start a chat there. If you need the folder, use **Code → Download ZIP** on GitHub and unzip it. For a quick try in another AI chat, paste the first prompt as it is. [Setup without Git](analysis/guides/quick-start-no-git.md).
+2. **Try one prompt.** Start with the made-up reading example. Answer one question at a time.
+3. **Check the draft.** Look at the numbers, who does the work, and the next date. Use only public or district-approved information. Keep student names and private staff records out of shared chats.
+
+**Try it in any AI chat**
+
+```text
+Help me practice as a school principal. This example is fictional.
+In January, 74 of 90 students met the reading mark. The target was
+75 of 90. The next check is March 3, 2028.
+
+Ask me one short question about what the teacher could try next.
+Wait for my answer. Then ask what evidence the teacher will bring.
+When I say “save here,” draft a short note to the superintendent.
+Include the result, next step, owner, evidence, and check date.
+Keep the March result open.
+```
+
+Check that the draft says the school missed the target by one student and shows March 3 as the next check.
+
+**Try it in Codex with the playbook open**
+
+```text
+Read analysis/guides/2027-28-start/one-goal-tutorial.md.
+Help me practice as a Board member using its fictional reading goal.
+Ask one short question at a time. Start by asking me to name the
+district result I want to improve. When I say “save here,” show
+what is done, what is still open, and who gets the draft next.
+Show the draft in chat.
+```
+
+[Pick a prompt for your job](analysis/guides/2027-28-start/codex-prompts.md#pick-your-role) · [Use Codex during a Board meeting](analysis/guides/2027-28-start/board-meeting-with-codex.md)
+
 ## Start here
 
 **[Start here if your team is small](analysis/guides/small-district-quick-start.md).** Use one page to plan, check progress, and show new Board members what comes next. [Blank plan](analysis/guides/small-district-quick-start.md#blank-one-page-plan) · [Filled example](analysis/guides/small-district-quick-start.md#filled-fictional-example).
@@ -19,8 +54,6 @@ Set goals for the next few years. Pick what to check this year. Write down who w
 **[Try a starting check and a missed goal](analysis/guides/2027-28-start/solo-starting-check-and-missed-goal.md).** Practice as a Board member, teacher, and secretary.
 
 **[Run a Board meeting with the forms](analysis/guides/2027-28-start/board-meeting-with-codex.md#run-a-meeting-with-the-forms).** Bring the packet, fill out the scorecard, and save what comes next in the tracker. Try the filled handoff before using your own goal.
-
-**[Use Codex during a Board meeting](analysis/guides/2027-28-start/board-meeting-with-codex.md).** Open the playbook, bring a public agenda item, and ask for one question at a time.
 
 [Practice one skill for your role](analysis/guides/2027-28-start/practice-each-role.md).
 
