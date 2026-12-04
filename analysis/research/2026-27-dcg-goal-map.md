@@ -11,6 +11,16 @@
 | [2025 Strategic Road Map](https://dcgschools.com/dallas-center-grimes-csd-strategic-plan/) and [superintendent inventory](../workflow/03_organization_inventories/dcg_superintendent.md) | July 2025 roadmap approval and November 2026 superintendent goal approval are recorded. | Confirm dated school-level measures and reporting dates under the related superintendent goal. |
 | [25-year vision and annual examples](../guides/2027-28-start/vision-and-annual-goals.md) | Proposed vision and fictional practice goals. | Board considers its own priorities through its local process. |
 
+## Approved superintendent goals and the next Board check
+
+The Board unanimously approved all three goals on November 23, 2026 (new business item l). The reports below show work underway or starting conditions. Follow the [packet audit](2026-27-dcg-plan-record-check.md#board-evidence-for-the-three-approved-superintendent-goals) for source links, related votes, and missing evidence. [Approved goals](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=632711&MID=33620) · [November minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620&T=1)
+
+| Goal | Report and decision link | What to check next |
+| --- | --- | --- |
+| **SU-01 · Strategic plan** | October workshop and readiness reports and November Teaching and Learning report connect classroom and career work to the plan. The school improvement and readiness records keep their separate statuses above. | Look for the midyear report with starting numbers, targets, and results by strategic direction. Check for aligned department plans and the annual review by June 2027. |
+| **SU-02 · Facilities** | November Operations reports high school design and phasing work. The October track survey contract covers the track. The addition and renovation have their own design, bid, and construction milestones. | Check monthly reports for cost, schedule, and effects on learning. Look for bid-ready documents in the January–February 2027 window and a recorded bid or construction action. |
+| **SU-03 · Enrollment and finances** | The October certified count and November active student count serve different purposes. The Board reviewed budget figures and approved an early retirement incentive in October. Effects on savings and services remain unverified. | Look for the updated funding estimate after the January 15 count and a multi-year forecast with effects on staffing, class size, courses, and student supports. |
+
 ## District targets and who carries them out
 
 IDs are added here for tracing. Owners and January 29, 2027 starting-number checks are suggested handoffs. The plan does not supply the matching starting results in its district goal table. Check actual progress at the May deadline, and use a comparable series through May 2029. A draft target is distinct from a result.
