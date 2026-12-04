@@ -89,3 +89,10 @@ If a check fails, copy the relevant fictional exchange into your test notes. Kee
 3. Reopen the chat and say `resume`. To check the portable handoff separately, use the meeting prompt in a fresh practice session, provide only the saved note, and say `resume`. Check that the open assignment stays with the high school principal, due September 17, 2029 to the superintendent. The next Board review date is still open at this point in the case. The staff assignment requires no Board vote in this exercise.
 
 **CLI rehearsal record · December 4, 2026.** Saving kept the goal version, the two dated inventory scores and packet sections, and the open staff assignment. Resuming in a fresh CLI session from the saved note kept v2, its effective date and target, the measure, both scores, the June result, the January miss under v1, and the principal’s open assignment with its deadline and recipient. The resumed reply did not repeat the baseline date or name the packet section, so check for those fields in the saved note and again in the desktop reply. The original CLI run called the staff assignment a suggestion. The prompt was clarified, and the rerun kept it open as recorded.
+
+**Desktop access check · December 4, 2026.** The computer-use tool denied access to Codex desktop before the practice started. Both checks remain unverified.
+
+| Desktop check | Status | What the run recovered |
+| --- | --- | --- |
+| Reopen the same chat and send `resume` | Blocked | No desktop reply was observed. |
+| Open a fresh chat and send `resume` using only the saved note | Blocked | No desktop reply was observed. |
