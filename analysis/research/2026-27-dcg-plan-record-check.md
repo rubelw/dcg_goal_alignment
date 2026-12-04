@@ -38,6 +38,19 @@ For an on-track judgment, first confirm the final goal and the target or evidenc
 - **Effect on the three proposed high school goals.** The agreement adds evidence about transition services. The attachment and consent vote do not establish adoption, revision, or progress for unit learning checks, the Tier 1 behavior inventory target of 50, or the weekly acknowledgment target of 100% of staff. All three remain **unverified**. The evidence needed for each is listed above.
 
 
+### What the handbooks and reports say about learning checks
+
+| Source | What it says for teachers |
+| --- | --- |
+| **August 2026 high school report, Academic Accountability** | High school teachers must enter at least **one score per week** and **one formative assessment (short learning check) per unit** in the gradebook. Teachers on collaborative teams must use the same point values and assessment names. [August high school report](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=604984&MID=32230) |
+| **Final 2026–27 student handbook, High School grading and grade reports** | The grading guidelines call for no zeros and no grade reduction for late work. The high school offers retakes after additional learning, uses a common retake form, and says retakes are due within five school days and unavailable in the last week of the term. Families can see current and final grades in Infinite Campus. The school sends progress reports about failing grades at week four. [Final student handbook, attachment 600998](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=600998) |
+| **Final 2026–27 student handbook, Oak View grading and reporting** | Assignments are updated weekly in Infinite Campus. Students receive progress reports at least every nine weeks. Families are notified every three weeks if a student has a D or F. [Final student handbook, attachment 600998](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=600998) |
+| **2026–27 districtwide employee handbook, July packet copy** | Teachers use ParentSquare for parent-teacher conference signup. The reviewed copy gives no weekly score-entry minimum or per-unit learning-check requirement. [July 16 packet, employee handbook attachment 594450](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=31376) |
+
+**Districtwide status as of December 4, 2026.** Both gradebook rules are documented for the high school. Neither was confirmed as a districtwide requirement in the public handbooks, Board policies, or district reports reviewed. Oak View's weekly assignment updates cover a different task. Board policies 505.01 and 505.04 cover progress reports and the district testing program. Teaching and Learning's districtwide goal calls for each school to improve its teacher-team Focus on Results score by May 2027. [DCG policy manual](https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36031143) · [August Teaching and Learning report](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=605640&MID=32230)
+
+The July draft asks high school teacher teams and teachers who teach a course alone to report results for each unit and use them to adjust teaching. A gradebook entry documents the score. A separate record of what teachers changed would help verify progress on the proposed goal. Adoption and progress remain **unverified**. [July draft, p. 11](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=594789&MID=31376#page=11)
+
 ### Fictional examples of stronger student goals
 
 **Practice only.** The left column summarizes the proposed DCG actions from the July draft. The starting numbers, targets, and check dates in the other columns are fictional. The examples leave the status of all three DCG goals **unverified**.
