@@ -16,6 +16,8 @@ Set goals for the next few years. Pick what to check this year. Write down who w
 
 **[Try a starting check and a missed goal](analysis/guides/2027-28-start/solo-starting-check-and-missed-goal.md).** Practice as a Board member, teacher, and secretary.
 
+**[Run a Board meeting with the forms](analysis/guides/2027-28-start/board-meeting-with-codex.md#run-a-meeting-with-the-forms).** Bring the packet, fill out the scorecard, and save what comes next in the tracker. Try the filled handoff before using your own goal.
+
 **[Use Codex during a Board meeting](analysis/guides/2027-28-start/board-meeting-with-codex.md).** Open the playbook, bring a public agenda item, and ask for one question at a time.
 
 [Practice one skill for your role](analysis/guides/2027-28-start/practice-each-role.md).
