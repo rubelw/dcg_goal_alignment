@@ -13,6 +13,8 @@
 
 ## Board evidence for the three approved superintendent goals
 
+[See the Board follow-through table for all three goals and W01–W06](dcg-superintendent-board-follow-through.md).
+
 [Use this evidence in the proposed December workshop packet](dcg-december-2026-proposed-workshop-packet.md).
 
 **Packet check through November 23, 2026.** The October 26 minutes record a review of the proposed goals and a question about how the Board would measure them. The November 23 minutes, new business item l, record unanimous approval. The approved attachment sets the work for 2026–27. Most fall reports reviewed here were prepared before or for the approval meeting, so they show starting conditions or work underway. [October minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33184&T=1) · [November approved goals, pp. 1–4](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=632711&MID=33620) · [November minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620&T=1)
