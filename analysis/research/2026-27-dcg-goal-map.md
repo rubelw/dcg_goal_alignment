@@ -13,6 +13,8 @@
 
 ## Approved superintendent goals and the next Board check
 
+[See the Board follow-through table for all three goals and W01–W06](dcg-superintendent-board-follow-through.md).
+
 [Use this evidence in the proposed December workshop packet](dcg-december-2026-proposed-workshop-packet.md).
 
 The Board unanimously approved all three goals on November 23, 2026 (new business item l). The reports below show work underway or starting conditions. Follow the [packet audit](2026-27-dcg-plan-record-check.md#board-evidence-for-the-three-approved-superintendent-goals) for source links, related votes, and missing evidence. [Approved goals](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=632711&MID=33620) · [November minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620&T=1)

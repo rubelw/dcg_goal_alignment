@@ -50,6 +50,8 @@
 
 ## Follow-up tracker
 
+[See the Board follow-through table for all three goals and W01–W06](dcg-superintendent-board-follow-through.md).
+
 All rows start **Proposed**. Use the [December 14 side-by-side check](#december-14-side-by-side-check) to record what the packet and minutes show. After the workshop, the secretary adds the meeting reference and actual direction. Close a row when the named evidence answers the question. If only part comes back, record what arrived and leave the rest open with a new check date.
 
 | ID | Proposed owner | Proposed due | Evidence to bring and how it will be used | Status / decision record |
