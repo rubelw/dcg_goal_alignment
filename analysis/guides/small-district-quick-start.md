@@ -6,6 +6,8 @@
 2. **Plan the work.** The superintendent names who will lead the work and what help they need. One staff member can do several jobs. Use a learning check staff already give if it fits the goal.
 3. **Check and hand off.** Bring the same page to regular Board reviews. Use its progress row as the [one-page Board scorecard](2027-28-start/board-packet-forms.md#one-page-board-scorecard) and its follow-up row in the [annual tracker](../examples/board-calendar/annual-cycle-tracker.md#copyable-cycle-record). Keep one current copy of each row. Link to official minutes for decisions. When someone joins the Board, open those same records with them. [Board handoff checklist](2027-28-start/board-learning-check.md#hand-off-a-goal-to-a-new-member).
 
+If the plan changes pay, hours, or duties, add one line to the tracker to show who checks it and what staff can do now. [Copy the staffing check and see a fictional example](../../reference/iowa-teacher-bargaining.md#fictional-example--check-staffing-before-making-a-promise).
+
 ## Blank one-page plan
 
 Copy this page for your focus goal. Add a progress row at each check. Close an open item when you have the evidence, or record who will bring it next and when. Share group results. Keep individual records in the district’s approved system.

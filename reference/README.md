@@ -11,3 +11,5 @@
 - [2026–27 student handbook and goal-guide updates](../analysis/research/2026-27-dcg-student-handbook-review.md).
 
 [Choose your role](../README.md#choose-your-role)
+
+- [Iowa teacher bargaining and goal planning](iowa-teacher-bargaining.md) · Iowa Code references and a fictional staffing check.
