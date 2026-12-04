@@ -12,7 +12,7 @@
 >
 > **After the meeting.** Give the president and superintendent the closeout and keep next-year work in the tracker.
 
-**Goal and evidence check.** Use the version in effect to mark each goal met, missed, or unverified. Carry missing evidence into July with an owner and date. [Use the change and evidence rows](../annual-cycle-tracker.md#record-goal-changes-and-evidence).
+**Goal and evidence check.** Use the version in effect to mark each goal met, missed, or unverified. Carry missing evidence into July with an owner and date. [Use the change and evidence rows](../annual-cycle-tracker.md#record-goal-changes-and-evidence). [See the continued fictional high school walkthrough](../goal-change-year-end-example.md#december-through-the-may-milestone-and-june-closeout).
 
 ## Session handoff and preparation
 
