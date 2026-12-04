@@ -10,6 +10,8 @@ Try the [solo goal-version test](../../examples/board-calendar/goal-change-year-
 
 Try the [solo follow-up test](../../examples/board-calendar/goal-change-year-end-example.md#solo-follow-up-test) when evidence arrives in parts.
 
+Try the [solo target-confirmation test](../../examples/board-calendar/goal-change-year-end-example.md#solo-target-confirmation-test) when a report includes a proposed target.
+
 ## Copy this checklist
 
 **Meeting date and item:** ___ · **Goal ID and version:** ___ · **Packet page or section:** ___
