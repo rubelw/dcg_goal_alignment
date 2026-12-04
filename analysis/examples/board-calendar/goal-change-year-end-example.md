@@ -112,3 +112,35 @@ The weekly check shows how consistently staff record follow-up. It gives staff a
 | DEMO-BEH-01 | October 22, 2029 Board progress report | 26 of 32 referrals had both follow-up fields. Staff are using a shared log. | **Open.** Bring the next four-week count, a summary of missing entries, and the status of the proposed target. | High school principal | November 19, 2029 | Superintendent, who reports to the Board November 26, 2029 |
 
 [Copy a tracker row](annual-cycle-tracker.md#copyable-cycle-record) · [October packet](10-october/README.md)
+
+## November 26 Board review
+
+**Fictional continuation.** This walkthrough follows the 2029–30 school year. The milestone is the May 17, 2030 school goal, with the result reported in June. All new dates, decisions, and figures below are fictional.
+
+- **November 9 · Target confirmed.** The principal and superintendent confirm version **v3**, effective that day under the example’s staff decision process. The high school will raise its Tier 1 inventory score from **70 to 80 out of 100 by May 17, 2030**. The behavior support lead will bring the dated fall and spring inventories and scoring notes. The secretary links this staff decision in the tracker.
+- **November 19 · Principal’s evidence.** In the next four-week check, **31 of 36** referrals requiring follow-up had a next action and completion date recorded, compared with **26 of 32** in October. Five records lacked at least one field. Count each eligible referral once. These are documentation counts from two different groups of referrals.
+- **November 26 · Superintendent’s report.** “The school confirmed the 80-point target. Staff are recording both follow-up fields more often. We’ll check whether the shared log is helping teams close the gaps. The May inventory will tell us whether we met the school goal.” The Board receives the report without a motion or vote.
+
+| ID | Session and date | Incoming evidence or decision | Output and status | Named owner | Due date | Recipient or next session |
+| --- | --- | --- | --- | --- | --- | --- |
+| DEMO-BEH-01 | November 26, 2029 Board report | November 9 staff confirmation of v3, effective that day | **Closed.** Target, authority, measure, and year-end evidence recorded. | Principal, with superintendent confirmation | November 9 · delivered | Superintendent and district goal record |
+| DEMO-BEH-01 | November 26, 2029 Board report | November 19 packet with 31 of 36 and the confirmed target | **Closed.** Superintendent reported both items. | Principal | November 19 · delivered | Superintendent and November 26 Board review |
+| DEMO-BEH-01 | November 26, 2029 Board report | Five referral records lacked a next action or completion date. | **Open.** Bring the next four-week count and explain any remaining gaps. | Principal | December 14, 2029 | Superintendent’s December staff check |
+
+## December through the May milestone and June closeout
+
+The referral checks use the same rule each time. Count each referral requiring follow-up once and count it as complete only if both fields were recorded by the check. The counts cover different periods. They guide staff work. The schoolwide Tier 1 inventory is the year-end measure.
+
+| When and what kind of review | Evidence and response | What the secretary or staff tracker shows next |
+| --- | --- | --- |
+| **December 14, 2029 · Staff check** | Principal sends **32 of 36** complete records. Four lack both fields or one of them. Each team names a person to check entries before the weekly review. | **Close** the November request. **Open** the winter inventory check. Behavior support lead brings the score sheet to the superintendent by January 18. |
+| **January 22, 2030 · Board progress report** | The January 18 inventory is **74 of 100** against a fictional winter checkpoint of **75**. The superintendent reports the missed check. The principal schedules a brief refresher and assigns backup coverage for office follow-up. The May target stays at **80**. | **Close** the winter evidence request. **Open** a check on the staff response. Principal brings the next count and coverage record to the superintendent by February 15. |
+| **February 15, 2030 · Staff check** | **29 of 32** records are complete. The principal confirms backup coverage and checks the three gaps with team leads. | **Close** the February request. Principal brings another four-week count and list of recurring gaps by March 15. |
+| **March 15, 2030 · Staff check** | **33 of 36** records are complete. Most of the remaining gaps are completion dates. Staff add a reminder to the shared log. | **Close** the March request. Principal checks the reminder and brings the April count by April 19. |
+| **April 22, 2030 · Board progress report** | The April 19 check shows **35 of 37** complete. Superintendent reports what staff changed and reminds the Board that the May inventory will settle the goal. | **Close** the April request. Behavior support lead brings the dated spring inventory and scoring notes by May 17. |
+| **May 17, 2030 · School milestone check** | The high school scores **81 of 100** using the same Tier 1 section, school scope, and scoring rules as September. Increase: **81 − 70 = 11 points**, against the **10-point** goal. | **Close** the inventory collection item. Superintendent brings the verified comparison to the Board on June 24. |
+| **June 24, 2030 · Board year-end report** | Superintendent reports **v3 met**. The winter check remains recorded as missed. The principal will keep the shared lesson and weekly sign-off and check whether the practices hold through the fall. The Board hears the report without a vote. | **Close** the 2029–30 report. **Carry forward** a new fall check. Principal brings the next inventory and proposed 2030–31 measure and target to the superintendent by **September 16, 2030**. The superintendent includes it in the next scheduled fall Board review. |
+
+**Read-back for the next handoff.** The secretary points to the September and May inventory sheets and the June report. The incoming member can say what the school met, what staff changed after January, and who brings the next score. The May 2029 result of 74 stays with v2. The May 2030 result of 81 belongs to v3.
+
+[November packet](11-november/README.md) · [June packet](06-june/README.md) · [Copy the tracker](annual-cycle-tracker.md#copyable-cycle-record)
