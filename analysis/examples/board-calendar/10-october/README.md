@@ -10,7 +10,7 @@
 >
 > **After the meeting.** Add an owner and due date and give the request to the superintendent.
 
-**Goal and evidence check.** Check who was counted and whether the starting number or fall result is ready. Give missing evidence an owner and date. [Use the change and evidence rows](../annual-cycle-tracker.md#record-goal-changes-and-evidence).
+**Goal and evidence check.** Check who was counted and whether the starting number or fall result is ready. Give missing evidence an owner and date. [Use the change and evidence rows](../annual-cycle-tracker.md#record-goal-changes-and-evidence). [See the fictional October evidence and tracker closeout](../goal-change-year-end-example.md#october-22-board-review).
 
 ## Session handoff and preparation
 

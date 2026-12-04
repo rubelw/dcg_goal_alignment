@@ -82,3 +82,33 @@ The secretary adds the rows below to the [annual tracker](annual-cycle-tracker.m
 **Check your work.** The June result stays **met**. The fall score is a new starting number. The secretary closes the June request when the Board receives the promised evidence and keeps the October follow-up open.
 
 [September packet](09-september/README.md) · [Back to the small-district quick start](../../guides/small-district-quick-start.md)
+
+## October 22 Board review
+
+**Fictional continuation.** The high school principal sends the fall evidence and proposed target to the superintendent on October 15, 2029. The Board hears the update on October 22 as a progress item. No motion or vote is requested.
+
+### October 15 · What the principal brings
+
+| Evidence | What it shows |
+| --- | --- |
+| Four weekly office follow-up checks, September 21 through October 12 | **26 of 32** office referrals that called for follow-up had both a next action and a completion date recorded by the weekly check. Six lacked one or both fields. Count each referral once. |
+| Principal’s response | Use the same two fields in every team’s log. Keep checking them weekly. Bring the next four-week group count and a summary of missing entries. |
+| Proposed 2029–30 school goal · DEMO-BEH-01 | Raise the high school Tier 1 inventory score from **70 of 100** in September to **80 of 100** by **May 17, 2030**, using the same Tier 1 section and scoring rules. The behavior support lead will bring the fall and spring score sheets and scoring notes. |
+
+The weekly check shows how consistently staff record follow-up. It gives staff an early sign of what to fix. The Tier 1 inventory measures the schoolwide system and will settle the proposed year-end goal. The principal and superintendent still need to confirm the proposed target through the district’s process for school goals.
+
+### October 22 · What the superintendent reports
+
+> The principal delivered the October packet on time. Staff recorded both follow-up fields for 26 of 32 referrals. The school will use the same two fields across teams and check them weekly. The proposed spring Tier 1 target is 80 of 100 from a fall starting score of 70. We will confirm the school target and bring the next group result to the November 26 Board review.
+
+**New member’s check.** “What will the November count tell us, and what will the spring inventory tell us?” The president reads back the next report date. The secretary records the target as **proposed** and the report as received.
+
+### What the secretary saves in October
+
+| ID | Session and date | Incoming evidence or decision | Output and status | Named owner | Due date | Recipient or next session |
+| --- | --- | --- | --- | --- | --- | --- |
+| DEMO-BEH-01 | October 22, 2029 Board progress report | Principal delivered the four-week group result and proposed 80 of 100 target on October 15. | **September follow-up closed.** The superintendent reported both items to the Board. The June follow-up stays closed. | High school principal | October 15, 2029 · delivered | Superintendent and October 22 Board review |
+| DEMO-BEH-01 | October 22, 2029 Board progress report | The proposed spring target is pending school-level confirmation. | **Open.** Confirm the target and record who agreed, the effective date, and what evidence will settle it. | High school principal, with superintendent confirmation | November 9, 2029 | Superintendent and district goal record |
+| DEMO-BEH-01 | October 22, 2029 Board progress report | 26 of 32 referrals had both follow-up fields. Staff are using a shared log. | **Open.** Bring the next four-week count, a summary of missing entries, and the status of the proposed target. | High school principal | November 19, 2029 | Superintendent, who reports to the Board November 26, 2029 |
+
+[Copy a tracker row](annual-cycle-tracker.md#copyable-cycle-record) · [October packet](10-october/README.md)
