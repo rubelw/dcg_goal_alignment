@@ -22,6 +22,8 @@ When staff change the work, mark it **work change** and record who decided. If t
 | --- | --- | --- | --- | --- | --- |
 | | | | | | |
 
+If a result comes from a different group or tool, record why it cannot settle this goal and link the evidence that would. Keep the result with its own goal ID. When a public record gives no owner or due date, mark the field as unconfirmed and label any suggested follow-up. [See a filled tracker](../../guides/2027-28-start/public-dcg-wrong-match-test.md#filled-tracker).
+
 At year-end record **met**, **missed**, or **unverified** against the version in effect. Use the [scorecard companion row](../../guides/2027-28-start/board-packet-forms.md#record-the-goal-version-and-evidence) to bring the result and next check to the Board. [Follow a filled midyear change and June review](goal-change-year-end-example.md).
 
 ## When the class target waits for a starting check

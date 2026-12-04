@@ -2,6 +2,8 @@
 
 **Independent solo replay · December 4, 2026.** One districtwide goal from public records. The replay uses its own ID. No district participants. **Codex desktop save and resume remains unverified.**
 
+[Compare this districtwide goal with the high school goal](public-dcg-wrong-match-test.md#filled-scorecard).
+
 ## Filled checklist
 
 - [x] **Packet.** June 23, 2025, item h, 2025–2026 School Year District and Building Goals. Page 2 of the goal attachment sets the district behavior-support target. The wording and year-end recording evidence below come from the repository’s prior source review. [June agenda](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=22158) · [Goal attachment](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=440978&MID=22158) · [Prior audit](../../research/2026-27-dcg-plan-record-check.md#the-202526-goals-were-approved-june-23-2025)
