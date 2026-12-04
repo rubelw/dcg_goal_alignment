@@ -14,7 +14,9 @@ def build(out):
     out.mkdir(parents=True)
     policy_dir = ROOT / "policies"
     snapshot = policy_dir / "snapshot"
+    verified_manual = policy_dir / "verified" / "manual-2026-12-04"
     policy_copies = sorted(p for p in snapshot.glob("*.md") if p.name != "README.md")
+    verified_copies = sorted(verified_manual.glob("*.md"))
     docs = [ROOT / "README.md", ROOT / "CONTRIBUTING.md", ROOT / "sources/README.md",
             *sorted((ROOT / "analysis").rglob("*.md")),
             *sorted(p for folder in ("roles", "annual-cycle", "forms", "examples", "reference")
@@ -70,6 +72,12 @@ def build(out):
 
     for doc in docs:
         text = doc.read_text()
+        if doc in verified_copies:
+            if re.search(r"[\w.+-]+@dcgschools\.com", text, re.I):
+                text = (text.split("## Text displayed by Simbli", 1)[0].split("[Official inline PDF", 1)[0].rstrip()
+                        + "\n\nUse the official revision linked above for the transcript and any exhibits.\n")
+            text = re.sub(r"(?m)^\[Official inline PDF saved locally\]\(pdf/[^)]+\)$",
+                          "Open the official revision above to view the inline PDF.", text)
         if doc.name == "README.md" and doc.parent == ROOT:
             text = text.replace("# DCG school goals\n", "# DCG school goals\n\n**Community review draft.** The DCG goal-alignment project maintains this guide. It is separate from official district publications. The meetings, votes and future results are practice examples.\n", 1)
         text = re.sub(r"\[([^\[\]\n]+)\]\(([^)]+)\)", lambda m: adapt(doc, m), text)
