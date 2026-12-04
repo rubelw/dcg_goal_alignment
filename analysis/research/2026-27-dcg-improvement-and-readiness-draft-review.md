@@ -1,5 +1,7 @@
 # What the 2026–27 DCG planning drafts add
 
+[See the December 4 check of official minutes and fall reports](2026-27-dcg-plan-record-check.md).
+
 [See how the 2026–27 DCG draft goals fit](2026-27-dcg-goal-map.md). Check the plan status, school assignments and evidence before using a goal in live work.
 
 Reviewed December 2, 2026. Independent review of two district drafts supplied by the user. The [July 16, 2026 Board packet](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=31376) is a lead for checking official action. The final versions, minutes, and disposition of each item remain unverified.
