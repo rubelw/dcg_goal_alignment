@@ -52,9 +52,9 @@ These are saved PDF copies of public-facing agendas, minutes, and selected Board
 | [2026-10-26](2026-10-26/) | 16 |
 | [2026-11-23](2026-11-23/) | 14 |
 
-497 PDFs from 47 meeting folders. Earlier source snapshot: OSSS commit `5a2974d081dbec0c899fd4070e5cec1639d12c5b`. The June–November 2026 batches came from local downloads arranged by meeting agenda timestamp.
+497 PDFs from 47 meeting folders. The June–November 2026 batches came from local downloads arranged by meeting agenda timestamp.
 
-The archive was screened by file type, document title, searchable text, and embedded files. This pass adds policy attachments, department reports, aggregate enrollment reports, budget comparisons, and other meeting documents. The first table tracks files still local in the earlier OSSS snapshot.
+The archive was screened by file type, document title, searchable text, and embedded files. This pass adds policy attachments, department reports, aggregate enrollment reports, budget comparisons, and other meeting documents. The table below summarizes files excluded from the public archive.
 
 | Reason still local | Files |
 | --- | --- |
