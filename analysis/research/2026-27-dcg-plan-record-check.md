@@ -38,6 +38,18 @@ For an on-track judgment, first confirm the final goal and the target or evidenc
 - **Effect on the three proposed high school goals.** The agreement adds evidence about transition services. The attachment and consent vote do not establish adoption, revision, or progress for unit learning checks, the Tier 1 behavior inventory target of 50, or the weekly acknowledgment target of 100% of staff. All three remain **unverified**. The evidence needed for each is listed above.
 
 
+### Fictional examples of stronger student goals
+
+**Practice only.** The left column summarizes the proposed DCG actions from the July draft. The starting numbers, targets, and check dates in the other columns are fictional. The examples leave the status of all three DCG goals **unverified**.
+
+| Proposed DCG action or staff check | Fictional student outcome and starting number | Fictional target | Fictional check dates and evidence |
+| --- | --- | --- | --- |
+| Teacher teams and teachers who teach a course alone report learning checks for each unit and use the results to adjust teaching. | **Grade 9 reading.** In September 2026, **60 of 100 students (60%)** used evidence from a text to support a claim on a common task. | **75%** meet the same skill standard by May 14, 2027. | **January 22 and May 14, 2027.** Teachers use comparable tasks and the same scoring guide. The principal reports how many students met the mark and how many completed the task. |
+| Reach at least 50 on the Tier 1 behavior inventory. | **Time in class.** In fall 2026, **24 of 400 students (6%)** had two or more behavior referrals that took them out of class during an eight-week period. | **4% or fewer** have two or more such referrals in the spring eight-week period ending May 14, 2027. | **January 22 and May 14, 2027.** The school compares equal eight-week periods using the same referral definition and enrollment rule. The principal reports the count and rate, alongside the separate inventory score. |
+| Have 100% of staff log at least one student acknowledgment each week. | **Students feel noticed.** In September 2026, **210 of 300 survey respondents (70%)** agreed that adults at school notice when they do something well. | **80%** of respondents agree by May 14, 2027. | **January 22 and May 14, 2027.** The school asks the same anonymous question and reports how many students agreed, how many answered, and how many were invited. Staff review weekly logs separately to see which students the practice reaches. |
+
+The principal uses both checks at each review. One shows whether staff did the work. The other shows what changed for students. Use verified school figures and a confirmed measure before setting a live target.
+
 ### Next public packet checks
 
 | Scheduled meeting | Posting status at December 4, 2026 | What to check when posted |
