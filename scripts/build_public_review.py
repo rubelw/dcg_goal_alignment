@@ -48,7 +48,7 @@ def build(out):
         "grades-5-8-career-cte-source-audit.csv", "k8-language-proficiency-source-audit.csv")]
     tracker_dir = ROOT / "analysis/examples/goal-tracker"
     tracker = [tracker_dir / "index.html", tracker_dir / "tracker.js"]
-    assets = [ROOT / "sources/dcg/board_meetings/2026-05-18-agenda.pdf", *diagram_files, assistant, *simulation_files, *curriculum_maps, *tracker]
+    assets = [ROOT / "sources/dcg/board_meetings/public_packets/2026-05-18/regular meeting/Regular Meeting agenda 20260518.pdf", *diagram_files, assistant, *simulation_files, *curriculum_maps, *tracker]
     included = set(docs + assets + policy_copies)
 
     def adapt(doc, match):
