@@ -26,26 +26,36 @@ These are saved PDF copies of public-facing agendas, minutes, and selected Board
 | [2025-4-15](2025-4-15/) | 2 |
 | [2025-4-28](2025-4-28/) | 2 |
 | [2025-5-12](2025-5-12/) | 2 |
-| [2025-5-19](2025-5-19/) | 2 |
+| [2025-5-19](2025-5-19/) | 8 |
 | [2025-6-10](2025-6-10/) | 3 |
-| [2025-6-23](2025-6-23/) | 4 |
+| [2025-6-23](2025-6-23/) | 12 |
 | [2025-7-21](2025-7-21/) | 2 |
 | [2025-8-12](2025-8-12/) | 2 |
-| [2025-8-25](2025-8-25/) | 2 |
-| [2025-9-22](2025-9-22/) | 3 |
+| [2025-8-25](2025-8-25/) | 10 |
+| [2025-9-22](2025-9-22/) | 34 |
 | [2025-10-20](2025-10-20/) | 1 |
-| [2025-10-27](2025-10-27/) | 3 |
-| [2025-11-24](2025-11-24/) | 5 |
-| [2025-12-17](2025-12-17/) | 4 |
-| [2026-2-23](2026-2-23/) | 1 |
-| [2026-3-2](2026-3-2/) | 3 |
+| [2025-10-27](2025-10-27/) | 38 |
+| [2025-11-24](2025-11-24/) | 19 |
+| [2025-12-17](2025-12-17/) | 23 |
+| [2026-2-23](2026-2-23/) | 48 |
+| [2026-3-2](2026-3-2/) | 5 |
 | [2026-3-23](2026-3-23/) | 1 |
-| [2026-03-30](2026-03-30/) | 1 |
-| [2026-04-47](2026-04-47/) | 6 |
-| [2026-05-18](2026-05-18/) | 9 |
+| [2026-03-30](2026-03-30/) | 21 |
+| [2026-04-47](2026-04-47/) | 43 |
+| [2026-05-18](2026-05-18/) | 65 |
 
-102 PDFs from 39 meeting folders. Source snapshot: OSSS commit `5a2974d081dbec0c899fd4070e5cec1639d12c5b`, folder `additional_llm_data/school_board/DCG-SchoolBoard`.
+385 PDFs from 39 meeting folders. Source snapshot: OSSS commit `5a2974d081dbec0c899fd4070e5cec1639d12c5b`, folder `additional_llm_data/school_board/DCG-SchoolBoard`.
 
-The working archive also holds contracts, personnel and student-related material, nested archives, and other files outside this public set. Use the [official meeting archive](https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031143) for meeting records and supporting attachments.
+The archive was screened by file type, document title, searchable text, and embedded files. This pass adds policy attachments, department reports, aggregate enrollment reports, budget comparisons, and other meeting documents. The table below accounts for files still in the local working archive.
+
+| Reason still local | Files |
+| --- | --- |
+| Content flag | 34 |
+| Document type or redistribution unclear | 140 |
+| Other format | 48 |
+| Restricted topic or personal/transactional material | 191 |
+| Unreadable or image-only | 42 |
+
+Use the [official meeting archive](https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031143) for meeting records and supporting attachments.
 
 [Back to public sources](../../../README.md)
