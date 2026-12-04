@@ -108,6 +108,16 @@ Iowa says the 2026 achievement levels start a new baseline. Iowa also says stude
 
 The latest regular Board record located was November 23. The district lists December 14 as the next regular meeting, after this check. [October workshop minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33630&T=1) · [November assessment update](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620) · [DCG Board calendar](https://dcgschools.com/school-board/).
 
+## Closeout of the high school results review
+
+**Review closed December 4, 2026.** All three 2025–26 high school results remain **unverified** in the public records reviewed. A future public report could update the finding if it shows the evidence below.
+
+| Result | Status | Future public report that could resolve it |
+| --- | --- | --- |
+| English language arts and math growth | Unverified | An Iowa growth release or DCG Board assessment report with comparable high school growth results for both subjects by grade and student group, using the measure tied to the goal. |
+| 20-point Tier 1 behavior support gain | Unverified | A DCG school improvement or behavior support report with the high school’s September 2025 and May 2026 Tier 1 Tiered Fidelity Inventory scores on the same scale. |
+| 100% teacher collaboration | Unverified | A high school year-end or professional learning report with the total number of eligible teachers and the number covered by agendas that show student evidence, targeted actions, and a link to the teacher-team questions. Aggregate counts are sufficient. |
+
 ## What this confirms about oversight
 
 DCG reported school improvement and career pathways work to the Board. The November minutes also record questions about the superintendent goal-setting process. The public entries reviewed do not show a full trail from final district targets to a progress report with starting numbers, latest results, and dated Board follow-up. This is a gap in the reviewed record. A separate vote, final plan, or report could establish what happened elsewhere. The December 14 meeting listed on the district calendar follows this review’s cutoff.
