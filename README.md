@@ -4,6 +4,8 @@ Set goals for the next few years. Pick what to check this year. Write down who w
 
 **Independent practice guide.** This project has no affiliation with Dallas Center–Grimes Community School District. Practice meetings, votes, and results are fictional. Use your district’s rules and verified numbers for real decisions.
 
+[Public source records](sources/README.md) includes official agendas, minutes, and plan links.
+
 ## Start here
 
 **[Start here if your team is small](analysis/guides/small-district-quick-start.md).** Use one page to plan, check progress, and show new Board members what comes next. [Blank plan](analysis/guides/small-district-quick-start.md#blank-one-page-plan) · [Filled example](analysis/guides/small-district-quick-start.md#filled-fictional-example).

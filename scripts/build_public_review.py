@@ -15,7 +15,7 @@ def build(out):
     policy_dir = ROOT / "policies"
     snapshot = policy_dir / "snapshot"
     policy_copies = sorted(p for p in snapshot.glob("*.md") if p.name != "README.md")
-    docs = [ROOT / "README.md", ROOT / "CONTRIBUTING.md",
+    docs = [ROOT / "README.md", ROOT / "CONTRIBUTING.md", ROOT / "sources/README.md",
             *sorted((ROOT / "analysis").rglob("*.md")),
             *sorted(p for folder in ("roles", "annual-cycle", "forms", "examples", "reference")
                     for p in (ROOT / folder).rglob("*.md")),
@@ -48,7 +48,7 @@ def build(out):
         "grades-5-8-career-cte-source-audit.csv", "k8-language-proficiency-source-audit.csv")]
     tracker_dir = ROOT / "analysis/examples/goal-tracker"
     tracker = [tracker_dir / "index.html", tracker_dir / "tracker.js"]
-    assets = [*diagram_files, assistant, *simulation_files, *curriculum_maps, *tracker]
+    assets = [ROOT / "sources/dcg/board_meetings/2026-05-18-agenda.pdf", *diagram_files, assistant, *simulation_files, *curriculum_maps, *tracker]
     included = set(docs + assets + policy_copies)
 
     def adapt(doc, match):
