@@ -67,7 +67,7 @@ All rows start **Proposed**. Use the [December 14 side-by-side check](#december-
 
 ## December 14 side-by-side check
 
-**December 4, 2026 precheck.** DCG lists December 14 as a tentative meeting date. The December agenda, attachments, and minutes were not available in the sources reviewed. The district's agenda index did not render in the web check. All six items remain **open**, with their proposed owners and dates in the tracker above. [DCG calendar](https://dcgschools.com/school-board/) · [Official agenda and minutes index](https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031143)
+**December 4, 2026 precheck.** DCG lists December 14 as a tentative meeting date. The December agenda, attachments, and minutes were not available in the sources reviewed. The public web check could not read the meeting listing inside the official index. A search for the December 14 meeting did not surface a packet, and the saved archive has no December 14 meeting files. All six items remain **open**, with their proposed owners and dates in the tracker above. [DCG calendar](https://dcgschools.com/school-board/) · [Official agenda and minutes index](https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031143)
 
 | ID | Starting record | Compare with the December packet | Confirm in the minutes | December disposition |
 | --- | --- | --- | --- | --- |

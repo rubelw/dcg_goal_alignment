@@ -33,6 +33,8 @@
 
 The July 16 and November 23 Simbli minutes pages, June plan link, June recording and 2026 high school state profile could not be reopened with the public web tool during this pass. The table identifies findings carried forward from the earlier reviews. The check used saved packets and public sources only.
 
+A December 4 precheck found no December 14 packet in the saved archive or public search. The meeting is still listed as tentative. W01–W06 remain open pending the packet and minutes. [December side-by-side check](dcg-december-2026-proposed-workshop-packet.md#december-14-side-by-side-check).
+
 ## What to carry into the next review
 
 1. **Track changes to a goal.** Keep the old wording, the new wording, the date and the reason. At year-end, report what the evidence says for the version in effect.
