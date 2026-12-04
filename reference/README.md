@@ -13,3 +13,5 @@
 [Choose your role](../README.md#choose-your-role)
 
 - [Iowa teacher bargaining and goal planning](iowa-teacher-bargaining.md) · Iowa Code references and a fictional staffing check.
+
+- [Iowa Standards for School Leaders](iowa-standards-for-school-leaders.pdf) · Official Iowa Department of Education PDF retrieved December 4, 2026. The standards took effect July 1, 2021. [Official PDF](https://educate.iowa.gov/media/7348/download) · [State evaluation guidance](https://educate.iowa.gov/pk-12/educator-quality/administrators) · [Proposed DCG goal map](../analysis/research/dcg-superintendent-leadership-standards-map.md).

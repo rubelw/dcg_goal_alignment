@@ -15,3 +15,5 @@ Copy these alongside the goal card. [evaluation and Board feedback record](../an
 [Choose your role](../README.md#choose-your-role) · [See completed examples](../examples/README.md)
 
 [Copy the four student handbook checks](../analysis/research/2026-27-dcg-student-handbook-review.md#copy-the-checks-and-try-them).
+
+- [Administrator professional development plan](administrator-professional-development-plan.md) · Blank form and fictional example.
