@@ -43,10 +43,18 @@ These are saved PDF copies of public-facing agendas, minutes, and selected Board
 | [2026-03-30](2026-03-30/) | 21 |
 | [2026-04-47](2026-04-47/) | 43 |
 | [2026-05-18](2026-05-18/) | 65 |
+| [2026-06-22](2026-06-22/) | 32 |
+| [2026-07-01](2026-07-01/) | 3 |
+| [2026-07-16](2026-07-16/) | 15 |
+| [2026-08-12](2026-08-12/) | 2 |
+| [2026-08-24](2026-08-24/) | 11 |
+| [2026-09-28](2026-09-28/) | 19 |
+| [2026-10-26](2026-10-26/) | 16 |
+| [2026-11-23](2026-11-23/) | 14 |
 
-385 PDFs from 39 meeting folders. Source snapshot: OSSS commit `5a2974d081dbec0c899fd4070e5cec1639d12c5b`, folder `additional_llm_data/school_board/DCG-SchoolBoard`.
+497 PDFs from 47 meeting folders. Earlier source snapshot: OSSS commit `5a2974d081dbec0c899fd4070e5cec1639d12c5b`. The June–November 2026 batches came from local downloads arranged by meeting agenda timestamp.
 
-The archive was screened by file type, document title, searchable text, and embedded files. This pass adds policy attachments, department reports, aggregate enrollment reports, budget comparisons, and other meeting documents. The table below accounts for files still in the local working archive.
+The archive was screened by file type, document title, searchable text, and embedded files. This pass adds policy attachments, department reports, aggregate enrollment reports, budget comparisons, and other meeting documents. The first table tracks files still local in the earlier OSSS snapshot.
 
 | Reason still local | Files |
 | --- | --- |
@@ -59,3 +67,15 @@ The archive was screened by file type, document title, searchable text, and embe
 Use the [official meeting archive](https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031143) for meeting records and supporting attachments.
 
 [Back to public sources](../../../README.md)
+
+## June through November 2026 additions
+
+112 of 316 files in the eight cleaned meeting batches are published here. The rest remain in the local archive.
+
+| Reason still local | Files |
+| --- | --- |
+| Document identity or redistribution needs review | 72 |
+| Other format or embedded media needs review | 6 |
+| Potential personal, security, or transactional material | 108 |
+| Text flagged for further review | 3 |
+| Unreadable or image-only PDF | 15 |
