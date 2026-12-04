@@ -20,6 +20,8 @@ Use the existing tracker. Give each row the same goal ID. Keep the starting numb
 
 When staff change the work, mark it **work change** and record who decided. If the goal itself changes, keep the old wording and record the new wording, reason, approval or proposal status, and effective date. Link the official action when the Board changes an adopted goal. Use the district’s own authority and approval process for staff-owned goals. A proposed goal version waits for the applicable decision before it takes effect.
 
+Keep the proposal row as it was recorded. When the authorized decision-maker confirms it, add a dated row with the decision source and effective date. A later Board progress report can point to that decision. [Try the solo target-confirmation test](goal-change-year-end-example.md#solo-target-confirmation-test).
+
 | Goal ID and record date | Version and change type or check | Old and new wording or result and who counted | Why, who decided, and decision or evidence link | Owner, due date, and what they will bring | Status |
 | --- | --- | --- | --- | --- | --- |
 | | | | | | |

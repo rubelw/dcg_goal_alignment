@@ -163,6 +163,18 @@ The weekly check shows how consistently staff record follow-up. It gives staff a
 | DEMO-BEH-01 | November 26, 2029 Board report | November 19 packet with 31 of 36 and the confirmed target | **Closed.** Superintendent reported both items. | Principal | November 19 · delivered | Superintendent and November 26 Board review |
 | DEMO-BEH-01 | November 26, 2029 Board report | Five referral records lacked a next action or completion date. | **Open.** Bring the next four-week count and explain any remaining gaps. | Principal | December 14, 2029 | Superintendent’s December staff check |
 
+## Solo target-confirmation test
+
+**Fictional practice · Tested December 4, 2026.** Start with the [October tracker](#what-the-secretary-saves-in-october). Copy the proposal into a [blank tracker](annual-cycle-tracker.md#record-goal-changes-and-evidence). Leave the November record closed. Try marking the proposal confirmed using only the October Board report. The report says confirmation is still pending, so keep the proposal open. Then open the [November evidence](#november-26-board-review), add a dated confirmation row, and check what staff owe next. **Codex desktop save and resume remains unverified.**
+
+| Goal ID and record date | Version and change type or check | Old and new wording or result and who counted | Why, who decided, and decision or evidence link | Owner, due date, and what they will bring | Status |
+| --- | --- | --- | --- | --- | --- |
+| DEMO-BEH-01 · October 22, 2029 | Proposal received October 15 · Board progress report | Proposed high school Tier 1 inventory target of 80 of 100 by May 17, 2030, from a fall score of 70. | [October tracker](#what-the-secretary-saves-in-october). The superintendent reported the proposal to the Board. Staff confirmation was still pending. | High school principal, with superintendent confirmation · November 9, 2029 · Record the target, effective date, and evidence to use. | **Proposed at this date.** Confirmation open. |
+| DEMO-BEH-01 · November 9, 2029 | v3 · Staff confirmation effective that day | Same measure and figures. Target is now 80 of 100 by May 17, 2030, from 70 of 100. | [November 9 staff confirmation](#november-26-board-review). The principal and superintendent confirmed the school goal. | Behavior support lead · May 17, 2030 · Bring dated fall and spring Tier 1 inventories and scoring notes. | **Confirmed.** October confirmation task closed. Spring result pending. |
+| DEMO-BEH-01 · November 26, 2029 | v3 · Board progress report | November 19 staff check found both follow-up fields in 31 of 36 eligible referrals. This count measures recordkeeping. The spring inventory will settle v3. | [November report and tracker](#november-26-board-review). The superintendent reported the staff decision and the check. The Board received the report without a motion or vote. | High school principal · December 14, 2029 · Bring the next four-week count and explain remaining gaps to the superintendent. | **November report delivered.** December staff follow-up open. |
+
+**Reopen check passed.** The tracker dates the proposal, the staff decision that made v3 effective, and the later Board report. It keeps the October proposal as history. The November referral count supports a staff follow-up, while the spring inventory remains due to judge the goal.
+
 ## December through the May milestone and June closeout
 
 The referral checks use the same rule each time. Count each referral requiring follow-up once and count it as complete only if both fields were recorded by the check. The counts cover different periods. They guide staff work. The schoolwide Tier 1 inventory is the year-end measure.
