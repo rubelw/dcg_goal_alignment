@@ -50,7 +50,7 @@
 
 ## Follow-up tracker
 
-All rows start **Proposed**. After the workshop, the secretary adds the meeting reference and actual direction. Close a row when the named evidence answers the question. If only part comes back, record what arrived and leave the rest open with a new check date.
+All rows start **Proposed**. Use the [December 14 side-by-side check](#december-14-side-by-side-check) to record what the packet and minutes show. After the workshop, the secretary adds the meeting reference and actual direction. Close a row when the named evidence answers the question. If only part comes back, record what arrived and leave the rest open with a new check date.
 
 | ID | Proposed owner | Proposed due | Evidence to bring and how it will be used | Status / decision record |
 | --- | --- | --- | --- | --- |
@@ -61,3 +61,19 @@ All rows start **Proposed**. After the workshop, the secretary adds the meeting 
 | W05 · Evaluation and feedback | Board president and superintendent, with secretary recording dates | January 25 | Current form and criteria confirmed through the district process, dates for feedback, and a public reporting schedule. Keep individual review materials in the district's approved records. | Proposed / pending |
 
 [Detailed evidence gaps and sources](2026-27-dcg-plan-record-check.md#board-evidence-for-the-three-approved-superintendent-goals) · [DCG goal map](2026-27-dcg-goal-map.md#approved-superintendent-goals-and-the-next-board-check)
+
+## December 14 side-by-side check
+
+**December 4, 2026 precheck.** DCG lists December 14 as a tentative meeting date. The December agenda, attachments, and minutes were not available in the sources reviewed. The district's agenda index did not render in the web check. All five items remain **open**, with their proposed owners and dates in the tracker above. [DCG calendar](https://dcgschools.com/school-board/) · [Official agenda and minutes index](https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031143)
+
+| ID | Starting record | Compare with the December packet | Confirm in the minutes | December disposition |
+| --- | --- | --- | --- | --- |
+| **W01 · SU-01** | July improvement plan is a draft. September readiness attachment is labeled FINAL. Separate Board adoption remains unverified. | Find the named version of each plan and any action item that identifies it. Check whether the wording or targets changed. | Match any adoption or revision to the exact plan version, motion, and vote. A report or final-labeled attachment alone leaves adoption open. | **Open.** Look again when the packet posts. |
+| **W02 · SU-01** | Fall updates describe learning and readiness activities. The October high school count of 47 of 69 tracks data-team meetings. | Look for dated school and readiness results using the stated targets. For high school learning checks, match unit coverage and changes in teaching for teams and solo teachers. | Record any direction, request for evidence, or follow-up date the minutes actually show. | **Open.** Matching results still needed. |
+| **W03 · SU-02** | November Operations targeted January or February for bid-ready documents for the high school addition and renovation. | Look for changes in design, bid and start dates, costs, and plans to protect class time and student services. | Verify any project action against its specific scope, motion, and vote. | **Open.** No December project evidence reviewed. |
+| **W04 · SU-03** | October weighted actual enrollment was 3,322.15. November separately reported 3,483 active TK–12 students and a budget comparison. | Look for forecast assumptions and effects on staffing, courses, and support. Carry forward the funding update tied to the January 15 count. | Separate any budget decision from a staff report. Record exactly what the Board approved or asked to see next. | **Open.** Forecast and service effects still needed. |
+| **W05 · Evaluation and feedback** | November 23 minutes record approval of the goals and discussion of evaluation criteria. | Look for public reporting dates, evidence expectations, or an action item naming evaluation criteria. | Confirm any public decision or direction. Keep individual evaluation material out of the public record here. | **Open.** Criteria and reporting dates still need confirmation. |
+
+**Record each finding.** Add the packet link, agenda item, attachment and page, and the date or period the evidence covers. If the packet proposes action, mark it **proposed** until the minutes establish the outcome. Add the minutes link, item, motion and vote when recorded. A recorded discussion can establish follow-up direction. If evidence is partial, keep the item open and record the owner, next date, and what is still due.
+
+Update **SU-01** using W01–W02, **SU-02** using W03, and **SU-03** using W04. Update the review calendar using any confirmed dates from W05. Keep the November starting figures alongside later measurements. Carry unsupported items to the next posted review, using January 25 as a proposed checkpoint where applicable.
