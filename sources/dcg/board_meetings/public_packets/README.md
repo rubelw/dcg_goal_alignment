@@ -1,0 +1,51 @@
+# DCG Board packet files
+
+These are saved PDF copies of public-facing agendas, minutes, and selected Board attachments. The meeting and attachment folders match the source archive. Use the date printed inside the PDF when a source folder name and meeting date differ.
+
+| Source meeting folder | PDFs |
+| --- | --- |
+| [2024-4-22](2024-4-22/) | 2 |
+| [2024-5-20](2024-5-20/) | 2 |
+| [2024-6-24](2024-6-24/) | 4 |
+| [2024-6-28](2024-6-28/) | 2 |
+| [2024-8-14](2024-8-14/) | 2 |
+| [2024-8-26](2024-8-26/) | 2 |
+| [2024-9-10](2024-9-10/) | 2 |
+| [2024-9-30](2024-9-30/) | 2 |
+| [2024-10-28](2024-10-28/) | 1 |
+| [2024-11-12](2024-11-12/) | 2 |
+| [2024-11-25](2024-11-25/) | 1 |
+| [2024-12-16](2024-12-16/) | 2 |
+| [2025-1-13](2025-1-13/) | 2 |
+| [2025-1-27](2025-1-27/) | 2 |
+| [2025-2-24](2025-2-24/) | 2 |
+| [2025-3-3](2025-3-3/) | 4 |
+| [2025-3-10](2025-3-10/) | 4 |
+| [2025-3-31](2025-3-31/) | 4 |
+| [2025-4-10](2025-4-10/) | 2 |
+| [2025-4-15](2025-4-15/) | 2 |
+| [2025-4-28](2025-4-28/) | 2 |
+| [2025-5-12](2025-5-12/) | 2 |
+| [2025-5-19](2025-5-19/) | 2 |
+| [2025-6-10](2025-6-10/) | 3 |
+| [2025-6-23](2025-6-23/) | 4 |
+| [2025-7-21](2025-7-21/) | 2 |
+| [2025-8-12](2025-8-12/) | 2 |
+| [2025-8-25](2025-8-25/) | 2 |
+| [2025-9-22](2025-9-22/) | 3 |
+| [2025-10-20](2025-10-20/) | 1 |
+| [2025-10-27](2025-10-27/) | 3 |
+| [2025-11-24](2025-11-24/) | 5 |
+| [2025-12-17](2025-12-17/) | 4 |
+| [2026-2-23](2026-2-23/) | 1 |
+| [2026-3-2](2026-3-2/) | 3 |
+| [2026-3-23](2026-3-23/) | 1 |
+| [2026-03-30](2026-03-30/) | 1 |
+| [2026-04-47](2026-04-47/) | 6 |
+| [2026-05-18](2026-05-18/) | 9 |
+
+102 PDFs from 39 meeting folders. Source snapshot: OSSS commit `5a2974d081dbec0c899fd4070e5cec1639d12c5b`, folder `additional_llm_data/school_board/DCG-SchoolBoard`.
+
+The working archive also holds contracts, personnel and student-related material, nested archives, and other files outside this public set. Use the [official meeting archive](https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031143) for meeting records and supporting attachments.
+
+[Back to public sources](../../../README.md)

@@ -2,6 +2,8 @@
 
 Use these links to check what Dallas Center–Grimes published. An agenda shows what was planned. The minutes show what the Board recorded. Find the goal or result in the named attachment or report.
 
+[Browse 102 saved Board packet PDFs by meeting folder](https://github.com/rubelw/dcg_goal_alignment/tree/main/sources/dcg/board_meetings/public_packets).
+
 | Meeting | Agenda and packet | Minutes or other source |
 | --- | --- | --- |
 | May 18, 2026 | [Agenda PDF saved in this repo](dcg/board_meetings/2026-05-18-agenda.pdf) · [Official packet](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=29746) | [Official minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=29746&T=1) |
