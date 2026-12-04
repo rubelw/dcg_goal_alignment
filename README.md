@@ -8,6 +8,8 @@ Set goals for the next few years. Pick what to check this year. Write down who w
 
 ## Start with AI or Codex
 
+[Use Codex](#get-the-playbook-and-open-it-in-codex) · [Use Gemini](#open-the-playbook-in-gemini)
+
 ### Get the playbook and open it in Codex
 
 1. **Get the files.** On the GitHub repo page, choose **Code → Download ZIP**, then open the ZIP to unpack it. [Download the ZIP directly](https://github.com/rubelw/dcg_goal_alignment/archive/refs/heads/main.zip).
@@ -28,6 +30,23 @@ district result I want to improve. When I say “save here,” show
 what is done, what is still open, and who gets the draft next.
 Show the draft in chat.
 ```
+
+### Open the playbook in Gemini
+
+1. **Get the guide.** Open the [one-goal tutorial](analysis/guides/2027-28-start/one-goal-tutorial.md) on GitHub and use **Download raw file** to save it.
+2. **Open a chat.** Sign in to [Gemini](https://gemini.google.com/) and start a new chat. Choose **Add files → Upload Files** and pick the tutorial you saved. If uploads are unavailable, copy and paste the tutorial text into the chat. The full playbook is larger than Gemini’s 100 MB limit for importing a GitHub repo. [Google’s file upload help](https://support.google.com/gemini/answer/14903178?hl=en&co=GENIE.Platform%3DDesktop).
+3. **Send the first prompt.** Copy the prompt below into the same chat and send it. Use public examples or files your district allows you to share.
+
+```text
+Read the one-goal tutorial I attached or pasted.
+If it is missing, ask me to share it. Help me practice as a Board
+member using the fictional reading goal. Ask one short question at
+a time. First, ask me to name the district result I want to improve.
+When I say “save here,” show a draft in chat. Say what is done,
+what is still open, and who gets the draft next.
+```
+
+Copy the draft you want to keep into your own document.
 
 **Try it in any AI chat**
 
