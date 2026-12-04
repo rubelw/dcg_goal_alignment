@@ -12,6 +12,8 @@
 >
 > **After the meeting.** Send the open questions, owners and dates to the superintendent for the next review.
 
+**Goal and evidence check.** Use the version in effect at the follow-up. Save the group result, source and any change staff made to the work. [Use the change and evidence rows](../annual-cycle-tracker.md#record-goal-changes-and-evidence).
+
 ## Session handoff and preparation
 
 **Incoming:** February reading and pilot decisions. **Lead:** Teaching and Learning and principals. **Output:** school implementation notes. **Due:** April practice review.

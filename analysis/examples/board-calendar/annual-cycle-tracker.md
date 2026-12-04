@@ -12,6 +12,18 @@ Historical status tables show the record at each checkpoint. For the latest stat
 
 Use statuses such as proposed, approved, reported, deferred and closed. At each meeting, review overdue items, confirm what is ready to decide and record new assignments. If an item is deferred, record the missing evidence and the next review date.
 
+## Record goal changes and evidence
+
+Use the existing tracker. Give each row the same goal ID. Keep the starting number, measure, group counted, original target, and source in the first row. At each check, add a dated row for the group result and source. If you cannot compare the result or evidence is missing, record what is needed, who will bring it, and by when.
+
+When staff change the work, mark it **work change** and record who decided. If the goal itself changes, keep the old wording and record the new wording, reason, approval or proposal status, and effective date. Link the official action when the Board changes an adopted goal. Use the district’s own authority and approval process for staff-owned goals. A proposed goal version waits for the applicable decision before it takes effect.
+
+| Goal ID and record date | Version and change type or check | Old and new wording or result and who counted | Why, who decided, and decision or evidence link | Owner, due date, and what they will bring | Status |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
+
+At year-end record **met**, **missed**, or **unverified** against the version in effect. Use the [scorecard companion row](../../guides/2027-28-start/board-packet-forms.md#record-the-goal-version-and-evidence) to bring the result and next check to the Board. [Follow a filled midyear change and June review](goal-change-year-end-example.md).
+
 ## When the class target waits for a starting check
 
 **Independent fictional example.** This is a class practice record, separate from the Board votes in the monthly examples. Use the same goal IDs on the [teacher form](../districtwide-goal-alignment/goal-records.md#individual-teacher-record). Before the due date, mark the target **Pending starting check**. If the check is late, mark it **Starting check overdue** and record an owner and next date. When evidence is ready, use **Ready to agree** until the reviewer and teacher record **Class target agreed on**.

@@ -12,6 +12,8 @@
 >
 > **After the meeting.** Give the superintendent the item and decision reference. Update the tracker from the meeting record.
 
+**Goal and evidence check.** If a goal change is scheduled for Board action, bring the original and proposed wording. Record the real decision and effective date after the meeting. [Use the change and evidence rows](../annual-cycle-tracker.md#record-goal-changes-and-evidence).
+
 ## Session handoff and preparation
 
 **Incoming:** January return packet and SIAC register. **Lead:** Board president and secretary. **Output:** adopted actions and reporting assignments. **Due:** June 2027 report, with March practice check.

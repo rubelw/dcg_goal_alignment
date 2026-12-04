@@ -14,6 +14,8 @@
 
 **Class handoff.** Bring the August draft and the first class check. Make time for missed checks. The teacher and principal agree on the class target and next date after reviewing results and support. The superintendent reports school and district progress to the Board. [See the fall example](../annual-cycle-tracker.md#when-the-class-target-waits-for-a-starting-check).
 
+**Goal and evidence check.** Save the goal in effect, the evidence that will settle it, and any official action that puts it in effect. [Use the change and evidence rows](../annual-cycle-tracker.md#record-goal-changes-and-evidence).
+
 ## Session handoff and preparation
 
 **Incoming:** August draft and existing Board records. **Lead:** Superintendent. **Output:** goal and assignment crosswalk. **Due:** September review.

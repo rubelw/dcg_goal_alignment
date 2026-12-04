@@ -10,6 +10,8 @@
 >
 > **After the meeting.** Give the draft calendar and open items to the August workshop leads.
 
+**Goal and evidence check.** Bring last year’s goal versions, closeout and open evidence to the new cycle and Board handoff. [Use the change and evidence rows](../annual-cycle-tracker.md#record-goal-changes-and-evidence).
+
 ## Session handoff and preparation
 
 **Incoming:** prior June scorecard and carryovers. **Lead:** Superintendent. **Output:** review calendar and carryover list. **Due:** July workshop.

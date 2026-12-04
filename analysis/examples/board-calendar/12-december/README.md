@@ -10,6 +10,8 @@
 >
 > **After the meeting.** Give staff the requested records and dates for January review and February action.
 
+**Goal and evidence check.** Bring the current goal, prior changes, and open evidence into the January review. [Use the change and evidence rows](../annual-cycle-tracker.md#record-goal-changes-and-evidence).
+
 ## Session handoff and preparation
 
 **Incoming:** November finance comparison and priorities. **Lead:** Board president and superintendent. **Output:** work session notes and 60-day request. **Due:** January 13, 2027 checkpoint.

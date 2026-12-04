@@ -130,6 +130,8 @@ When officers change, the secretary also points the incoming officer to open age
 
 Use the [orientation checklist and filled handoff](2027-28-start/board-learning-check.md#hand-off-a-goal-to-a-new-member). After each goal review, update the scorecard and tracker so the next member can pick up the work even if the outgoing member is unavailable.
 
+Use the [change and evidence rows](../examples/board-calendar/annual-cycle-tracker.md#record-goal-changes-and-evidence) to show which goal is in effect and what evidence is still due. [See a filled midyear change and June review](../examples/board-calendar/goal-change-year-end-example.md).
+
 ### Try a new-member walkthrough
 
 1. **Who can act?** The Board acts as a body. The president chairs, the superintendent carries out Board decisions, and committees advise. Start with [Who does what](#who-does-what).

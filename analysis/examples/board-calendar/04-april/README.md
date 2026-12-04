@@ -12,6 +12,8 @@
 >
 > **After the meeting.** Give the superintendent the return requests and dates for the next packet.
 
+**Goal and evidence check.** Check that the spring measure and group still match the goal. Assign any missing evidence now. [Use the change and evidence rows](../annual-cycle-tracker.md#record-goal-changes-and-evidence).
+
 ## Session handoff and preparation
 
 **Incoming:** March service and implementation notes plus fiscal model. **Lead:** Business office. **Output:** budget advice for future action. **Due:** May practice workshop.

@@ -10,6 +10,8 @@
 >
 > **After the meeting.** Give the June packet team the open items, owners and due dates.
 
+**Goal and evidence check.** Collect the spring result with its source and counts. Assign any missing evidence before the June review. [Use the change and evidence rows](../annual-cycle-tracker.md#record-goal-changes-and-evidence). [See the fictional midyear-to-June example](../goal-change-year-end-example.md).
+
 ## Session handoff and preparation
 
 **Incoming:** April notes and SIAC evidence. **Lead:** SIAC liaison and designated evaluator. **Output:** recommendation disposition and evidence inventory. **Due:** June 2027 review.
