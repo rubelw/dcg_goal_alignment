@@ -56,6 +56,7 @@ def build(out):
     assets = [ROOT / "reference/iowa-standards-for-school-leaders.pdf", ROOT / "sources/dcg/board_meetings/public_packets/2026-05-18/regular meeting/Regular Meeting agenda 20260518.pdf", *diagram_files, assistant, ROOT / "scripts/update_follow_up_views.py", *simulation_files, *curriculum_maps, *tracker]
     assets.extend(sorted((ROOT / "sources/iowa-law").glob("*.pdf")))
     assets.append(ROOT / "dcg-current/upcoming-agendas/2026-december/goals-from-source.svg")
+    assets.append(ROOT / "docs/dcg-map/preview.svg")
     included = set(docs + assets + policy_copies)
 
     def adapt(doc, match):

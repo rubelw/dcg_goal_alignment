@@ -1,0 +1,43 @@
+"""Verify the graph from both case paths and check that it reflects new data."""
+import importlib.util
+from pathlib import Path
+from unittest import TestCase, mock
+
+
+PATH = Path(__file__).resolve().parents[1] / "scripts/build_dcg_map.py"
+SPEC = importlib.util.spec_from_file_location("build_dcg_map", PATH)
+graph = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(graph)
+
+
+class DCGMapTest(TestCase):
+    def test_tracks_public_goals_and_fictional_handoffs(self):
+        case = graph.build_case()
+        for id in ("SU-01", "SU-02", "SU-03"):
+            self.assertEqual(case.nodes[id]["status"], "Approved")
+        for number in range(1, 12):
+            self.assertEqual(case.nodes[f"W{number:02}"]["lane"], "public")
+        for number in range(12, 80):
+            self.assertEqual(case.nodes[f"practice-W{number}"]["lane"], "practice")
+        self.assertEqual(case.nodes["practice-W79"]["status"], "Fictional · Open")
+        self.assertIn(dict(start="practice-W78", end="practice-W79", label="leads to next check"), case.edges)
+
+    def test_rebuilds_after_a_fictional_close_and_carry_forward(self):
+        original = graph.read(graph.FINANCE)
+        updated = original.replace(
+            "| W79 | Winter forecast | January 23, 2037 · proposed | January 26, 2037 · proposed | Open |",
+            "| W79 | Winter forecast | January 23, 2037 · proposed | January 26, 2037 · proposed | Closed |",
+            1,
+        )
+        before, marker, after = updated.partition("\n### Final practice owner-page excerpt")
+        self.assertTrue(marker)
+        updated = before.rstrip() + (
+            "\n| W80 | Next finance check | March 20, 2037 | March 23, 2037 | Open | Review follow-through |\n"
+        ) + marker + after
+        read = graph.read
+        with mock.patch.object(graph, "read", side_effect=lambda path: updated if path == graph.FINANCE else read(path)):
+            case = graph.build_case()
+        self.assertEqual(case.nodes["practice-W79"]["status"], "Fictional · Closed")
+        self.assertEqual(case.nodes["practice-W80"]["status"], "Fictional · Open")
+        self.assertIn(dict(start="practice-W79", end="practice-W80", label="leads to next check"), case.edges)
+        self.assertIn("practice-W80", graph.outputs(case)["case.dot"])

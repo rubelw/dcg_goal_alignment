@@ -1,0 +1,28 @@
+:root { font: 16px/1.5 system-ui, sans-serif; color: #142844; background: #f4f7fa; }
+body { margin: 0; }
+main { max-width: 96rem; margin: auto; padding: 1rem; }
+h1 { margin: .45rem 0; }
+h2 { font-size: 1.2rem; margin: .65rem 0 .3rem; }
+p { margin: .5rem 0; }
+a { color: #0b5983; }
+.tools, .map-controls { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin: .7rem 0; }
+label { display: grid; font-weight: 600; }
+input, select, button { min-height: 2.75rem; box-sizing: border-box; border: 1px solid #657b8f; border-radius: .35rem; background: white; color: #142844; font: inherit; padding: .3rem .55rem; }
+:focus-visible { outline: 3px solid #126893; outline-offset: 2px; }
+.workspace { display: grid; grid-template-columns: minmax(0, 1fr) minmax(15rem, 24rem); gap: .8rem; }
+#map { min-width: 0; height: clamp(21rem, 65vh, 52rem); overflow: hidden; border: 1px solid #657b8f; border-radius: .45rem; background: #fcfdff; touch-action: none; cursor: grab; }
+#map:active { cursor: grabbing; }
+#map svg { display: block; width: 100%; height: 100%; user-select: none; }
+#map .node { cursor: pointer; }
+#map .node.selected path, #map .node.selected polygon { stroke: #0b5983; stroke-width: 3; }
+#map .excluded { opacity: .09; pointer-events: none; }
+aside { min-width: 0; background: white; padding: .75rem; border: 1px solid #b6c5d1; border-radius: .45rem; }
+aside select { width: 100%; }
+aside ul { padding-left: 1.2rem; }
+aside li { margin: .25rem 0; }
+#detail { overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .workspace { grid-template-columns: minmax(0, 1fr); }
+  #map { height: clamp(18rem, 52vh, 28rem); }
+  .tools label:first-child { flex: 1 0 100%; }
+}

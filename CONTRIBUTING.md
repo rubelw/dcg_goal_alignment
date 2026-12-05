@@ -36,6 +36,10 @@ GitHub Pages serves the files in `docs/`. On those pages, use a GitHub file link
 
 If you edit the [starter kit](examples/new-district-starter/README.md), run `python3 scripts/build_starter_zip.py` and include the refreshed ZIP in the same change. The playbook checks compare the download with the editable files.
 
+The [DCG case map](https://rubelw.github.io/dcg_goal_alignment/dcg-map/) reads the goal records, tracker, and fictional case packets. Edit the source records first. To preview changes, install Graphviz, run `python3 scripts/build_dcg_map.py`, then run `python3 -m http.server 8000 --directory docs` and open `http://localhost:8000/dcg-map/`. Commit the regenerated files in `docs/dcg-map/` when you need to update the saved repository copy.
+
+To publish the live map on each merge, set **Settings → Pages → Source** to **GitHub Actions**. The Pages workflow rebuilds the graph from the merged records. It publishes the site from `docs/`. [GitHub Pages publishing setup](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+
 From the repository root, run `bash scripts/check_playbook.sh` before committing. It runs the tests, checks the generated owner view, and builds a temporary public copy to check links. Run it from the same clean branch you plan to submit so unrelated local edits cannot hide missing files.
 
 To run the checks automatically before each local commit, install the hook once per checkout:
