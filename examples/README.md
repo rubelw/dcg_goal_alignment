@@ -1,20 +1,20 @@
 # Follow a completed goal
 
-[Copy the new-district starter folder](new-district-starter/README.md). Start with one goal and four editable files.
+**Independent practice examples.** The goals, results, and votes on this page are fictional.
 
-[See how each high school course fits its goals](../analysis/examples/curriculum-goal-mapping/high-school-course-goal-crosswalk.md).
+**New here?** [Follow one reading goal from start to finish](../analysis/guides/2027-28-start/one-goal-tutorial.md). See what the Board decides, what staff and teachers do, and what happens when the district misses a check. Then [copy four editable files for your own district](new-district-starter/README.md).
 
-[Find a course, learning check and teacher role](../analysis/examples/curriculum-goal-mapping/high-school-course-index.md).
+## Pick what you want to practice
 
-These are independent practice examples. Their results and votes are fictional.
+| I want to… | See how it was done | Try it with a blank form |
+| --- | --- | --- |
+| Set a goal and respond to a missed check | [Grade 3 reading · DEMO-READ-01](../analysis/guides/2027-28-start/one-goal-tutorial.md#5-check-and-adjust). Staff change the timing of reading help and report back to the Board. | [Progress report](new-district-starter/03-progress-report.md) |
+| Check a result when a number is missing | [Science test counts](../analysis/examples/goal-tracker/README.md#find-a-missing-science-count). Staff check who took the test before reporting the result. | [Progress report](new-district-starter/03-progress-report.md) |
+| Tell whether students can take a credential test and how many earn it | [Career readiness](../analysis/examples/goal-tracker/README.md#practice-the-readiness-check). Track access, testing, and credentials earned. | [Progress report](new-district-starter/03-progress-report.md) |
+| Compare funding choices and record a vote | [Levy and funding](../analysis/examples/goal-tracker/README.md#compare-levy-options-and-record-the-vote). See the choices the Board weighs and what staff bring back. | [Decision and follow-up](new-district-starter/04-decision-and-follow-up.md) |
+| Link a school or classroom goal to a district goal | [School and teacher goals](../analysis/examples/districtwide-goal-alignment/README.md). Find an example by school, subject, or teaching job. | [Principal and teacher goal records](../analysis/examples/districtwide-goal-alignment/goal-records.md) |
+| See where each skill is taught and checked | [Subject maps](../analysis/examples/curriculum-goal-mapping/README.md) · [High school course index](../analysis/examples/curriculum-goal-mapping/high-school-course-index.md) · [Course-to-goal map](../analysis/examples/curriculum-goal-mapping/high-school-course-goal-crosswalk.md). | [Curriculum mapping forms](../analysis/examples/curriculum-goal-mapping/templates.md) |
 
-| Case | Start here |
-| --- | --- |
-| Reading · DEMO-READ-01 | [2027–28 tutorial](../analysis/guides/2027-28-start/tutorial-practice-records.md#reading--demo-read-01). The June 2028 result was 249 of 300. [Follow the next school year](../analysis/examples/goal-tracker/README.md#review-the-year-and-choose-next-years-reading-goal). The June 2029 result was 247 of 300 for the next group. |
-| Science | [Find a missing test count](../analysis/examples/goal-tracker/README.md#find-a-missing-science-count). |
-| Career readiness | [Track credentials, teacher visits and tool use](../analysis/examples/goal-tracker/README.md#practice-the-readiness-check). |
-| Levy and funding | [Compare options and record a vote](../analysis/examples/goal-tracker/README.md#compare-levy-options-and-record-the-vote). |
-| Curriculum maps | [Find a subject and see where skills are taught](../analysis/examples/curriculum-goal-mapping/README.md). |
-| School and teacher goals | [Find a school, subject or teaching job](../analysis/examples/districtwide-goal-alignment/README.md). |
+**See what happens next.** In June 2028, 249 of 300 tested students met the district reading mark. The [next school year’s review](../analysis/examples/goal-tracker/README.md#review-the-year-and-choose-next-years-reading-goal) shows the result for a new group and what the Board asks for next.
 
-[Choose your role](../README.md#choose-your-role) · [Copy a blank form](../forms/README.md)
+[Choose your role](../README.md#choose-your-role) · [Pick a month](../annual-cycle/README.md) · [Find more forms](../forms/README.md) · [Follow DCG public records](../dcg-current/README.md)

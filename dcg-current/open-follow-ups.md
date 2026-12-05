@@ -10,6 +10,8 @@ Each public follow-up names the [approved superintendent goal](goals-and-progres
 
 Use the same ID when new evidence comes in. Record the source and date here. If only part comes back, keep the item open and record what is still needed, who will bring it, and when. Record the actual close date and link the evidence when the request is answered. Use the minutes to confirm any Board action.
 
+The [monthly log](2026-27-monthly-log.md) points to these same records. Use the [proposed June review](upcoming-agendas/2027-june/2027-06-28.md) to check which items still need a handoff into the next school year.
+
 [W01](#w01) · [W02](#w02) · [W03](#w03) · [W04](#w04) · [W05](#w05) · [W06](#w06)
 
 ## W01

@@ -9,6 +9,12 @@ The fictional run starts with ten draft vision statements and ends with an edita
 
 [Copy the prompt and read the Codex guide](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/using-the-goal-assistant.md)
 
+## Choose how to start
+
+- **Codex:** [Get the project folder and copy the first prompt](https://github.com/rubelw/dcg_goal_alignment#get-the-playbook-and-open-it-in-codex).
+- **Gemini:** [Open the tutorial and send it with the first prompt](https://github.com/rubelw/dcg_goal_alignment#open-the-playbook-in-gemini).
+- **Forms only:** [Download the starter kit]({{ '/new-district-starter.zip' | relative_url }}) and work through the filled example.
+
 ## Try a prompt for a Board workshop
 
 Copy this into your AI tool. Use it to practice writing a goal the Board can discuss.

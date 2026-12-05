@@ -4,6 +4,23 @@
 
 [Back to Start here](../../README.md#start-here) · [Choose your role](../../README.md#choose-your-role)
 
+## Find the next thing you need
+
+| I want to… | Open this |
+| --- | --- |
+| Start with one goal in my district | [Four editable starter files](../../examples/new-district-starter/README.md) and the [filled example](../../examples/new-district-starter/worked-example.md). |
+| Get ready for a meeting | [Annual calendar and monthly packets](../../annual-cycle/README.md) and [Board packet forms](2027-28-start/board-packet-forms.md). |
+| Check a result and pass on the work | [Progress and handoff forms](../../forms/README.md) or the [worked goal tracker](../examples/goal-tracker/README.md). |
+| Use AI to help draft a record | [Copy a prompt for your role](2027-28-start/codex-prompts.md#pick-your-role). |
+| Follow actual DCG goals and decisions | [DCG public-record path](../../dcg-current/README.md), with approved goals, packets, and open follow-ups. |
+
+## Practice a meeting or handoff
+
+- [Try one Board review](../research/superintendent-oversight-packet-example.md#try-one-board-review) or [run a Board meeting with the forms](2027-28-start/board-meeting-with-codex.md#run-a-meeting-with-the-forms).
+- [Try a starting check and a missed goal](2027-28-start/solo-starting-check-and-missed-goal.md) or [practice one skill for your role](2027-28-start/practice-each-role.md).
+- [Follow reading work from the Board to the classroom](2027-28-start/board-to-classroom-practice.md) and [see what changed and how the Board voted](2027-28-start/goals-by-subject.md#see-what-changed-in-reading).
+- [Plan a future goal tracker with Frontline, Infinite Campus, and Google Classroom](goal-system-integration/README.md).
+
 ## Pick a practice example
 
 All three examples use made-up results and votes.

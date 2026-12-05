@@ -4,7 +4,13 @@
 
 Independent practice guide. The examples use made-up goals, results and votes.
 
+**Start here.** Set one district result. [Copy the blank form](../examples/new-district-starter/01-goal-card.md) · [See a filled example](../examples/new-district-starter/worked-example/01-goal-card.md).
+
+Give the goal and next report date to the superintendent after the Board records its decision.
+
 **[Use Codex during a Board meeting](../analysis/guides/2027-28-start/board-meeting-with-codex.md).** Open the playbook, bring a public agenda item, and ask for one question at a time.
+
+**Follow the fictional reading goal.** [See the draft the Board receives](../analysis/guides/2027-28-start/one-goal-tutorial.md#2-write-the-goal) · [See the decision the superintendent receives](../analysis/guides/2027-28-start/one-goal-tutorial.md#3-record-the-decision).
 
 - **Bring.** District results, family input, and prior Board decisions.
 - **Do.** Pick the district result and set the next report date.

@@ -16,10 +16,10 @@
 
 **Incoming:** November finance comparison and priorities. **Lead:** Board president and superintendent. **Output:** work session notes and 60-day request. **Due:** January 13, 2027 checkpoint.
 
-- [ ] Retrieve the [previous packet](../11-november/README.md) and confirm which items are open.
+- [ ] Retrieve the [previous packet’s completed example](../11-november/README.md#completed-example-output) and confirm which items are open.
 - [ ] Attach the evidence and label its period, source and limits. Fill the form below before the session.
 - [ ] Confirm who presents, who records, and whether the item is posted for action or discussion.
-- [ ] Save the output and carry the assignment to the [next packet](../01-january/README.md).
+- [ ] Save the workshop notes and the request for a scorecard, pilot plan, and finance comparison. The superintendent brings the draft return packet to January. [Open the next packet](../01-january/README.md#session-handoff-and-preparation).
 
 ## Timed agenda · 35 minutes
 

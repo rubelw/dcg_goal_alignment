@@ -4,7 +4,7 @@
 
 This independent community project has no affiliation with Dallas Center–Grimes Community School District. The guide uses Iowa sources and fictional practice cases. Practice goals, results, meeting actions, and votes are labeled in their records. For live work, use your district's confirmed goals, policies, dates, and group data.
 
-## Start here
+## Use the playbook in any district
 
 - [Public playbook](https://rubelw.github.io/dcg_goal_alignment/): Start with a role, form, or worked example.
 - [Choose your role](https://github.com/rubelw/dcg_goal_alignment#choose-your-role): See what to bring, do, save, and pass on.
@@ -24,7 +24,12 @@ This independent community project has no affiliation with Dallas Center–Grime
 - [Families and community](https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/community.md): Read a sample Board update and see how staff use feedback.
 - [Examples index](https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/README.md): Find examples by topic.
 
-## Optional
+## Follow Dallas Center–Grimes public records
+
+- [Current DCG goals and progress](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/README.md): Find approved superintendent goals, proposed reviews, and open follow-ups.
+- [Public evidence](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/public-evidence.md): Check packets, minutes, and staff reports. Use the stated record status to interpret each item.
+
+## More reference material
 
 - [Reference index](https://github.com/rubelw/dcg_goal_alignment/blob/main/reference/README.md): Find state data, policy references, and draft plans.
 - [Contribute](https://github.com/rubelw/dcg_goal_alignment/blob/main/CONTRIBUTING.md): Report a confusing step or a broken link.

@@ -16,10 +16,10 @@
 
 **Incoming:** September crosswalk and intervention logs. **Lead:** SIAC liaison. **Output:** recommendation intake. **Due:** October workshop.
 
-- [ ] Retrieve the [previous packet](../09-september/README.md) and confirm which items are open.
+- [ ] Retrieve the [previous packet’s completed example](../09-september/README.md#completed-example-output) and confirm which items are open.
 - [ ] Attach the evidence and label its period, source and limits. Fill the form below before the session.
 - [ ] Confirm who presents, who records, and whether the item is posted for action or discussion.
-- [ ] Save the output and carry the assignment to the [next packet](../11-november/README.md).
+- [ ] Save the advisory input and the example scheduling barrier. The liaison gives the superintendent the recommendation IDs. Bring any cost or service questions to November. [Open the next packet](../11-november/README.md#session-handoff-and-preparation).
 
 ## Timed agenda · 35 minutes
 

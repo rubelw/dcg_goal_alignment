@@ -2,6 +2,8 @@
 
 **Separate 2027–28 reading case.** Record public outcomes and complete the formal evaluator review through the approved process. [evaluation and Board feedback record](../../../guides/integrating-with-current-evaluation.md#shared-board-feedback-and-superintendent-review) · [staff learning and classroom practice plan](../../../guides/2027-28-start/board-packet-forms.md#staff-learning-and-classroom-practice-plan).
 
+**If you are following DEMO-READ-01**, use the [fictional June decision packet](../../../guides/2027-28-start/board-packet-forms.md#june-23-2028--decision-packet). The secretary records the June result and vote, then hands off the open access report. [See what carries forward](../../../guides/2027-28-start/one-goal-tutorial.md#6-close-the-year). The script and filled input below belong to the separate first-cycle rehearsal.
+
 **Posted action and separate evaluator review · Fictional rehearsal.** [Monthly index](../README.md)
 
 > **Board secretary.** [Checklist and forms](../../../guides/2027-28-start/board-secretary.md) · [Tracker](../annual-cycle-tracker.md).
@@ -18,10 +20,10 @@
 
 **Incoming:** February decisions, May evidence and June scorecard. **Lead:** Board president, superintendent and designated evaluator. **Output:** public decisions, tracker and separate evaluation record. **Due:** Next July planning workshop.
 
-- [ ] Retrieve the [previous packet](../05-may/README.md) and confirm which items are open.
+- [ ] Retrieve the [previous packet’s completed example](../05-may/README.md#completed-example-output) and confirm which items are open.
 - [ ] Attach the evidence and label its period, source and limits. Fill the form below before the session.
 - [ ] Confirm who presents, who records, and whether the item is posted for action or discussion.
-- [ ] Save the output and carry the assignment to the [next packet](../07-july/README.md).
+- [ ] Save the public decisions and open tracker rows. The superintendent brings the results and open work to July. Send individual review records through the district’s evaluation process. [Open the next packet](../07-july/README.md#session-handoff-and-preparation).
 
 ## Timed agenda · 35 minutes
 

@@ -32,6 +32,10 @@ Use the [public playbook](https://rubelw.github.io/dcg_goal_alignment/) as the l
 
 ## Check changes before committing
 
+GitHub Pages serves the files in `docs/`. On those pages, use a GitHub file link for a guide outside `docs/`. Use a Pages link for a page or download in `docs/`. The playbook checks cover these link destinations.
+
+If you edit the [starter kit](examples/new-district-starter/README.md), run `python3 scripts/build_starter_zip.py` and include the refreshed ZIP in the same change. The playbook checks compare the download with the editable files.
+
 From the repository root, run `bash scripts/check_playbook.sh` before committing. It runs the tests, checks the generated owner view, and builds a temporary public copy to check links. Run it from the same clean branch you plan to submit so unrelated local edits cannot hide missing files.
 
 To run the checks automatically before each local commit, install the hook once per checkout:
