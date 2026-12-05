@@ -8,7 +8,7 @@
 - [Browse policy copies and suggest a change](../policies/README.md).
 - [Compare city, county and school district plans](../analysis/workflow/04_cross_organization_alignment/README.md).
 
-- [2026–27 student handbook and goal-guide updates](../analysis/research/2026-27-dcg-student-handbook-review.md).
+- [2026–27 student handbook and goal-guide updates](../analysis/research/2026-27-dcg-student-handbook-review.md). Includes the district-published handbook and what to check before using it.
 
 [Choose your role](../README.md#choose-your-role)
 
