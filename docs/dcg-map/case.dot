@@ -26,8 +26,10 @@ edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, a
 "evaluator" [id="node-evaluator", label="Designated evaluator", fillcolor="#e1efdf", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/integrating-with-current-evaluation.md", target="_blank"];
 "students" [id="node-students", label="Students", fillcolor="#e1efdf", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/community.md", target="_blank"];
 "families" [id="node-families", label="Families", fillcolor="#e1efdf", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/community.md", target="_blank"];
+"school-staff" [id="node-school-staff", label="Teachers and other school\nstaff", fillcolor="#e1efdf", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/district-staff-roles.md", target="_blank"];
 "community" [id="node-community", label="Community members", fillcolor="#e1efdf", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/community.md", target="_blank"];
 "siac" [id="node-siac", label="School Improvement Advisory\nCommittee", fillcolor="#e1efdf", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/board-calendar/siac-example.md", target="_blank"];
+"siac-liaison" [id="node-siac-liaison", label="SIAC liaison (example)", fillcolor="#e1efdf", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/board-calendar/siac-example.md", target="_blank"];
 "grimes" [id="node-grimes", label="City of Grimes", fillcolor="#e1efdf", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/workflow/04_cross_organization_alignment/README.md", target="_blank"];
 "dallas-center" [id="node-dallas-center", label="City of Dallas Center", fillcolor="#e1efdf", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/workflow/04_cross_organization_alignment/README.md", target="_blank"];
 "county" [id="node-county", label="Dallas County", fillcolor="#e1efdf", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/workflow/04_cross_organization_alignment/README.md", target="_blank"];
@@ -254,7 +256,15 @@ edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, a
 "superintendent" -> "administrator" [label="assigns work", constraint=true];
 "board" -> "superintendent" [label="sets goals and checks progress", constraint=true];
 "superintendent" -> "board" [label="reports progress to", constraint=true];
+"students" -> "siac" [label="shares needs and ideas with", constraint=true];
+"siac" -> "students" [label="shares the response and next steps with", constraint=true];
+"families" -> "siac" [label="shares needs and ideas with", constraint=true];
+"siac" -> "families" [label="shares the response and next steps with", constraint=true];
+"school-staff" -> "siac" [label="shares needs and ideas with", constraint=true];
+"siac" -> "school-staff" [label="shares the response and next steps with", constraint=true];
 "siac" -> "board" [label="shares needs and goal recommendations with", constraint=true];
+"board" -> "siac-liaison" [label="records its decision for follow-up by", constraint=true];
+"siac-liaison" -> "siac" [label="reports the decision and open items back to", constraint=true];
 "president" -> "board" [label="leads meetings for", constraint=true];
 "secretary" -> "board" [label="records decisions for", constraint=true];
 "grimes" -> "partners" [label="offers context within its own authority", constraint=true];

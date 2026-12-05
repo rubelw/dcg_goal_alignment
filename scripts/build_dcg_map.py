@@ -102,8 +102,10 @@ def add_roles(case):
         "evaluator": ("Designated evaluator", Path("analysis/guides/integrating-with-current-evaluation.md")),
         "students": ("Students", community),
         "families": ("Families", community),
+        "school-staff": ("Teachers and other school staff", staff),
         "community": ("Community members", community),
         "siac": ("School Improvement Advisory Committee", Path("analysis/examples/board-calendar/siac-example.md")),
+        "siac-liaison": ("SIAC liaison (example)", Path("analysis/examples/board-calendar/siac-example.md")),
     }
     partners = Path("analysis/workflow/04_cross_organization_alignment/README.md")
     for id, name in (("grimes", "City of Grimes"), ("dallas-center", "City of Dallas Center"),
@@ -123,7 +125,12 @@ def add_roles(case):
     case.edge("superintendent", "assigns work", "administrator")
     case.edge("board", "sets goals and checks progress", "superintendent")
     case.edge("superintendent", "reports progress to", "board")
+    for group in ("students", "families", "school-staff"):
+        case.edge(group, "shares needs and ideas with", "siac")
+        case.edge("siac", "shares the response and next steps with", group)
     case.edge("siac", "shares needs and goal recommendations with", "board")
+    case.edge("board", "records its decision for follow-up by", "siac-liaison")
+    case.edge("siac-liaison", "reports the decision and open items back to", "siac")
     case.edge("president", "leads meetings for", "board")
     case.edge("secretary", "records decisions for", "board")
 
