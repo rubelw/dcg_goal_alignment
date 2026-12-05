@@ -463,7 +463,7 @@ def index(case):
 
 
 def outputs(case):
-    preview = {"vision", "approval", "SU-01", "SU-02", "SU-03", "december", "W02", "W03", "W04",
+    preview = {"board", "vision", "approval", "SU-01", "SU-02", "SU-03", "december", "W02", "W03", "W04",
                "practice-dec", "DEMO-DEC-A", "scorecard-2036", "handoff-2036", "practice-W79"}
     return {
         "case.json": json.dumps(dict(nodes=list(case.nodes.values()), edges=case.edges), ensure_ascii=False, indent=2) + "\n",

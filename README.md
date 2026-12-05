@@ -116,7 +116,7 @@ Check that the draft says the school missed the target by one student and shows 
 
 See who is involved, what the Board decided, who did the work, and how results came back. Public records and fictional practice have separate labels.
 
-[![DCG case map preview. Open the full map to zoom, move, and search.](https://rubelw.github.io/dcg_goal_alignment/dcg-map/preview.svg)](https://rubelw.github.io/dcg_goal_alignment/dcg-map/)
+[![DCG case map preview. Follow the School Board’s decision to approve three goals and see what staff report back.](https://rubelw.github.io/dcg_goal_alignment/dcg-map/preview.svg?view=school-board)](https://rubelw.github.io/dcg_goal_alignment/dcg-map/)
 
 [Open the interactive map](https://rubelw.github.io/dcg_goal_alignment/dcg-map/) · [Use the text index](https://rubelw.github.io/dcg_goal_alignment/dcg-map/text-index.html) · [Open the saved overview](docs/dcg-map/preview.svg)
 

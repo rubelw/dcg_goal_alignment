@@ -2,6 +2,7 @@ digraph dcg {
 graph [rankdir=LR, bgcolor="#fcfdff", pad="0.25", nodesep="0.2", ranksep="0.6", splines=polyline];
 node [shape=box, style="rounded,filled", color="#536b85", fontname="sans-serif", fontsize=11, margin="0.13,0.09"];
 edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, arrowsize=0.65];
+"board" [id="node-board", label="School Board", fillcolor="#e1efdf", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/school-board.md", target="_blank"];
 "vision" [id="node-vision", label="DCG vision and Strategic\nRoadmap\nPublished", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/goals-and-progress.md#roadmap-items-and-the-district-vision", target="_blank"];
 "approval" [id="node-approval", label="November 23, 2026 ·\nBoard approves three\ngoals\nApproved", fillcolor="#dceff5", URL="https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620&T=1", target="_blank"];
 "december" [id="node-december", label="December 14 · Workshop\nplanning\nProposed", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-december/README.md", target="_blank"];
@@ -17,6 +18,7 @@ edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, a
 "handoff-2036" [id="node-handoff-2036", label="November 2036 · Final\nowner handoff\nFictional", fillcolor="#f7e8d3", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-july/fictional-objectives-through-2036.md#final-owner-handoff--november-24-2036", target="_blank"];
 "practice-W79" [id="node-practice-W79", label="W79 · Winter forecast\nFictional · Open", fillcolor="#f7e8d3", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-july/fictional-finance-handoffs-2032-36.md#final-practice-owner-page-excerpt", target="_blank"];
 "vision" -> "approval" [label="sets direction for", constraint=true];
+"board" -> "approval" [label="decides", constraint=true];
 "approval" -> "SU-01" [label="approves", constraint=true];
 "SU-01" -> "december" [label="review in", constraint=true];
 "approval" -> "SU-02" [label="approves", constraint=true];
