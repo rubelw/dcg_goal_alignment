@@ -105,12 +105,16 @@ async function init() {
       const line = append(list, "li", incoming ? "From · " : "To · ");
       const button = append(line, "button", `${other.id.replace(/^practice-/, "")} · ${other.label}`);
       append(line, "span", ` · ${edge.label}`);
+      if (shapes.get(other.id).classList.contains("excluded")) {
+        append(line, "span", " · Outside this view. Select to show it.");
+      }
       button.addEventListener("click", () => {
         if (shapes.get(other.id).classList.contains("excluded")) {
           byId("lane").value = "";
           byId("year").value = "";
-          update();
         }
+        byId("search").value = "";
+        update();
         byId("matches").value = other.id;
         show(other.id);
       });
@@ -146,6 +150,7 @@ async function init() {
   byId("matches").addEventListener("change", () => show(byId("matches").value));
   for (const select of ["lane", "year"]) byId(select).addEventListener("change", () => {
     update();
+    if (selected) show(selected, false);
     fit(visible.map((n) => n.id));
   });
   byId("in").addEventListener("click", () => zoom(.75));

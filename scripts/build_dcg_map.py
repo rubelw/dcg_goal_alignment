@@ -128,6 +128,9 @@ def add_roles(case):
     case.edge("superintendent", "assigns work", "administrator")
     case.edge("board", "sets goals and checks progress", "superintendent")
     case.edge("superintendent", "reports district results and next steps to", "board")
+    case.edge("board", "gives feedback and reviews the superintendent's work", "superintendent")
+    for role in ("administrator", "elementary", "middle", "high", "teachers", "solo"):
+        case.edge("evaluator", "reviews individual work and support as assigned", role)
     for group in ("students", "families", "school-staff", "community"):
         case.edge(group, "shares needs and ideas with", "siac")
         case.edge("siac", "shares the response and next steps with", group)
@@ -220,10 +223,17 @@ def add_public(case):
             case.edge(parent, "evidence or follow-up", id)
         for owner in fields["Owner"].split(" · "):
             case.edge(owners[owner], "owns", id)
-        dates = fields["Staff due"]
+        dates = fields["Staff due"].partition("**Proposed Board review:**")[2]
         for month in ("january", "february"):
             if month.title() in dates:
-                case.edge(id, "proposed review", month)
+                label = "proposed review"
+                if id == "W04" and "if ready" in dates and "Otherwise" in dates:
+                    label += " if ready" if month == "january" else " if not ready in January"
+                case.edge(id, label, month)
+
+    for code, follow_up in zip("ABCDE", ("W07", "W08", "W09", "W10", "W11"), strict=True):
+        case.edge(f"roadmap-{code}", "check starting evidence in", follow_up)
+    case.edge("finance-score", "tracks the open finance evidence in", "W04")
 
     previous = "public-log"
     for path in sorted((ROOT / CURRENT / "upcoming-agendas").glob("20*/20*.md"), key=lambda p: p.stem):
@@ -260,7 +270,12 @@ def add_learning(case):
     ]
     for title, (id, label, kind, year) in zip(headings(READING, 2)[:len(steps)], steps, strict=True):
         case.node(id, label, "practice", kind, READING, slug(title), status="Fictional", year=year)
-    for (left, *_), (right, *_) in zip(steps, steps[1:]):
+    case.node("reading-march", "March 3 · Board reading recheck", "practice", "Progress review",
+              GUIDES / "board-secretary-rehearsal.md", "january-to-april-packet-notes",
+              status="Fictional", year="2028")
+    route = [step[0] for step in steps]
+    route.insert(-1, "reading-march")
+    for left, right in zip(route, route[1:]):
         case.edge(left, "passes into", right)
     case.edge("2051", "guides", "reading-priority")
     for id in ("students", "families", "community", "siac"):
@@ -275,6 +290,15 @@ def add_learning(case):
     case.edge("elementary", "supports", "reading-work")
     case.edge("teachers", "checks learning", "reading-miss")
     case.edge("superintendent", "reports results to", "reading-june")
+    worked_year = Path("analysis/examples/curriculum-goal-mapping/worked-year.md")
+    _, owner, due, evidence = next(row for row in rows(read(worked_year)) if row[0] == "A-ACCESS")
+    case.node("A-ACCESS", "Check who can get reading help", "practice", "Follow-up",
+              worked_year, "open-and-closed-actions", status="Fictional · Open", year="2028",
+              detail=f"{owner} sends the report to the superintendent by {due}. {evidence} "
+                     "Next Board meeting date: open.")
+    case.edge("reading-june", "requests a follow-up", "A-ACCESS")
+    case.edge("teaching", "prepares the access report", "A-ACCESS")
+    case.edge("A-ACCESS", "report goes to", "superintendent")
     case.edge("reading-june", "carries forward to next cycle", "reading-priority")
     case.edge("reading-work", "see other subjects", "subjects")
     case.edge("subjects", "includes", "solo")
@@ -330,6 +354,7 @@ def add_practice(case):
     case.node("handoff-2036", "November 2036 · Final owner handoff", "practice", "Handoff", ANNUAL,
               "final-owner-handoff--november-24-2036", status="Fictional", year="2036")
     case.edge(previous, "passes open work to", "handoff-2036")
+    case.edge("review-2036-november-24-2036", "passes open work to", "handoff-2036")
     case.edge("handoff-2036", "received by", "finance")
 
 
