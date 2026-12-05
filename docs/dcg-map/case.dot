@@ -254,6 +254,7 @@ edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, a
 "superintendent" -> "administrator" [label="assigns work", constraint=true];
 "board" -> "superintendent" [label="sets goals and checks progress", constraint=true];
 "superintendent" -> "board" [label="reports progress to", constraint=true];
+"siac" -> "board" [label="shares needs and goal recommendations with", constraint=true];
 "president" -> "board" [label="leads meetings for", constraint=true];
 "secretary" -> "board" [label="records decisions for", constraint=true];
 "grimes" -> "partners" [label="offers context within its own authority", constraint=true];
