@@ -1,6 +1,6 @@
 # December 14 workshop · One-page Board checklist
 
-[Read local summaries of the DCG Roadmap and IASB evaluation guidance](source-summaries.md)
+[Read local summaries of the Roadmap, evaluation policy, and finance evidence](source-summaries.md)
 
 [Optional fictional exercise · Proposed measures, what the superintendent leads, and who brings the evidence](fictional-objectives.md)
 

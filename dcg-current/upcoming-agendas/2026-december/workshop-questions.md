@@ -1,5 +1,7 @@
 # December 14 workshop · Questions to ask or resolve
 
+[Local workshop source summaries](source-summaries.md)
+
 [Optional fictional exercise · Proposed measures, what the superintendent leads, and who brings the evidence](fictional-objectives.md)
 
 [Solo rehearsal and fact check](solo-workshop-walkthrough.md)
