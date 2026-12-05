@@ -52,9 +52,9 @@
 
 [See the Board follow-through table for all three goals and W01–W06](dcg-superintendent-board-follow-through.md).
 
-All rows start **Proposed**. Use the [December 14 side-by-side check](#december-14-side-by-side-check) to record what the packet and minutes show. After the workshop, the secretary adds the meeting reference and actual direction. Close a row when the named evidence answers the question. If only part comes back, record what arrived and leave the rest open with a new check date.
+The assignments and review dates start **Proposed**. Staff preparation deadlines are unconfirmed. The December 14 packet check looks for evidence. It does not establish a staff due date or replace a proposed Board review. Use the [December 14 side-by-side check](#december-14-side-by-side-check) to record what the packet and minutes show. After the workshop, the secretary adds the meeting reference and actual direction. Close a row when the named evidence answers the question. If only part comes back, record what arrived and leave the rest open with a new check date.
 
-| ID | Proposed owner | Proposed due | Evidence to bring and how it will be used | Status / decision record |
+| ID | Proposed owner | Proposed Board review | Evidence to bring and how it will be used | Status / decision record |
 | --- | --- | --- | --- | --- |
 | W01 · SU-01 plan status | Superintendent and Board secretary | January 25 | Final or latest version of each school improvement and readiness plan, with any matching motion, vote, or other official status record. Flag any item that needs action. | Proposed / pending |
 | W02 · SU-01 results | Teaching and Learning lead, through the superintendent | January 25 | Group results with definitions, starting numbers, and current counts. For high school unit checks, report expected and actual coverage by unit for teams and solo teachers and summarize what changed in teaching. Keep all three draft high school goals unverified until matching records are available. | Proposed / pending |

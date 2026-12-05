@@ -4,7 +4,7 @@ Set goals for the next few years. Pick what to check this year. Write down who w
 
 **Independent practice guide.** This project has no affiliation with Dallas Center–Grimes Community School District. Practice meetings, votes, and results are fictional. Use your district’s rules and verified numbers for real decisions.
 
-[Public source records](sources/README.md) includes official agendas, minutes, and plan links.
+[Current DCG goals and progress](dcg-current/README.md) shows what was approved, what the public records say, and what to check next. [Public source records](sources/README.md) links to official agendas, minutes, and plans.
 
 **I’d like your feedback.** If you try the guide, tell me what helped and where you got stuck. [Open a GitHub issue](https://github.com/rubelw/dcg_goal_alignment/issues/new) if a step is hard to follow, a form or example is missing, or something is wrong. Ideas for new forms or examples are welcome too. Tell me what you were trying to do and link to the page or step if you can. Issues are public. Keep student names and private staff details out. [Try the 10-minute OER Commons review](analysis/guides/2027-28-start/oer-commons-review.md).
 

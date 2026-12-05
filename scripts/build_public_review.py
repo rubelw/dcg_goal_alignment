@@ -19,7 +19,7 @@ def build(out):
     verified_copies = sorted(verified_manual.glob("*.md"))
     docs = [ROOT / "README.md", ROOT / "CONTRIBUTING.md", ROOT / "sources/README.md",
             *sorted((ROOT / "analysis").rglob("*.md")),
-            *sorted(p for folder in ("roles", "annual-cycle", "forms", "examples", "reference")
+            *sorted(p for folder in ("roles", "annual-cycle", "forms", "examples", "reference", "dcg-current")
                     for p in (ROOT / folder).rglob("*.md")),
             *sorted(p for p in policy_dir.rglob("*.md") if p not in policy_copies)]
     docs = [p for p in docs if p.relative_to(ROOT).as_posix() not in OMIT]
