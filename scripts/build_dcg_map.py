@@ -121,6 +121,8 @@ def add_roles(case):
     case.edge("teachers", "checks learning with", "students")
     case.edge("teachers", "works with", "support")
     case.edge("superintendent", "assigns work", "administrator")
+    case.edge("board", "sets goals and checks progress", "superintendent")
+    case.edge("superintendent", "reports progress to", "board")
     case.edge("president", "leads meetings for", "board")
     case.edge("secretary", "records decisions for", "board")
 
