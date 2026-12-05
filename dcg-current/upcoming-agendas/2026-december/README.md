@@ -1,5 +1,7 @@
 # December 2026 · Agenda questions
 
+[Read local summaries of the DCG Roadmap and IASB evaluation guidance](source-summaries.md)
+
 [Optional fictional exercise · Add measurable objectives and follow them through June](fictional-objectives.md)
 
 [Solo rehearsal and fact check](solo-workshop-walkthrough.md)
