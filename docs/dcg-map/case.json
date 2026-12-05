@@ -683,6 +683,50 @@
       "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md#w11"
     },
     {
+      "id": "su01-improvement-plan",
+      "label": "July school improvement plan",
+      "lane": "public",
+      "kind": "Evidence",
+      "status": "Draft",
+      "year": "2026",
+      "detail": "",
+      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-07-16/regular%20meeting/%28DRAFT%29%20DC-G%20School%20Improvement%20Plan%20%282026-2027%29_594789l3gopba1re3sblvzndz4z2gl.pdf",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-07-16/regular%20meeting/%28DRAFT%29%20DC-G%20School%20Improvement%20Plan%20%282026-2027%29_594789l3gopba1re3sblvzndz4z2gl.pdf"
+    },
+    {
+      "id": "su01-readiness-plan",
+      "label": "September readiness plan",
+      "lane": "public",
+      "kind": "Evidence",
+      "status": "Marked final · separate adoption unverified",
+      "year": "2026",
+      "detail": "",
+      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-09-28/regular%20meeting/FINAL%2026-27%20DCG%20School%20Postsecondary%20Readiness%20Goals_615430l3gopba1re3sblvzndz4z2gl.pdf",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-09-28/regular%20meeting/FINAL%2026-27%20DCG%20School%20Postsecondary%20Readiness%20Goals_615430l3gopba1re3sblvzndz4z2gl.pdf"
+    },
+    {
+      "id": "su01-learning-report",
+      "label": "November Teaching and Learning report",
+      "lane": "public",
+      "kind": "Evidence",
+      "status": "Staff report",
+      "year": "2026",
+      "detail": "",
+      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Teaching%20and%20Learning%20Board%20Report%20-%20Nov_631462l3gopba1re3sblvzndz4z2gl.pdf",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Teaching%20and%20Learning%20Board%20Report%20-%20Nov_631462l3gopba1re3sblvzndz4z2gl.pdf"
+    },
+    {
+      "id": "su02-operations-report",
+      "label": "November Operations report",
+      "lane": "public",
+      "kind": "Evidence",
+      "status": "Staff report · bid timing estimated",
+      "year": "2026",
+      "detail": "",
+      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Operations%20Board%20Report%20-%20Nov_632263l3gopba1re3sblvzndz4z2gl.pdf",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Operations%20Board%20Report%20-%20Nov_632263l3gopba1re3sblvzndz4z2gl.pdf"
+    },
+    {
       "id": "draft-2026-07-16",
       "label": "2026-07-16 · Agenda planning",
       "lane": "public",
@@ -3232,6 +3276,51 @@
       "label": "tracks the open finance evidence in"
     },
     {
+      "start": "SU-01",
+      "end": "su01-improvement-plan",
+      "label": "see saved evidence"
+    },
+    {
+      "start": "su01-improvement-plan",
+      "end": "W01",
+      "label": "check what is still open in"
+    },
+    {
+      "start": "SU-01",
+      "end": "su01-readiness-plan",
+      "label": "see saved evidence"
+    },
+    {
+      "start": "su01-readiness-plan",
+      "end": "W01",
+      "label": "check what is still open in"
+    },
+    {
+      "start": "SU-01",
+      "end": "su01-learning-report",
+      "label": "see saved evidence"
+    },
+    {
+      "start": "su01-learning-report",
+      "end": "W02",
+      "label": "check what is still open in"
+    },
+    {
+      "start": "SU-02",
+      "end": "su02-operations-report",
+      "label": "see saved evidence"
+    },
+    {
+      "start": "su02-operations-report",
+      "end": "W03",
+      "label": "check what is still open in"
+    },
+    {
+      "start": "W03",
+      "end": "february",
+      "label": "continues monthly · February update proposed"
+    },
+    {
       "start": "public-log",
       "end": "draft-2026-07-16",
       "label": "planning sequence"
@@ -3370,6 +3459,26 @@
       "start": "draft-2026-12-14",
       "end": "draft-2027-01-25",
       "label": "planning sequence"
+    },
+    {
+      "start": "draft-2027-01-25",
+      "end": "W01",
+      "label": "check if outstanding"
+    },
+    {
+      "start": "draft-2027-01-25",
+      "end": "W02",
+      "label": "check if outstanding"
+    },
+    {
+      "start": "draft-2027-01-25",
+      "end": "W03",
+      "label": "check if outstanding"
+    },
+    {
+      "start": "draft-2027-01-25",
+      "end": "W04",
+      "label": "check if outstanding"
     },
     {
       "start": "draft-2027-01-25",
