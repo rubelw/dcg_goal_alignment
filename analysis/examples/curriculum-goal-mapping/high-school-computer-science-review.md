@@ -6,7 +6,7 @@
 
 ## Check the offering and course paths
 
-Iowa Code § 256.11(5)(l) requires the high school to offer and teach one-half state unit of computer science incorporating the state standards. Iowa guidance describes a school offering requirement and leaves course completion outside the statewide graduation minimum. The district should check its own graduation requirements. Iowa’s guidance says the state law does not prescribe an exact list or number of standards for that course. The 58 skills here are a planning inventory across the course sequence. Confirm the course used for reporting and its unit calculation and standards evidence. [Iowa Code § 256.11](https://www.legis.iowa.gov/docs/code/2026/256.11.pdf) · [Iowa guidance on computer science requirements](https://educate.iowa.gov/media/7861/download?inline=)
+Iowa Code § 256.11(5)(l) requires the high school to offer and teach one-half state unit of computer science incorporating the state standards. Iowa guidance describes a school offering requirement and leaves course completion outside the statewide graduation minimum. The district should check its own graduation requirements. Iowa’s guidance says the state law does not prescribe an exact list or number of standards for that course. The 58 skills here are a planning inventory across the course sequence. Confirm the course used for reporting and its unit calculation and standards evidence. [Iowa Code § 256.11](../../../sources/iowa-law/256.11.pdf) · [Iowa guidance on computer science requirements](https://educate.iowa.gov/media/7861/download?inline=)
 
 | Catalog course | Published path | Proposed use and confirmation |
 | --- | --- | --- |

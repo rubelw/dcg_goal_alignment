@@ -6,7 +6,7 @@
 
 Pick a result students need. Ask staff for the starting number and a way to check it. Agree on a goal and a check date. The superintendent leads the work. The Board reviews group results and decides what support is needed.
 
-Iowa law sets core expectations and grade-band teaching and offering requirements. The examples below show ways to check progress. The targets are local practice choices. Check current law and district policy before using them. Sources checked November 30, 2026. [Iowa core curriculum and standards, § 256.7(26) and (28)](https://www.legis.iowa.gov/docs/code/2026/256.7.pdf) · [Grade-band requirements, § 256.11](https://www.legis.iowa.gov/docs/code/2026/256.11.pdf) · [Iowa Academic Standards](https://educate.iowa.gov/pk-12/standards/academics)
+Iowa law sets core expectations and grade-band teaching and offering requirements. The examples below show ways to check progress. The targets are local practice choices. Check current law and district policy before using them. Sources checked November 30, 2026. [Iowa core curriculum and standards, § 256.7(26) and (28)](../../../sources/iowa-law/256.7.pdf) · [Grade-band requirements, § 256.11](../../../sources/iowa-law/256.11.pdf) · [Iowa Academic Standards](https://educate.iowa.gov/pk-12/standards/academics)
 
 [Follow every example from the Board goal to teacher work](goals-by-subject.md).
 
@@ -33,7 +33,7 @@ Iowa’s required 21st Century Skills include civic, health, financial, and tech
 
 ## Other grade-band requirements
 
-Use these as examples when the Board reviews learning or access beyond the core scorecard. Staff should check each grade’s teaching and offering requirements separately. Iowa lists recommended academic standards for some areas, including fine arts, computer science, health, and physical education, and state law separately sets program requirements. [Iowa Academic Standards](https://educate.iowa.gov/pk-12/standards/academics) · [Iowa Code § 256.11](https://www.legis.iowa.gov/docs/code/2026/256.11.pdf)
+Use these as examples when the Board reviews learning or access beyond the core scorecard. Staff should check each grade’s teaching and offering requirements separately. Iowa lists recommended academic standards for some areas, including fine arts, computer science, health, and physical education, and state law separately sets program requirements. [Iowa Academic Standards](https://educate.iowa.gov/pk-12/standards/academics) · [Iowa Code § 256.11](../../../sources/iowa-law/256.11.pdf)
 
 | Area | Example Board goal by June 2028 |
 | --- | --- |

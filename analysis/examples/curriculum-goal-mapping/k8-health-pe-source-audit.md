@@ -11,7 +11,7 @@ The PE audit keeps repeated print labels visible, with distinct row IDs and page
 - **Health and PE instruction:** Iowa Code § 256.11(3)(a) and (4)(a) list both subjects in grades 1–6 and grades 7–8. Review rule 281—12.5 and Iowa’s health guidance for grade-level content, human growth and development, and applicable exceptions. Ask where health is taught when it is included in another class.
 - **Physical activity time:** The 2026 amendment sets **40 minutes per school day in K–4**, **30 minutes per school day in grade 5**, and **120 minutes per week in grades 6–8** for physically able students, subject to applicable exceptions. Keep the activity schedule and any exception record separate from PE skill checks.
 
-[Iowa Code § 256.11](https://www.legis.iowa.gov/docs/code/2026/256.11.pdf) · [2026 amendment, HF 2676, Division X](https://www.legis.iowa.gov/docs/publications/LGE/91/HF2676.pdf) · [Iowa Healthy Kids Act guidance](https://educate.iowa.gov/pk-12/student-supports/integrated-supports/healthy-kids-act) · [Iowa education program rule](https://www.legis.iowa.gov/docs/iac/rule/281.12.5.pdf)
+[Iowa Code § 256.11](../../../sources/iowa-law/256.11.pdf) · [2026 amendment, HF 2676, Division X](../../../sources/iowa-law/HF2676.pdf) · [Iowa Healthy Kids Act guidance](https://educate.iowa.gov/pk-12/student-supports/integrated-supports/healthy-kids-act) · [Iowa education program rule](../../../sources/iowa-law/281.12.5.pdf)
 
 ## Worked examples · How the skills grow
 

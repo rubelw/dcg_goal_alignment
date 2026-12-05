@@ -8,7 +8,7 @@
 
 - **French and Spanish I–IV.** The book lists I and II for grades 9–12, and III and IV for grades 10–12. It lists the preceding level or teacher approval for levels II–IV. Compare the approved sequence with the actual schedule, section sizes and conflicts.
 - **College Spanish IV.** The book lists a Spanish III teacher recommendation and describes an in-house dual-credit option. Its concurrent-enrollment table lists FLS 241 and FLS 242. Confirm the credit and enrollment terms with the current partner agreement before advising students.
-- **Iowa offering rule.** Verify two sequential state units of uninterrupted study in at least one world language. Iowa allows American Sign Language to count. Confirm any local ASL course pathway separately if the district uses one. The catalog lists local credits. Use the state-unit calculation and actual schedule to confirm the qualifying sequence. [Iowa Code § 256.11(5)(f)](https://www.legis.iowa.gov/docs/code/2026/256.11.pdf) · [Iowa world languages guidance](https://educate.iowa.gov/pk-12/standards/instruction/world-languages)
+- **Iowa offering rule.** Verify two sequential state units of uninterrupted study in at least one world language. Iowa allows American Sign Language to count. Confirm any local ASL course pathway separately if the district uses one. The catalog lists local credits. Use the state-unit calculation and actual schedule to confirm the qualifying sequence. [Iowa Code § 256.11(5)(f)](../../../sources/iowa-law/256.11.pdf) · [Iowa world languages guidance](https://educate.iowa.gov/pk-12/standards/instruction/world-languages)
 
 | Check | Owner and practice date | Evidence |
 | --- | --- | --- |
