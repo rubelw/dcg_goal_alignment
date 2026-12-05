@@ -10,18 +10,65 @@
 
 Read these lines after the matching part of the script. A W-number is an evidence follow-up for the approved goal shown in the first column. If a public record supplies new evidence later, add its date and link under the same tracker ID. Keep unverified items open.
 
-| Evidence follow-up and approved goal it supports | “We have…” | “We still need…” | “Who brings it back and when…” |
-| --- | --- | --- | --- |
-| [W01](../../open-follow-ups.md#w01) · **SU-01** · Plan status | “We have the July draft improvement plan and the September readiness attachment labeled FINAL. The three readiness targets match the July draft.” | “We still need the versions in use and a matching status or adoption record for each plan.” | “The superintendent brings the plans and I check the minutes. Proposed Board review: **January 25, 2027**.” |
-| [W02](../../open-follow-ups.md#w02) · **SU-01** · Learning and readiness results | “We have fall activity reports, including 47 of 69 data-team meetings completed in the October high school report. That is an activity count.” | “We still need comparable school and readiness results, coverage of unit learning checks, any available Portrait framework and readiness evidence, and the promised transition-services follow-up.” | “Teaching and Learning leads the evidence check through the superintendent, with Student Services for transition evidence and the career education lead for Portrait evidence on **January 25, proposed**.” |
-| [W03](../../open-follow-ups.md#w03) · **SU-02** · Phase I | “We have the approved requirement for monthly updates and a November staff estimate of January or February for bid-ready documents.” | “We still need the approved schedule and budget and a dated milestone report. Bid release and construction start are unverified.” | “Operations reports through the superintendent on **January 25, proposed**, then monthly. Flag any posted bid or contract action separately.” |
-| [W04](../../open-follow-ups.md#w04) · **SU-03 finance evidence** | “We have separate October weighted enrollment and November students-in-seats counts. We have the official audit balances and a calculation of FY26 solvency. The state worksheet reconciles the \$31,864,398 estimate. The final result is still open.” | “We still need final FY26 authority if available, the line-by-line explanation for the \$18,205.14 difference between the Certified Annual Report and audit, FY27 policy projections, and the FY28 funding estimate after the January count. We need the forecast assumptions and what the options mean for services. Confirm which policy definitions and thresholds apply before proposing any change.” | “Business Office brings the figures through the superintendent on **January 25 if ready, otherwise February 22, proposed**. Put any policy change on a later posted action item.” |
-| [W05](../../open-follow-ups.md#w05) · **SU-01, SU-02, and SU-03** · Evaluation and feedback | “We have the three approved goals and the policy on mutually agreed written criteria.” | “We still need confirmation of the evaluation form, written criteria, and the dates and evidence for public reports.” | “The Board president and superintendent confirm the process. I record public dates and direction. Carry to **January 25, proposed**, if still open. Keep individual evaluation material in approved district records.” |
-| [W07](../../open-follow-ups.md#w07) · **SU-01** · Learning | “Grade 3 reading is a proposed Roadmap measure.” | “We need the matching test, scoring rule, and spring 2026 eligible, valid-score, and reading counts.” | “Teaching and Learning brings the assessment export. **January 25, proposed**.” |
-| [W08](../../open-follow-ups.md#w08) · **SU-01** · Student support | “Timely support and skill growth are proposed Roadmap measures.” | “We need dated assignments, starts within 10 school days, and matched skill checks.” | “Student Services and Teaching and Learning bring group counts. **January 25, proposed**.” |
-| [W09](../../open-follow-ups.md#w09) · **SU-01** · Staff | “Teacher retention is a proposed Roadmap measure. Any link to SU-03 depends on what the staffing and service forecast shows.” | “We need comparable eligible and returning teacher counts and vacancies.” | “Human Resources brings dated roster totals and counting rules. **January 25, proposed**.” |
-| [W10](../../open-follow-ups.md#w10) · **SU-01** · Community | “Whether families know where to get help is a proposed Roadmap measure.” | “We need the prior survey question and its response counts, or a date for the first comparable survey.” | “Communications brings the survey evidence. **January 25, proposed**.” |
-| [W11](../../open-follow-ups.md#w11) · **SU-01 and SU-02** · Operations | “Approved Phase I dates and budget would support the Roadmap operations check and the facilities report.” | “We need dated approval records for the starting schedule and budget.” | “Operations brings the records through the superintendent. **January 25, proposed**.” |
+### [W01](../../open-follow-ups.md#w01) · SU-01 · Plan status
+
+- **“We have…”.** “We have the July draft improvement plan and the September readiness attachment labeled FINAL. The three readiness targets match the July draft.”
+- **“We still need…”.** “We still need the versions in use and a matching status or adoption record for each plan.”
+- **“Who brings it back and when…”.** “The superintendent brings the plans and I check the minutes. Proposed Board review: **January 25, 2027**.”
+
+### [W02](../../open-follow-ups.md#w02) · SU-01 · Learning and readiness results
+
+- **“We have…”.** “We have fall activity reports, including 47 of 69 data-team meetings completed in the October high school report. That is an activity count.”
+- **“We still need…”.** “We still need comparable school and readiness results, coverage of unit learning checks, any available Portrait framework and readiness evidence, and the promised transition-services follow-up.”
+- **“Who brings it back and when…”.** “Teaching and Learning leads the evidence check through the superintendent, with Student Services for transition evidence and the career education lead for Portrait evidence on **January 25, proposed**.”
+
+### [W03](../../open-follow-ups.md#w03) · SU-02 · Phase I
+
+- **“We have…”.** “We have the approved requirement for monthly updates and a November staff estimate of January or February for bid-ready documents.”
+- **“We still need…”.** “We still need the approved schedule and budget and a dated milestone report. Bid release and construction start are unverified.”
+- **“Who brings it back and when…”.** “Operations reports through the superintendent on **January 25, proposed**, then monthly. Flag any posted bid or contract action separately.”
+
+### [W04](../../open-follow-ups.md#w04) · SU-03 finance evidence
+
+- **“We have…”.** “We have separate October weighted enrollment and November students-in-seats counts. We have the official audit balances and a calculation of FY26 solvency. The state worksheet reconciles the \$31,864,398 estimate. The final result is still open.”
+- **“We still need…”.** “We still need final FY26 authority if available, the line-by-line explanation for the \$18,205.14 difference between the Certified Annual Report and audit, FY27 policy projections, and the FY28 funding estimate after the January count. We need the forecast assumptions and what the options mean for services. Confirm which policy definitions and thresholds apply before proposing any change.”
+- **“Who brings it back and when…”.** “Business Office brings the figures through the superintendent on **January 25 if ready, otherwise February 22, proposed**. Put any policy change on a later posted action item.”
+
+### [W05](../../open-follow-ups.md#w05) · SU-01, SU-02, and SU-03 · Evaluation and feedback
+
+- **“We have…”.** “We have the three approved goals and the policy on mutually agreed written criteria.”
+- **“We still need…”.** “We still need confirmation of the evaluation form, written criteria, and the dates and evidence for public reports.”
+- **“Who brings it back and when…”.** “The Board president and superintendent confirm the process. I record public dates and direction. Carry to **January 25, proposed**, if still open. Keep individual evaluation material in approved district records.”
+
+### [W07](../../open-follow-ups.md#w07) · SU-01 · Learning
+
+- **“We have…”.** “Grade 3 reading is a proposed Roadmap measure.”
+- **“We still need…”.** “We need the matching test, scoring rule, and spring 2026 eligible, valid-score, and reading counts.”
+- **“Who brings it back and when…”.** “Teaching and Learning brings the assessment export. **January 25, proposed**.”
+
+### [W08](../../open-follow-ups.md#w08) · SU-01 · Student support
+
+- **“We have…”.** “Timely support and skill growth are proposed Roadmap measures.”
+- **“We still need…”.** “We need dated assignments, starts within 10 school days, and matched skill checks.”
+- **“Who brings it back and when…”.** “Student Services and Teaching and Learning bring group counts. **January 25, proposed**.”
+
+### [W09](../../open-follow-ups.md#w09) · SU-01 · Staff
+
+- **“We have…”.** “Teacher retention is a proposed Roadmap measure. Any link to SU-03 depends on what the staffing and service forecast shows.”
+- **“We still need…”.** “We need comparable eligible and returning teacher counts and vacancies.”
+- **“Who brings it back and when…”.** “Human Resources brings dated roster totals and counting rules. **January 25, proposed**.”
+
+### [W10](../../open-follow-ups.md#w10) · SU-01 · Community
+
+- **“We have…”.** “Whether families know where to get help is a proposed Roadmap measure.”
+- **“We still need…”.** “We need the prior survey question and its response counts, or a date for the first comparable survey.”
+- **“Who brings it back and when…”.** “Communications brings the survey evidence. **January 25, proposed**.”
+
+### [W11](../../open-follow-ups.md#w11) · SU-01 and SU-02 · Operations
+
+- **“We have…”.** “Approved Phase I dates and budget would support the Roadmap operations check and the facilities report.”
+- **“We still need…”.** “We need dated approval records for the starting schedule and budget.”
+- **“Who brings it back and when…”.** “Operations brings the records through the superintendent. **January 25, proposed**.”
 
 **Closeout read-back.** “The saved records answer parts of the questions. No item is closed on this precheck. The secretary will match any later action to the posted agenda and minutes. If evidence is partial, keep the same tracker ID, record what came back, and name the next owner and review date.”
 
