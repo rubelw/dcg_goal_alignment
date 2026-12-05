@@ -136,7 +136,7 @@ The sample public row leaves out the updated exact counts and the name of the af
 
 **Blank.** Meeting date and item number: __. Goal ID and title: __. Item type (discussion, report or action): __. What the Board is asked to do: __. Presenter: __. Attachments: __.
 
-**Filled fictional example.** January 21, 2028 · DEMO-READ-01, third-grade reading · Progress report. The superintendent asks the Board to review the missed January check and hear what staff will change. No vote is requested. Attach the progress report and link the September goal decision.
+**Filled fictional example.** January 21, 2028 · DEMO-READ-01, third-grade reading · Progress report. The superintendent asks the Board to review the missed January check and hear what staff will change. No vote is requested. The superintendent returns March 3, 2028, with a comparable district result and an update on support and participation. [January progress report](#january-21-2028--progress-packet) · [January tracker handoff](../../examples/board-calendar/annual-cycle-tracker.md#new-member-handoff--fictional-reading)
 
 ## 1. Goal card
 
