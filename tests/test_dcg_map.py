@@ -34,6 +34,14 @@ class DCGMapTest(TestCase):
         self.assertIn('id="node-board", label="School Board"', preview)
         self.assertIn('"board" -> "approval" [label="decides"', preview)
 
+    def test_people_and_partners_shows_siac_advice_to_the_board(self):
+        case = graph.build_case()
+        roles = {id for id, node in case.nodes.items() if node["lane"] == "roles"}
+        self.assertIn(
+            '"siac" -> "board" [label="shares needs and goal recommendations with"',
+            graph.dot(case, roles),
+        )
+
     def test_rebuilds_after_a_fictional_close_and_carry_forward(self):
         original = graph.read(graph.FINANCE)
         updated = original.replace(

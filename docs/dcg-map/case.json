@@ -2643,6 +2643,11 @@
       "label": "reports progress to"
     },
     {
+      "start": "siac",
+      "end": "board",
+      "label": "shares needs and goal recommendations with"
+    },
+    {
       "start": "president",
       "end": "board",
       "label": "leads meetings for"
