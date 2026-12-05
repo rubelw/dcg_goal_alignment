@@ -29,3 +29,9 @@ For a policy idea, use the [DCG policy workspace](policies/README.md) to find th
 Use the [public playbook](https://rubelw.github.io/dcg_goal_alignment/) as the link when sharing the guide. Here is a short note you can adapt for an education group or resource list.
 
 > I’m sharing an independent K–12 school board goal-setting playbook. It has blank forms, copyable AI prompts, and a fictional example that follows a goal from the Board to the classroom and back. If you try it, I’d like to know which step was easy to follow and where you got stuck. https://rubelw.github.io/dcg_goal_alignment/
+
+## Check changes before committing
+
+From the repository root, run `bash scripts/check_playbook.sh` before committing. It runs the tests, checks the generated owner view, and builds a temporary public copy to check links. Run it from the same clean branch you plan to submit so unrelated local edits cannot hide missing files.
+
+GitHub runs the same command on every pull request. Workflow tests cover the December evidence handoff, the Board-to-classroom reading example, and the November 2036 closeout. Add a focused check when a new workflow introduces a handoff or decision that existing tests do not cover.
