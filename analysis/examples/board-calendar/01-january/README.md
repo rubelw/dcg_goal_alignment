@@ -2,6 +2,8 @@
 
 **Separate 2027–28 reading case.** Save the feedback and staff response after reviewing progress. [evaluation and Board feedback record](../../../guides/integrating-with-current-evaluation.md#shared-board-feedback-and-superintendent-review) · [staff learning and classroom practice plan](../../../guides/2027-28-start/board-packet-forms.md#staff-learning-and-classroom-practice-plan).
 
+**If you are following DEMO-READ-01**, use the [fictional January progress packet](../../../guides/2027-28-start/board-packet-forms.md#january-21-2028--progress-packet). The secretary saves the missed check and the superintendent’s March 3 follow-up. The June target stays in place. [Fill the tracker row and check your work](../../../guides/2027-28-start/forms-only-pilot-checklist.md#practice-with-the-january-reading-packet). The script and filled input below belong to the separate first-cycle rehearsal.
+
 [See how the 2026–27 DCG draft goals fit](../../../research/2026-27-dcg-goal-map.md). Check the plan status, school assignments and evidence before using a goal in live work.
 
 **Workshop · Fictional rehearsal.** [Monthly index](../README.md)
@@ -20,10 +22,10 @@
 
 **Incoming:** December request and draft scorecard. **Lead:** Superintendent. **Output:** revised return packet. **Due:** February 12, 2027 action.
 
-- [ ] Retrieve the [previous packet](../12-december/README.md) and confirm which items are open.
+- [ ] Retrieve the [previous packet’s completed example](../12-december/README.md#completed-example-output) and confirm which items are open.
 - [ ] Attach the evidence and label its period, source and limits. Fill the form below before the session.
 - [ ] Confirm who presents, who records, and whether the item is posted for action or discussion.
-- [ ] Save the output and carry the assignment to the [next packet](../02-february/README.md).
+- [ ] Save the revised return packet and the agreed evidence fields. The superintendent takes the draft and open advisory items to February. [Open the next packet](../02-february/README.md#session-handoff-and-preparation).
 
 ## Practice a singleton teacher team handoff
 

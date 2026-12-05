@@ -16,10 +16,10 @@
 
 **Incoming:** prior June scorecard and carryovers. **Lead:** Superintendent. **Output:** review calendar and carryover list. **Due:** July workshop.
 
-- [ ] Retrieve the [previous packet](../06-june/README.md) and confirm which items are open.
+- [ ] Retrieve the [previous packet’s completed example](../06-june/README.md#completed-example-output) and confirm which items are open.
 - [ ] Attach the evidence and label its period, source and limits. Fill the form below before the session.
 - [ ] Confirm who presents, who records, and whether the item is posted for action or discussion.
-- [ ] Save the output and carry the assignment to the [next packet](../08-august/README.md).
+- [ ] Save the draft review calendar and the open school follow-up. The superintendent brings both to the August planning workshop. [Open the next packet](../08-august/README.md#session-handoff-and-preparation).
 
 For orientation, trace one old decision to its later report. Pick one step to improve this year and name who owns it. [When goal setting gets stuck](../../../guides/dcg-board-handbook.md#when-goal-setting-gets-stuck).
 

@@ -16,10 +16,10 @@
 
 **Incoming:** April notes and SIAC evidence. **Lead:** SIAC liaison and designated evaluator. **Output:** recommendation disposition and evidence inventory. **Due:** June 2027 review.
 
-- [ ] Retrieve the [previous packet](../04-april/README.md) and confirm which items are open.
+- [ ] Retrieve the [previous packet’s completed example](../04-april/README.md#completed-example-output) and confirm which items are open.
 - [ ] Attach the evidence and label its period, source and limits. Fill the form below before the session.
 - [ ] Confirm who presents, who records, and whether the item is posted for action or discussion.
-- [ ] Save the output and carry the assignment to the [next packet](../06-june/README.md).
+- [ ] Save the advice, staff response, and list of evidence still due. The superintendent brings the public results to June. Send individual review records to the designated evaluator. [Open the next packet](../06-june/README.md#session-handoff-and-preparation).
 
 For a live readiness review, bring the [three draft measures and their status](../../../research/2026-27-dcg-goal-map.md#district-targets-and-who-carries-them-out). Carry any missing count forward with an owner and date. [Try the fictional evidence handoff](../../goal-tracker/README.md#practice-the-readiness-check).
 

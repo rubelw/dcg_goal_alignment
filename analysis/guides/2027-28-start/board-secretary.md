@@ -4,6 +4,8 @@
 
 Your job in this example is to help the Board see what it needs, save what it does, and tell people what comes next. The Board makes Board decisions. The superintendent checks the numbers and assigns staff work.
 
+**Start here.** Record one Board decision and who acts next. [Copy a blank minutes entry](#copy-a-minutes-entry) and a [blank tracker row](#copy-one-row-for-each-handoff). [See a filled example](#filled-example--demo-read-01).
+
 ## Follow the six steps
 
 | Step | Bring and check | Save and pass on |

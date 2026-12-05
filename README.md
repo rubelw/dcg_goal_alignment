@@ -4,9 +4,15 @@ Set goals for the next few years. Pick what to check this year. Write down who w
 
 **Independent practice guide.** This project has no affiliation with Dallas Center–Grimes Community School District. Practice meetings, votes, and results are fictional. Use your district’s rules and verified numbers for real decisions.
 
-[Current DCG goals and progress](dcg-current/README.md) shows what was approved, what the public records say, and what to check next. [Public source records](sources/README.md) links to official agendas, minutes, and plans.
+## Use the playbook in any district
 
-**I’d like your feedback.** If you try the guide, tell me what helped and where you got stuck. [Open a GitHub issue](https://github.com/rubelw/dcg_goal_alignment/issues/new) if a step is hard to follow, a form or example is missing, or something is wrong. Ideas for new forms or examples are welcome too. Tell me what you were trying to do and link to the page or step if you can. Issues are public. Keep student names and private staff details out. [Try the 10-minute OER Commons review](analysis/guides/2027-28-start/oer-commons-review.md).
+1. [Copy the starter kit](examples/new-district-starter/README.md). Use four editable files to write one goal, plan the work, check progress, and record the next decision. [Download the starter ZIP](https://raw.githubusercontent.com/rubelw/dcg_goal_alignment/main/docs/new-district-starter.zip).
+2. [Walk through a completed fictional goal](analysis/guides/2027-28-start/one-goal-tutorial.md). See what happens when the district misses a check and how staff respond.
+3. [Choose your role](#choose-your-role) or [find a form for your next step](forms/README.md). Use your district’s own policies and review dates.
+
+## Follow DCG
+
+[See current DCG goals and progress](dcg-current/README.md) to find what the Board approved and what comes next. [Find the original packets and minutes](sources/README.md) · [See proposed agendas](dcg-current/upcoming-agendas/README.md) · [Check open follow-ups](dcg-current/open-follow-ups.md).
 
 ## Start with AI or Codex
 
@@ -72,25 +78,11 @@ Check that the draft says the school missed the target by one student and shows 
 
 [Pick a prompt for your job](analysis/guides/2027-28-start/codex-prompts.md#pick-your-role) · [Use Codex during a Board meeting](analysis/guides/2027-28-start/board-meeting-with-codex.md)
 
-[Plan a future goal tracker with Frontline, Infinite Campus, and Google Classroom](analysis/guides/goal-system-integration/README.md).
-
 ## Start here
 
-**[Start here if your team is small](analysis/guides/small-district-quick-start.md).** Use one page to plan, check progress, and show new Board members what comes next. [Blank plan](analysis/guides/small-district-quick-start.md#blank-one-page-plan) · [Filled example](analysis/guides/small-district-quick-start.md#filled-fictional-example).
-
-**[Plan several years of district goals](analysis/guides/board-goal-portfolio.md).** Hear from families and staff, pick a few student results, and set limits to protect what matters. Use one goal to practice. Keep all required reports on the calendar.
-
-- **[Try one Board review](analysis/research/superintendent-oversight-packet-example.md#try-one-board-review).** See what the president, superintendent, and secretary do in two sample meetings.
-- **[Follow one school goal](analysis/guides/2027-28-start/one-goal-tutorial.md).** See how a reading goal goes from the Board to the classroom and back.
-- **[Start in your own district](examples/new-district-starter/README.md).** Copy four editable files and begin with one goal. [Download the starter ZIP](https://raw.githubusercontent.com/rubelw/dcg_goal_alignment/main/docs/new-district-starter.zip).
-
-**[Try a starting check and a missed goal](analysis/guides/2027-28-start/solo-starting-check-and-missed-goal.md).** Practice as a Board member, teacher, and secretary.
-
-**[Run a Board meeting with the forms](analysis/guides/2027-28-start/board-meeting-with-codex.md#run-a-meeting-with-the-forms).** Bring the packet, fill out the scorecard, and save what comes next in the tracker. Try the filled handoff before using your own goal.
-
-[Practice one skill for your role](analysis/guides/2027-28-start/practice-each-role.md).
-
-[From Board goals to classroom practice](analysis/guides/2027-28-start/board-to-classroom-practice.md). Follow a reading goal, a short class check, and the report back. In the fictional June 2028 review, 249 of 300 students met the district reading mark after staff moved word practice earlier. [Follow the changes and votes](analysis/guides/2027-28-start/goals-by-subject.md#see-what-changed-in-reading).
+- [Use the one-page plan for a small district](analysis/guides/small-district-quick-start.md). See a blank plan and a filled example.
+- [Plan goals for the next few years](analysis/guides/board-goal-portfolio.md). Hear from families and staff. Pick a few student results and set limits to protect what matters.
+- [Run a Board meeting with the forms](analysis/guides/2027-28-start/board-meeting-with-codex.md#run-a-meeting-with-the-forms). Use the packet, scorecard, and tracker. [Try the fictional January reading review](analysis/guides/2027-28-start/forms-only-pilot-checklist.md#practice-with-the-january-reading-packet).
 
 ## Choose your role
 
@@ -119,3 +111,7 @@ Check that the draft says the school missed the target by one student and shows 
 [Open the playbook index](analysis/guides/playbook-index.md) for monthly packets, blank forms, policy links, diagrams, the video, and more examples.
 
 [Pick a month](annual-cycle/README.md) · [Copy a form](forms/README.md) · [Find a worked example](examples/README.md) · [Find a rule or number](reference/README.md)
+
+## Help improve this guide
+
+**I’d like your feedback.** If you try the guide, tell me what helped and where you got stuck. [Open a GitHub issue](https://github.com/rubelw/dcg_goal_alignment/issues/new) if a step is hard to follow, a form or example is missing, or something is wrong. Ideas for new forms or examples are welcome too. Tell me what you were trying to do and link to the page or step if you can. Issues are public. Keep student names and private staff details out. [Try the 10-minute OER Commons review](analysis/guides/2027-28-start/oer-commons-review.md).

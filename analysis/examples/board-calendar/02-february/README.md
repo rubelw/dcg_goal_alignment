@@ -18,10 +18,10 @@
 
 **Incoming:** January return packet and SIAC register. **Lead:** Board president and secretary. **Output:** adopted actions and reporting assignments. **Due:** June 2027 report, with March practice check.
 
-- [ ] Retrieve the [previous packet](../01-january/README.md) and confirm which items are open.
+- [ ] Retrieve the [previous packet’s completed example](../01-january/README.md#completed-example-output) and confirm which items are open.
 - [ ] Attach the evidence and label its period, source and limits. Fill the form below before the session.
 - [ ] Confirm who presents, who records, and whether the item is posted for action or discussion.
-- [ ] Save the output and carry the assignment to the [next packet](../03-march/README.md).
+- [ ] Save the recorded votes and the reporting assignments. Teaching and Learning and principals take the approved reading and pilot work to March. Keep the June report on the calendar. [Open the next packet](../03-march/README.md#session-handoff-and-preparation).
 
 ## Timed agenda · 35 minutes
 

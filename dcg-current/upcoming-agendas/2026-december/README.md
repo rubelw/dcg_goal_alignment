@@ -39,6 +39,7 @@ The December 5 precheck did not locate the December 14 packet or minutes. Meetin
 | [W03](../../open-follow-ups.md#w03) · High school project | Operations reported design and phasing. The January or February bid-readiness window was a staff estimate. | [November Operations report](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=632263&MID=33620) |
 | [W04](../../open-follow-ups.md#w04) · Finance | The reviewed records do not establish the final unused spending authority figure or the FY27 forecast against policy targets. | [Finance scorecard and sources](../../../analysis/research/dcg-finance-scorecard.md) |
 | [W05](../../open-follow-ups.md#w05) · Evaluation and feedback | The November minutes record goal approval and discussion. Agreed public review dates and evaluation criteria remain unverified. | [November minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620&T=1) · [Board follow-through](../../../analysis/research/dcg-superintendent-board-follow-through.md) |
+| [W06](../../open-follow-ups.md#w06) · Grading and academic recognition | The policy and handbook review leaves a grading-weight question open. Carry it separately from the three approved superintendent goals. | [Policy and handbook comparison](../../../analysis/research/2026-27-dcg-student-handbook-review.md#december-4-policy-and-handbook-check) |
 
 ## Questions for the meeting
 

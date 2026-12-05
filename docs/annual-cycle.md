@@ -8,4 +8,8 @@ permalink: /annual-cycle/
 3. **Plan the work.** The superintendent and staff write down who will do each part and what they will bring to the next check.
 4. **Check and decide.** Compare the results with the target. If a number is missing or the test changed, name who will check it and by when. Record what to keep or change and carry that record into next year.
 
-[See the month-by-month Board meeting examples](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/board-calendar/README.md)
+## Pick your next meeting
+
+[Open the July–June calendar](https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/README.md). Each month shows what to bring, who leads, and what to save. Use your district’s own meeting and review dates.
+
+[See the first fictional cycle](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/board-calendar/README.md) for a separate example with a February approval. [Copy a form]({{ '/forms/' | relative_url }}) or [follow a completed reading goal]({{ '/reading-example/' | relative_url }}).

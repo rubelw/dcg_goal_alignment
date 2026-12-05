@@ -16,10 +16,10 @@
 
 **Incoming:** October intake and enrollment and levy assumptions. **Lead:** Business office. **Output:** finance comparison. **Due:** November discussion.
 
-- [ ] Retrieve the [previous packet](../10-october/README.md) and confirm which items are open.
+- [ ] Retrieve the [previous packet’s completed example](../10-october/README.md#completed-example-output) and confirm which items are open.
 - [ ] Attach the evidence and label its period, source and limits. Fill the form below before the session.
 - [ ] Confirm who presents, who records, and whether the item is posted for action or discussion.
-- [ ] Save the output and carry the assignment to the [next packet](../12-december/README.md).
+- [ ] Save the finance comparison and the open modeling questions. The Business Office gives both to the superintendent for December. [Open the next packet](../12-december/README.md#session-handoff-and-preparation).
 
 ## Timed agenda · 35 minutes
 

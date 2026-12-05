@@ -18,10 +18,10 @@
 
 **Incoming:** February reading and pilot decisions. **Lead:** Teaching and Learning and principals. **Output:** school implementation notes. **Due:** April practice review.
 
-- [ ] Retrieve the [previous packet](../02-february/README.md) and confirm which items are open.
+- [ ] Retrieve the [previous packet’s completed example](../02-february/README.md#completed-example-output) and confirm which items are open.
 - [ ] Attach the evidence and label its period, source and limits. Fill the form below before the session.
 - [ ] Confirm who presents, who records, and whether the item is posted for action or discussion.
-- [ ] Save the output and carry the assignment to the [next packet](../04-april/README.md).
+- [ ] Save the school implementation notes and the six-week check. The superintendent and Business Office use the notes about services and support at the April review. [Open the next packet](../04-april/README.md#session-handoff-and-preparation).
 
 ## Practice a singleton teacher team handoff
 
