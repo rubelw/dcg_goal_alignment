@@ -2633,6 +2633,16 @@
       "label": "assigns work"
     },
     {
+      "start": "board",
+      "end": "superintendent",
+      "label": "sets goals and checks progress"
+    },
+    {
+      "start": "superintendent",
+      "end": "board",
+      "label": "reports progress to"
+    },
+    {
       "start": "president",
       "end": "board",
       "label": "leads meetings for"

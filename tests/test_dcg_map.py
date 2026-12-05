@@ -22,6 +22,13 @@ class DCGMapTest(TestCase):
         self.assertEqual(case.nodes["practice-W79"]["status"], "Fictional · Open")
         self.assertIn(dict(start="practice-W78", end="practice-W79", label="leads to next check"), case.edges)
 
+    def test_people_and_partners_links_board_and_superintendent(self):
+        case = graph.build_case()
+        roles = {id for id, node in case.nodes.items() if node["lane"] == "roles"}
+        view = graph.dot(case, roles)
+        self.assertIn('"board" -> "superintendent" [label="sets goals and checks progress"', view)
+        self.assertIn('"superintendent" -> "board" [label="reports progress to"', view)
+
     def test_preview_shows_the_board_and_its_decision(self):
         preview = graph.outputs(graph.build_case())["preview.dot"]
         self.assertIn('id="node-board", label="School Board"', preview)

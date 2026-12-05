@@ -252,6 +252,8 @@ edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, a
 "teachers" -> "students" [label="checks learning with", constraint=true];
 "teachers" -> "support" [label="works with", constraint=true];
 "superintendent" -> "administrator" [label="assigns work", constraint=true];
+"board" -> "superintendent" [label="sets goals and checks progress", constraint=true];
+"superintendent" -> "board" [label="reports progress to", constraint=true];
 "president" -> "board" [label="leads meetings for", constraint=true];
 "secretary" -> "board" [label="records decisions for", constraint=true];
 "grimes" -> "partners" [label="offers context within its own authority", constraint=true];
