@@ -22,12 +22,19 @@ class DCGMapTest(TestCase):
         self.assertEqual(case.nodes["practice-W79"]["status"], "Fictional · Open")
         self.assertIn(dict(start="practice-W78", end="practice-W79", label="leads to next check"), case.edges)
 
-    def test_people_and_partners_links_board_and_superintendent(self):
+    def test_people_and_partners_traces_goals_and_group_results(self):
         case = graph.build_case()
         roles = {id for id, node in case.nodes.items() if node["lane"] == "roles"}
         view = graph.dot(case, roles)
         self.assertIn('"board" -> "superintendent" [label="sets goals and checks progress"', view)
-        self.assertIn('"superintendent" -> "board" [label="reports progress to"', view)
+        self.assertIn('"superintendent" -> "board" [label="reports district results and next steps to"', view)
+        for principal in ("elementary", "middle", "high"):
+            self.assertIn(f'"superintendent" -> "{principal}" [label="assigns work and support"', view)
+            self.assertIn(f'"{principal}" -> "teachers" [label="sets school goals and supports"', view)
+            self.assertIn(f'"teachers" -> "{principal}" [label="shares group classroom results with"', view)
+            self.assertIn(f'"{principal}" -> "superintendent" [label="shares group school results with"', view)
+        self.assertIn('"high" -> "solo" [label="sets school goals and arranges scoring support for"', view)
+        self.assertIn('"solo" -> "high" [label="shares group classroom results with"', view)
 
     def test_preview_shows_the_board_and_its_decision(self):
         preview = graph.outputs(graph.build_case())["preview.dot"]
@@ -42,7 +49,7 @@ class DCGMapTest(TestCase):
             '"siac" -> "board" [label="shares needs and goal recommendations with"',
             view,
         )
-        for group in ("students", "families", "school-staff"):
+        for group in ("students", "families", "school-staff", "community"):
             self.assertIn(f'"{group}" -> "siac" [label="shares needs and ideas with"', view)
             self.assertIn(f'"siac" -> "{group}" [label="shares the response and next steps with"', view)
         self.assertIn('"board" -> "siac-liaison" [label="records its decision for follow-up by"', view)

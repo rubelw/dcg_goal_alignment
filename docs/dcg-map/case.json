@@ -2612,7 +2612,17 @@
     {
       "start": "elementary",
       "end": "teachers",
-      "label": "supports instruction"
+      "label": "sets school goals and supports"
+    },
+    {
+      "start": "teachers",
+      "end": "elementary",
+      "label": "shares group classroom results with"
+    },
+    {
+      "start": "elementary",
+      "end": "superintendent",
+      "label": "shares group school results with"
     },
     {
       "start": "superintendent",
@@ -2622,7 +2632,17 @@
     {
       "start": "middle",
       "end": "teachers",
-      "label": "supports instruction"
+      "label": "sets school goals and supports"
+    },
+    {
+      "start": "teachers",
+      "end": "middle",
+      "label": "shares group classroom results with"
+    },
+    {
+      "start": "middle",
+      "end": "superintendent",
+      "label": "shares group school results with"
     },
     {
       "start": "superintendent",
@@ -2632,12 +2652,27 @@
     {
       "start": "high",
       "end": "teachers",
-      "label": "supports instruction"
+      "label": "sets school goals and supports"
+    },
+    {
+      "start": "teachers",
+      "end": "high",
+      "label": "shares group classroom results with"
+    },
+    {
+      "start": "high",
+      "end": "superintendent",
+      "label": "shares group school results with"
     },
     {
       "start": "high",
       "end": "solo",
-      "label": "arranges scoring support"
+      "label": "sets school goals and arranges scoring support for"
+    },
+    {
+      "start": "solo",
+      "end": "high",
+      "label": "shares group classroom results with"
     },
     {
       "start": "teachers",
@@ -2662,7 +2697,7 @@
     {
       "start": "superintendent",
       "end": "board",
-      "label": "reports progress to"
+      "label": "reports district results and next steps to"
     },
     {
       "start": "students",
@@ -2692,6 +2727,16 @@
     {
       "start": "siac",
       "end": "school-staff",
+      "label": "shares the response and next steps with"
+    },
+    {
+      "start": "community",
+      "end": "siac",
+      "label": "shares needs and ideas with"
+    },
+    {
+      "start": "siac",
+      "end": "community",
       "label": "shares the response and next steps with"
     },
     {
