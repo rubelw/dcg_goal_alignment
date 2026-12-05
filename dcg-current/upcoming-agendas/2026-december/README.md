@@ -1,0 +1,55 @@
+# December 2026 · Agenda questions
+
+[Optional fictional exercise · Add measurable objectives and follow them through June](fictional-objectives.md)
+
+[Solo rehearsal and fact check](solo-workshop-walkthrough.md)
+
+**Independent public-record review.** These are proposed questions. The posted agenda and minutes establish what the Board discussed or decided.
+
+[Monthly progress log](../../2026-27-monthly-log.md) · [Agenda template](../monthly-templates.md#december) · [Proposed agenda example](2026-12-14.md)
+
+## See how the goals fit
+
+![The district vision and five Roadmap areas connect directly to SU-01. The Portrait of a Graduate is a possible readiness check under SU-01. The other approved goals cover the high school project and district finances.](goals-from-source.svg)
+
+- **The Roadmap sets the direction.** SU-01 asks the superintendent to carry it out and report on all five areas. SU-02 can also support better learning spaces (area E). SU-03 helps the district plan what it can afford to sustain. Those two links explain how the work fits together. [Official Roadmap](https://dcgschools.com/wp-content/uploads/2025/06/Final-DCG-Roadmap.pdf#page=1) · [Five areas and proposed measures](../../goals-and-progress.md#roadmap-items-and-the-district-vision)
+- **The Portrait of a Graduate could help check readiness.** Staff discussed it at the October 26 workshop. The reviewed records leave its adoption, measures, and use in checking SU-01 unverified. Ask which skills DCG expects graduates to show, what evidence would show those skills, and when the Board can see group results. [October workshop record check](../../../analysis/research/2026-27-dcg-plan-record-check.md) · [Readiness evidence · W02](../../open-follow-ups.md#w02)
+- **Start with the vote.** [November 23 minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620&T=1) · [Approved goals](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=632711&MID=33620)
+- **Follow the evidence.** [Plans · W01](../../open-follow-ups.md#w01) · [Learning results · W02](../../open-follow-ups.md#w02) · [High school project · W03](../../open-follow-ups.md#w03) · [Enrollment and finances · W04](../../open-follow-ups.md#w04) · [How the Board checks progress · W05](../../open-follow-ups.md#w05)
+- **See what is still open.** [December checklist](workshop-checklist.md)
+
+## What to put on the draft agenda
+
+- **Regular business:** Attendance or quorum, visitors, agenda approval, prior minutes, bills, consent items, reports, old and new business as needed, financial statements, closing communications, and adjournment. [Regular meeting checklist](../agenda-patterns.md#core-items-for-a-regular-meeting)
+- **Observed pattern:** Set the district calendar hearing date. [2024-12-16](../../../sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/Regular%20Meeting-20241216.pdf) · [2025-12-17](../../../sources/dcg/board_meetings/public_packets/2025-12-17/regular_meeting/Regular%20Meeting-20251217.pdf)
+- **Proposed goal check:** Check midyear readiness and the next reports. Use the findings and tracker links below to decide what should come back.
+
+Confirm the date, meeting type, and item against the posted agenda.
+
+## Audit findings and source links
+
+The December 5 precheck did not locate the December 14 packet or minutes. Meeting evidence is still pending in this review. [December 5 precheck](../../../analysis/research/dcg-december-2026-proposed-workshop-packet.md#combined-checklist-for-both-scorecards)
+
+| Open item | What the reviewed records show | Source |
+| --- | --- | --- |
+| [W01](../../open-follow-ups.md#w01) · Plan status | The July improvement plan was a draft. The September readiness plan was labeled final. Separate Board adoption remains unverified. | [Plan record check](../../../analysis/research/2026-27-dcg-plan-record-check.md) |
+| [W02](../../open-follow-ups.md#w02) · Learning and readiness | Fall reports show work underway. Matching results against the high school measures remain unverified. | [Board follow-through and linked staff reports](../../../analysis/research/dcg-superintendent-board-follow-through.md) |
+| [W03](../../open-follow-ups.md#w03) · High school project | Operations reported design and phasing. The January or February bid-readiness window was a staff estimate. | [November Operations report](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=632263&MID=33620) |
+| [W04](../../open-follow-ups.md#w04) · Finance | The reviewed records do not establish the final unused spending authority figure or the FY27 forecast against policy targets. | [Finance scorecard and sources](../../../analysis/research/dcg-finance-scorecard.md) |
+| [W05](../../open-follow-ups.md#w05) · Evaluation and feedback | The November minutes record goal approval and discussion. Agreed public review dates and evaluation criteria remain unverified. | [November minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620&T=1) · [Board follow-through](../../../analysis/research/dcg-superintendent-board-follow-through.md) |
+
+## Questions for the meeting
+
+[One-page workshop checklist](workshop-checklist.md) · [Full workshop questions and how to resolve them](workshop-questions.md)
+
+- **Board:** Which reports should come back first, and which questions need a later posted action?
+- **Superintendent:** What can you document now about improvement plans, project milestones, and finances? Which items need more time?
+
+## Questions community members may ask
+
+- Which reports are ready to share, and when should we expect the ones that are still missing?
+- How can families find out whether high school construction will affect classes or school access?
+
+## What to save
+
+Link the evidence and any recorded decision in [Open follow-ups](../../open-follow-ups.md). If evidence is missing, keep the item open and record who should bring it, what they should bring, and the next proposed review date.

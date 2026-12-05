@@ -1,10 +1,12 @@
 # Review calendar
 
+[Observed DCG agenda patterns by month](upcoming-agendas/agenda-patterns.md)
+
 Use the [monthly log](2026-27-monthly-log.md) to see what was reported. The district lists the Board meeting dates below as tentative. The reports and assignments are proposals until a public record confirms them. [District calendar](https://dcgschools.com/school-board/)
 
 | When | What to look for |
 | --- | --- |
-| December 14, 2026 | Compare the public packet with both scorecards and W01–W06. Check the monthly high school construction report and look for public progress-report dates. |
+| December 14, 2026 | Compare the public packet with both scorecards and [W01](open-follow-ups.md#w01)–[W06](open-follow-ups.md#w06). Check the monthly high school construction report and look for public progress-report dates. |
 | January 15, 2027 | Winter enrollment count. This is an input to the funding forecast. |
 | January 25, 2027 | Midyear results, plan status, construction milestones, public feedback dates, and grading clarification. Check for the finance update if ready. |
 | February 22, 2027 | Enrollment-based finance forecast and effects on services. Proposed Human Resources check for retention, vacancies and staffing effects. |
