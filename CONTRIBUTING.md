@@ -34,4 +34,14 @@ Use the [public playbook](https://rubelw.github.io/dcg_goal_alignment/) as the l
 
 From the repository root, run `bash scripts/check_playbook.sh` before committing. It runs the tests, checks the generated owner view, and builds a temporary public copy to check links. Run it from the same clean branch you plan to submit so unrelated local edits cannot hide missing files.
 
+To run the checks automatically before each local commit, install the hook once per checkout:
+
+```bash
+bash scripts/install_playbook_hook.sh
+```
+
+The hook runs the same command as GitHub against a temporary copy of the staged files. Stage a fix before retrying a blocked commit. Your working files stay in place.
+
+If you already have a pre-commit hook or use a custom hooks directory, the installer leaves that setup in place. Add `bash scripts/check_staged_playbook.sh` to the existing pre-commit flow from the repository root and make sure it stops the commit if the command fails.
+
 GitHub runs the same command on every pull request. Workflow tests cover the December evidence handoff, the Board-to-classroom reading example, and the November 2036 closeout. Add a focused check when a new workflow introduces a handoff or decision that existing tests do not cover.
