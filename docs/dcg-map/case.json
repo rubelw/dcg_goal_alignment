@@ -265,6 +265,17 @@
       "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/community.md"
     },
     {
+      "id": "school-staff",
+      "label": "Teachers and other school staff",
+      "lane": "roles",
+      "kind": "Role",
+      "status": "",
+      "year": "",
+      "detail": "",
+      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/district-staff-roles.md",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/district-staff-roles.md"
+    },
+    {
       "id": "community",
       "label": "Community members",
       "lane": "roles",
@@ -278,6 +289,17 @@
     {
       "id": "siac",
       "label": "School Improvement Advisory Committee",
+      "lane": "roles",
+      "kind": "Role",
+      "status": "",
+      "year": "",
+      "detail": "",
+      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/board-calendar/siac-example.md",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/board-calendar/siac-example.md"
+    },
+    {
+      "id": "siac-liaison",
+      "label": "SIAC liaison (example)",
       "lane": "roles",
       "kind": "Role",
       "status": "",
@@ -2643,9 +2665,49 @@
       "label": "reports progress to"
     },
     {
+      "start": "students",
+      "end": "siac",
+      "label": "shares needs and ideas with"
+    },
+    {
+      "start": "siac",
+      "end": "students",
+      "label": "shares the response and next steps with"
+    },
+    {
+      "start": "families",
+      "end": "siac",
+      "label": "shares needs and ideas with"
+    },
+    {
+      "start": "siac",
+      "end": "families",
+      "label": "shares the response and next steps with"
+    },
+    {
+      "start": "school-staff",
+      "end": "siac",
+      "label": "shares needs and ideas with"
+    },
+    {
+      "start": "siac",
+      "end": "school-staff",
+      "label": "shares the response and next steps with"
+    },
+    {
       "start": "siac",
       "end": "board",
       "label": "shares needs and goal recommendations with"
+    },
+    {
+      "start": "board",
+      "end": "siac-liaison",
+      "label": "records its decision for follow-up by"
+    },
+    {
+      "start": "siac-liaison",
+      "end": "siac",
+      "label": "reports the decision and open items back to"
     },
     {
       "start": "president",
