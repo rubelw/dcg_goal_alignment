@@ -6,7 +6,7 @@
 
 ## Check courses and skills separately
 
-Iowa Code § 256.11(5)(i) specifies **two state units of fine arts** and lists dance, music, theatre, and visual art as possible areas. Use the district’s schedule and state-unit calculation to verify the offering. Confirm how any media arts course would be classified before counting it. The state lists the fine arts learning standards as recommended. The map uses the high school levels printed in those sources, so confirm the level and parts selected for each course. A catalog listing supplies a course to check. [Iowa Code § 256.11](https://www.legis.iowa.gov/docs/code/2026/256.11.pdf) · [Iowa academic standards](https://educate.iowa.gov/pk-12/standards/academics) · [DCG 2026–27 course book](https://docs.google.com/document/d/1PoaDDo1xT8w56EKpCNXV0H_09lunqu49SUWfT-rqaWE/edit)
+Iowa Code § 256.11(5)(i) specifies **two state units of fine arts** and lists dance, music, theatre, and visual art as possible areas. Use the district’s schedule and state-unit calculation to verify the offering. Confirm how any media arts course would be classified before counting it. The state lists the fine arts learning standards as recommended. The map uses the high school levels printed in those sources, so confirm the level and parts selected for each course. A catalog listing supplies a course to check. [Iowa Code § 256.11](../../../sources/iowa-law/256.11.pdf) · [Iowa academic standards](https://educate.iowa.gov/pk-12/standards/academics) · [DCG 2026–27 course book](https://docs.google.com/document/d/1PoaDDo1xT8w56EKpCNXV0H_09lunqu49SUWfT-rqaWE/edit)
 
 | Area | Codes | Catalog lead or open question |
 | --- | ---: | --- |

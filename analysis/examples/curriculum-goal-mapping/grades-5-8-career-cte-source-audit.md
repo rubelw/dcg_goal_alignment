@@ -13,7 +13,7 @@
 | Grade 8 plan and high school follow-through | Work with each grade 8 student to develop an individual career and academic plan. Have a parent or guardian sign it and keep it in the cumulative record. Report progress annually to students in grades 9–12 and to parents or guardians when the student is under 18. | Counseling checks completion, signature, transition and annual progress through approved records. The superintendent designates a team and the district checks its annual community reporting requirements. |
 | Specific middle school CTE courses | Use the relevant common and service-area standards in the program offered. The Iowa table covers agriculture, manufacturing and applied sciences, business, health science, human services, and information solutions. | The CTE Lead confirms actual offerings and durations, applicable standards, course records and assessments. These course standards have their own scope. |
 
-[Iowa Code § 256.11](https://www.legis.iowa.gov/docs/code/2026/256.11.pdf) · [Iowa Code § 279.61](https://www.legis.iowa.gov/docs/code/2026/279.61.pdf) · [Iowa guidance on middle school career development](https://educate.iowa.gov/media/11520/download?inline=)
+[Iowa Code § 256.11](../../../sources/iowa-law/256.11.pdf) · [Iowa Code § 279.61](../../../sources/iowa-law/279.61.pdf) · [Iowa guidance on middle school career development](https://educate.iowa.gov/media/11520/download?inline=)
 
 ## Worked handoff · Use career research to make a first plan
 

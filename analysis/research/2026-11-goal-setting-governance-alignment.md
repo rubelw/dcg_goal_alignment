@@ -73,10 +73,10 @@ These are alignment checks on the written goal areas, not a finding that any goa
 
 ### Iowa law and rule
 
-- [Iowa Code § 280.12 (2026)](https://www.legis.iowa.gov/docs/code/2026/280.12.pdf) — SIAC recommendations and Board determination of student-learning, long-range, and annual improvement goals.
-- [Iowa Administrative Code, Agency 281, Chapter 12 (official current PDF)](https://www.legis.iowa.gov/docs/iac/agency/281.pdf) — especially 281—12.8(1), (3), and (5), including Board adoption of long-range achievement goals with SIAC input and annual goals based on assessment data.
-- [Iowa Code § 279.23A (2026)](https://www.legis.iowa.gov/docs/code/2026/279.23A.pdf) — Board establishes written evaluation criteria and annually implements evaluation procedures.
-- [Iowa Code Chapter 284A (2026)](https://www.legis.iowa.gov/docs/code/2026/284A.pdf) — especially § 284A.6(2)–(3) on the administrator plan developed in cooperation with the evaluator and § 284A.7 on annual evaluation, state standards, plan goals, and supporting artifacts.
+- [Iowa Code § 280.12 (2026)](../../sources/iowa-law/280.12.pdf) — SIAC recommendations and Board determination of student-learning, long-range, and annual improvement goals.
+- [Iowa Administrative Code, Agency 281, Chapter 12 (official current PDF)](../../sources/iowa-law/281.pdf) — especially 281—12.8(1), (3), and (5), including Board adoption of long-range achievement goals with SIAC input and annual goals based on assessment data.
+- [Iowa Code § 279.23A (2026)](../../sources/iowa-law/279.23A.pdf) — Board establishes written evaluation criteria and annually implements evaluation procedures.
+- [Iowa Code Chapter 284A (2026)](../../sources/iowa-law/284A.pdf) — especially § 284A.6(2)–(3) on the administrator plan developed in cooperation with the evaluator and § 284A.7 on annual evaluation, state standards, plan goals, and supporting artifacts.
 
 ### IASB guidance
 

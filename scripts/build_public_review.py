@@ -19,7 +19,7 @@ def build(out):
     verified_manual = policy_dir / "verified" / "manual-2026-12-04"
     policy_copies = sorted(p for p in snapshot.glob("*.md") if p.name != "README.md")
     verified_copies = sorted(verified_manual.glob("*.md"))
-    docs = [ROOT / "README.md", ROOT / "CONTRIBUTING.md", ROOT / "sources/README.md",
+    docs = [ROOT / "README.md", ROOT / "CONTRIBUTING.md", ROOT / "sources/README.md", ROOT / "sources/iowa-law/README.md",
             *(ROOT / ".codex" / name for name in ("README.md", "PROJECT.md", "OBJECTIVES.md", "INDEX.md", "HANDOFF.md", "GOAL-CHECKLIST.md")),
             *sorted((ROOT / "analysis").rglob("*.md")),
             *sorted(p for folder in ("roles", "annual-cycle", "forms", "examples", "reference", "dcg-current")
@@ -54,6 +54,7 @@ def build(out):
     tracker_dir = ROOT / "analysis/examples/goal-tracker"
     tracker = [tracker_dir / "index.html", tracker_dir / "tracker.js"]
     assets = [ROOT / "reference/iowa-standards-for-school-leaders.pdf", ROOT / "sources/dcg/board_meetings/public_packets/2026-05-18/regular meeting/Regular Meeting agenda 20260518.pdf", *diagram_files, assistant, ROOT / "scripts/update_follow_up_views.py", *simulation_files, *curriculum_maps, *tracker]
+    assets.extend(sorted((ROOT / "sources/iowa-law").glob("*.pdf")))
     assets.append(ROOT / "dcg-current/upcoming-agendas/2026-december/goals-from-source.svg")
     included = set(docs + assets + policy_copies)
 

@@ -20,7 +20,7 @@ Issues, pull requests, and commits are public. Use public sources and group resu
 
 ## What a merge means
 
-A merge publishes a change to this guide. For a change to official district policy or procedure, link the proposal to the district’s process and cite the official decision if one is made. Board deliberation and official votes follow the applicable meeting process. [Iowa Code Chapter 21](https://www.legis.iowa.gov/docs/code/2026/21.pdf).
+A merge publishes a change to this guide. For a change to official district policy or procedure, link the proposal to the district’s process and cite the official decision if one is made. Board deliberation and official votes follow the applicable meeting process. [Iowa Code Chapter 21](sources/iowa-law/21.pdf).
 
 For a policy idea, use the [DCG policy workspace](policies/README.md) to find the source and draft wording. Cite a published district decision if one becomes available.
 

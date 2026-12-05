@@ -88,8 +88,8 @@ Use one row per administrator goal:
 ## Source files and official references
 
 - Local DCG policies in the repository: [Policy 300 (district policy index)](https://dcgschools.com/school-board/), [Policy 303.05 (district policy index)](https://dcgschools.com/school-board/), and [Policy 303.06 (district policy index)](https://dcgschools.com/school-board/). The local copies say these policies were last reviewed/revised July 1, 2021 or December 1, 2021; confirm the current policy database before formal use.
-- [Iowa Code § 284A.4](https://www.legis.iowa.gov/docs/code/2026/284A.4.pdf), [§ 284A.6](https://www.legis.iowa.gov/docs/code/2026/284A.6.pdf), and [§ 284A.7](https://www.legis.iowa.gov/docs/code/2026/284A.7.pdf) (2026).
-- [Iowa Code § 280.12](https://www.legis.iowa.gov/docs/code/2026/280.12.pdf) and [Iowa Administrative Code 281—12.8](https://www.legis.iowa.gov/docs/iac/agency/10-28-2026.281.pdf) for SIAC, achievement goals, needs assessment, and community input.
+- [Iowa Code § 284A.4](../../../sources/iowa-law/284A.4.pdf), [§ 284A.6](../../../sources/iowa-law/284A.6.pdf), and [§ 284A.7](../../../sources/iowa-law/284A.7.pdf) (2026).
+- [Iowa Code § 280.12](../../../sources/iowa-law/280.12.pdf) and [Iowa Administrative Code 281—12.8](../../../sources/iowa-law/10-28-2026.281.pdf) for SIAC, achievement goals, needs assessment, and community input.
 - [IASB Superintendent Evaluation: A Guide for Board–Superintendent Teams](https://www.ia-sb.org/docs/default-source/learning-hub/_suptevalfeb25_26-resources.pdf) and [IASB Standards for Effective School Boards](https://www.ia-sb.org/toolbox/standards-for-effective-school-boards) are professional guidance, not law.
 
 For the 25-year vision, legal answers, financial caveats, and unresolved source questions, see [`../../2026-11-open-questions-research-and-25-year-direction.md`](../../research/2026-11-open-questions-research-and-25-year-direction.md). For the current DCG superintendent-goal crosswalk, see [`../08_superintendent_alignment/README.md`](../08_superintendent_alignment/README.md).

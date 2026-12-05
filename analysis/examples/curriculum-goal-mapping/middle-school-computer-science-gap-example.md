@@ -12,7 +12,7 @@ A schedule shows when a class is offered. A lesson plan shows what the teacher p
 
 | What to record | Fictional entry |
 | --- | --- |
-| Gap ID, Iowa rule and skill | **CS-7-01**. Iowa calls for computer science that includes state standards in at least one grade in grades 7–8. The team checks one published grade 6–8 skill, **2-AP-17**. Students test and improve a program using several cases. [Iowa Code § 256.11(4)(b)](https://www.legis.iowa.gov/docs/code/2026/256.11.pdf) · [Published standards, PDF page 21](https://educate.iowa.gov/sites/default/files/documents/IowaComputerScienceStandards.pdf) |
+| Gap ID, Iowa rule and skill | **CS-7-01**. Iowa calls for computer science that includes state standards in at least one grade in grades 7–8. The team checks one published grade 6–8 skill, **2-AP-17**. Students test and improve a program using several cases. [Iowa Code § 256.11(4)(b)](../../../sources/iowa-law/256.11.pdf) · [Published standards, PDF page 21](https://educate.iowa.gov/sites/default/files/documents/IowaComputerScienceStandards.pdf) |
 | School, class and schedule | Oak View Middle School practice case. Grade 7 Computer Science, fall term, two sections in periods 2 and 5. The sample schedule lists 38 eligible students across both sections. |
 | Lesson and evidence | In the unit *Test a Supply Counter*, students try a program with an empty list, one item and several items. They fix a problem and test the new version. The unit plan names the skill and the teacher’s lesson notes record when it was taught. |
 | Gap and date found | September 17, 2027. The original task saved only the finished program. It did not show which cases students tried, what happened or whether the fix worked. There was no starting score for this skill. |

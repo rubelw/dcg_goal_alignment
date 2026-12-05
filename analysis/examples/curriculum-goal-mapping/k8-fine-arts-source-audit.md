@@ -18,7 +18,7 @@ The counts describe the codes printed within each source. Some point to the same
 
 ## Check instruction and local choices
 
-Iowa requires music and visual art instruction in grades 1–6 and grades 7–8 under the state education program requirements. The program rule leaves it to the district to decide whether all students take visual arts or music in grades 7–8. Confirm the qualifying instruction, course choices and enrollment rules with the schedule and district records. For dance, theatre, media arts and each music strand, check where the district actually selects and uses the learning outcomes. [Iowa Code § 256.11](https://www.legis.iowa.gov/docs/code/2026/256.11.pdf) · [Iowa education program rule](https://www.legis.iowa.gov/docs/iac/rule/281.12.5.pdf)
+Iowa requires music and visual art instruction in grades 1–6 and grades 7–8 under the state education program requirements. The program rule leaves it to the district to decide whether all students take visual arts or music in grades 7–8. Confirm the qualifying instruction, course choices and enrollment rules with the schedule and district records. For dance, theatre, media arts and each music strand, check where the district actually selects and uses the learning outcomes. [Iowa Code § 256.11](../../../sources/iowa-law/256.11.pdf) · [Iowa education program rule](../../../sources/iowa-law/281.12.5.pdf)
 
 ## Worked example · Make an artwork and use feedback
 
