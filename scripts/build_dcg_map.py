@@ -234,6 +234,23 @@ def add_public(case):
     for code, follow_up in zip("ABCDE", ("W07", "W08", "W09", "W10", "W11"), strict=True):
         case.edge(f"roadmap-{code}", "check starting evidence in", follow_up)
     case.edge("finance-score", "tracks the open finance evidence in", "W04")
+    packets = Path("sources/dcg/board_meetings/public_packets")
+    for id, goal, follow_up, title, date, filename, status in (
+        ("su01-improvement-plan", "SU-01", "W01", "July school improvement plan", "2026-07-16",
+         "(DRAFT) DC-G School Improvement Plan (2026-2027)_594789l3gopba1re3sblvzndz4z2gl.pdf", "Draft"),
+        ("su01-readiness-plan", "SU-01", "W01", "September readiness plan", "2026-09-28",
+         "FINAL 26-27 DCG School Postsecondary Readiness Goals_615430l3gopba1re3sblvzndz4z2gl.pdf",
+         "Marked final · separate adoption unverified"),
+        ("su01-learning-report", "SU-01", "W02", "November Teaching and Learning report", "2026-11-23",
+         "Teaching and Learning Board Report - Nov_631462l3gopba1re3sblvzndz4z2gl.pdf", "Staff report"),
+        ("su02-operations-report", "SU-02", "W03", "November Operations report", "2026-11-23",
+         "Operations Board Report - Nov_632263l3gopba1re3sblvzndz4z2gl.pdf", "Staff report · bid timing estimated"),
+    ):
+        case.node(id, title, "public", "Evidence", packets / date / "regular meeting" / filename,
+                  status=status, year=date[:4])
+        case.edge(goal, "see saved evidence", id)
+        case.edge(id, "check what is still open in", follow_up)
+    case.edge("W03", "continues monthly · February update proposed", "february")
 
     previous = "public-log"
     for path in sorted((ROOT / CURRENT / "upcoming-agendas").glob("20*/20*.md"), key=lambda p: p.stem):
