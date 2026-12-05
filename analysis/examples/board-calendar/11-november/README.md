@@ -42,13 +42,13 @@ Staff complete one row per item and attach the source, reporting period and evid
 
 | Scenario | recurring offsets | residual gap | services affected |
 |---|---|---|---|
-| Phased | $3M hypothetical | $2M | Intervention, electives and pathways |
+| Phased | \$3M hypothetical | \$2M | Intervention, electives and pathways |
 
 ## Read-aloud script
 
 1. **President or workshop facilitator:** “Today’s purpose is to review enrollment, levy and funding options. Let’s start with the evidence.”
 2. **President or facilitator:** “Show the levy by component, operating revenue and the effect on student services under each enrollment scenario.”
-3. **Business office lead:** “The illustrative phased option leaves $2 million uncovered after hypothetical offsets. We need a low enrollment stress test and a review of intervention, elective and pathway access.”
+3. **Business office lead:** “The illustrative phased option leaves \$2 million uncovered after hypothetical offsets. We need a low enrollment stress test and a review of intervention, elective and pathway access.”
 4. **Board member:** “Which offsets recur, and which services could be affected?”
 5. **President or facilitator:** “What should go into the record, who owns it, and when will we see it again?”
 
@@ -62,7 +62,7 @@ For any separately posted action, use the playbook’s motion and minutes templa
 
 ## Completed example output
 
-Phased example retains a $2 million annual gap after hypothetical offsets. Carry forward modeling for February.
+Phased example retains a \$2 million annual gap after hypothetical offsets. Carry forward modeling for February.
 
 Record the outcome in the meeting notes or minutes as appropriate. Add applicable assignments to the [action tracker template](../../../guides/dcg-goal-alignment-playbook.md#action-tracker).
 

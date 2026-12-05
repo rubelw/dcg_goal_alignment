@@ -96,8 +96,8 @@ The superintendent brought the fictional September 24 public scorecard. It repor
 | Goal area | What the superintendent reported | Evidence and next check |
 | --- | --- | --- |
 | **SU-01 · Learning** | **78 of 100** grade 3 students with valid fall screens met the screening mark (**78%**). Two of 102 eligible students had yet to complete the screen. Staff began targeted support after reviewing the skill results. | Fictional fall screening summary dated September 21. Follow up on missing screens and report group results at the next regular learning check. Use the spring assessment for annual results. |
-| **SU-02 · High school project** | The September milestone was met: the contractor confirmed mobilization on **September 13**, the planned date. Spending through September 20 was **$2.1 million** against **$2.3 million** planned to date. The report showed no classroom relocations through that date. | Fictional project schedule, spending report, and school operations log. Keep monthly reporting. Spending below plan to date does not establish a final project saving. |
-| **SU-03 · Finances** | The preliminary prior-year report showed an illustrative solvency measure of **18.0%**, using **$9.0 million** divided by **$50.0 million** in adjusted expenditures. The updated forecast based on fall enrollment and its expected effects on services were not ready. | Fictional preliminary finance report dated September 22. Verify the forecasts and assumptions before drawing a conclusion about current-year solvency or staffing. |
+| **SU-02 · High school project** | The September milestone was met: the contractor confirmed mobilization on **September 13**, the planned date. Spending through September 20 was **\$2.1 million** against **\$2.3 million** planned to date. The report showed no classroom relocations through that date. | Fictional project schedule, spending report, and school operations log. Keep monthly reporting. Spending below plan to date does not establish a final project saving. |
+| **SU-03 · Finances** | The preliminary prior-year report showed an illustrative solvency measure of **18.0%**, using **\$9.0 million** divided by **\$50.0 million** in adjusted expenditures. The updated forecast based on fall enrollment and its expected effects on services were not ready. | Fictional preliminary finance report dated September 22. Verify the forecasts and assumptions before drawing a conclusion about current-year solvency or staffing. |
 
 **Fictional Board disposition · September 27, 2027.** Accept the first public progress report and **close W23**. Keep learning and construction on their regular reporting schedules. Carry the missing finance evidence into a separate practice item, **W24**. Ask the superintendent to bring the enrollment-based forecast, projected year-end solvency, and effects on staffing, courses, and student support. The Board made no budget change. The Business Office lead prepares the report by **October 22 (proposed)** for the **October 25, 2027 (proposed)** review.
 
@@ -117,15 +117,15 @@ W23 remains visible in the closed history. W24 is open with its own lead and dat
 
 ## October 25 review · fictional enrollment and finance forecast
 
-The Business Office brought a fictional October 22 forecast. The exercise uses **3,480 prior-year students** on the model's same enrollment basis and the **$9.0 million** prior-year balance from the September example as the opening balance. Both scenarios assume **$50.5 million** in adjusted operating expenditures, no offsetting cuts, and revenue changes based on the modeled enrollment. Figures are illustrative. They are not DCG enrollment, budget, or policy findings.
+The Business Office brought a fictional October 22 forecast. The exercise uses **3,480 prior-year students** on the model's same enrollment basis and the **\$9.0 million** prior-year balance from the September example as the opening balance. Both scenarios assume **\$50.5 million** in adjusted operating expenditures, no offsetting cuts, and revenue changes based on the modeled enrollment. Figures are illustrative. They are not DCG enrollment, budget, or policy findings.
 
 | Forecast for 2027–28 | Base case | Lower enrollment |
 | --- | ---: | ---: |
 | Modeled enrollment | 3,420 (down 60) | 3,360 (down 120) |
-| Modeled operating revenue | $49.9 million | $49.4 million |
-| Revenue less expenditures | −$0.6 million | −$1.1 million |
-| Projected year-end balance | $8.4 million | $7.9 million |
-| Projected solvency, year-end balance ÷ $50.5 million | **16.6%** | **15.6%** |
+| Modeled operating revenue | \$49.9 million | \$49.4 million |
+| Revenue less expenditures | −\$0.6 million | −\$1.1 million |
+| Projected year-end balance | \$8.4 million | \$7.9 million |
+| Projected solvency, year-end balance ÷ \$50.5 million | **16.6%** | **15.6%** |
 
 **What the scenarios mean for services.** The base case funds current staffing, scheduled courses, and existing intervention and counseling support for this school year. The lower-enrollment case also models keeping those services through year-end, with a larger draw on the balance. If the lower count persists, staff will review vacancies and sections before proposing any change. For each option, show class size and staffing effects, seats in electives and career courses, and whether intervention time and counseling access remain available. No savings from possible staffing or course changes are included in either projection.
 
@@ -148,14 +148,14 @@ The Business Office brought a fictional January 21 report using the same enrollm
 
 | 2027–28 forecast item | Fictional winter update |
 | --- | ---: |
-| Opening operating balance | $9.00 million |
-| Modeled operating revenue | $49.65 million |
-| Adjusted operating expenditures | $50.45 million |
-| Revenue less expenditures | −$0.80 million |
-| Projected year-end balance | $8.20 million |
-| Projected solvency, $8.20 million ÷ $50.45 million | **16.3%** |
+| Opening operating balance | \$9.00 million |
+| Modeled operating revenue | \$49.65 million |
+| Adjusted operating expenditures | \$50.45 million |
+| Revenue less expenditures | −\$0.80 million |
+| Projected year-end balance | \$8.20 million |
+| Projected solvency, \$8.20 million ÷ \$50.45 million | **16.3%** |
 
-The fictional year-to-date spending review supported reducing projected expenditures by **$50,000** from October because of lower supply and utility costs. The model includes no savings from new service reductions. The winter solvency estimate falls between October's **16.6%** base case and **15.6%** lower-enrollment case. It is a forecast in this exercise, not a final audited result.
+The fictional year-to-date spending review supported reducing projected expenditures by **\$50,000** from October because of lower supply and utility costs. The model includes no savings from new service reductions. The winter solvency estimate falls between October's **16.6%** base case and **15.6%** lower-enrollment case. It is a forecast in this exercise, not a final audited result.
 
 | Service check | What staff reported |
 | --- | --- |
@@ -178,19 +178,19 @@ W25 stays visible in the closed history. W26 carries the spring budget options f
 
 ## March 27 review · fictional budget options for 2028–29
 
-The Business Office brought a fictional March 24 options sheet. Both options use the same **$8.20 million** opening balance from the January year-end projection, **3,360** modeled students for 2028–29 (30 fewer than the January winter count), and **$49.55 million** in modeled operating revenue. Enrollment and funding are planning assumptions. Solvency figures are forecasts.
+The Business Office brought a fictional March 24 options sheet. Both options use the same **\$8.20 million** opening balance from the January year-end projection, **3,360** modeled students for 2028–29 (30 fewer than the January winter count), and **\$49.55 million** in modeled operating revenue. Enrollment and funding are planning assumptions. Solvency figures are forecasts.
 
 | 2028–29 comparison | A · Preserve planned services | B · Reduce spending |
 | --- | ---: | ---: |
-| Adjusted operating expenditures | $50.35 million | $49.85 million |
-| Revenue less expenditures | −$0.80 million | −$0.30 million |
-| Projected year-end balance | $7.40 million | $7.90 million |
+| Adjusted operating expenditures | \$50.35 million | \$49.85 million |
+| Revenue less expenditures | −\$0.80 million | −\$0.30 million |
+| Projected year-end balance | \$7.40 million | \$7.90 million |
 | Projected solvency, year-end balance ÷ adjusted expenditures | **14.7%** | **15.8%** |
-| Staffing | Retain planned positions. | Save $260,000 through vacant positions and reassigned duties. Check workload and class sizes before any change. |
-| Courses | Keep planned core, elective, and career course sections. | Save $140,000 by combining selected low-enrollment sections. Check seat counts, scheduling conflicts, and pathway access. |
-| Student support | Keep planned intervention time and counseling access. | Save $100,000 by reducing supplemental support hours. Check whether wait times or time in intervention would change. |
+| Staffing | Retain planned positions. | Save \$260,000 through vacant positions and reassigned duties. Check workload and class sizes before any change. |
+| Courses | Keep planned core, elective, and career course sections. | Save \$140,000 by combining selected low-enrollment sections. Check seat counts, scheduling conflicts, and pathway access. |
+| Student support | Keep planned intervention time and counseling access. | Save \$100,000 by reducing supplemental support hours. Check whether wait times or time in intervention would change. |
 
-**Fictional Board decision · March 27, 2028.** Accept the comparison and **close W26**. Direct the superintendent to prepare **Option A** for the proposed April budget review to preserve the planned services. Option A draws $500,000 more from the projected opening balance than Option B. The Board asks for verified funding assumptions, updated solvency, and a check of staffing, course seats, and support before any adoption. The March direction selects a draft to review. Budget adoption remains pending.
+**Fictional Board decision · March 27, 2028.** Accept the comparison and **close W26**. Direct the superintendent to prepare **Option A** for the proposed April budget review to preserve the planned services. Option A draws \$500,000 more from the projected opening balance than Option B. The Board asks for verified funding assumptions, updated solvency, and a check of staffing, course seats, and support before any adoption. The March direction selects a draft to review. Budget adoption remains pending.
 
 | Practice item | March disposition |
 | --- | --- |
@@ -215,14 +215,14 @@ W26 stays visible in the closed history. W27 carries the April budget review for
 | Option A measure | Final fictional April budget |
 | --- | ---: |
 | Modeled enrollment | 3,360 |
-| Projected opening balance | $8.20 million |
-| Modeled operating revenue | $49.65 million |
-| Adjusted operating expenditures | $50.35 million |
-| Revenue less expenditures | −$0.70 million |
-| Projected year-end balance | $7.50 million |
-| Projected solvency, $7.50 million ÷ $50.35 million | **14.9%** |
+| Projected opening balance | \$8.20 million |
+| Modeled operating revenue | \$49.65 million |
+| Adjusted operating expenditures | \$50.35 million |
+| Revenue less expenditures | −\$0.70 million |
+| Projected year-end balance | \$7.50 million |
+| Projected solvency, \$7.50 million ÷ \$50.35 million | **14.9%** |
 
-The fictional April funding update added **$100,000** to the March revenue estimate. Planned spending and the enrollment assumption stayed the same. The year-end balance is a projection.
+The fictional April funding update added **\$100,000** to the March revenue estimate. Planned spending and the enrollment assumption stayed the same. The year-end balance is a projection.
 
 | Services | What the adopted fictional budget funds |
 | --- | --- |
@@ -254,7 +254,7 @@ The Business Office brought a fictional June 23 readiness report for the adopted
 
 | Item | What staff reported in this practice case | What to check in fall |
 | --- | --- | --- |
-| Opening balance | **$8.15 million preliminary**, or **$50,000 below** the adopted budget's $8.20 million assumption. The estimate reflects updated year-end spending through the closeout in progress. Holding April revenue and expenditures steady gives a projected **$7.45 million** year-end balance and **14.8%** solvency. | Reconcile the final opening balance after the books close. Explain any change and update the projection. |
+| Opening balance | **\$8.15 million preliminary**, or **\$50,000 below** the adopted budget's \$8.20 million assumption. The estimate reflects updated year-end spending through the closeout in progress. Holding April revenue and expenditures steady gives a projected **\$7.45 million** year-end balance and **14.8%** solvency. | Reconcile the final opening balance after the books close. Explain any change and update the projection. |
 | Staffing | **96 of 98** planned teaching positions had confirmed staff. Two openings had recruiting and temporary coverage plans. All 98 planned positions remain funded. | Confirm hires, temporary coverage, and any effect on class sizes. |
 | Course seats | The draft career course schedule had **144 seats for 140 requests**. Staff were checking individual schedule conflicts before confirming student placements. | Report filled seats and unmet requests or conflicts. Keep scheduled sections visible so the Board can see whether access changed. |
 | Student support | **11 of 12** planned intervention groups had confirmed staff assignments. A principal had a backup staffing plan for the last group. The draft counseling schedule kept the funded access in Option A. | Verify that all intervention groups started and counseling access is available. Report any delay and who will address it. |
@@ -283,7 +283,7 @@ The Business Office brought a fictional September 22 report on how the adopted 2
 
 | Item | Final or actual evidence in this practice case |
 | --- | --- |
-| Opening balance | **$8.17 million final** after the books closed. A **$20,000** closeout adjustment raised the June estimate of $8.15 million. The final amount is **$30,000 below** the April budget assumption. With revenue and spending held at the adopted estimates, the projected year-end balance is **$7.47 million**, or **14.8%** solvency. |
+| Opening balance | **\$8.17 million final** after the books closed. A **\$20,000** closeout adjustment raised the June estimate of \$8.15 million. The final amount is **\$30,000 below** the April budget assumption. With revenue and spending held at the adopted estimates, the projected year-end balance is **\$7.47 million**, or **14.8%** solvency. |
 | Staffing | **97 of 98** funded teaching positions were filled by September 22. One position remained vacant, with temporary coverage in place. Staff reported that all scheduled classes were running. |
 | Career course seats | **139 of 140** student requests were placed. **144 seats** were offered, leaving five unfilled seats and one unmet request because of a schedule conflict. Staff are working on that placement. |
 | Student support | All **12 planned intervention groups** were operating by September 22, including the group that used the June backup staffing plan. The counseling schedule was in use with the access funded in Option A. Report only group counts and schedule evidence. |
@@ -312,10 +312,10 @@ The superintendent brought a fictional November 22 report from Human Resources, 
 
 | September follow-up | What came back in November | Service or budget effect |
 | --- | --- | --- |
-| Teaching vacancy | The remaining hire started October 23. **98 of 98** funded teaching positions were now filled. Temporary coverage had kept all scheduled classes running until the hire started. | The position was already funded. Temporary coverage cost **$2,400**, fully offset by **$2,400** in vacancy-period payroll savings in the exercise. |
+| Teaching vacancy | The remaining hire started October 23. **98 of 98** funded teaching positions were now filled. Temporary coverage had kept all scheduled classes running until the hire started. | The position was already funded. Temporary coverage cost **\$2,400**, fully offset by **\$2,400** in vacancy-period payroll savings in the exercise. |
 | Career course request | Staff resolved the scheduling conflict by moving the student into an existing section with an open seat. **140 of 140** requests were now placed, with 144 seats offered. | No new section or staffing cost. All 12 intervention groups and the planned counseling schedule continued. |
 
-The November review found **no net change** to the Option A forecast from these two items. The projected year-end balance remains **$7.47 million** and projected solvency **14.8%**, pending the routine winter update.
+The November review found **no net change** to the Option A forecast from these two items. The projected year-end balance remains **\$7.47 million** and projected solvency **14.8%**, pending the routine winter update.
 
 **Fictional Board disposition · November 27, 2028.** Accept the evidence, **close W30**, and keep Option A in effect. The Board made no budget amendment. Both service gaps are resolved in the exercise. The next report returns to routine winter monitoring of enrollment, spending, solvency, and student services.
 
@@ -341,16 +341,16 @@ The superintendent brought a fictional January 19 report from the Business Offic
 
 | Finance measure | Fictional winter result |
 | --- | ---: |
-| Actual operating spending through December 31 | $24.90 million |
-| Planned operating spending through December 31 | $25.10 million |
-| Spending difference through December 31 | $200,000 below plan |
-| Forecast full-year operating revenue | $49.50 million |
-| Forecast full-year adjusted operating expenditures | $50.25 million |
-| Forecast full-year shortfall | $0.75 million |
-| Projected year-end balance from the $8.17 million opening balance | $7.42 million |
-| Projected solvency, $7.42 million ÷ $50.25 million | **14.8%** |
+| Actual operating spending through December 31 | \$24.90 million |
+| Planned operating spending through December 31 | \$25.10 million |
+| Spending difference through December 31 | \$200,000 below plan |
+| Forecast full-year operating revenue | \$49.50 million |
+| Forecast full-year adjusted operating expenditures | \$50.25 million |
+| Forecast full-year shortfall | \$0.75 million |
+| Projected year-end balance from the \$8.17 million opening balance | \$7.42 million |
+| Projected solvency, \$7.42 million ÷ \$50.25 million | **14.8%** |
 
-The fictional revenue forecast fell **$150,000** from fall after the enrollment and funding update. The full-year spending forecast fell **$100,000** based on the review of supply and utility spending. Together those changes reduce the projected ending balance by **$50,000**, from **$7.47 million** to **$7.42 million**. The full-year forecast does not assume that all $200,000 of the current spending difference will last.
+The fictional revenue forecast fell **\$150,000** from fall after the enrollment and funding update. The full-year spending forecast fell **\$100,000** based on the review of supply and utility spending. Together those changes reduce the projected ending balance by **\$50,000**, from **\$7.47 million** to **\$7.42 million**. The full-year forecast does not assume that all \$200,000 of the current spending difference will last.
 
 | Service check | Fictional winter evidence |
 | --- | --- |
@@ -382,10 +382,10 @@ W31 stays visible in the closed history. W32 carries the counseling access check
 
 | Finance measure | January forecast | Fictional March forecast |
 | --- | ---: | ---: |
-| Operating revenue | $49.50 million | $49.55 million |
-| Adjusted operating expenditures | $50.25 million | $50.20 million |
-| Revenue less expenditures | −$0.75 million | −$0.65 million |
-| Year-end balance, using the $8.17 million opening balance | $7.42 million | $7.52 million |
+| Operating revenue | \$49.50 million | \$49.55 million |
+| Adjusted operating expenditures | \$50.25 million | \$50.20 million |
+| Revenue less expenditures | −\$0.75 million | −\$0.65 million |
+| Year-end balance, using the \$8.17 million opening balance | \$7.42 million | \$7.52 million |
 | Projected solvency | 14.8% | 15.0% |
 
 The fictional Business Office report used the **3,340** winter enrollment count, updated funding estimates, and lower projected utility spending. The estimate includes no savings from cutting staffing, courses, or student supports. Funded teaching positions, career course sections, and intervention groups continued. Reserving counseling slots required no additional spending in the exercise.
@@ -410,16 +410,16 @@ W32 stays visible in the closed history. W33 carries the budget and counseling e
 
 ## April 23 review · fictional 2029–30 budget and counseling follow-up
 
-**Fictional budget hearing.** The Business Office presented a service-preserving 2029–30 proposal using **3,310 students** as the planning count, 30 below the winter count. It carried forward the **$7.52 million** projected opening balance from March. During the hearing, a community member asked if shorter counseling waits would require new staffing. The superintendent explained that staff had set aside routine appointment slots within the funded schedule. The president closed the hearing before the budget vote.
+**Fictional budget hearing.** The Business Office presented a service-preserving 2029–30 proposal using **3,310 students** as the planning count, 30 below the winter count. It carried forward the **\$7.52 million** projected opening balance from March. During the hearing, a community member asked if shorter counseling waits would require new staffing. The superintendent explained that staff had set aside routine appointment slots within the funded schedule. The president closed the hearing before the budget vote.
 
 | Budget measure | Final fictional proposal for 2029–30 |
 | --- | ---: |
-| Projected opening balance | $7.52 million |
-| Modeled operating revenue | $49.80 million |
-| Adjusted operating expenditures | $50.10 million |
-| Revenue less expenditures | −$0.30 million |
-| Projected year-end balance | $7.22 million |
-| Projected solvency, $7.22 million ÷ $50.10 million | **14.4%** |
+| Projected opening balance | \$7.52 million |
+| Modeled operating revenue | \$49.80 million |
+| Adjusted operating expenditures | \$50.10 million |
+| Revenue less expenditures | −\$0.30 million |
+| Projected year-end balance | \$7.22 million |
+| Projected solvency, \$7.22 million ÷ \$50.10 million | **14.4%** |
 
 The practice budget assumes a modest increase in funding per student and other operating revenue relative to the current-year March forecast. It also assumes lower nonstaff purchasing costs. Staffing and service reductions are excluded from the forecast.
 
@@ -455,7 +455,7 @@ The Business Office and Student Services brought a fictional June 22 report. The
 
 | Check | Fictional June evidence | What staff check in fall |
 | --- | --- | --- |
-| Opening balance | **$7.48 million preliminary**, $40,000 below April's **$7.52 million** assumption after updated closeout estimates. Holding adopted revenue and adjusted spending steady gives a projected **$7.18 million** year-end balance and **14.3%** solvency. | Reconcile the final opening balance after the books close and update the forecast. |
+| Opening balance | **\$7.48 million preliminary**, \$40,000 below April's **\$7.52 million** assumption after updated closeout estimates. Holding adopted revenue and adjusted spending steady gives a projected **\$7.18 million** year-end balance and **14.3%** solvency. | Reconcile the final opening balance after the books close and update the forecast. |
 | Staffing | **97 of 98** funded teaching positions have confirmed fall staff. The remaining opening has a recruiting plan and temporary coverage if needed. | Confirm the hire or coverage and report any class-size effect. |
 | Course readiness | The draft career course schedule has **146 seats for 142 requests**. Counselors are still checking conflicts before confirming student placements. | Report actual placements and any unmet requests or conflicts. |
 | Intervention readiness | **11 of 12** planned groups have a confirmed staff assignment. The last group has a backup coverage plan. | Confirm that all groups start and note any delay or change in support time. |
@@ -485,7 +485,7 @@ The Business Office brought a fictional September 21 report using the closed yea
 
 | Check | Final or actual result in this practice case |
 | --- | --- |
-| Opening balance | **$7.50 million final** after a $20,000 closeout adjustment to the June estimate. The final balance is $20,000 below the adopted assumption. With adopted revenue and adjusted expenditures unchanged, the projected year-end balance is **$7.20 million**, or **14.4%** solvency. |
+| Opening balance | **\$7.50 million final** after a \$20,000 closeout adjustment to the June estimate. The final balance is \$20,000 below the adopted assumption. With adopted revenue and adjusted expenditures unchanged, the projected year-end balance is **\$7.20 million**, or **14.4%** solvency. |
 | Staffing | **98 of 98** funded teaching positions were filled. The planned hire filled the June opening before students returned. |
 | Career course placements | **141 of 142** requests were placed using **146 offered seats**. Five seats remained open. One student still had a timetable conflict with the requested course. Staff are checking alternative sections and schedules. |
 | Intervention starts | **12 of 12** groups were operating by September 21. Eleven started as planned. The last started three school days late using the backup coverage plan. |
@@ -517,7 +517,7 @@ The superintendent brought a fictional November 21 update from scheduling staff,
 | --- | --- | --- |
 | Career course placement | Staff resolved the timetable conflict using an open seat in an existing section. **142 of 142** requests were now placed, with **146** seats offered. | No added section or staffing cost. All 98 funded teaching positions remained filled. |
 | Counseling waits | Student Services confirmed follow-up on both September requests with late offers. For the next **20 routine requests**, **19** received a first offer within five school days (**95%**), up from **17 of 19 (89.5%)** in September. The one later request received an offer on day six. These are separate groups of requests. | Staff shifted reserved appointment slots to busier days within the existing schedule. No additional hours or costs were required. All 12 intervention groups continued. |
-| Budget forecast | The service changes fit within the adopted budget. | The projected year-end balance remains **$7.20 million**, or **14.4%** projected solvency, pending the winter update. |
+| Budget forecast | The service changes fit within the adopted budget. | The projected year-end balance remains **\$7.20 million**, or **14.4%** projected solvency, pending the winter update. |
 
 **Fictional Board disposition · November 26, 2029.** Accept the placement and counseling evidence, **close W36**, and keep the adopted budget in effect. The Board made no budget amendment. Ask the superintendent to include counseling waits and course access in the next routine finance and service report so the Board can see whether the improvement holds.
 
@@ -543,16 +543,16 @@ The superintendent brought a fictional January 25 report. Winter enrollment was 
 
 | Finance measure | Fictional winter result |
 | --- | ---: |
-| Actual operating spending through December 31 | $24.95 million |
-| Planned operating spending through December 31 | $25.05 million |
-| Spending difference through December 31 | $100,000 below plan |
-| Forecast full-year operating revenue | $49.68 million |
-| Forecast full-year adjusted operating expenditures | $50.04 million |
-| Forecast full-year shortfall | $0.36 million |
-| Projected year-end balance from the $7.50 million opening balance | $7.14 million |
-| Projected solvency, $7.14 million ÷ $50.04 million | **14.3%** |
+| Actual operating spending through December 31 | \$24.95 million |
+| Planned operating spending through December 31 | \$25.05 million |
+| Spending difference through December 31 | \$100,000 below plan |
+| Forecast full-year operating revenue | \$49.68 million |
+| Forecast full-year adjusted operating expenditures | \$50.04 million |
+| Forecast full-year shortfall | \$0.36 million |
+| Projected year-end balance from the \$7.50 million opening balance | \$7.14 million |
+| Projected solvency, \$7.14 million ÷ \$50.04 million | **14.3%** |
 
-The fictional funding update lowers expected revenue by **$120,000** compared with fall. The spending review lowers the full-year estimate by **$60,000** based on operating costs. Together, those changes reduce the projected year-end balance by **$60,000**, from **$7.20 million** in November to **$7.14 million**.
+The fictional funding update lowers expected revenue by **\$120,000** compared with fall. The spending review lowers the full-year estimate by **\$60,000** based on operating costs. Together, those changes reduce the projected year-end balance by **\$60,000**, from **\$7.20 million** in November to **\$7.14 million**.
 
 | Service measure | Fictional winter evidence |
 | --- | --- |
@@ -580,19 +580,19 @@ W37 stays in the closed history. W38 carries next year's budget options forward.
 
 ## March 25 review · fictional 2030–31 budget options
 
-The Business Office brought a fictional March 22 options worksheet. Both options start with the January projected year-end balance of **$7.14 million** and use the same projected **3,270 students** and **$49.45 million** in operating revenue. The enrollment assumption is **25 below** the winter count. All figures are for practice.
+The Business Office brought a fictional March 22 options worksheet. Both options start with the January projected year-end balance of **\$7.14 million** and use the same projected **3,270 students** and **\$49.45 million** in operating revenue. The enrollment assumption is **25 below** the winter count. All figures are for practice.
 
 | 2030–31 comparison | A · Preserve planned services | B · Reduce spending |
 | --- | ---: | ---: |
-| Adjusted operating expenditures | $50.02 million | $49.62 million |
-| Revenue less expenditures | −$0.57 million | −$0.17 million |
-| Projected year-end balance | $6.57 million | $6.97 million |
+| Adjusted operating expenditures | \$50.02 million | \$49.62 million |
+| Revenue less expenditures | −\$0.57 million | −\$0.17 million |
+| Projected year-end balance | \$6.57 million | \$6.97 million |
 | Projected solvency, year-end balance ÷ adjusted expenditures | **13.1%** | **14.0%** |
-| Staffing | Keeps **98** funded teaching positions. | Saves **$210,000** by leaving two anticipated vacancies unfilled and reassigning work. Staff would check class sizes and coverage first. |
-| Courses | Keeps planned core, elective, and career course sections. | Saves **$120,000** by combining selected low-enrollment sections. Staff would check whether students can still get seats and complete pathways. |
-| Intervention and counseling | Keeps **12** intervention groups and the funded counseling schedule, including reserved routine slots. | Saves **$70,000** by reducing supplemental intervention and counseling hours. Staff would check for delays in starting support and longer waits. |
+| Staffing | Keeps **98** funded teaching positions. | Saves **\$210,000** by leaving two anticipated vacancies unfilled and reassigning work. Staff would check class sizes and coverage first. |
+| Courses | Keeps planned core, elective, and career course sections. | Saves **\$120,000** by combining selected low-enrollment sections. Staff would check whether students can still get seats and complete pathways. |
+| Intervention and counseling | Keeps **12** intervention groups and the funded counseling schedule, including reserved routine slots. | Saves **\$70,000** by reducing supplemental intervention and counseling hours. Staff would check for delays in starting support and longer waits. |
 
-**Fictional Board disposition · March 25, 2030.** Accept the comparison and **close W38**. Direct the superintendent to prepare **Option A** for April review to preserve the planned services. Option A uses **$400,000 more** of the opening balance than Option B. The Board asks for updated funding assumptions and service evidence before the hearing and any adoption. The budget remains pending.
+**Fictional Board disposition · March 25, 2030.** Accept the comparison and **close W38**. Direct the superintendent to prepare **Option A** for April review to preserve the planned services. Option A uses **\$400,000 more** of the opening balance than Option B. The Board asks for updated funding assumptions and service evidence before the hearing and any adoption. The budget remains pending.
 
 | Practice item | March disposition |
 | --- | --- |
@@ -617,14 +617,14 @@ W38 stays in the closed history. W39 carries the April budget draft forward. The
 | Option A measure | Final fictional April budget |
 | --- | ---: |
 | Modeled enrollment | 3,270 |
-| Projected opening balance | $7.14 million |
-| Modeled operating revenue | $49.53 million |
-| Adjusted operating expenditures | $50.02 million |
-| Revenue less expenditures | −$0.49 million |
-| Projected year-end balance | $6.65 million |
-| Projected solvency, $6.65 million ÷ $50.02 million | **13.3%** |
+| Projected opening balance | \$7.14 million |
+| Modeled operating revenue | \$49.53 million |
+| Adjusted operating expenditures | \$50.02 million |
+| Revenue less expenditures | −\$0.49 million |
+| Projected year-end balance | \$6.65 million |
+| Projected solvency, \$6.65 million ÷ \$50.02 million | **13.3%** |
 
-The refreshed fictional funding estimate added **$80,000** to March's revenue projection. Planned spending and enrollment stayed the same. The projected ending balance rose from **$6.57 million** in March to **$6.65 million** in April.
+The refreshed fictional funding estimate added **\$80,000** to March's revenue projection. Planned spending and enrollment stayed the same. The projected ending balance rose from **\$6.57 million** in March to **\$6.65 million** in April.
 
 | Service | What final Option A funds |
 | --- | --- |
@@ -656,7 +656,7 @@ The Business Office brought a fictional June 21 readiness report for adopted Opt
 
 | Check | Fictional June evidence | What staff verify in fall |
 | --- | --- | --- |
-| Opening balance | **$7.11 million preliminary**, **$30,000 below** the April budget assumption of $7.14 million, based on a revised closeout estimate. Keeping adopted revenue of $49.53 million and adjusted expenditures of $50.02 million gives a projected **$6.62 million** year-end balance and **13.2% solvency**. | Reconcile the final opening balance after the books close and report any change in projected solvency. |
+| Opening balance | **\$7.11 million preliminary**, **\$30,000 below** the April budget assumption of \$7.14 million, based on a revised closeout estimate. Keeping adopted revenue of \$49.53 million and adjusted expenditures of \$50.02 million gives a projected **\$6.62 million** year-end balance and **13.2% solvency**. | Reconcile the final opening balance after the books close and report any change in projected solvency. |
 | Staffing | **96 of 98** funded teaching positions have confirmed assignments. Staff are recruiting for two openings and have temporary coverage plans. | Confirm hires or coverage and report any effects on class sizes. |
 | Career course seats | The draft schedule has **145 seats for 143 requests**. Counselors are checking conflicts before confirming actual placements. | Report filled seats, any unmet requests, and whether planned sections are running. |
 | Intervention | **11 of 12** planned groups have staff assigned. The remaining group has a backup coverage plan. All 12 remain funded. | Check which groups started on time and explain any delays. |
@@ -686,7 +686,7 @@ The Business Office brought a fictional September 20 report using the closed yea
 
 | Check | Final or actual result in this practice case |
 | --- | --- |
-| Opening balance | **$7.13 million final** after a $20,000 closeout adjustment to June's $7.11 million estimate. The final balance is $10,000 below April's adopted assumption. With adopted revenue and adjusted spending unchanged, the projected year-end balance is **$6.64 million**, or **13.3% solvency**. |
+| Opening balance | **\$7.13 million final** after a \$20,000 closeout adjustment to June's \$7.11 million estimate. The final balance is \$10,000 below April's adopted assumption. With adopted revenue and adjusted spending unchanged, the projected year-end balance is **\$6.64 million**, or **13.3% solvency**. |
 | Staffing | **97 of 98** funded teaching positions were filled. One of the two June vacancies was filled. Temporary coverage kept classes running in the other position. |
 | Career course placements | **142 of 143** requests were placed, with **145 seats** offered. Three seats remained open. One student still had a scheduling conflict with the requested course. |
 | Intervention starts | All **12 groups** were operating by September 20. Eleven started on time and the group using backup coverage started two school days late. |
@@ -716,11 +716,11 @@ The superintendent brought a fictional November 22 report from Human Resources, 
 
 | Follow-up | Fictional November evidence | Service or budget effect |
 | --- | --- | --- |
-| Teaching vacancy | The remaining hire started October 28. **98 of 98** funded positions were filled, and temporary coverage had kept classes running until the hire started. | Temporary coverage cost **$3,600**. Vacancy-period payroll savings covered **$3,100**, leaving **$500** covered by an allowance already in the operating forecast. |
+| Teaching vacancy | The remaining hire started October 28. **98 of 98** funded positions were filled, and temporary coverage had kept classes running until the hire started. | Temporary coverage cost **\$3,600**. Vacancy-period payroll savings covered **\$3,100**, leaving **\$500** covered by an allowance already in the operating forecast. |
 | Career course placement | Staff resolved the scheduling conflict using an open seat in an existing section. **143 of 143** requests were placed from **145** offered seats. | No new section or staffing cost. |
 | Counseling waits | Staff confirmed follow-up on all three September requests with late offers. Of **23 new routine requests**, **21** received a first offer within five school days (**91.3%**), up from **18 of 21 (85.7%)** in September. The other two received later offers. | Student Services moved existing reserved slots to higher-demand days. No hours or costs were added. All **12 intervention groups** continued. |
 
-The $500 coverage cost fits within the existing forecast. The projected year-end balance remains **$6.64 million** and projected solvency remains **13.3%**, pending the winter update.
+The \$500 coverage cost fits within the existing forecast. The projected year-end balance remains **\$6.64 million** and projected solvency remains **13.3%**, pending the winter update.
 
 **Fictional Board disposition · November 25, 2030.** Accept the service and spending evidence, **close W42**, and keep Option A in effect. The Board made no budget amendment. Ask the superintendent to include course access, staffing, and counseling waits in the routine winter report so the Board can see whether the results hold.
 
@@ -746,16 +746,16 @@ The Business Office brought a fictional January 24 report. **Winter enrollment w
 
 | Finance measure | Fictional winter result |
 | --- | ---: |
-| Actual operating spending through December 31 | $24.96 million |
-| Planned operating spending through December 31 | $25.01 million |
-| Spending difference through December 31 | $50,000 below plan |
-| Forecast full-year operating revenue | $49.43 million |
-| Forecast full-year adjusted operating expenditures | $49.99 million |
-| Forecast full-year shortfall | $0.56 million |
-| Projected year-end balance from the $7.13 million opening balance | $6.57 million |
-| Projected solvency, $6.57 million ÷ $49.99 million | **13.1%** |
+| Actual operating spending through December 31 | \$24.96 million |
+| Planned operating spending through December 31 | \$25.01 million |
+| Spending difference through December 31 | \$50,000 below plan |
+| Forecast full-year operating revenue | \$49.43 million |
+| Forecast full-year adjusted operating expenditures | \$49.99 million |
+| Forecast full-year shortfall | \$0.56 million |
+| Projected year-end balance from the \$7.13 million opening balance | \$6.57 million |
+| Projected solvency, \$6.57 million ÷ \$49.99 million | **13.1%** |
 
-The fictional enrollment and funding update reduced projected revenue by **$100,000**. The updated expense forecast was **$30,000** lower based on operating costs. The projected ending balance fell **$70,000** from November's **$6.64 million**. The forecast includes no new service reductions.
+The fictional enrollment and funding update reduced projected revenue by **\$100,000**. The updated expense forecast was **\$30,000** lower based on operating costs. The projected ending balance fell **\$70,000** from November's **\$6.64 million**. The forecast includes no new service reductions.
 
 | Service check | Fictional winter evidence |
 | --- | --- |
@@ -783,19 +783,19 @@ W43 stays in the closed history. W44 carries the spring budget options forward. 
 
 ## March 24 review · fictional 2031–32 budget options
 
-The Business Office brought a fictional March 21 options worksheet. All three options use the same **$6.57 million** projected opening balance from the winter forecast, **3,230 students** (25 below the winter count), and **$49.35 million** in modeled operating revenue. None of the options was adopted at this review.
+The Business Office brought a fictional March 21 options worksheet. All three options use the same **\$6.57 million** projected opening balance from the winter forecast, **3,230 students** (25 below the winter count), and **\$49.35 million** in modeled operating revenue. None of the options was adopted at this review.
 
 | 2031–32 comparison | A · Keep current spending plans | B · Reduce purchasing and office costs | C · Reduce staffing and service costs |
 | --- | ---: | ---: | ---: |
-| Adjusted operating expenditures | $49.90 million | $49.66 million | $49.50 million |
-| Revenue less expenditures | −$550,000 | −$310,000 | −$150,000 |
-| Projected year-end balance | $6.02 million | $6.26 million | $6.42 million |
+| Adjusted operating expenditures | \$49.90 million | \$49.66 million | \$49.50 million |
+| Revenue less expenditures | −\$550,000 | −\$310,000 | −\$150,000 |
+| Projected year-end balance | \$6.02 million | \$6.26 million | \$6.42 million |
 | Projected solvency, ending balance ÷ adjusted expenditures | **12.1%** | **12.6%** | **13.0%** |
-| Staffing | Funds **98 teaching positions**. | Keeps **98 teaching positions**. Assumes **$100,000** in savings by holding an expected central-office vacancy open and reassigning work. | Assumes **$160,000** in savings by leaving two expected teaching vacancies unfilled. Check class size, workload, and coverage. |
-| Courses and purchasing | Keeps planned core, elective, and career course sections. | Keeps planned sections. Assumes **$140,000** in savings from staged equipment replacement and consolidated purchases. Check which replacements can wait. | Assumes **$150,000** in savings from combining selected low-enrollment sections. Check seats, scheduling conflicts, and pathway access. |
-| Intervention and counseling | Keeps **12 intervention groups** and reserved routine counseling slots. | Keeps the groups and counseling schedule. Check whether the office workload shift could delay support or reporting. | Assumes **$90,000** in savings from reducing supplemental intervention and counseling hours. Check for delayed starts and longer waits. |
+| Staffing | Funds **98 teaching positions**. | Keeps **98 teaching positions**. Assumes **\$100,000** in savings by holding an expected central-office vacancy open and reassigning work. | Assumes **\$160,000** in savings by leaving two expected teaching vacancies unfilled. Check class size, workload, and coverage. |
+| Courses and purchasing | Keeps planned core, elective, and career course sections. | Keeps planned sections. Assumes **\$140,000** in savings from staged equipment replacement and consolidated purchases. Check which replacements can wait. | Assumes **\$150,000** in savings from combining selected low-enrollment sections. Check seats, scheduling conflicts, and pathway access. |
+| Intervention and counseling | Keeps **12 intervention groups** and reserved routine counseling slots. | Keeps the groups and counseling schedule. Check whether the office workload shift could delay support or reporting. | Assumes **\$90,000** in savings from reducing supplemental intervention and counseling hours. Check for delayed starts and longer waits. |
 
-**Fictional Board disposition · March 24, 2031.** Accept the comparison and **close W44**. Direct the superintendent to prepare **Option B** for April review. It preserves the planned student services and draws **$240,000 less** from the opening balance than Option A. Ask staff to verify the purchasing savings and vacancy timing and show how reassigned work will be covered. If those savings or coverage plans cannot be supported, bring revised figures before the Board considers adoption.
+**Fictional Board disposition · March 24, 2031.** Accept the comparison and **close W44**. Direct the superintendent to prepare **Option B** for April review. It preserves the planned student services and draws **\$240,000 less** from the opening balance than Option A. Ask staff to verify the purchasing savings and vacancy timing and show how reassigned work will be covered. If those savings or coverage plans cannot be supported, bring revised figures before the Board considers adoption.
 
 | Practice item | March disposition |
 | --- | --- |
@@ -819,19 +819,19 @@ W44 stays in the closed history. W45 carries the April budget draft forward. The
 
 | Option B savings | March estimate | Amount verified for the fictional April budget | Basis for the update |
 | --- | ---: | ---: | --- |
-| Purchasing | $140,000 | **$130,000** | Vendor quotes and the replacement schedule supported the revised amount. Staff restored $10,000 for equipment that could not wait. |
-| Central-office vacancy | $100,000 | **$90,000** | The payroll estimate and confirmed vacancy timing supported the revised amount. The coverage plan identifies who handles priority duties. |
-| **Total savings against Option A** | **$240,000** | **$220,000** | The final budget includes $20,000 less in savings than the March estimate. These are documented budget estimates. Actual savings will be checked after implementation. |
+| Purchasing | \$140,000 | **\$130,000** | Vendor quotes and the replacement schedule supported the revised amount. Staff restored \$10,000 for equipment that could not wait. |
+| Central-office vacancy | \$100,000 | **\$90,000** | The payroll estimate and confirmed vacancy timing supported the revised amount. The coverage plan identifies who handles priority duties. |
+| **Total savings against Option A** | **\$240,000** | **\$220,000** | The final budget includes \$20,000 less in savings than the March estimate. These are documented budget estimates. Actual savings will be checked after implementation. |
 
 | Final Option B measure | Fictional April budget |
 | --- | ---: |
 | Modeled enrollment | 3,230 |
-| Projected opening balance | $6.57 million |
-| Modeled operating revenue | $49.35 million |
-| Adjusted operating expenditures | $49.68 million |
-| Revenue less expenditures | −$0.33 million |
-| Projected year-end balance | $6.24 million |
-| Projected solvency, $6.24 million ÷ $49.68 million | **12.6%** |
+| Projected opening balance | \$6.57 million |
+| Modeled operating revenue | \$49.35 million |
+| Adjusted operating expenditures | \$49.68 million |
+| Revenue less expenditures | −\$0.33 million |
+| Projected year-end balance | \$6.24 million |
+| Projected solvency, \$6.24 million ÷ \$49.68 million | **12.6%** |
 
 **Service effects.** Final Option B keeps **98 funded teaching positions**, planned core, elective, and career course sections, **12 intervention groups**, and reserved routine counseling slots. The office vacancy changes who handles purchase approvals and reporting. Staff will check workload and turnaround times during implementation. The plan also delays selected equipment replacements after staff confirm they can wait.
 
@@ -859,13 +859,13 @@ The Business Office brought a fictional June 20 report on the 2031–32 budget a
 
 | Check | Fictional June evidence |
 | --- | --- |
-| Preliminary opening balance | **$6.52 million**, or **$50,000 below** the April budget assumption of $6.57 million after an updated year-end spending estimate. The final balance is due after closeout. |
-| Purchasing savings | Confirmed orders and replacement schedules support **$125,000** of the **$130,000** in budgeted purchasing savings. A **$5,000** vendor quote is still pending. |
-| Office vacancy savings and coverage | The vacancy date and payroll projection still support **$90,000** in budgeted savings. The purchasing lead will handle routine orders, the controller will handle approvals, and the finance analyst will prepare monthly reports. A backup is assigned for each duty. Staff ran a coverage check in June and will monitor actual processing times after school starts. |
+| Preliminary opening balance | **\$6.52 million**, or **\$50,000 below** the April budget assumption of \$6.57 million after an updated year-end spending estimate. The final balance is due after closeout. |
+| Purchasing savings | Confirmed orders and replacement schedules support **\$125,000** of the **\$130,000** in budgeted purchasing savings. A **\$5,000** vendor quote is still pending. |
+| Office vacancy savings and coverage | The vacancy date and payroll projection still support **\$90,000** in budgeted savings. The purchasing lead will handle routine orders, the controller will handle approvals, and the finance analyst will prepare monthly reports. A backup is assigned for each duty. Staff ran a coverage check in June and will monitor actual processing times after school starts. |
 | Staffing and courses | **97 of 98** funded teaching positions have confirmed staff. A principal has temporary coverage planned for the remaining vacancy. The draft career course schedule has **144 seats for 141 requests**. Counselors are checking conflicts before confirming placements. |
 | Intervention and counseling | **11 of 12** intervention groups have staff assignments and the last group has backup coverage. The draft counseling schedule keeps reserved routine appointment slots. Staff will check actual starts and wait times after students return. |
 
-The June forecast counts **$215,000** in supported purchasing and vacancy savings and leaves the remaining **$5,000** out until the quote is verified. Holding revenue at **$49.35 million** gives projected adjusted expenditures of **$49.685 million**, a year-end balance of **$6.185 million**, and projected solvency of **12.4%**. These are planning estimates. Staff have yet to report actual savings.
+The June forecast counts **\$215,000** in supported purchasing and vacancy savings and leaves the remaining **\$5,000** out until the quote is verified. Holding revenue at **\$49.35 million** gives projected adjusted expenditures of **\$49.685 million**, a year-end balance of **\$6.185 million**, and projected solvency of **12.4%**. These are planning estimates. Staff have yet to report actual savings.
 
 **Fictional Board disposition · June 23, 2031.** Accept the preliminary balance and readiness report and **close W46**. Keep Option B in effect without a budget amendment. Ask the superintendent to bring the final opening balance, actual purchasing and office coverage results, and fall staffing, placements, intervention starts, and counseling access. Staff manage hiring, schedules, and office assignments.
 
@@ -880,7 +880,7 @@ The June forecast counts **$215,000** in supported purchasing and vacancy saving
 
 - **Due June 20, 2031 (proposed)** · **W46 · fictional** · No further work on the June readiness report. See W47 for final and actual results.
   - **Closed · preliminary balance and Option B readiness reported.** Proposed Board review: June 23, 2031. Closeout: June 23, 2031 · Fictional balance estimate, savings and office coverage plans, and readiness report.
-- **Due September 19, 2031 (proposed)** · **W47 · fictional** · Reconcile the final opening balance, check the remaining $5,000 purchasing estimate and office turnaround, and report actual staffing, course placements, intervention starts, and counseling waits.
+- **Due September 19, 2031 (proposed)** · **W47 · fictional** · Reconcile the final opening balance, check the remaining \$5,000 purchasing estimate and office turnaround, and report actual staffing, course placements, intervention starts, and counseling waits.
   - **Open · fall balance, savings, and services pending.** Proposed Board review: September 22, 2031. Closeout: Open.
 
 W46 stays in the closed history. W47 carries the final balance, savings, and actual services forward. The public tracker and owner page are unchanged.
@@ -891,9 +891,9 @@ The Business Office brought a fictional September 19 report using the closed yea
 
 | Finance and coverage check | Fictional September evidence |
 | --- | --- |
-| Final opening balance | **$6.54 million**, $20,000 above June's preliminary estimate and $30,000 below April's budget assumption. |
-| Option B savings outlook | The final quote supports **$3,000** of the $5,000 purchasing amount left open in June. Expected purchasing savings are now **$128,000**. The central-office vacancy and current coverage plan still support **$90,000** in expected annual savings. Combined expected savings are **$218,000**, $2,000 below the adopted estimate. Full-year savings have yet to be realized. |
-| Revised forecast | Revenue stays at **$49.35 million**. The $2,000 savings difference raises forecast adjusted expenditures to **$49.682 million**. With the final opening balance, the projected year-end balance is **$6.208 million** and projected solvency is **12.5%**. |
+| Final opening balance | **\$6.54 million**, \$20,000 above June's preliminary estimate and \$30,000 below April's budget assumption. |
+| Option B savings outlook | The final quote supports **\$3,000** of the \$5,000 purchasing amount left open in June. Expected purchasing savings are now **\$128,000**. The central-office vacancy and current coverage plan still support **\$90,000** in expected annual savings. Combined expected savings are **\$218,000**, \$2,000 below the adopted estimate. Full-year savings have yet to be realized. |
+| Revised forecast | Revenue stays at **\$49.35 million**. The \$2,000 savings difference raises forecast adjusted expenditures to **\$49.682 million**. With the final opening balance, the projected year-end balance is **\$6.208 million** and projected solvency is **12.5%**. |
 | Office turnaround | Staff completed **23 of 25** purchase approvals within three business days, the practice monitoring threshold. Two approvals took longer when the primary approver was unavailable. Both are complete. Staff will send requests to the backup sooner and check turnaround again. |
 
 | Fall service check | Fictional actual result |
@@ -929,8 +929,8 @@ The superintendent brought a fictional November 21 report from purchasing, sched
 | --- | --- |
 | Office turnaround | **29 of 30** purchase approvals were completed within three business days (**96.7%**), up from **23 of 25 (92.0%)** in September. Staff routed requests to the backup earlier. The one late approval was completed on day four. No added office hours were needed. |
 | Career course placement | Staff resolved the timetable conflict using a seat in an existing section. **141 of 141** requests were placed, with **144 seats** offered. No new section or staffing cost was needed. |
-| Option B savings | A revised purchase order supported **$2,000** more in expected savings. Expected purchasing savings rose from **$128,000 to $130,000**. The office vacancy forecast remained **$90,000**, bringing **total expected savings to $220,000**, in line with the adopted budget. Actual full-year savings are still pending. |
-| Budget forecast | Forecast adjusted expenditures returned to **$49.68 million**. With **$49.35 million** in revenue and the **$6.54 million** opening balance, projected year-end balance is **$6.21 million** and projected solvency is **12.5%**. |
+| Option B savings | A revised purchase order supported **\$2,000** more in expected savings. Expected purchasing savings rose from **\$128,000 to \$130,000**. The office vacancy forecast remained **\$90,000**, bringing **total expected savings to \$220,000**, in line with the adopted budget. Actual full-year savings are still pending. |
+| Budget forecast | Forecast adjusted expenditures returned to **\$49.68 million**. With **\$49.35 million** in revenue and the **\$6.54 million** opening balance, projected year-end balance is **\$6.21 million** and projected solvency is **12.5%**. |
 
 **Fictional Board disposition · November 24, 2031.** Accept the report and **close W48**. Keep Option B in effect without a budget amendment. Ask the superintendent to bring actual spending, updated solvency, and any change in service access or office turnaround in the next routine winter report. Staff continue the backup approval practice.
 

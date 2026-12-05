@@ -8,10 +8,10 @@ Cells show target → result. District reading/math/science use comparable sprin
 
 | Cycle and review | District R/M/S | Example grade 3 reading | Senior confirmed pass / completion | Fiscal path |
 |---|---|---|---|---|
-| 2032–33 · June 24, 2033 | 89/86/85 → 89/85/85% | 89 → 88% | 83/98% → 208/250 (83.2%) and 245/250 (98%) | Hold at $15.00 and 55% |
-| 2033–34 · June 23, 2034 | 90/87/87 → 90/87/86% | 90 → 90% | 85/98% → 214/250 (85.6%) and 246/250 (98.4%) | Hold at $15.00 and 55% |
-| 2034–35 · June 22, 2035 | 91/89/88 → 91/88/88% | 91 → 91% | 88/98% → 219/250 (87.6%) and 245/250 (98%) | Hold at $15.00 and 55% |
-| 2035–36 · June 27, 2036 | 92/90/90 → 93/89/90% | 92 → 92% | 90/≥98% → 223/250 (89.2%) and 246/250 (98.4%) | Hold at $15.00 and 55% |
+| 2032–33 · June 24, 2033 | 89/86/85 → 89/85/85% | 89 → 88% | 83/98% → 208/250 (83.2%) and 245/250 (98%) | Hold at \$15.00 and 55% |
+| 2033–34 · June 23, 2034 | 90/87/87 → 90/87/86% | 90 → 90% | 85/98% → 214/250 (85.6%) and 246/250 (98.4%) | Hold at \$15.00 and 55% |
+| 2034–35 · June 22, 2035 | 91/89/88 → 91/88/88% | 91 → 91% | 88/98% → 219/250 (87.6%) and 245/250 (98%) | Hold at \$15.00 and 55% |
+| 2035–36 · June 27, 2036 | 92/90/90 → 93/89/90% | 92 → 92% | 90/≥98% → 223/250 (89.2%) and 246/250 (98.4%) | Hold at \$15.00 and 55% |
 
 ### Annual decisions and follow-up
 
@@ -22,7 +22,7 @@ Cells show target → result. District reading/math/science use comparable sprin
 
 ## Continuous fiscal record
 
-Offsets are net annual amounts in millions. Starting supported offsets were $3.6M (efficiencies 1.2, shared services 1.0, purchasing 0.4, energy 0.5, insurance/routing 0.2 and software/contracts 0.3). The existing $0.3M in contingent receipts remains excluded. Additions are synthetic, recurring and assumed distinct. Hold excludes the offsets. The finance estimate applies the same $8M opening reserve to each independent projection, with no actual spending decisions inferred.
+Offsets are net annual amounts in millions. Starting supported offsets were \$3.6M (efficiencies 1.2, shared services 1.0, purchasing 0.4, energy 0.5, insurance/routing 0.2 and software/contracts 0.3). The existing \$0.3M in contingent receipts remains excluded. Additions are synthetic, recurring and assumed distinct. Hold excludes the offsets. The finance estimate applies the same \$8M opening reserve to each independent projection, with no actual spending decisions inferred.
 
 | Review | Newly supported offset | Total | Base entry / full gap | Decision |
 |---|---|---:|---|---|
@@ -31,7 +31,7 @@ Offsets are net annual amounts in millions. Starting supported offsets were $3.6
 | Nov 24, 2034 | 0.2 utility demand savings beyond prior energy contracts | 4.2 | −1.2 / 0.8 | Continue hold |
 | Nov 30, 2035, reconfirmed June 27, 2036 | 0.2 net cooperative administrative service receipts | 4.4 | −1.4 / 0.6 | Continue hold by recorded June motion |
 
-Phase costs remain $3M in years one and two and $5M from year three. Enrollment of 3,250 / 3,450 / 3,650 adds $0.6M / $0 / −$0.4M to the annual gap. Negative gaps are surpluses. Amounts below are millions.
+Phase costs remain \$3M in years one and two and \$5M from year three. Enrollment of 3,250 / 3,450 / 3,650 adds \$0.6M / \$0 / −\$0.4M to the annual gap. Negative gaps are surpluses. Amounts below are millions.
 
 | Enrollment | Hold annual gaps Y1–3 | Hold ending reserves | Phase annual gaps Y1–3 | Phase ending reserves |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@ Phase costs remain $3M in years one and two and $5M from year three. Enrollment 
 | Base 3,450 | 0 / 0 / 0 | 8 / 8 / 8 | −1.4 / −1.4 / 0.6 | 9.4 / 10.8 / 10.2 |
 | High 3,650 | −0.4 / −0.4 / −0.4 | 8.4 / 8.8 / 9.2 | −1.8 / −1.8 / 0.2 | 9.8 / 11.6 / 11.4 |
 
-All phased projections clear the $6M floor through year three. All have recurring gaps at full implementation. Low-case hold reserves also erode. The Board asks finance for a separate low-enrollment response and keeps elementary intervention staffing, middle electives and high school pathways protected in both comparisons. No unapproved cuts fund the scenario. Before any phase, require recurring coverage at entry and full implementation, sustained reserves, protected services and verified levy authority. The $40M modeled pool is held fixed for aid-share comparison.
+All phased projections clear the \$6M floor through year three. All have recurring gaps at full implementation. Low-case hold reserves also erode. The Board asks finance for a separate low-enrollment response and keeps elementary intervention staffing, middle electives and high school pathways protected in both comparisons. No unapproved cuts fund the scenario. Before any phase, require recurring coverage at entry and full implementation, sustained reserves, protected services and verified levy authority. The \$40M modeled pool is held fixed for aid-share comparison.
 
 ## Broader baseline validation and regional context
 
@@ -52,7 +52,7 @@ The 2033 inventory refresh validated exercise definitions and source ownership. 
 | Workforce | 91→92% return / 8→6 vacancies | HR. Eligible staff returns and spring vacancy snapshot. | Evidence only. Review role-specific vacancies. |
 | Pathway access | 68→77% | High school. Unique eligible junior/senior participants in coursework or work-based experience. | Missed 80%. Revise schedules and transport access. |
 | Transportation | 93→95% | Operations. Sampled route arrivals within five minutes of schedule. | Evidence only. Check seasonal coverage. |
-| Facilities and lifecycle | 6/7→7/7 current assessments / $4.2M→$4.6M deferred work | Facilities. Assessments within five years and dated renewal estimates separate from construction. | Evidence only. Reconcile cost growth before setting a target. |
+| Facilities and lifecycle | 6/7→7/7 current assessments / \$4.2M→\$4.6M deferred work | Facilities. Assessments within five years and dated renewal estimates separate from construction. | Evidence only. Reconcile cost growth before setting a target. |
 | Technology access | 94→96% | Technology. Reliable home access among responding households. | Evidence only. Estimate nonresponse and track school alternatives. |
 | Family engagement | 34→41% | Communications. Annual survey responses per eligible household. | Evidence only. Review reach by school and language. |
 
@@ -66,14 +66,14 @@ These figures are fictional snapshots and survey rates apply to respondents. In 
 | Grade 3 reading 92% | Met at 92%. | Retain protected reading time and raise to 95%. |
 | Senior rubric 90% confirmed and ≥98% complete | 89.2% missed, 98.4% met. Completer pass rate 223/246 (90.7%). Four missing results could put the eligible rate between 89.2% and 90.8%. | Set 94% confirmed and ≥99% completion. Retain denominator and in-day makeups. |
 | Pilot readiness | Four cohorts reviewed. Grades 7 and 8 plus original grade 9 class passed all checks. Second grade 9 class gained 20 points and met scoring and access criteria but unaided passes fell from 22/30 to 21/30. | Retain scope and revise unaided practice before any expansion. |
-| $14.25 levy and 52% aid share | Both conditional benchmarks missed at assumed $15.00 and 55%. Phase lacks recurring coverage. | Retain conditional benchmarks for 2041 and defer launch. |
+| \$14.25 levy and 52% aid share | Both conditional benchmarks missed at assumed \$15.00 and 55%. Phase lacks recurring coverage. | Retain conditional benchmarks for 2041 and defer launch. |
 | Attendance ≤9% and pathway ≥80% | Attendance met at 9%. Pathway missed at 77%. | Set ≤7% attendance and ≥88% pathway participation. Address access barriers. |
 
 The 2051 framework’s other outcomes, including long-run family trust and financial independence beyond the modeled pool, remain unmeasured as outcomes. Inventory proxies provide context for future priority decisions.
 
 ## June 27 meeting script, motions and minutes
 
-**President:** “Please call the roll.” **Secretary:** “President and Members A through F are present.” **President:** “Superintendent, which milestones require a change?” **Superintendent:** “Math and senior confirmed passes missed. We recommend earlier math support, senior makeups and a correction to the second grade nine class.” **Finance lead:** “Our base full gap is $600,000. We recommend continued hold.” For each item the mover reads the motion, the seconder says “Second,” and the President invites discussion, then asks the secretary to call each member and announces the result below.
+**President:** “Please call the roll.” **Secretary:** “President and Members A through F are present.” **President:** “Superintendent, which milestones require a change?” **Superintendent:** “Math and senior confirmed passes missed. We recommend earlier math support, senior makeups and a correction to the second grade nine class.” **Finance lead:** “Our base full gap is \$600,000. We recommend continued hold.” For each item the mover reads the motion, the seconder says “Second,” and the President invites discussion, then asks the secretary to call each member and announces the result below.
 
 | Motion as read | Mover / second | Individual roll call |
 |---|---|---|
@@ -104,5 +104,5 @@ The Board column records fictional approvals. Leadership columns are example sta
 |---|---|---|---|---|---|
 | Foundational learning and readiness | 95/94/93% district R/M/S, 95% local grade 3 | 93/89/90→94/91/91%. Review Jan 29 and Jun 26, 2037. | One missed district target → all three met. Review comparable scorecards and intervention access. | Teaching and Learning three buildings with follow-up in ≥90% of math cycles → three maintaining it, with scored algebra tasks in each. Review six-week logs. | Elementary grade 3 reading 92→94%; middle grade 6 math 88→90%; high tested science 90→91%. Use common checks and spring proficiency. |
 | Responsible AI and Socratic inquiry | Senior 94% confirmed and ≥99% complete | Senior 89.2→91%, completion 98.4→≥99%. Retain four cohorts. Review Jan 29 and Jun 26. | Three qualifying cohorts → four or narrower scope recommendation. Review paired and senior reports separately. | Teaching and Learning and Technology three → four cohorts meeting all checks. Review independent scores, double scoring and access. | Elementary eight-to-ten lesson goal reached ten in 2033 and twelve in 2036 (synthetic) → fourteen documented lessons. Middle two qualifying cohorts → two maintained. High second grade 9 class unaided exit 21/30 → at least next cohort’s entry rate, plus senior targets above. Review work and roster counts. |
-| Sustainable levy and funding resilience | Conditional $14.25 levy and 52% share | Hold $15.00 and 55%. Review Nov 28, 2036 and Jun 26, 2037. | $0.6M full base gap → funded option or documented hold. Review coverage and safeguards. | Business office zero → one multiyear low-enrollment response protecting services and maintaining ≥$6M. Review model and authority. | Each principal updates one service comparison to one quantified low-enrollment plan. Elementary reports intervention hours, middle elective sections, high pathway sections. Review schedules and budgets. |
+| Sustainable levy and funding resilience | Conditional \$14.25 levy and 52% share | Hold \$15.00 and 55%. Review Nov 28, 2036 and Jun 26, 2037. | \$0.6M full base gap → funded option or documented hold. Review coverage and safeguards. | Business office zero → one multiyear low-enrollment response protecting services and maintaining ≥\$6M. Review model and authority. | Each principal updates one service comparison to one quantified low-enrollment plan. Elementary reports intervention hours, middle elective sections, high pathway sections. Review schedules and budgets. |
 | Well-being and equitable pathway access | Attendance ≤7%, pathway access ≥88% | Chronic absence 9→8%, pathways 77→81%. Review Jan 29 and Jun 26, 2037. | Both measures within strategy → both on annual target. Review attendance and pathway access by eligible population. | Student Services two baseline reports → two updated reports with grade and access breakdowns. Review roster definitions and barriers. | Elementary local absence 8→7%, middle 10→9%, high pathway participation 77→81%. Example local baselines use attendance and enrollment records. Review participation and scheduling barriers. |

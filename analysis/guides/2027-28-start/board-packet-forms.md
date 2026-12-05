@@ -213,14 +213,14 @@ The sample public row leaves out the updated exact counts and the name of the af
 
 ### Decision sheet for the ride trial
 
-**Fictional proposed action · January 21, 2028 · PRACTICE-ACCESS-01.** Staff need a decision on a ride trial for two students. The sample planning estimate is **up to $1,200** from existing transportation funds, subject to a check that the funds can be used for this purpose.
+**Fictional proposed action · January 21, 2028 · PRACTICE-ACCESS-01.** Staff need a decision on a ride trial for two students. The sample planning estimate is **up to \$1,200** from existing transportation funds, subject to a check that the funds can be used for this purpose.
 
 | Option | What the Board should weigh |
 | --- | --- |
 | Approve a limited trial | Two students could reach their proposed sites. Staff would confirm schedules, supervision and funding before any ride begins. A ride plan alone does not establish a signed placement or a placement start. |
 | Wait for a less costly option | Staff keep looking. The two requests stay open and the Board hears back at the next check. |
 
-**Proposed motion for practice.** “Move to authorize a ride trial of up to $1,200 for the two pending work-placement requests, subject to confirmation of funding, schedules and supervision, and request a report on February 18, 2028.”
+**Proposed motion for practice.** “Move to authorize a ride trial of up to \$1,200 for the two pending work-placement requests, subject to confirmation of funding, schedules and supervision, and request a report on February 18, 2028.”
 
 **If approved:** The superintendent assigns Transportation and the School-to-Work Coordinator to confirm the plan. The February 18 report gives cost, signed agreements and starts as separate counts. **Decision status:** Proposed. No vote is recorded for this new example.
 

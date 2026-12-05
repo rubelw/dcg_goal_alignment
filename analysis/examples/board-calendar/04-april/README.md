@@ -44,13 +44,13 @@ Staff complete one row per item and attach the source, reporting period and evid
 
 | Option | recurring gap | reserve | service protection | recommendation |
 |---|---|---|---|---|
-| Phase | $2M | Stress test outstanding | Preserve student services | Continue modeling |
+| Phase | \$2M | Stress test outstanding | Preserve student services | Continue modeling |
 
 ## Read-aloud script
 
 1. **President or workshop facilitator:** “Today’s purpose is to review the budget recommendation. Let’s start with the evidence.”
 2. **President or facilitator:** “Explain the remaining gap, reserve outlook and service effects before the Board considers budget direction.”
-3. **Business office lead:** “The phased option still leaves a $2 million illustrative gap. Keep the existing service assumptions while staff test enrollment and recurring offsets.”
+3. **Business office lead:** “The phased option still leaves a \$2 million illustrative gap. Keep the existing service assumptions while staff test enrollment and recurring offsets.”
 4. **Board member:** “Can the district protect services and meet recurring costs under low enrollment?”
 5. **President or facilitator:** “What should go into the record, who owns it, and when will we see it again?”
 
@@ -64,7 +64,7 @@ For any separately posted action, use the playbook’s motion and minutes templa
 
 ## Completed example output
 
-The exercise carries the $2 million gap into the next budget review and continues modeling. No levy change in this rehearsal.
+The exercise carries the \$2 million gap into the next budget review and continues modeling. No levy change in this rehearsal.
 
 Record the outcome in the meeting notes or minutes as appropriate. Add applicable assignments to the [action tracker template](../../../guides/dcg-goal-alignment-playbook.md#action-tracker).
 

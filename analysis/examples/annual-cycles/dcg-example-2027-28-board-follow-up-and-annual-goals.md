@@ -31,14 +31,14 @@ Teaching and Learning ran the June-authorized second pilot in one additional gra
 
 ## 3. Levy and funding options
 
-The prior example modeled a $5 million annual pressure from $4 million less state and federal aid and a separate $1 million assumed operating levy loss. It left $2 million uncovered after $3 million in potential offsets. The fall exercise supports $1.2 million in recurring procurement, scheduling and operating efficiencies plus $0.6 million in recurring local shared-service net receipts. The remaining $1.2 million of earlier offsets lacks sufficient support in the exercise. With only $1.8 million credited, the residual is $3.2 million at full implementation.
+The prior example modeled a \$5 million annual pressure from \$4 million less state and federal aid and a separate \$1 million assumed operating levy loss. It left \$2 million uncovered after \$3 million in potential offsets. The fall exercise supports \$1.2 million in recurring procurement, scheduling and operating efficiencies plus \$0.6 million in recurring local shared-service net receipts. The remaining \$1.2 million of earlier offsets lacks sufficient support in the exercise. With only \$1.8 million credited, the residual is \$3.2 million at full implementation.
 
-Assume an $8 million opening unrestricted reserve, a $6 million exercise floor and a balanced underlying budget. Illustrations are one-year incremental effects. Reserves provide cash in this exercise and do not establish spending authority.
+Assume an \$8 million opening unrestricted reserve, a \$6 million exercise floor and a balanced underlying budget. Illustrations are one-year incremental effects. Reserves provide cash in this exercise and do not establish spending authority.
 
 | Option | First-year pressure and offsets | Annual residual | Illustrative year-end reserve and service effect |
 |---|---|---:|---|
-| Start a phased change | $3.0M pressure ($2.5M aid exposure plus $0.5M operating levy loss), less $1.8M of supported offsets | $1.2M | $6.8M if reserves bridge the gap and services are held steady. A second identical year would leave $5.6M, below the exercise floor. |
-| Hold the current levy and funding assumptions | $0 incremental pressure. Exclude the offsets pending separate implementation authority. | $0 incremental | $8.0M under baseline assumptions, with current services maintained. |
+| Start a phased change | \$3.0M pressure (\$2.5M aid exposure plus \$0.5M operating levy loss), less \$1.8M of supported offsets | \$1.2M | \$6.8M if reserves bridge the gap and services are held steady. A second identical year would leave \$5.6M, below the exercise floor. |
+| Hold the current levy and funding assumptions | \$0 incremental pressure. Exclude the offsets pending separate implementation authority. | \$0 incremental | \$8.0M under baseline assumptions, with current services maintained. |
 
 **Decision:** Hold for this budget recommendation and revisit by April 10, 2028. Keep the 2051 tax affordability and funding resilience aims. Require recurring coverage and stress tests before recommending a start date. Finance will show enrollment at 3,250, 3,450 and 3,650, with service, reserve and levy-component impacts. The operating levy loss is a separate assumption from the total school levy rate.
 
@@ -58,7 +58,7 @@ Assume an $8 million opening unrestricted reserve, a $6 million exercise floor a
 
 **President:** “Business office, can we start the phased finance option this year?”
 
-**Business office lead:** “It leaves a $1.2 million first-year gap. Holding the current assumptions keeps the baseline reserve intact while we pursue recurring coverage.”
+**Business office lead:** “It leaves a \$1.2 million first-year gap. Holding the current assumptions keeps the baseline reserve intact while we pursue recurring coverage.”
 
 For each item, the mover reads the exact motion below and the seconder says, “Second.” The president asks, “Is there further discussion? Secretary, please call the roll.” The secretary reads the individual votes. The president announces the result shown below and moves to the next item.
 
