@@ -144,6 +144,17 @@ These proposed checks support [SU-01 and the five Roadmap measures](goals-and-pr
 - **Status:** Proposed / pending. **Closed on and evidence:** Open.
 
 
+## Record the Board’s response
+
+**Proposed January and February handoff.** After each review, the Board secretary links the dated report and records what the Board asked for or decided. Link any formal action to the minutes. Save the public summary in the [monthly log](2026-27-monthly-log.md) and update the same W-number below. If only part of the evidence comes back, record what arrived and leave the missing part open with its owner and next review date. Close an item only when the record answers the request.
+
+| Follow-up | Owner | What stays open | When it comes back |
+| --- | --- | --- | --- |
+| [W01](#w01) | Superintendent and Board secretary | Missing plan versions or records of Board action. | January 25, proposed. If unresolved, record a new return date. There is no separate February slot in the draft. |
+| [W02](#w02) | Teaching and Learning lead | Missing group counts, scoring rules, or high school results. | January 25, proposed. If unresolved, record a new return date. There is no separate February slot in the draft. |
+| [W03](#w03) | Operations lead | Unverified bid, construction start, costs, or effects on classes. | January 25 and February 22, proposed. Continue monthly reporting. The [proposed March 29 draft](upcoming-agendas/2027-march/2027-03-29.md#follow-ups-that-could-carry-forward) includes the next update. |
+| [W04](#w04) | Business Office lead | Missing forecast or service effects, final spending authority, or spending reconciliation. | January 25 if ready, otherwise February 22. Both dates are proposed. If forecast evidence remains due, see the [proposed March 29 draft](upcoming-agendas/2027-march/2027-03-29.md#follow-ups-that-could-carry-forward). Record a return date for any other unresolved evidence. |
+
 ## Record a public answer
 
 Add an answer under the matching follow-up ID. Use the same ID if the Board, staff, or community asks about the same item again. If the question has its own follow-up, add a tracker item with an owner and a return date once it is assigned. Use a short summary without names or private details.

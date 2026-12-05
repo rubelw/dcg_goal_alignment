@@ -231,6 +231,20 @@ def add_public(case):
                     label += " if ready" if month == "january" else " if not ready in January"
                 case.edge(id, label, month)
 
+    handoff = "winter-secretary-handoff"
+    case.node(handoff, "Record the Board’s response", "public", "Handoff",
+              TRACKER, "record-the-boards-response", status="Proposed process", year="2027",
+              detail="The Board secretary records the response and links any formal action to the minutes. "
+                     "Update the same follow-up with what came back, what stays open, the owner, and the next review date. "
+                     "Set a return date for W01 or W02 if unresolved. W03 continues monthly. "
+                     "W04 goes to January 25 if ready, otherwise February 22. Both dates are proposed.")
+    for month in ("january", "february"):
+        case.edge(month, "send the response to be recorded", handoff)
+    case.edge("secretary", "records the Board response", handoff)
+    case.edge(handoff, "save the public summary in", "public-log")
+    for follow_up in ("W01", "W02", "W03", "W04"):
+        case.edge(handoff, "update evidence, status and return date", follow_up)
+
     for code, follow_up in zip("ABCDE", ("W07", "W08", "W09", "W10", "W11"), strict=True):
         case.edge(f"roadmap-{code}", "check starting evidence in", follow_up)
     case.edge("finance-score", "tracks the open finance evidence in", "W04")

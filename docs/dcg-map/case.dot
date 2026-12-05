@@ -64,6 +64,7 @@ edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, a
 "W09" [id="node-W09", label="W09 · Verify the fall 2026\nteacher retention starting\nnumber using prior-year and\nfall 2026 staffing rosters\nProposed / pending", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md#w09", target="_blank"];
 "W10" [id="node-W10", label="W10 · Check the prior family\nsurvey for the same question\nabout knowing where to get\nhelp\nProposed / pending", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md#w10", target="_blank"];
 "W11" [id="node-W11", label="W11 · Verify the starting\nschedule and budget for the\nhigh school addition from the\napproved project records\nProposed / pending", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md#w11", target="_blank"];
+"winter-secretary-handoff" [id="node-winter-secretary-handoff", label="Record the Board’s response\nProposed process", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md#record-the-boards-response", target="_blank"];
 "su01-improvement-plan" [id="node-su01-improvement-plan", label="July school improvement plan\nDraft", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-07-16/regular%20meeting/%28DRAFT%29%20DC-G%20School%20Improvement%20Plan%20%282026-2027%29_594789l3gopba1re3sblvzndz4z2gl.pdf", target="_blank"];
 "su01-readiness-plan" [id="node-su01-readiness-plan", label="September readiness plan\nMarked final · separate\nadoption unverified", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-09-28/regular%20meeting/FINAL%2026-27%20DCG%20School%20Postsecondary%20Readiness%20Goals_615430l3gopba1re3sblvzndz4z2gl.pdf", target="_blank"];
 "su01-learning-report" [id="node-su01-learning-report", label="November Teaching and Learning\nreport\nStaff report", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Teaching%20and%20Learning%20Board%20Report%20-%20Nov_631462l3gopba1re3sblvzndz4z2gl.pdf", target="_blank"];
@@ -365,6 +366,14 @@ edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, a
 "SU-02" -> "W11" [label="evidence or follow-up", constraint=true];
 "operations" -> "W11" [label="owns", constraint=true];
 "W11" -> "january" [label="proposed review", constraint=true];
+"january" -> "winter-secretary-handoff" [label="send the response to be recorded", constraint=true];
+"february" -> "winter-secretary-handoff" [label="send the response to be recorded", constraint=true];
+"secretary" -> "winter-secretary-handoff" [label="records the Board response", constraint=true];
+"winter-secretary-handoff" -> "public-log" [label="save the public summary in", constraint=true];
+"winter-secretary-handoff" -> "W01" [label="update evidence, status and return date", constraint=true];
+"winter-secretary-handoff" -> "W02" [label="update evidence, status and return date", constraint=true];
+"winter-secretary-handoff" -> "W03" [label="update evidence, status and return date", constraint=true];
+"winter-secretary-handoff" -> "W04" [label="update evidence, status and return date", constraint=true];
 "roadmap-A" -> "W07" [label="check starting evidence in", constraint=true];
 "roadmap-B" -> "W08" [label="check starting evidence in", constraint=true];
 "roadmap-C" -> "W09" [label="check starting evidence in", constraint=true];
