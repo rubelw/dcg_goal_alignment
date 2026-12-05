@@ -112,6 +112,14 @@ Check that the draft says the school missed the target by one student and shows 
 
 [Pick a month](annual-cycle/README.md) · [Copy a form](forms/README.md) · [Find a worked example](examples/README.md) · [Find a rule or number](reference/README.md)
 
+## Explore the full DCG case map
+
+See who is involved, what the Board decided, who did the work, and how results came back. Public records and fictional practice have separate labels.
+
+[![DCG case map preview. Open the full map to zoom, move, and search.](https://rubelw.github.io/dcg_goal_alignment/dcg-map/preview.svg)](https://rubelw.github.io/dcg_goal_alignment/dcg-map/)
+
+[Open the interactive map](https://rubelw.github.io/dcg_goal_alignment/dcg-map/) · [Use the text index](https://rubelw.github.io/dcg_goal_alignment/dcg-map/text-index.html) · [Open the saved overview](docs/dcg-map/preview.svg)
+
 ## Help improve this guide
 
 **I’d like your feedback.** If you try the guide, tell me what helped and where you got stuck. [Open a GitHub issue](https://github.com/rubelw/dcg_goal_alignment/issues/new) if a step is hard to follow, a form or example is missing, or something is wrong. Ideas for new forms or examples are welcome too. Tell me what you were trying to do and link to the page or step if you can. Issues are public. Keep student names and private staff details out. [Try the 10-minute OER Commons review](analysis/guides/2027-28-start/oer-commons-review.md).

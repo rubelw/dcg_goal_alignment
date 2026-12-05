@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DCG case map · Goals, decisions, and handoffs</title>
+  <meta name="description" content="Explore the public DCG goals and a separate fictional goal-setting case through 2036.">
+  <link rel="stylesheet" href="map.css">
+  <script src="map.js" defer></script>
+</head>
+<body>
+<main>
+  <nav aria-label="Site"><a href="../">Playbook home</a> · <a href="text-index.html">Text index and source links</a></nav>
+  <h1>How the DCG goals fit</h1>
+  <p>Independent guide. Public records and fictional practice are labeled separately. Choose an item to see its source, who does the work, and what comes next.</p>
+
+  <div class="tools" aria-label="Find items">
+    <label>Search by ID, name or role<input type="search" id="search" placeholder="Try SU-01, W79, or teacher" autocomplete="off"></label>
+    <label>View<select id="lane"><option value="">Full case</option><option value="public">Public records and roles</option><option value="practice">Fictional practice and roles</option><option value="roles">People and partners</option></select></label>
+    <label>Year<select id="year"><option value="">All years</option></select></label>
+  </div>
+
+  <p id="map-help">Drag to move. Pinch, scroll, or use the zoom buttons. On the map, use the arrow keys to move, + or − to zoom, and Home to fit.</p>
+  <div class="map-controls" aria-label="Move the map">
+    <button type="button" id="in" disabled>Zoom in</button>
+    <button type="button" id="out" disabled>Zoom out</button>
+    <button type="button" id="fit" disabled>Fit view</button>
+    <button type="button" id="left" aria-label="Pan left" disabled>←</button>
+    <button type="button" id="up" aria-label="Pan up" disabled>↑</button>
+    <button type="button" id="down" aria-label="Pan down" disabled>↓</button>
+    <button type="button" id="right" aria-label="Pan right" disabled>→</button>
+  </div>
+  <div class="workspace">
+    <div id="map" tabindex="0" aria-label="Interactive DCG case graph" aria-describedby="map-help"><p>Loading the case map…</p></div>
+    <aside aria-label="Selected graph item">
+      <p id="count" role="status"></p>
+      <label>Jump to a matching item<select id="matches" size="6" aria-describedby="count"></select></label>
+      <section id="detail" aria-live="polite"><p>Select a box or search for an item.</p></section>
+    </aside>
+  </div>
+  <noscript><p>Use the <a href="text-index.html">text index</a> or open the <a href="case.svg">full SVG</a> in your browser.</p></noscript>
+</main>
+</body>
+</html>
