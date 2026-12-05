@@ -80,7 +80,7 @@ Check that the draft says the school missed the target by one student and shows 
 
 - **[Try one Board review](analysis/research/superintendent-oversight-packet-example.md#try-one-board-review).** See what the president, superintendent, and secretary do in two sample meetings.
 - **[Follow one school goal](analysis/guides/2027-28-start/one-goal-tutorial.md).** See how a reading goal goes from the Board to the classroom and back.
-- **[Start in your own district](examples/new-district-starter/README.md).** Copy four editable files and begin with one goal.
+- **[Start in your own district](examples/new-district-starter/README.md).** Copy four editable files and begin with one goal. [Download the starter ZIP](https://raw.githubusercontent.com/rubelw/dcg_goal_alignment/main/docs/new-district-starter.zip).
 
 **[Try a starting check and a missed goal](analysis/guides/2027-28-start/solo-starting-check-and-missed-goal.md).** Practice as a Board member, teacher, and secretary.
 
@@ -88,7 +88,7 @@ Check that the draft says the school missed the target by one student and shows 
 
 [Practice one skill for your role](analysis/guides/2027-28-start/practice-each-role.md).
 
-[From Board goals to classroom practice](analysis/guides/2027-28-start/board-to-classroom-practice.md). Follow a reading goal, a short class check, and the report back.
+[From Board goals to classroom practice](analysis/guides/2027-28-start/board-to-classroom-practice.md). Follow a reading goal, a short class check, and the report back. In the fictional June 2028 review, 249 of 300 students met the district reading mark after staff moved word practice earlier. [Follow the changes and votes](analysis/guides/2027-28-start/goals-by-subject.md#see-what-changed-in-reading).
 
 ## Choose your role
 
@@ -115,3 +115,5 @@ Check that the draft says the school missed the target by one student and shows 
 ## Find more
 
 [Open the playbook index](analysis/guides/playbook-index.md) for monthly packets, blank forms, policy links, diagrams, the video, and more examples.
+
+[Pick a month](annual-cycle/README.md) · [Copy a form](forms/README.md) · [Find a worked example](examples/README.md) · [Find a rule or number](reference/README.md)
