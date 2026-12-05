@@ -18,7 +18,7 @@ Set goals for the next few years. Pick what to check this year. Write down who w
 2. **Open the folder.** Open the ChatGPT desktop app, sign in, and select **Codex**. Add a local project and choose the unpacked folder that contains `README.md` and the `analysis` folder.
 3. **Start in that project.** Select the project and start a new chat. Copy the **First prompt for Codex** below and send it. Codex should find the tutorial and ask its first question. If it cannot find the tutorial, check which folder you opened.
 
-[More setup help without Git](analysis/guides/quick-start-no-git.md).
+[More setup help without Git](analysis/guides/quick-start-no-git.md). [Continue maintaining this project in Codex](.codex/README.md).
 
 **First prompt for Codex**
 

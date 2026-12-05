@@ -4,6 +4,8 @@ import argparse
 import re
 from urllib.parse import unquote
 
+from update_follow_up_views import OWNER_VIEW, TRACKER, render_owner_view
+
 ROOT = Path(__file__).resolve().parents[1]
 OMIT = {"analysis/guides/codex-goal-alignment-guide.md"}
 
@@ -18,6 +20,7 @@ def build(out):
     policy_copies = sorted(p for p in snapshot.glob("*.md") if p.name != "README.md")
     verified_copies = sorted(verified_manual.glob("*.md"))
     docs = [ROOT / "README.md", ROOT / "CONTRIBUTING.md", ROOT / "sources/README.md",
+            *(ROOT / ".codex" / name for name in ("README.md", "PROJECT.md", "OBJECTIVES.md", "INDEX.md", "HANDOFF.md", "GOAL-CHECKLIST.md")),
             *sorted((ROOT / "analysis").rglob("*.md")),
             *sorted(p for folder in ("roles", "annual-cycle", "forms", "examples", "reference", "dcg-current")
                     for p in (ROOT / folder).rglob("*.md")),
@@ -50,7 +53,8 @@ def build(out):
         "grades-5-8-career-cte-source-audit.csv", "k8-language-proficiency-source-audit.csv")]
     tracker_dir = ROOT / "analysis/examples/goal-tracker"
     tracker = [tracker_dir / "index.html", tracker_dir / "tracker.js"]
-    assets = [ROOT / "reference/iowa-standards-for-school-leaders.pdf", ROOT / "sources/dcg/board_meetings/public_packets/2026-05-18/regular meeting/Regular Meeting agenda 20260518.pdf", *diagram_files, assistant, *simulation_files, *curriculum_maps, *tracker]
+    assets = [ROOT / "reference/iowa-standards-for-school-leaders.pdf", ROOT / "sources/dcg/board_meetings/public_packets/2026-05-18/regular meeting/Regular Meeting agenda 20260518.pdf", *diagram_files, assistant, ROOT / "scripts/update_follow_up_views.py", *simulation_files, *curriculum_maps, *tracker]
+    assets.append(ROOT / "dcg-current/upcoming-agendas/2026-december/goals-from-source.svg")
     included = set(docs + assets + policy_copies)
 
     def adapt(doc, match):
@@ -71,7 +75,8 @@ def build(out):
         raise ValueError(f"Unresolved file reference in {doc.name}: {target}")
 
     for doc in docs:
-        text = doc.read_text()
+        text = (render_owner_view((ROOT / TRACKER).read_text())
+                if doc == ROOT / OWNER_VIEW else doc.read_text())
         if doc in verified_copies:
             if re.search(r"[\w.+-]+@dcgschools\.com", text, re.I):
                 text = (text.split("## Text displayed by Simbli", 1)[0].split("[Official inline PDF", 1)[0].rstrip()

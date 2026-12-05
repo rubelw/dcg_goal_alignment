@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1178" viewBox="0 0 720 1178" role="img" aria-labelledby="title desc">
+  <title id="title">From the Board vote to the next check</title>
+  <desc id="desc">The district vision and five Roadmap areas connect directly to SU-01. The Portrait of a Graduate was discussed in October and is a possible way to check student readiness. The November 23, 2026 Board minutes and goal attachment lead to three approved superintendent goals. The Roadmap goal is followed through W01 and W02, the high school project through W03, and enrollment and finances through W04. W05 checks how the Board reviews all three. The December 14 questions are proposed.</desc>
+  <defs>
+    <style>
+      text { font-family: 'Helvetica Neue', Arial, sans-serif; fill: #172b3e; }
+      .title { font-size: 40px; font-weight: 700; }
+      .heading { font-size: 27px; font-weight: 700; }
+      .copy { font-size: 23px; }
+      .quiet { font-size: 20px; fill: #40566a; }
+      .label { font-size: 18px; font-weight: 700; letter-spacing: 1px; }
+      .white { fill: #fff; }
+      .red { fill: #961d35; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#526a80"/>
+    </marker>
+  </defs>
+  <rect width="720" height="1178" fill="#f3f5f8"/>
+  <rect width="720" height="104" fill="#172b3e"/>
+  <rect y="104" width="720" height="7" fill="#961d35"/>
+  <text x="36" y="52" class="title white">How DCG’s goals fit together</text>
+  <text x="38" y="84" class="copy white">DCG Board goals · December 2026</text>
+
+  <rect x="36" y="135" width="648" height="107" rx="12" fill="#fff" stroke="#ccd7e3"/>
+  <text x="61" y="165" class="label red">DISTRICT VISION → STRATEGIC ROADMAP → SU-01</text>
+  <text x="61" y="198" class="copy">Learning · Student support · Staff · Community</text>
+  <text x="61" y="225" class="copy">Learning spaces and operations</text>
+
+  <rect x="36" y="256" width="648" height="101" rx="12" fill="#fff" stroke="#ccd7e3" stroke-dasharray="6 4"/>
+  <text x="61" y="285" class="label red">PORTRAIT OF A GRADUATE · POSSIBLE SU-01 CHECK</text>
+  <text x="61" y="316" class="copy">Staff discussed it in October. Ask what students</text>
+  <text x="61" y="343" class="copy">should be able to do and how DCG will check.</text>
+
+  <g transform="translate(0 244)">
+  <rect x="36" y="135" width="648" height="107" rx="12" fill="#fff" stroke="#ccd7e3"/>
+  <text x="61" y="165" class="label red">START WITH THE PUBLIC RECORD</text>
+  <text x="61" y="198" class="heading">The Board approved three goals on Nov. 23</text>
+  <text x="61" y="226" class="quiet">Read the meeting minutes and the approved goal attachment.</text>
+  <path d="M360 245V270" stroke="#526a80" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="36" y="284" width="648" height="135" rx="12" fill="#fff" stroke="#ccd7e3"/>
+  <rect x="36" y="299" width="5" height="105" rx="2" fill="#961d35"/>
+  <text x="61" y="313" class="label red">SU-01 · W01 AND W02</text>
+  <text x="61" y="348" class="heading">Put the Strategic Roadmap to work</text>
+  <text x="61" y="379" class="copy">Which plans are in use? What do results show</text>
+  <text x="61" y="406" class="copy">for learning and readiness?</text>
+
+  <rect x="36" y="435" width="648" height="135" rx="12" fill="#fff" stroke="#ccd7e3"/>
+  <rect x="36" y="450" width="5" height="105" rx="2" fill="#961d35"/>
+  <text x="61" y="464" class="label red">SU-02 · W03</text>
+  <text x="61" y="499" class="heading">Start the high school building work</text>
+  <text x="61" y="530" class="copy">What is the plan for design, bids, and the start?</text>
+  <text x="61" y="557" class="copy">What is the cost? How will classes be affected?</text>
+
+  <rect x="36" y="586" width="648" height="135" rx="12" fill="#fff" stroke="#ccd7e3"/>
+  <rect x="36" y="601" width="5" height="105" rx="2" fill="#961d35"/>
+  <text x="61" y="615" class="label red">SU-03 · W04</text>
+  <text x="61" y="650" class="heading">Plan for enrollment and money</text>
+  <text x="61" y="681" class="copy">How will student counts change which staff,</text>
+  <text x="61" y="708" class="copy">classes, and supports the district can fund?</text>
+  <path d="M360 726V748" stroke="#526a80" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="36" y="762" width="648" height="109" rx="12" fill="#172b3e"/>
+  <text x="61" y="794" class="label white">W05 · CHECK ALL THREE GOALS</text>
+  <text x="61" y="826" class="copy white">What proof will the Board see, and when?</text>
+  <text x="61" y="853" class="copy white">If proof is missing, name who brings it and by when.</text>
+  <text x="36" y="900" class="quiet">Independent community guide. December questions are proposed.</text>
+  </g>
+</svg>
