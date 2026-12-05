@@ -20,13 +20,14 @@ Proposed check: look for a posted budget or levy action and updated figures agai
 
 ## Questions for the meeting
 
-- **Board:** What evidence do we need before a budget or levy decision, and when will we check its effects?
-- **Superintendent:** Which verified figures support the options, and what trade-offs would each option make for services?
+- **Board:** If a budget is ready for action, which funding assumptions and student services does the proposal protect? When will the Board see actual results?
+- **Superintendent:** What changed since the proposed levy or budget hearing, and how does the final option affect staffing, classes, and student support?
 
 ## Questions community members may ask
 
-- How could the budget and levy choices affect school services and local property taxes?
-- Where can families see what the Board decided and when it will review the effects?
+- How would the proposed budget affect school services and local property taxes?
+- Where can families see the adopted budget and the date of the next review?
+
 
 ## What to save
 

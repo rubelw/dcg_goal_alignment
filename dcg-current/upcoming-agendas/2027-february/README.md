@@ -20,13 +20,14 @@ Proposed check: look for a multi-year forecast, enrollment assumptions, and effe
 
 ## Questions for the meeting
 
-- **Board:** Which options need closer review before a budget decision, and which student services should be protected?
-- **Superintendent:** What do the enrollment and funding assumptions change about staffing, courses, and student support?
+- **Board:** If W04 carried from January, what must we see before choosing a budget option? Which student services should it protect?
+- **Superintendent:** What does the winter enrollment count change in the funding forecast? Is the FY26 spending difference resolved, and what evidence is still missing?
 
 ## Questions community members may ask
 
-- How might changes in enrollment affect class sizes, courses, or student support?
-- When can families see the budget options and the trade-offs for each?
+- How could the forecast change class sizes, course choices, or extra help?
+- When can families see the budget options and weigh in?
+
 
 ## What to save
 

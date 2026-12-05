@@ -20,13 +20,14 @@ The November 23 minutes record approval of all three superintendent goals. Agree
 
 ## Questions for the meeting
 
-- **Board:** When will we give shared feedback on each goal, and what public evidence should we use?
-- **Superintendent:** What evidence and report dates can you propose for each goal?
+- **Board:** With the goals now approved, when should we review progress and give the superintendent feedback?
+- **Superintendent:** For each approved goal, which report can you bring first, who supplies it, and what evidence is still missing?
 
 ## Questions community members may ask
 
-- What are the three approved superintendent goals, and when can families see progress on each?
-- What public report will explain which goals are on track and which need more work?
+- Where can families read the goals the Board approved on November 23?
+- When can we see the first progress report on learning, the high school project, and finances?
+
 
 ## What to save
 

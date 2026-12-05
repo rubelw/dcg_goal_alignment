@@ -20,13 +20,14 @@ Proposed check: compare year-end evidence with the three approved goals. Finance
 
 ## Questions for the meeting
 
-- **Board:** What should we keep or change next year, and which open items need a named owner and a return date?
-- **Superintendent:** Which results can you verify, what changed during the year, and when will outstanding evidence be ready?
+- **Board:** What should we keep or change after reviewing learning, Phase I, and the fiscal strategy? Who owns each item that carries into fall?
+- **Superintendent:** What did the district achieve, how do you know, and what still needs evidence for the next Board review?
 
 ## Questions community members may ask
 
-- Which goals were met, which fell short, and which still need evidence?
-- What will the district keep or change next year, and when can families check progress again?
+- Which goals were met or missed, and where can families read the evidence?
+- Which open items will return in fall, and who will report back?
+
 
 ## What to save
 

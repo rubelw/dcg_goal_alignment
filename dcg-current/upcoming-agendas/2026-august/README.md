@@ -20,13 +20,14 @@ The high school reported using learning checks by unit. The reviewed report does
 
 ## Questions for the meeting
 
-- **Board:** What group results should come back so we can see whether students benefited?
-- **Superintendent:** How many teams and solo teachers were expected to report by unit, how many reported, and what changed in teaching?
+- **Board:** What should we check early in the school year to see if students can get help?
+- **Superintendent:** Are schools ready to give the fall learning checks? How will principals track which teams and teachers who teach a course alone report results?
 
 ## Questions community members may ask
 
-- How do teachers use short learning checks to spot when students need more help?
-- How will families know whether that extra help is working?
+- If my child needs extra help at the start of school, who should I ask?
+- When will families hear what the first learning checks showed?
+
 
 ## What to save
 

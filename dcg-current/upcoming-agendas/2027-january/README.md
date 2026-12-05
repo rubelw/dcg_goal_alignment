@@ -26,13 +26,14 @@ The [five proposed Roadmap measures](../../goals-and-progress.md#proposed-roadma
 
 ## Questions for the meeting
 
-- **Board:** Which starting numbers can we use for progress reports, and when should missing evidence come back?
-- **Superintendent:** For each measure, what was counted, where did the number come from, and what remains missing?
+- **Board:** Which of the five proposed Roadmap starting numbers can we verify now? What should return if the evidence is partial?
+- **Superintendent:** Bring the source and counting rules for each proposed starting number. What is ready for the midyear report, the project update, and the feedback calendar?
 
 ## Questions community members may ask
 
-- What starting numbers can families use to tell whether reading and student support are improving?
-- If a starting number is still missing, who is looking for it and when will we hear back?
+- How many third graders took the reading check, and how many met the mark?
+- How many students started extra help on time? When will families see whether the help worked?
+
 
 ## What to save
 

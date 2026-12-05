@@ -20,13 +20,14 @@ The Board approved a transition-services agreement and early retirement incentiv
 
 ## Questions for the meeting
 
-- **Board:** Which follow-up should return to the Board, and what evidence would answer it?
-- **Superintendent:** What changed in access to transition services, and what staffing or service effects can you document?
+- **Board:** Which results and report dates should we ask for as we review the proposed superintendent goals?
+- **Superintendent:** What do the fall school improvement reports and certified enrollment count show? What remains open on transition services?
 
 ## Questions community members may ask
 
 - How can families find out who qualifies for transition services and how to get help?
-- When will the district share what changed for students after the agreement?
+- When will the district explain what the fall enrollment count means for staffing and classes?
+
 
 ## What to save
 
