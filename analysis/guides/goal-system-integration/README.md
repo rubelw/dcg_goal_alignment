@@ -9,6 +9,12 @@
 3. Check the draft against the example. Look for the right goal version, the right counts, and a dated next step.
 4. If you want Codex to discover the skill by name, copy the entire [district-goal-integration skill folder](skills/district-goal-integration/SKILL.md) into the workspace's `.agents/skills/` directory. Open a new Codex session and refer to `$district-goal-integration`. Keep the guide folder in this repo. The skill uses its system design as a reference. The copyable prompt also works with the skill in its original location. [OpenAI project skill setup](https://developers.openai.com/api/reference/cli)
 
+[See which tools appear in DCG’s saved packets and what to confirm](dcg-tool-inventory.md).
+
+## Review the pilot before connecting tools
+
+Copy the [one-page tool and data review form](tool-data-review-form.md). Use the [filled fictional example](tool-data-review-example.md) to practice recording who checks each source, what the pilot can use, and what stays on hold.
+
 ## What the future system would do
 
 | Step | What the system can do on a schedule | Who owns the decision |
