@@ -92,7 +92,9 @@ edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, a
 "reading-work" [id="node-reading-work", label="Assign school and class work\nFictional", fillcolor="#f7e8d3", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/one-goal-tutorial.md#4-plan-the-school-and-class-work", target="_blank"];
 "reading-miss" [id="node-reading-miss", label="January miss and staff\nresponse\nFictional", fillcolor="#f7e8d3", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/one-goal-tutorial.md#5-check-and-adjust", target="_blank"];
 "reading-june" [id="node-reading-june", label="June result, vote and handoff\nFictional", fillcolor="#f7e8d3", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/one-goal-tutorial.md#6-close-the-year", target="_blank"];
+"reading-march" [id="node-reading-march", label="March 3 · Board reading\nrecheck\nFictional", fillcolor="#f7e8d3", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-secretary-rehearsal.md#january-to-april-packet-notes", target="_blank"];
 "roll-call" [id="node-roll-call", label="Fictional Board seats 1–7 and\nvote records\nFictional", fillcolor="#f7e8d3", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#two-filled-packets-ready-to-review", target="_blank"];
+"A-ACCESS" [id="node-A-ACCESS", label="Check who can get reading help\nFictional · Open", fillcolor="#f7e8d3", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/curriculum-goal-mapping/worked-year.md#open-and-closed-actions", target="_blank"];
 "practice-dec" [id="node-practice-dec", label="December workshop · Try seven\nmeasures\nFictional", fillcolor="#f7e8d3", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-december/fictional-objectives.md", target="_blank"];
 "DEMO-DEC-A" [id="node-DEMO-DEC-A", label="DEMO-DEC-A · SU-01 · Learning\nFictional proposal", fillcolor="#f7e8d3", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-july/fictional-objectives-through-2036.md", target="_blank"];
 "DEMO-DEC-B" [id="node-DEMO-DEC-B", label="DEMO-DEC-B · SU-01 · Student\nsupport\nFictional proposal", fillcolor="#f7e8d3", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-july/fictional-objectives-through-2036.md", target="_blank"];
@@ -263,6 +265,13 @@ edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, a
 "superintendent" -> "administrator" [label="assigns work", constraint=true];
 "board" -> "superintendent" [label="sets goals and checks progress", constraint=true];
 "superintendent" -> "board" [label="reports district results and next steps to", constraint=true];
+"board" -> "superintendent" [label="gives feedback and reviews the superintendent's work", constraint=true];
+"evaluator" -> "administrator" [label="reviews individual work and support as assigned", constraint=true];
+"evaluator" -> "elementary" [label="reviews individual work and support as assigned", constraint=true];
+"evaluator" -> "middle" [label="reviews individual work and support as assigned", constraint=true];
+"evaluator" -> "high" [label="reviews individual work and support as assigned", constraint=true];
+"evaluator" -> "teachers" [label="reviews individual work and support as assigned", constraint=true];
+"evaluator" -> "solo" [label="reviews individual work and support as assigned", constraint=true];
 "students" -> "siac" [label="shares needs and ideas with", constraint=true];
 "siac" -> "students" [label="shares the response and next steps with", constraint=true];
 "families" -> "siac" [label="shares needs and ideas with", constraint=true];
@@ -322,8 +331,8 @@ edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, a
 "W03" -> "january" [label="proposed review", constraint=true];
 "SU-03" -> "W04" [label="evidence or follow-up", constraint=true];
 "finance" -> "W04" [label="owns", constraint=true];
-"W04" -> "january" [label="proposed review", constraint=true];
-"W04" -> "february" [label="proposed review", constraint=true];
+"W04" -> "january" [label="proposed review if ready", constraint=true];
+"W04" -> "february" [label="proposed review if not ready in January", constraint=true];
 "SU-01" -> "W05" [label="evidence or follow-up", constraint=true];
 "SU-02" -> "W05" [label="evidence or follow-up", constraint=true];
 "SU-03" -> "W05" [label="evidence or follow-up", constraint=true];
@@ -352,6 +361,12 @@ edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, a
 "SU-02" -> "W11" [label="evidence or follow-up", constraint=true];
 "operations" -> "W11" [label="owns", constraint=true];
 "W11" -> "january" [label="proposed review", constraint=true];
+"roadmap-A" -> "W07" [label="check starting evidence in", constraint=true];
+"roadmap-B" -> "W08" [label="check starting evidence in", constraint=true];
+"roadmap-C" -> "W09" [label="check starting evidence in", constraint=true];
+"roadmap-D" -> "W10" [label="check starting evidence in", constraint=true];
+"roadmap-E" -> "W11" [label="check starting evidence in", constraint=true];
+"finance-score" -> "W04" [label="tracks the open finance evidence in", constraint=true];
 "public-log" -> "draft-2026-07-16" [label="planning sequence", constraint=true];
 "draft-2026-07-16" -> "W01" [label="check if outstanding", constraint=false];
 "draft-2026-07-16" -> "W05" [label="check if outstanding", constraint=false];
@@ -425,7 +440,8 @@ edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, a
 "DEMO-READ-01" -> "reading-vote" [label="passes into", constraint=true];
 "reading-vote" -> "reading-work" [label="passes into", constraint=true];
 "reading-work" -> "reading-miss" [label="passes into", constraint=true];
-"reading-miss" -> "reading-june" [label="passes into", constraint=true];
+"reading-miss" -> "reading-march" [label="passes into", constraint=true];
+"reading-march" -> "reading-june" [label="passes into", constraint=true];
 "2051" -> "reading-priority" [label="guides", constraint=true];
 "students" -> "reading-priority" [label="brings input to", constraint=true];
 "families" -> "reading-priority" [label="brings input to", constraint=true];
@@ -438,6 +454,9 @@ edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, a
 "elementary" -> "reading-work" [label="supports", constraint=true];
 "teachers" -> "reading-miss" [label="checks learning", constraint=true];
 "superintendent" -> "reading-june" [label="reports results to", constraint=true];
+"reading-june" -> "A-ACCESS" [label="requests a follow-up", constraint=true];
+"teaching" -> "A-ACCESS" [label="prepares the access report", constraint=true];
+"A-ACCESS" -> "superintendent" [label="report goes to", constraint=true];
 "reading-june" -> "reading-priority" [label="carries forward to next cycle", constraint=true];
 "reading-work" -> "subjects" [label="see other subjects", constraint=true];
 "subjects" -> "solo" [label="includes", constraint=true];
@@ -596,6 +615,7 @@ edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, a
 "review-2036-june" -> "review-2036-septemberoctober" [label="review and hand off", constraint=true];
 "review-2036-septemberoctober" -> "review-2036-november-24-2036" [label="review and hand off", constraint=true];
 "scorecard-2036" -> "handoff-2036" [label="passes open work to", constraint=true];
+"review-2036-november-24-2036" -> "handoff-2036" [label="passes open work to", constraint=true];
 "handoff-2036" -> "finance" [label="received by", constraint=true];
 "W01" -> "practice-W01" [label="rehearsed separately as", constraint=true];
 "secretary" -> "practice-W01" [label="helps close", constraint=true];

@@ -991,6 +991,17 @@
       "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/one-goal-tutorial.md#6-close-the-year"
     },
     {
+      "id": "reading-march",
+      "label": "March 3 · Board reading recheck",
+      "lane": "practice",
+      "kind": "Progress review",
+      "status": "Fictional",
+      "year": "2028",
+      "detail": "",
+      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-secretary-rehearsal.md#january-to-april-packet-notes",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-secretary-rehearsal.md#january-to-april-packet-notes"
+    },
+    {
       "id": "roll-call",
       "label": "Fictional Board seats 1–7 and vote records",
       "lane": "practice",
@@ -1000,6 +1011,17 @@
       "detail": "",
       "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#two-filled-packets-ready-to-review",
       "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#two-filled-packets-ready-to-review"
+    },
+    {
+      "id": "A-ACCESS",
+      "label": "Check who can get reading help",
+      "lane": "practice",
+      "kind": "Follow-up",
+      "status": "Fictional · Open",
+      "year": "2028",
+      "detail": "Director of Teaching and Learning sends the report to the superintendent by September 15, 2028. Open. Bring the school-by-school aggregate reading access report required by the fictional June vote. Next Board meeting date: open.",
+      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/curriculum-goal-mapping/worked-year.md#open-and-closed-actions",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/curriculum-goal-mapping/worked-year.md#open-and-closed-actions"
     },
     {
       "id": "practice-dec",
@@ -2700,6 +2722,41 @@
       "label": "reports district results and next steps to"
     },
     {
+      "start": "board",
+      "end": "superintendent",
+      "label": "gives feedback and reviews the superintendent's work"
+    },
+    {
+      "start": "evaluator",
+      "end": "administrator",
+      "label": "reviews individual work and support as assigned"
+    },
+    {
+      "start": "evaluator",
+      "end": "elementary",
+      "label": "reviews individual work and support as assigned"
+    },
+    {
+      "start": "evaluator",
+      "end": "middle",
+      "label": "reviews individual work and support as assigned"
+    },
+    {
+      "start": "evaluator",
+      "end": "high",
+      "label": "reviews individual work and support as assigned"
+    },
+    {
+      "start": "evaluator",
+      "end": "teachers",
+      "label": "reviews individual work and support as assigned"
+    },
+    {
+      "start": "evaluator",
+      "end": "solo",
+      "label": "reviews individual work and support as assigned"
+    },
+    {
       "start": "students",
       "end": "siac",
       "label": "shares needs and ideas with"
@@ -2997,12 +3054,12 @@
     {
       "start": "W04",
       "end": "january",
-      "label": "proposed review"
+      "label": "proposed review if ready"
     },
     {
       "start": "W04",
       "end": "february",
-      "label": "proposed review"
+      "label": "proposed review if not ready in January"
     },
     {
       "start": "SU-01",
@@ -3143,6 +3200,36 @@
       "start": "W11",
       "end": "january",
       "label": "proposed review"
+    },
+    {
+      "start": "roadmap-A",
+      "end": "W07",
+      "label": "check starting evidence in"
+    },
+    {
+      "start": "roadmap-B",
+      "end": "W08",
+      "label": "check starting evidence in"
+    },
+    {
+      "start": "roadmap-C",
+      "end": "W09",
+      "label": "check starting evidence in"
+    },
+    {
+      "start": "roadmap-D",
+      "end": "W10",
+      "label": "check starting evidence in"
+    },
+    {
+      "start": "roadmap-E",
+      "end": "W11",
+      "label": "check starting evidence in"
+    },
+    {
+      "start": "finance-score",
+      "end": "W04",
+      "label": "tracks the open finance evidence in"
     },
     {
       "start": "public-log",
@@ -3511,6 +3598,11 @@
     },
     {
       "start": "reading-miss",
+      "end": "reading-march",
+      "label": "passes into"
+    },
+    {
+      "start": "reading-march",
       "end": "reading-june",
       "label": "passes into"
     },
@@ -3573,6 +3665,21 @@
       "start": "superintendent",
       "end": "reading-june",
       "label": "reports results to"
+    },
+    {
+      "start": "reading-june",
+      "end": "A-ACCESS",
+      "label": "requests a follow-up"
+    },
+    {
+      "start": "teaching",
+      "end": "A-ACCESS",
+      "label": "prepares the access report"
+    },
+    {
+      "start": "A-ACCESS",
+      "end": "superintendent",
+      "label": "report goes to"
     },
     {
       "start": "reading-june",
@@ -4361,6 +4468,11 @@
     },
     {
       "start": "scorecard-2036",
+      "end": "handoff-2036",
+      "label": "passes open work to"
+    },
+    {
+      "start": "review-2036-november-24-2036",
       "end": "handoff-2036",
       "label": "passes open work to"
     },

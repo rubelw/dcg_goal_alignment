@@ -41,6 +41,32 @@ class DCGMapTest(TestCase):
         self.assertIn('id="node-board", label="School Board"', preview)
         self.assertIn('"board" -> "approval" [label="decides"', preview)
 
+    def test_june_reading_decision_links_to_the_open_access_follow_up(self):
+        case = graph.build_case()
+        follow_up = case.nodes["A-ACCESS"]
+        self.assertIn(dict(start="reading-june", end="A-ACCESS", label="requests a follow-up"), case.edges)
+        self.assertEqual(follow_up["label"], "Check who can get reading help")
+        self.assertTrue(follow_up["url"].endswith("worked-year.md#open-and-closed-actions"))
+        self.assertIn("Director of Teaching and Learning sends the report to the superintendent by September 15, 2028.",
+                      follow_up["detail"])
+        self.assertIn("Next Board meeting date: open.", follow_up["detail"])
+
+    def test_review_routes_lead_to_evidence_and_follow_up(self):
+        case = graph.build_case()
+        links = {(edge["start"], edge["end"]): edge["label"] for edge in case.edges}
+        for area, follow_up in zip("ABCDE", ("W07", "W08", "W09", "W10", "W11"), strict=True):
+            self.assertIn((f"roadmap-{area}", follow_up), links)
+        self.assertEqual(links["W04", "january"], "proposed review if ready")
+        self.assertEqual(links["W04", "february"], "proposed review if not ready in January")
+        for route in (
+            ("finance-score", "W04", "february"),
+            ("reading-miss", "reading-march", "reading-june", "A-ACCESS", "superintendent"),
+            ("review-2036-november-24-2036", "handoff-2036", "practice-W79"),
+            ("evaluator", "teachers"),
+        ):
+            for connection in zip(route, route[1:]):
+                self.assertIn(connection, links)
+
     def test_people_and_partners_shows_siac_input_and_report_back(self):
         case = graph.build_case()
         roles = {id for id, node in case.nodes.items() if node["lane"] == "roles"}
