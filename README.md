@@ -72,6 +72,8 @@ Check that the draft says the school missed the target by one student and shows 
 
 [Pick a prompt for your job](analysis/guides/2027-28-start/codex-prompts.md#pick-your-role) · [Use Codex during a Board meeting](analysis/guides/2027-28-start/board-meeting-with-codex.md)
 
+[Plan a future goal tracker with Frontline, Infinite Campus, and Google Classroom](analysis/guides/goal-system-integration/README.md).
+
 ## Start here
 
 **[Start here if your team is small](analysis/guides/small-district-quick-start.md).** Use one page to plan, check progress, and show new Board members what comes next. [Blank plan](analysis/guides/small-district-quick-start.md#blank-one-page-plan) · [Filled example](analysis/guides/small-district-quick-start.md#filled-fictional-example).
