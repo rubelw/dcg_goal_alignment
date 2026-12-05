@@ -20,13 +20,14 @@ A readiness attachment was labeled final. Its label does not establish separate 
 
 ## Questions for the meeting
 
-- **Board:** What readiness results should we ask to see at the next review?
-- **Superintendent:** Which version is in use, where is its status recorded, and what comparable results are available?
+- **Board:** What readiness evidence should come back later this fall, and what should the advisory committee help us understand?
+- **Superintendent:** Which readiness plan is in use? Can you show who had access to career courses, who took part, and what results are available?
 
 ## Questions community members may ask
 
-- How can students find out what career courses and work experiences are available?
-- What will the district share about how many students took part and what they gained?
+- How can students find career courses and work experiences?
+- Where can families share barriers to taking part, and when will they hear what changed?
+
 
 ## What to save
 

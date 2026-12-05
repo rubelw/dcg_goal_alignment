@@ -42,13 +42,17 @@ The December 5 precheck did not locate the December 14 packet or minutes. Meetin
 
 [One-page workshop checklist](workshop-checklist.md) · [Full workshop questions and how to resolve them](workshop-questions.md)
 
-- **Board:** Which reports should come back first, and which questions need a later posted action?
-- **Superintendent:** What can you document now about improvement plans, project milestones, and finances? Which items need more time?
+- **Board:** For [SU-01](../../goals-and-progress.md), what result should we see for each of the five Roadmap areas? What can we review in January, and what needs more time?
+- **Superintendent:** Which improvement and readiness plans are in use? What evidence is ready now? What would students need to show for a possible Portrait of a Graduate readiness check? [W01](../../open-follow-ups.md#w01) · [W02](../../open-follow-ups.md#w02)
+- **Board:** For [SU-02 and SU-03](../../goals-and-progress.md), what should we see in the monthly project update and the next finance report? When will we give feedback on all three goals? [W03](../../open-follow-ups.md#w03) · [W04](../../open-follow-ups.md#w04) · [W05](../../open-follow-ups.md#w05)
+- **Superintendent:** What can Operations confirm about bid timing, costs, and effects on classes? What can Business Office confirm about enrollment and the finance forecast, and what may need to come back in February?
 
 ## Questions community members may ask
 
-- Which reports are ready to share, and when should we expect the ones that are still missing?
-- How can families find out whether high school construction will affect classes or school access?
+- Where can families see what is improving in each Roadmap area? If the district uses the Portrait of a Graduate, what will students be asked to show?
+- Where will families find the high school construction schedule, costs, and any changes to classes or access? [W03](../../open-follow-ups.md#w03)
+- After the winter enrollment count, when will families see what the budget outlook could mean for staffing, courses, and student support? [W04](../../open-follow-ups.md#w04)
+
 
 ## What to save
 

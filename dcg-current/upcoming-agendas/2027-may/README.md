@@ -20,13 +20,14 @@ Proposed check: look for comparable school and readiness results and flag measur
 
 ## Questions for the meeting
 
-- **Board:** Which results should we review in June, and when should later results return?
-- **Superintendent:** What counts and definitions support the results? Which measures are still missing or incomplete?
+- **Board:** Which school improvement or advisory committee questions need an answer in June? Which results will come later?
+- **Superintendent:** Which spring learning and readiness counts are ready, who took part, and what evidence is still missing?
 
 ## Questions community members may ask
 
-- Which learning and career readiness results will be ready for the June review?
-- When will families see results that are still missing?
+- When can families see spring learning and career readiness results, including who was able to take part?
+- What changed after advice from families or the School Improvement Advisory Committee?
+
 
 ## What to save
 

@@ -20,13 +20,14 @@ Proposed check: compare the latest construction cost and dates with the approved
 
 ## Questions for the meeting
 
-- **Board:** Does any change in cost or timing call for a future Board decision?
-- **Superintendent:** What changed since the last report, and how will staff limit disruption to classes?
+- **Board:** Which budget or levy choices need a hearing or later vote? Has any change in the high school project cost or schedule raised a decision for the Board?
+- **Superintendent:** What changed in the forecast and project report since winter? Which choices would affect school services or disrupt classes?
 
 ## Questions community members may ask
 
-- Is the high school addition on schedule and within budget?
-- How will families hear about changes that affect classes, access, or school routines?
+- Where can families see the proposed levy and find the time and place of any hearing?
+- Has the project schedule changed, and how will families hear about changes to school access?
+
 
 ## What to save
 

@@ -22,13 +22,14 @@ The July packet included proposed improvement and readiness plans. A separate ad
 
 ## Questions for the meeting
 
-- **Board:** Which decisions on the plans should appear in the public record?
-- **Superintendent:** Which plan versions were presented, and what source shows their status?
+- **Board:** Which improvement and readiness plans are ready for review? What June follow-ups should return in fall?
+- **Superintendent:** Which version of each plan is in use, and which record shows its status?
 
 ## Questions community members may ask
 
-- Where can families read the improvement and readiness plans the district is using?
-- What student results should families look for in the next update?
+- Where can I read the plans schools will use this year?
+- When will families see the first report on reading and career readiness?
+
 
 ## What to save
 
