@@ -22,11 +22,11 @@ The district starts with 84 of 100 eligible referrals contacted within ten schoo
 
 ## Facilities lifecycle · Keep entrances accessible during renewal
 
-A fictional condition review identifies two priority entrances and a third lower-priority item. The facilities lead estimates $180,000 for the two entrances. This example concerns renewal of existing space, with new capacity covered in the separate [facilities planning step](../../workflow/07_facilities_plan/README.md).
+A fictional condition review identifies two priority entrances and a third lower-priority item. The facilities lead estimates \$180,000 for the two entrances. This example concerns renewal of existing space, with new capacity covered in the separate [facilities planning step](../../workflow/07_facilities_plan/README.md).
 
 **President:** “Which access can the district preserve while work is underway?” **Facilities lead:** “We can renew one entrance at a time and keep an accessible alternate route open. Principals will check arrival and dismissal plans.”
 
-**Motion:** C moves, “I move to approve renewal of the two priority entrances within the example $180,000 capital budget and request a completion report with cost and accessibility findings.” D seconds. Yes: President, A, B, C, D, E, F. No: none. Carried 7–0.
+**Motion:** C moves, “I move to approve renewal of the two priority entrances within the example \$180,000 capital budget and request a completion report with cost and accessibility findings.” D seconds. Yes: President, A, B, C, D, E, F. No: none. Carried 7–0.
 
 | Owner | Assignment and evidence |
 |---|---|
@@ -34,7 +34,7 @@ A fictional condition review identifies two priority entrances and a third lower
 | Facilities and Operations | Sequence work, record alternate route checks and obtain completion inspection records. |
 | Affected principals | Share route changes with families and review documented access issues during the work. |
 
-**Summer review:** Both entrances pass the example completion inspection. Final cost is $172,000, $8,000 below authorization. Weekly records show an accessible alternate route was available during both work periods. One confusing sign was replaced after family feedback.
+**Summer review:** Both entrances pass the example completion inspection. Final cost is \$172,000, \$8,000 below authorization. Weekly records show an accessible alternate route was available during both work periods. One confusing sign was replaced after family feedback.
 
 **Sample minutes and tracker:** The Board authorized the two-item scope by the recorded vote and received the completion report. Close the two renewals. Facilities brings the remaining entrance’s condition and updated cost to the next capital review. The lower-priority item has no authorization in this example.
 
@@ -58,7 +58,7 @@ The fictional family input log identifies transport and scheduling barriers. Gri
 | Communications and Operations | Log response dates and the usefulness survey. Confirm route timing with the relevant road authority and track trial cost and ridership. |
 | High school principal | Match placements to the schedule and document unmet transport needs in aggregate. |
 
-**June:** Staff answered 19 of 21 requests on time (90.5%). Twelve of 15 respondents found the response useful. Six families did not respond to the usefulness question. Eight students used the route, and the trial cost $1,600 within the exercise allocation. Three eligible students still needed a different schedule. The superintendent retains the trial for one term and asks the principal and Operations to review those scheduling needs in October.
+**June:** Staff answered 19 of 21 requests on time (90.5%). Twelve of 15 respondents found the response useful. Six families did not respond to the usefulness question. Eight students used the route, and the trial cost \$1,600 within the exercise allocation. Three eligible students still needed a different schedule. The superintendent retains the trial for one term and asks the principal and Operations to review those scheduling needs in October.
 
 **Sample minutes and tracker:** The Board requested the report by the recorded vote and received it without a new vote. Close the reporting assignment and record the unresolved schedule issue for October. Use the [regional crosswalk](../../workflow/04_cross_organization_alignment/README.md) for further dependencies.
 

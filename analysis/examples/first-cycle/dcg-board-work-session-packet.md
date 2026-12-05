@@ -28,16 +28,16 @@ By 2051, DCG students graduate with strong foundational knowledge, practice aski
 |---|---:|---:|---:|---:|
 | District reading proficiency on a comparable assessment | 75% | 81% | 85% | 95% |
 | Graduates meeting a common AI literacy and Socratic inquiry rubric | 25% | 60% | 80% | 100% |
-| Combined school levy per $1,000 of taxable value | $15.00 | $14.70 | $14.25 | $12.50 and lowest quartile among defined Iowa peers |
+| Combined school levy per \$1,000 of taxable value | \$15.00 | \$14.70 | \$14.25 | \$12.50 and lowest quartile among defined Iowa peers |
 | State and federal share of recurring operating revenue that has a lawful replacement option | 55% | 54% | 52% | 45%, subject to finance modeling |
 
 Set parallel math and science goals using verified baselines and SIAC input. Measure AI and inquiry through a student task that requires an evidence check, discussion of an alternative explanation, and revision of a claim. Include an independent reasoning component. Report access and outcome differences using appropriate aggregate data. [Iowa Code § 280.12](../../../sources/iowa-law/280.12.pdf) · [UNESCO student AI competency framework](https://www.unesco.org/en/articles/ai-competency-framework-students)
 
 ### Model the two financial goals together
 
-Use a fixed definition of the revenue pool across years and display total state and federal shares separately. At the sample rates above, a household with $250,000 in taxable value would pay $3,750 versus $3,125 for the school levy alone if taxable value stayed fixed, a $625 difference. Other levies and valuation changes affect the actual bill.
+Use a fixed definition of the revenue pool across years and display total state and federal shares separately. At the sample rates above, a household with \$250,000 in taxable value would pay \$3,750 versus \$3,125 for the school levy alone if taxable value stayed fixed, a \$625 difference. Other levies and valuation changes affect the actual bill.
 
-For a simple funding example, assume a $40 million recurring operating revenue pool with a lawful replacement option. Moving from 55% to 45% state and federal funding at the same spending level implies replacing $4 million annually. If the lower levy also removes $1 million from that same pool, the combined gap is $5 million. These are arithmetic examples. Have the business office test low, base and high enrollment and valuation scenarios, debt retirement timing, statutory versus discretionary levy components, restricted aid and service impacts. Count only verified lawful recurring alternatives and durable savings. Keep required services, student access, safety and educational quality as decision criteria. [Iowa Department of Education school finance resources](https://educate.iowa.gov/pk-12/operation-support/business-finance/financial-management/school-finance-resources)
+For a simple funding example, assume a \$40 million recurring operating revenue pool with a lawful replacement option. Moving from 55% to 45% state and federal funding at the same spending level implies replacing \$4 million annually. If the lower levy also removes \$1 million from that same pool, the combined gap is \$5 million. These are arithmetic examples. Have the business office test low, base and high enrollment and valuation scenarios, debt retirement timing, statutory versus discretionary levy components, restricted aid and service impacts. Count only verified lawful recurring alternatives and durable savings. Keep required services, student access, safety and educational quality as decision criteria. [Iowa Department of Education school finance resources](https://educate.iowa.gov/pk-12/operation-support/business-finance/financial-management/school-finance-resources)
 
 ### Worked example from the Board to each school
 
@@ -81,15 +81,15 @@ Use 77% as the first-year district reading target and 74% as the first-year grad
 |---|---|
 | Fall 2026 enrollment | 3,480 students |
 | Fall 2031 enrollment scenarios | Low 3,250 · Base 3,450 · High 3,650 |
-| Combined school levy components per $1,000 of taxable value | General fund $11.25 · Debt service $2.95 · Physical plant and equipment $0.55 · Management $0.25 · Total $15.00 |
-| Illustrative taxable value for one household | $250,000 |
-| Recurring operating revenue in the exercise | $44 million total, including $4 million in restricted funds held outside the scenario |
-| $40 million operating pool used in the scenario | $21 million state · $1 million federal · $17 million local property tax · $1 million other local |
-| Restricted funds outside the modeled pool | $1 million state · $3 million federal |
+| Combined school levy components per \$1,000 of taxable value | General fund \$11.25 · Debt service \$2.95 · Physical plant and equipment \$0.55 · Management \$0.25 · Total \$15.00 |
+| Illustrative taxable value for one household | \$250,000 |
+| Recurring operating revenue in the exercise | \$44 million total, including \$4 million in restricted funds held outside the scenario |
+| \$40 million operating pool used in the scenario | \$21 million state · \$1 million federal · \$17 million local property tax · \$1 million other local |
+| Restricted funds outside the modeled pool | \$1 million state · \$3 million federal |
 | State and federal share | 55% of the modeled pool · 59.1% of total recurring operating revenue |
-| Combined pressure at the 2051 sample target | $4 million less state and federal revenue in the modeled pool plus an assumed $1 million loss of operating levy revenue · $5 million to cover through lawful recurring revenue or durable savings |
+| Combined pressure at the 2051 sample target | \$4 million less state and federal revenue in the modeled pool plus an assumed \$1 million loss of operating levy revenue · \$5 million to cover through lawful recurring revenue or durable savings |
 
-The $1 million operating levy loss is a separate scenario assumption. It cannot be derived from the combined levy rate alone without modeling taxable valuation and individual levy components. For the exercise, treat the $4 million in restricted funds as unchanged and assume any funding substitution must be verified independently.
+The \$1 million operating levy loss is a separate scenario assumption. It cannot be derived from the combined levy rate alone without modeling taxable valuation and individual levy components. For the exercise, treat the \$4 million in restricted funds as unchanged and assume any funding substitution must be verified independently.
 
 See the [completed decision sheets](dcg-board-work-session-decision-sheets.md) for a fictional example of the decisions, implementation and follow-up.
 

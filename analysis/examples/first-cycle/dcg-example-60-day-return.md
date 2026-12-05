@@ -43,13 +43,13 @@ Meet the rubric with at least three of four points. Use comparable entry and exi
 
 ## Levy and funding options
 
-The synthetic model starts with a $15.00 combined levy per $1,000 of taxable value and a $40 million modeled operating pool. The long-term exercise pairs a $12.50 levy with a reduction in the modeled state and federal revenue share from 55% to 45%. At constant spending, replacing $4 million of aid plus a separate assumed $1 million operating levy loss produces a $5 million annual gap. The $1 million assumption is separate from the combined levy calculation.
+The synthetic model starts with a \$15.00 combined levy per \$1,000 of taxable value and a \$40 million modeled operating pool. The long-term exercise pairs a \$12.50 levy with a reduction in the modeled state and federal revenue share from 55% to 45%. At constant spending, replacing \$4 million of aid plus a separate assumed \$1 million operating levy loss produces a \$5 million annual gap. The \$1 million assumption is separate from the combined levy calculation.
 
 | Option | Annual gap in the example | Decision basis |
 |---|---:|---|
-| Immediate change | $5 million | No recurring offsets identified. |
-| Phased change | $2 million after hypothetical offsets | Test $2 million in recurring savings and $1 million in lawful recurring revenue. Confirm authority, timing and effects on schools before counting either. |
-| Hold the modeled baseline | $0 incremental gap from the proposed changes | Retain the current scenario assumptions while testing options. Existing budget risks require separate review. |
+| Immediate change | \$5 million | No recurring offsets identified. |
+| Phased change | \$2 million after hypothetical offsets | Test \$2 million in recurring savings and \$1 million in lawful recurring revenue. Confirm authority, timing and effects on schools before counting either. |
+| Hold the modeled baseline | \$0 incremental gap from the proposed changes | Retain the current scenario assumptions while testing options. Existing budget risks require separate review. |
 
 Finance will compare the options under the packet’s low, base and high 2031 enrollment scenarios of 3,250, 3,450 and 3,650 students. Facilities will separate debt and operating effects. Principals and Student Services will identify effects on student support, class sizes and program access. The Board will review those effects alongside reserves and levy authority.
 
@@ -59,7 +59,7 @@ Finance will compare the options under the packet’s low, base and high 2031 en
 |---|---|---|
 | Reading | District reaches 77%. Example school reaches 73%, one point below its target. | Continue the district approach. The principal and Teaching and Learning review participation and student work, then adjust the next intervention cycle. Bring math and science proposals after SIAC review. |
 | AI and inquiry | Entry 10 of 40 (25%). Exit 22 of 40 (55%). Gain 30 percentage points. Independent task performance holds steady, with no unresolved access or privacy issues reported in the exercise. | Recommend one additional grade level for a second pilot. Review comparable student work before considering districtwide expansion. |
-| Levy and funding | Phased scenario still has a $2 million annual gap even if all $3 million of potential offsets are validated. | Keep the proposal in modeling. Finance returns at the next budget review with a funded path or revised timing and estimates of effects on schools. |
+| Levy and funding | Phased scenario still has a \$2 million annual gap even if all \$3 million of potential offsets are validated. | Keep the proposal in modeling. Finance returns at the next budget review with a funded path or revised timing and estimates of effects on schools. |
 
 [Work session packet](dcg-board-work-session-packet.md) · [Administrator and principal goal examples](../../workflow/09_administrator_alignment/README.md)
 

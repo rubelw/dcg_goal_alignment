@@ -12,7 +12,7 @@ HR counts educators employed in the baseline fall and eligible to return the fol
 | Departures | 18 of 200. HR classifies six as retirements, ten as other confirmed departures and two as reason unknown. | Record reasons when available and review patterns in aggregate. |
 | Support capacity | Six of ten new educators received both scheduled mentor check-ins. | Offer two check-ins to every new educator. Track offer and completion separately. |
 
-The superintendent proposes a small mentoring pilot. HR and principals estimate 40 release hours at an illustrative $50 per hour, or $2,000, within the example’s existing professional learning budget. The principal schedules coverage. The Board sets the return-rate goal and reporting cadence. Administration assigns mentors and manages individual staffing.
+The superintendent proposes a small mentoring pilot. HR and principals estimate 40 release hours at an illustrative \$50 per hour, or \$2,000, within the example’s existing professional learning budget. The principal schedules coverage. The Board sets the return-rate goal and reporting cadence. Administration assigns mentors and manages individual staffing.
 
 ## Sample September action
 

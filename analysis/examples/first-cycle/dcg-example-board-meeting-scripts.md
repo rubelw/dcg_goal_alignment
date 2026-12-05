@@ -62,7 +62,7 @@ For a sequenced rehearsal with forms and discussion questions, use the [monthly 
 
 ### 3. School levy and funding resilience
 
-**Business office lead:** “The exercise pairs a lower levy with less reliance on state and federal funding. The immediate scenario creates a $5 million annual gap. The phased scenario leaves $2 million uncovered even if the $3 million in potential offsets can be validated.”
+**Business office lead:** “The exercise pairs a lower levy with less reliance on state and federal funding. The immediate scenario creates a \$5 million annual gap. The phased scenario leaves \$2 million uncovered even if the \$3 million in potential offsets can be validated.”
 
 **Member E:** “I move to direct the superintendent and business office to continue modeling the phased option and return with recurring offsets, levy authority, enrollment scenarios and effects on student services and reserves before any budget action.”
 
@@ -78,7 +78,7 @@ For a sequenced rehearsal with forms and discussion questions, use the [monthly 
 
 **President:** “Superintendent, please report progress against the February decisions.”
 
-**Superintendent:** “District reading reached 77%. The example school reached 73% against its 74% target. The principal and Teaching and Learning will adjust the next intervention cycle. The AI pilot rose from 25% to 55%, with independent reasoning steady and no unresolved access or privacy issues reported. Finance still shows a $2 million gap in the phased example.”
+**Superintendent:** “District reading reached 77%. The example school reached 73% against its 74% target. The principal and Teaching and Learning will adjust the next intervention cycle. The AI pilot rose from 25% to 55%, with independent reasoning steady and no unresolved access or privacy issues reported. Finance still shows a \$2 million gap in the phased example.”
 
 **President:** “The reading results go into the progress record. Math and science proposals will return after SIAC review. Finance will bring revised options to the next budget review. The posted action item today is whether to authorize a second AI pilot.”
 

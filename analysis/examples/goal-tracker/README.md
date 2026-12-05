@@ -253,15 +253,15 @@ Use the [science practice records](../../guides/2027-28-start/tutorial-practice-
 
 **One-page Board packet · April 10, 2028 · Fictional practice.** Use the [completed finance review and meeting record](../annual-cycles/dcg-example-2027-28-year-end-and-2028-29-goals.md#april-10--levy-and-funding-review).
 
-**Review before deciding · Choice for 2028–29.** Start the levy change in phases or hold for another year. The proposed phase starts with $3 million in annual pressure and $2.2 million in recurring offsets. At full implementation, pressure rises to $5 million. That leaves an annual base gap of **$800,000 at entry** or **$2.8 million at full implementation**.
+**Review before deciding · Choice for 2028–29.** Start the levy change in phases or hold for another year. The proposed phase starts with \$3 million in annual pressure and \$2.2 million in recurring offsets. At full implementation, pressure rises to \$5 million. That leaves an annual base gap of **\$800,000 at entry** or **\$2.8 million at full implementation**.
 
 | Enrollment | Hold · annual gap or surplus | Hold · reserve after years 1 and 2 | Phase · annual entry gap | Phase · reserve after years 1 and 2 |
 | --- | --- | --- | --- | --- |
-| Low · 3,250 | $0.6M gap | $7.4M / $6.8M | $1.4M gap | $6.6M / $5.2M |
-| Base · 3,450 | $0 | $8.0M / $8.0M | $0.8M gap | $7.2M / $6.4M |
-| High · 3,650 | $0.4M surplus | $8.4M / $8.8M | $0.4M gap | $7.6M / $7.2M |
+| Low · 3,250 | \$0.6M gap | \$7.4M / \$6.8M | \$1.4M gap | \$6.6M / \$5.2M |
+| Base · 3,450 | \$0 | \$8.0M / \$8.0M | \$0.8M gap | \$7.2M / \$6.4M |
+| High · 3,650 | \$0.4M surplus | \$8.4M / \$8.8M | \$0.4M gap | \$7.6M / \$7.2M |
 
-The second-year figures are an illustration. Both options start at **$8 million**, repeat the first-year conditions, and keep the same services. The phase stays at its entry level in both years. The hold case leaves out the offsets pending authority. A low-enrollment phase drops below the **$6 million** exercise floor in year two. Cutting services to protect reserves could reduce reading help, electives, or high school pathways. The packet assumes no service cuts and recommends holding.
+The second-year figures are an illustration. Both options start at **\$8 million**, repeat the first-year conditions, and keep the same services. The phase stays at its entry level in both years. The hold case leaves out the offsets pending authority. A low-enrollment phase drops below the **\$6 million** exercise floor in year two. Cutting services to protect reserves could reduce reading help, electives, or high school pathways. The packet assumes no service cuts and recommends holding.
 
 **Fictional April 10 meeting record.** Member E moved and Member F seconded. The President and Members A, B, C, D, E and F voted yes. The motion carried **7–0**.
 
@@ -273,15 +273,15 @@ The second-year figures are an illustration. Both options start at **$8 million*
 
 ### See what the Board received in November
 
-**November 30, 2028 · Fictional follow-up.** Finance brought a new three-year model. It added **$500,000** in recurring energy savings after contract costs. Staff counted **$2.7 million** in all recurring offsets and left out **$300,000** in possible receipts that were still uncertain. The base gap fell to **$300,000 at entry** and **$2.3 million at full implementation**.
+**November 30, 2028 · Fictional follow-up.** Finance brought a new three-year model. It added **\$500,000** in recurring energy savings after contract costs. Staff counted **\$2.7 million** in all recurring offsets and left out **\$300,000** in possible receipts that were still uncertain. The base gap fell to **\$300,000 at entry** and **\$2.3 million at full implementation**.
 
 | Enrollment | Hold · year-three reserves | Phase · year-three reserves |
 | --- | --- | --- |
-| Low · 3,250 | $6.2M | $3.3M |
-| Base · 3,450 | $8.0M | $5.1M |
-| High · 3,650 | $9.2M | $6.3M |
+| Low · 3,250 | \$6.2M | \$3.3M |
+| Base · 3,450 | \$8.0M | \$5.1M |
+| High · 3,650 | \$9.2M | \$6.3M |
 
-The phase fell below the **$6 million** floor in the low and base cases. The high case stayed above the floor and still had a **$1.9 million** annual gap at full implementation. Cuts could put reading help, middle school course access, and high school pathways at risk.
+The phase fell below the **\$6 million** floor in the low and base cases. The high case stayed above the floor and still had a **\$1.9 million** annual gap at full implementation. Cuts could put reading help, middle school course access, and high school pathways at risk.
 
 The fictional Board voted **7–0 to continue the hold**. The November report completed the April assignment. The Board asked for a new funding and reserve check by **April 9, 2029**. That update found no further supported offsets. The full November model, exact second motion, roll call, minutes, and follow-through are in the worked record. [November finance review](../annual-cycles/dcg-example-2028-29-review-and-2029-30-goals.md#november-30-2028--fiscal-readiness)
 

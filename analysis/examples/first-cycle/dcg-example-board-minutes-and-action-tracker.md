@@ -23,7 +23,7 @@ Seven members were present.
 Seven members voted on the action item.
 
 - **Reading report:** District proficiency reached 77%. The example school reached 73% against a 74% target. The superintendent reported that the principal and Teaching and Learning would adjust the next intervention cycle. Annual math and science proposals would return after SIAC review.
-- **Finance report:** The phased scenario retained a $2 million annual gap after hypothetical offsets. Revised options would return at the next budget review.
+- **Finance report:** The phased scenario retained a \$2 million annual gap after hypothetical offsets. Revised options would return at the next budget review.
 - **AI pilot report and action:** The share meeting the rubric rose from 25% to 55%, with independent reasoning steady and no unresolved access or privacy issues reported. Member A moved to authorize a second limited AI and Socratic inquiry pilot at one additional grade level, with comparable scoring and a report before any broader expansion. Member B seconded. Yes: A, B, C, D, E, F, President. No: none. The motion carried 7–0.
 
 The Board received the reading and finance reports without a vote on either item.

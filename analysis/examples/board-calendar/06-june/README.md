@@ -52,7 +52,7 @@ Staff complete one row per item and attach the source, reporting period and evid
 
 1. **President or workshop facilitator:** “Today’s purpose is to review results and close the evaluation cycle. Let’s start with the evidence.”
 2. **President or facilitator:** “Report each result against the goal version in effect and its matching measure. Keep the original target and any earlier missed check in the record. Then take up any posted action. The designated evaluator uses the adopted instrument in a separate evaluation process as applicable.”
-3. **Superintendent:** “District reading reached 77%. The example school reached 73% against 74%. Finance still shows a $2 million gap. The inquiry evidence supports considering the posted motion for a second limited pilot.”
+3. **Superintendent:** “District reading reached 77%. The example school reached 73% against 74%. Finance still shows a \$2 million gap. The inquiry evidence supports considering the posted motion for a second limited pilot.”
 4. **Board member:** “What should continue, change or return for a later decision?”
 5. **President or facilitator:** “What should go into the record, who owns it, and when will we see it again?”
 
@@ -66,7 +66,7 @@ Use the [full read-aloud script](../../first-cycle/dcg-example-board-meeting-scr
 
 ## Completed example output
 
-Reading reaches 77% districtwide and 73% at the example school. Finance reports the $2 million gap. The second limited pilot is authorized 7–0.
+Reading reaches 77% districtwide and 73% at the example school. Finance reports the \$2 million gap. The second limited pilot is authorized 7–0.
 
 Record the outcome in the meeting notes or minutes as appropriate. Add applicable assignments to the [action tracker template](../../../guides/dcg-goal-alignment-playbook.md#action-tracker).
 
