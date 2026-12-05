@@ -9,14 +9,12 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 455.96)">
 <title>dcg</title>
 <polygon fill="#fcfdff" stroke="none" points="-18,18 -18,-455.96 1446.82,-455.96 1446.82,18 -18,18"/>
-<!-- vision -->
-<g id="node&#45;vision" class="node">
-<title>vision</title>
-<g id="a_node&#45;vision"><a xlink:href="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/goals-and-progress.md#roadmap-items-and-the-district-vision" xlink:title="DCG vision and Strategic\nRoadmap\nPublished" target="_blank">
-<path fill="#dceff5" stroke="#536b85" d="M128.22,-214.96C128.22,-214.96 12,-214.96 12,-214.96 6,-214.96 0,-208.96 0,-202.96 0,-202.96 0,-178 0,-178 0,-172 6,-166 12,-166 12,-166 128.22,-166 128.22,-166 134.22,-166 140.22,-172 140.22,-178 140.22,-178 140.22,-202.96 140.22,-202.96 140.22,-208.96 134.22,-214.96 128.22,-214.96"/>
-<text xml:space="preserve" text-anchor="middle" x="70.11" y="-198.03" font-family="sans-serif" font-size="11.00">DCG vision and Strategic</text>
-<text xml:space="preserve" text-anchor="middle" x="70.11" y="-186.03" font-family="sans-serif" font-size="11.00">Roadmap</text>
-<text xml:space="preserve" text-anchor="middle" x="70.11" y="-174.03" font-family="sans-serif" font-size="11.00">Published</text>
+<!-- board -->
+<g id="node&#45;board" class="node">
+<title>board</title>
+<g id="a_node&#45;board"><a xlink:href="https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/school-board.md" xlink:title="School Board" target="_blank">
+<path fill="#e1efdf" stroke="#536b85" d="M100.09,-222.48C100.09,-222.48 40.12,-222.48 40.12,-222.48 34.12,-222.48 28.12,-216.48 28.12,-210.48 28.12,-210.48 28.12,-198.48 28.12,-198.48 28.12,-192.48 34.12,-186.48 40.12,-186.48 40.12,-186.48 100.09,-186.48 100.09,-186.48 106.09,-186.48 112.09,-192.48 112.09,-198.48 112.09,-198.48 112.09,-210.48 112.09,-210.48 112.09,-216.48 106.09,-222.48 100.09,-222.48"/>
+<text xml:space="preserve" text-anchor="middle" x="70.11" y="-200.03" font-family="sans-serif" font-size="11.00">School Board</text>
 </a>
 </g>
 </g>
@@ -32,12 +30,30 @@
 </a>
 </g>
 </g>
+<!-- board&#45;&gt;approval -->
+<g id="edge2" class="edge">
+<title>board&#45;&gt;approval</title>
+<path fill="none" stroke="#8194a8" d="M112.34,-202.26C152.66,-200.09 214.79,-196.75 262.59,-194.18"/>
+<polygon fill="#8194a8" stroke="#8194a8" points="262.55,-196.46 268.92,-193.84 262.31,-191.92 262.55,-196.46"/>
+<text xml:space="preserve" text-anchor="middle" x="204.22" y="-200.75" font-family="sans-serif" font-size="9.00" fill="#364b60">decides</text>
+</g>
+<!-- vision -->
+<g id="node&#45;vision" class="node">
+<title>vision</title>
+<g id="a_node&#45;vision"><a xlink:href="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/goals-and-progress.md#roadmap-items-and-the-district-vision" xlink:title="DCG vision and Strategic\nRoadmap\nPublished" target="_blank">
+<path fill="#dceff5" stroke="#536b85" d="M128.22,-172.96C128.22,-172.96 12,-172.96 12,-172.96 6,-172.96 0,-166.96 0,-160.96 0,-160.96 0,-136 0,-136 0,-130 6,-124 12,-124 12,-124 128.22,-124 128.22,-124 134.22,-124 140.22,-130 140.22,-136 140.22,-136 140.22,-160.96 140.22,-160.96 140.22,-166.96 134.22,-172.96 128.22,-172.96"/>
+<text xml:space="preserve" text-anchor="middle" x="70.11" y="-156.03" font-family="sans-serif" font-size="11.00">DCG vision and Strategic</text>
+<text xml:space="preserve" text-anchor="middle" x="70.11" y="-144.03" font-family="sans-serif" font-size="11.00">Roadmap</text>
+<text xml:space="preserve" text-anchor="middle" x="70.11" y="-132.03" font-family="sans-serif" font-size="11.00">Published</text>
+</a>
+</g>
+</g>
 <!-- vision&#45;&gt;approval -->
 <g id="edge1" class="edge">
 <title>vision&#45;&gt;approval</title>
-<path fill="none" stroke="#8194a8" d="M140.5,-190.48C178.31,-190.48 224.94,-190.48 262.64,-190.48"/>
-<polygon fill="#8194a8" stroke="#8194a8" points="262.53,-192.76 269.03,-190.48 262.53,-188.21 262.53,-192.76"/>
-<text xml:space="preserve" text-anchor="middle" x="204.22" y="-191.68" font-family="sans-serif" font-size="9.00" fill="#364b60">sets direction for</text>
+<path fill="none" stroke="#8194a8" d="M140.5,-159.68C178.31,-165.78 224.94,-173.31 262.64,-179.39"/>
+<polygon fill="#8194a8" stroke="#8194a8" points="262.27,-181.64 269.05,-180.43 263,-177.15 262.27,-181.64"/>
+<text xml:space="preserve" text-anchor="middle" x="204.22" y="-176.9" font-family="sans-serif" font-size="9.00" fill="#364b60">sets direction for</text>
 </g>
 <!-- SU&#45;01 -->
 <g id="node&#45;SU&#45;01" class="node">
@@ -51,7 +67,7 @@
 </g>
 </g>
 <!-- approval&#45;&gt;SU&#45;01 -->
-<g id="edge2" class="edge">
+<g id="edge3" class="edge">
 <title>approval&#45;&gt;SU&#45;01</title>
 <path fill="none" stroke="#8194a8" d="M394.24,-169.98C427.63,-158.74 469.1,-144.79 503.49,-133.22"/>
 <polygon fill="#8194a8" stroke="#8194a8" points="503.84,-135.5 509.28,-131.27 502.39,-131.19 503.84,-135.5"/>
@@ -70,7 +86,7 @@
 </g>
 </g>
 <!-- approval&#45;&gt;SU&#45;02 -->
-<g id="edge4" class="edge">
+<g id="edge5" class="edge">
 <title>approval&#45;&gt;SU&#45;02</title>
 <path fill="none" stroke="#8194a8" d="M394.24,-212.52C424.55,-223.48 461.52,-236.85 493.8,-248.53"/>
 <polygon fill="#8194a8" stroke="#8194a8" points="492.73,-250.56 499.61,-250.64 494.28,-246.29 492.73,-250.56"/>
@@ -89,7 +105,7 @@
 </g>
 </g>
 <!-- approval&#45;&gt;SU&#45;03 -->
-<g id="edge6" class="edge">
+<g id="edge7" class="edge">
 <title>approval&#45;&gt;SU&#45;03</title>
 <path fill="none" stroke="#8194a8" d="M394.24,-190.48C424.81,-190.48 462.14,-190.48 494.61,-190.48"/>
 <polygon fill="#8194a8" stroke="#8194a8" points="494.31,-192.76 500.81,-190.48 494.31,-188.21 494.31,-192.76"/>
@@ -118,14 +134,14 @@
 </g>
 </g>
 <!-- december&#45;&gt;practice&#45;dec -->
-<g id="edge11" class="edge">
+<g id="edge12" class="edge">
 <title>december&#45;&gt;practice&#45;dec</title>
 <path fill="none" stroke="#8194a8" d="M916.58,-126.48C959.42,-126.48 1014.3,-126.48 1058.65,-126.48"/>
 <polygon fill="#8194a8" stroke="#8194a8" points="1058.51,-128.76 1065.01,-126.48 1058.51,-124.21 1058.51,-128.76"/>
 <text xml:space="preserve" text-anchor="middle" x="991.63" y="-127.68" font-family="sans-serif" font-size="9.00" fill="#364b60">rehearsed separately as</text>
 </g>
 <!-- SU&#45;01&#45;&gt;december -->
-<g id="edge3" class="edge">
+<g id="edge4" class="edge">
 <title>SU&#45;01&#45;&gt;december</title>
 <path fill="none" stroke="#8194a8" d="M633.64,-114.05C672.91,-116.37 724.45,-119.4 766.75,-121.9"/>
 <polygon fill="#8194a8" stroke="#8194a8" points="766.4,-124.15 773.02,-122.27 766.66,-119.61 766.4,-124.15"/>
@@ -143,7 +159,7 @@
 </g>
 </g>
 <!-- SU&#45;01&#45;&gt;W02 -->
-<g id="edge8" class="edge">
+<g id="edge9" class="edge">
 <title>SU&#45;01&#45;&gt;W02</title>
 <path fill="none" stroke="#8194a8" d="M618.17,-85.55C641.4,-72.72 664.91,-59.73 664.91,-59.73 664.91,-59.73 729.58,-50.64 781.31,-43.37"/>
 <polygon fill="#8194a8" stroke="#8194a8" points="781.55,-45.63 787.67,-42.47 780.91,-41.12 781.55,-45.63"/>
@@ -161,14 +177,14 @@
 </g>
 </g>
 <!-- SU&#45;01&#45;&gt;DEMO&#45;DEC&#45;A -->
-<g id="edge13" class="edge">
+<g id="edge14" class="edge">
 <title>SU&#45;01&#45;&gt;DEMO&#45;DEC&#45;A</title>
 <path fill="none" stroke="#8194a8" d="M633.54,-105.98C692.93,-101.56 774.66,-95.48 774.66,-95.48 774.66,-95.48 1125.98,-94.28 1284.08,-93.74"/>
 <polygon fill="#8194a8" stroke="#8194a8" points="1283.91,-96.01 1290.4,-93.72 1283.89,-91.46 1283.91,-96.01"/>
 <text xml:space="preserve" text-anchor="middle" x="991.63" y="-96.11" font-family="sans-serif" font-size="9.00" fill="#364b60">reference goal for practice</text>
 </g>
 <!-- SU&#45;02&#45;&gt;december -->
-<g id="edge5" class="edge">
+<g id="edge6" class="edge">
 <title>SU&#45;02&#45;&gt;december</title>
 <path fill="none" stroke="#8194a8" d="M643.26,-267.1C693.64,-260.37 752.66,-252.48 752.66,-252.48 752.66,-252.48 774.66,-187.48 774.66,-187.48 774.66,-187.48 792.5,-171.9 810.15,-156.49"/>
 <polygon fill="#8194a8" stroke="#8194a8" points="811.57,-158.28 814.97,-152.29 808.57,-154.85 811.57,-158.28"/>
@@ -189,14 +205,14 @@
 </g>
 </g>
 <!-- SU&#45;02&#45;&gt;W03 -->
-<g id="edge9" class="edge">
+<g id="edge10" class="edge">
 <title>SU&#45;02&#45;&gt;W03</title>
 <path fill="none" stroke="#8194a8" d="M643.31,-307.28C681.77,-324.14 729.44,-345.03 768.72,-362.25"/>
 <polygon fill="#8194a8" stroke="#8194a8" points="767.71,-364.29 774.57,-364.82 769.53,-360.13 767.71,-364.29"/>
 <text xml:space="preserve" text-anchor="middle" x="708.78" y="-354.79" font-family="sans-serif" font-size="9.00" fill="#364b60">evidence or follow&#45;up</text>
 </g>
 <!-- SU&#45;03&#45;&gt;december -->
-<g id="edge7" class="edge">
+<g id="edge8" class="edge">
 <title>SU&#45;03&#45;&gt;december</title>
 <path fill="none" stroke="#8194a8" d="M641.72,-181.3C692.43,-174.53 752.66,-166.48 752.66,-166.48 752.66,-166.48 764.73,-161.22 780.12,-154.52"/>
 <polygon fill="#8194a8" stroke="#8194a8" points="780.95,-156.64 786,-151.96 779.13,-152.47 780.95,-156.64"/>
@@ -222,14 +238,14 @@
 </g>
 </g>
 <!-- SU&#45;03&#45;&gt;W04 -->
-<g id="edge10" class="edge">
+<g id="edge11" class="edge">
 <title>SU&#45;03&#45;&gt;W04</title>
 <path fill="none" stroke="#8194a8" d="M641.9,-209.76C680.35,-220.52 728.35,-233.96 767.97,-245.05"/>
 <polygon fill="#8194a8" stroke="#8194a8" points="766.94,-247.12 773.81,-246.68 768.16,-242.74 766.94,-247.12"/>
 <text xml:space="preserve" text-anchor="middle" x="708.78" y="-240.93" font-family="sans-serif" font-size="9.00" fill="#364b60">evidence or follow&#45;up</text>
 </g>
 <!-- practice&#45;dec&#45;&gt;DEMO&#45;DEC&#45;A -->
-<g id="edge12" class="edge">
+<g id="edge13" class="edge">
 <title>practice&#45;dec&#45;&gt;DEMO&#45;DEC&#45;A</title>
 <path fill="none" stroke="#8194a8" d="M1210.34,-115.86C1233.93,-112.32 1260.28,-108.37 1284.19,-104.78"/>
 <polygon fill="#8194a8" stroke="#8194a8" points="1284.28,-107.07 1290.37,-103.86 1283.6,-102.57 1284.28,-107.07"/>
@@ -247,7 +263,7 @@
 </g>
 </g>
 <!-- DEMO&#45;DEC&#45;A&#45;&gt;scorecard&#45;2036 -->
-<g id="edge14" class="edge">
+<g id="edge15" class="edge">
 <title>DEMO&#45;DEC&#45;A&#45;&gt;scorecard&#45;2036</title>
 <path fill="none" stroke="#8194a8" d="M1291.95,-91.21C1279.51,-90.79 1270.35,-90.48 1270.35,-90.48 1270.35,-90.48 1232.1,-90.48 1232.1,-90.48 1232.1,-90.48 938.38,-91.48 938.38,-91.48 938.38,-91.48 916.38,-157.48 916.38,-157.48 916.38,-157.48 774.66,-157.48 774.66,-157.48 774.66,-157.48 664.91,-133.48 664.91,-133.48 664.91,-133.48 642.91,-79.48 642.91,-79.48 642.91,-79.48 268.22,-55.48 268.22,-55.48 268.22,-55.48 192.77,-43.61 135.23,-34.56"/>
 <polygon fill="#8194a8" stroke="#8194a8" points="135.86,-32.36 129.09,-33.6 135.16,-36.86 135.86,-32.36"/>
@@ -265,7 +281,7 @@
 </g>
 </g>
 <!-- scorecard&#45;2036&#45;&gt;handoff&#45;2036 -->
-<g id="edge15" class="edge">
+<g id="edge16" class="edge">
 <title>scorecard&#45;2036&#45;&gt;handoff&#45;2036</title>
 <path fill="none" stroke="#8194a8" d="M127.57,-24.48C166.47,-24.48 218.47,-24.48 260.19,-24.48"/>
 <polygon fill="#8194a8" stroke="#8194a8" points="260.11,-26.76 266.61,-24.48 260.11,-22.21 260.11,-26.76"/>
@@ -282,7 +298,7 @@
 </g>
 </g>
 <!-- handoff&#45;2036&#45;&gt;practice&#45;W79 -->
-<g id="edge16" class="edge">
+<g id="edge17" class="edge">
 <title>handoff&#45;2036&#45;&gt;practice&#45;W79</title>
 <path fill="none" stroke="#8194a8" d="M396.72,-24.48C429.32,-24.48 469.09,-24.48 502.41,-24.48"/>
 <polygon fill="#8194a8" stroke="#8194a8" points="502.28,-26.76 508.78,-24.48 502.28,-22.21 502.28,-26.76"/>

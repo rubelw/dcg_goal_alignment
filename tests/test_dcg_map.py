@@ -22,6 +22,11 @@ class DCGMapTest(TestCase):
         self.assertEqual(case.nodes["practice-W79"]["status"], "Fictional · Open")
         self.assertIn(dict(start="practice-W78", end="practice-W79", label="leads to next check"), case.edges)
 
+    def test_preview_shows_the_board_and_its_decision(self):
+        preview = graph.outputs(graph.build_case())["preview.dot"]
+        self.assertIn('id="node-board", label="School Board"', preview)
+        self.assertIn('"board" -> "approval" [label="decides"', preview)
+
     def test_rebuilds_after_a_fictional_close_and_carry_forward(self):
         original = graph.read(graph.FINANCE)
         updated = original.replace(
