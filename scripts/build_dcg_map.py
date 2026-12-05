@@ -118,14 +118,17 @@ def add_roles(case):
         case.edge("administrator", "coordinates", child)
     for child in ("elementary", "middle", "high"):
         case.edge("superintendent", "assigns work and support", child)
-        case.edge(child, "supports instruction", "teachers")
-    case.edge("high", "arranges scoring support", "solo")
+        case.edge(child, "sets school goals and supports", "teachers")
+        case.edge("teachers", "shares group classroom results with", child)
+        case.edge(child, "shares group school results with", "superintendent")
+    case.edge("high", "sets school goals and arranges scoring support for", "solo")
+    case.edge("solo", "shares group classroom results with", "high")
     case.edge("teachers", "checks learning with", "students")
     case.edge("teachers", "works with", "support")
     case.edge("superintendent", "assigns work", "administrator")
     case.edge("board", "sets goals and checks progress", "superintendent")
-    case.edge("superintendent", "reports progress to", "board")
-    for group in ("students", "families", "school-staff"):
+    case.edge("superintendent", "reports district results and next steps to", "board")
+    for group in ("students", "families", "school-staff", "community"):
         case.edge(group, "shares needs and ideas with", "siac")
         case.edge("siac", "shares the response and next steps with", group)
     case.edge("siac", "shares needs and goal recommendations with", "board")
