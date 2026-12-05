@@ -1,5 +1,7 @@
 # December 14 workshop · One-page Board checklist
 
+[Read local summaries of the DCG Roadmap and IASB evaluation guidance](source-summaries.md)
+
 [Optional fictional exercise · Proposed measures, what the superintendent leads, and who brings the evidence](fictional-objectives.md)
 
 [See how the goals fit](README.md#see-how-the-goals-fit) · [Solo rehearsal and fact check](solo-workshop-walkthrough.md)
