@@ -1,5 +1,7 @@
 # December 14 · Solo workshop rehearsal and fact check
 
+[Local workshop source summaries](source-summaries.md)
+
 **Independent rehearsal using saved DCG records.** This is a filled secretary's practice record. The December 5 precheck did not locate the December 14 agenda, packet, or minutes. No December discussion, direction, motion, or vote is recorded here. Dates below are proposed. The earlier records and November goal approval are the starting evidence.
 
 [Updated read-aloud script](../../../analysis/research/dcg-december-2026-proposed-workshop-packet.md#timed-agenda-and-proposed-board-script) · [Filled checklist](workshop-checklist.md) · [Workshop questions](workshop-questions.md) · [Central tracker](../../open-follow-ups.md)

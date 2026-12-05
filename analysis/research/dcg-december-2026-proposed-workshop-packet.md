@@ -4,6 +4,8 @@
 
 **End with three things:** one public scorecard, a calendar for checking progress, and a list of who brings each missing record.
 
+[Local workshop source summaries](../../dcg-current/upcoming-agendas/2026-december/source-summaries.md)
+
 ## Bring to the workshop
 
 - **Board president and secretary:** Bring the November 23 minutes (new business item l), the exact approved superintendent goals, and the district's current evaluation form and criteria for reference. The October 26 minutes record the Board's question about how it would measure the goals.
