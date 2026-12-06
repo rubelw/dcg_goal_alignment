@@ -12,6 +12,8 @@ This draft builds on the district’s July 2025 Strategic Roadmap, its five stra
 
 ## Proposed 25-year vision statement
 
+[Explore Iowa’s draft AI, computer science, and data science standards for long-term planning](iowa-draft-ai-standards-long-term-planning.md).
+
 > **By 2051, every DCG student will graduate with strong foundational knowledge, the ability to think deeply and ask powerful questions, and the skills and judgment to use AI and other emerging tools responsibly to create a meaningful future. DCG will sustain excellent teaching and student supports, adapt learning and operations as community needs change, and provide these opportunities with a safe, modern, financially resilient district that steadily reduces its school property-tax rates and reliance on state and federal funding without narrowing student opportunity.**
 
 This statement reflects the user's requested ambitious future horizon and is not adopted. Treat AI as a capability and literacy priority rather than a commitment to a particular product; use Socratic dialogue, questioning, evidence, and reflection to strengthen student agency. Treat financial independence as a direction toward locally controlled, recurring, diversified resources and resilience. Iowa's statutory education-funding structure limits what the Board can control, so set tax-rate and funding-share targets only after district-specific finance modeling, with student-opportunity guardrails.

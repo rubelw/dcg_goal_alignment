@@ -1,0 +1,26 @@
+# Plan ahead for Iowa’s draft AI standards
+
+**Independent planning example · December 6, 2026.** Iowa is asking what people think about new draft standards for artificial intelligence (AI) and data science and updates to computer science standards. These are proposed state learning expectations. The district goals, dates, and measures below are local planning examples. The state announcement sets December 23, 2026, as the public survey deadline and describes a review before recommendations go to the State Board. Check any later adoption record and official implementation dates before using the draft as a requirement. [Iowa Department of Education announcement](https://educate.iowa.gov/headline-story/2026-11-23/public-comment-period-opens-computer-science-data-science-and-ai-standards) · [State review process](https://educate.iowa.gov/pk-12/standards/about)
+
+[Open the official source index and full K–12 draft inventory](iowa-draft-standards/README.md) · [See grade-by-grade planning examples](iowa-draft-standards/grade-by-grade.md) · [Read the detailed first-grade feedback](iowa-draft-ai-standards-first-grade-appendix.md).
+
+## How this fits the 2051 vision
+
+Students should learn to ask good questions, check facts, and explain their own thinking. Use Iowa’s draft to see what schools might need to teach in the future. The draft describes a K–12 path, with foundations and high school specialties. Keep those scopes separate when checking which students would need each skill. The links to DCG’s proposed 2051 direction and Roadmap areas are planning judgments. [Iowa draft, introduction and reading guide](https://educate.iowa.gov/media/13814/download?inline=#page=3) · [DCG long-range framework](proposed-dcg-board-long-range-goal-framework.md#proposed-25-year-board-outcomes)
+
+| State draft theme | Possible 2051 result and Roadmap fit | Example milestone to consider by June 2031 |
+| --- | --- | --- |
+| Computer science | Students can break a problem into steps and test a solution. Roadmap A, Learning. | In a grade 8 task, at least 80 of every 100 students with valid scores can explain their steps and test them on a new case. |
+| AI and human judgment | Students can check an AI answer, explain when to use a tool, and think on their own. Roadmap A, Learning, and B, Student support. | At least 80 of every 100 eligible seniors independently check a claim against a reliable source, explain their judgment, and identify one limit or risk. Show completion and passes separately. |
+| Data science | Students can use data to answer a question and say what the data can tell them. Roadmap A, Learning. | In a grade 8 task, at least 80 of every 100 students with valid scores use data to support or revise a claim and explain one limit. |
+
+**Example targets only.** Starting numbers are unknown. Before proposing a target for action, the Teaching and Learning lead would name the group, task, scoring rule, and date. Report eligible students, students with valid scores, and students who met the mark. Show missing results and access to the task separately. Use the same rules at the next check. The grade 8 tasks and senior task are separate measures.
+
+## From a state draft to a possible local goal
+
+1. **Watch the state record.** Teaching and Learning logs the draft title, date, codes and page numbers for the skills under review. At the next long-range planning review, bring the latest state version, status, and any published start dates. If the state revises the draft, check the changed wording before reusing the map.
+2. **See what schools already teach.** Principals and teachers use a separate draft map to show where each candidate skill is taught and checked. Mark gaps and unknowns. Use existing lessons or paper examples where they fit. Review access, staff planning time, training, cost, and privacy before proposing any wider work. [Curriculum mapping example](../examples/curriculum-goal-mapping/README.md)
+3. **Test the learning check.** In a future practice task, let students explain a first answer on their own, check a sample AI answer or data claim, and say what evidence would change their mind. Give credit for keeping, changing, or dropping a claim when the evidence supports it. Compare a simple approach with a tool-based approach. Use invented or public data and a common scoring guide.
+4. **Bring options to a future Board review.** The superintendent brings starting numbers, staff and family input, access gaps, costs, and options. Include input from the School Improvement Advisory Committee. The Board can ask for a better measure, defer the work, or consider a milestone through its usual process. If approved later, the superintendent assigns school and classroom work and brings group results back to the Board.
+
+The supplied critique raises questions for step 3. Ask whether a task confuses a link between two things with proof of cause, rewards defending a first answer, or assumes a tool makes the result better. Treat these as questions to check against exact draft wording. Log the version, code, page, concern, and suggested correction before citing any specific issue as verified. Keep this planning work outside the current goal inventory and adopted standards map.
