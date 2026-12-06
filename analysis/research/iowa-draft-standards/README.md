@@ -14,6 +14,8 @@ Source retrieved December 6, 2026. SHA-256 of the saved PDF is `5545f7d287efb6a1
 
 ## Open the complete inventory
 
+[See how the draft could fit DCG’s existing curriculum map](dcg-curriculum-comparison.md).
+
 [Download the editable CSV](inventory.csv). It lists **698 proposed standards**. Each row identifies the subject, grade or band, printed code, table heading, and page link. Follow the link to read the exact standard, its clarification, and any connections listed on that page. The inventory counts standards in the three subjects’ main tables once each. References to other standards printed below those tables are available in the PDF and do not add to the count.
 
 | Draft grade or band | Computer science | AI | Data science |
