@@ -58,6 +58,7 @@ def build(out):
     assets.extend([
         ROOT / "sources/iowa-draft-standards/2026-11-computer-science-ai-data-science-draft.pdf",
         ROOT / "analysis/research/iowa-draft-standards/inventory.csv",
+        ROOT / "analysis/research/iowa-draft-standards/dcg-planning-crosswalk.csv",
     ])
     assets.append(ROOT / "dcg-current/upcoming-agendas/2026-december/goals-from-source.svg")
     assets.append(ROOT / "docs/dcg-map/preview.svg")
