@@ -4,6 +4,8 @@
 
 [Open the 698-row comparison](dcg-planning-crosswalk.csv) · [Check the official draft and source inventory](README.md) · [Open the existing DCG curriculum map](../../examples/curriculum-goal-mapping/README.md)
 
+[See the six-row evidence check](dcg-sample-evidence.md) · [Read the proposed 2051 priorities](proposed-2051-priorities.md)
+
 ## What the existing map covers
 
 | Finding | What the evidence supports | What still needs checking |
