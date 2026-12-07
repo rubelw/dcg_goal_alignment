@@ -54,10 +54,32 @@ The December 5 precheck did not locate the December 14 packet or minutes. Meetin
 
 ## Questions community members may ask
 
-- Where can families see what is improving in each Roadmap area? If the district uses the Portrait of a Graduate, what will students be asked to show?
-- Where will families find the high school construction schedule, costs, and any changes to classes or access? [W03](../../open-follow-ups.md#w03)
-- After the winter enrollment count, when will families see what the budget outlook could mean for staffing, courses, and student support? [W04](../../open-follow-ups.md#w04)
+Use these if the posted agenda includes goal review. The dates below are proposed.
 
+### SU-01 · Learning, student support, school climate, and staff
+
+- Which of the four May 2029 goals are still in use? Where can families read the current plan and see any Board decision that changed it?
+- For each goal still in use, where did we start, what does the latest comparable result show, and what result are we aiming for by June 2027? If a number is missing or the test changed, when will we get a result we can use?
+- How will families know whether students are getting help sooner and learning more? Can the report show those results separately from counts of meetings and staff training?
+- Where can families see what is improving in each Roadmap area? If the district uses the Portrait of a Graduate, what will students be asked to show?
+
+[W01 · Plan status](../../open-follow-ups.md#w01) · [W02 · Results](../../open-follow-ups.md#w02). Proposed review January 25, 2027.
+
+### SU-02 · High school addition and renovation
+
+- What dates and budget did the Board approve, and how does the project compare today? What is the next decision the Board needs to make?
+- Could construction affect classes or student access? What could change, and when will families hear about it?
+
+[W11 · Starting schedule and budget](../../open-follow-ups.md#w11) · [W03 · Project progress](../../open-follow-ups.md#w03). Proposed review January 25, 2027, then monthly for W03.
+
+### SU-03 · Enrollment and finances
+
+- What enrollment numbers is the district using to plan next year’s budget? What financial limit would prompt the Board to act?
+- If enrollment or funding comes in lower than expected, what could each budget option mean for staffing, courses, and student help? When will families see those options?
+
+[W04 · Finance forecast and service effects](../../open-follow-ups.md#w04). Proposed review January 25 if ready, otherwise February 22, 2027.
+
+**Closing question for any item.** If the answer is still open, who will bring it back, what will they bring, and when can families expect to hear it?
 
 ## What to save
 
