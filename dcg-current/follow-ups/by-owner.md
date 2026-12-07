@@ -4,82 +4,235 @@
 Staff reports go through the superintendent. For W05, the secretary records the dates.
 
 This page is generated from [Open follow-ups](../open-follow-ups.md).
-Edit the tracker on a branch in this repository. GitHub refreshes this page after you push.
+**Status checked as of:** 2026-12-07
+After editing the tracker or changing its check date, run `python3 scripts/update_follow_up_views.py`.
 
 ## Board president
 
-- **Due January 22, 2027 (proposed)** · [W05](../open-follow-ups.md#w05) · Confirm the evaluation form, written criteria, and feedback dates. The secretary records the dates.
+### Do next
+
+None.
+
+### Waiting
+
+- **Due January 22, 2027 (proposed)** · [W05](../open-follow-ups.md#w05) · Confirm the evaluation process and proposed feedback dates with the superintendent.
   - **Proposed / pending.** Proposed Board review: January 25, 2027. Closeout: Open.
+  - **Waiting for:** Confirmation of the current evaluation form and mutually agreed written criteria.
   - **Supports:** SU-01, SU-02, and SU-03 · Reporting, feedback, and evaluation evidence.
+
+### Past due
+
+None.
+
+### Done
+
+None.
 
 ## Board secretary
 
-- **Due January 22, 2027 (proposed)** · [W01](../open-follow-ups.md#w01) · Find the latest improvement and readiness plans. Check the minutes for any Board action on each plan.
+### Do next
+
+- **Due January 22, 2027 (proposed)** · [W01](../open-follow-ups.md#w01) · Check the minutes for any action on each plan.
   - **Proposed / pending.** Proposed Board review: January 25, 2027. Closeout: Open.
+  - **Waiting for:** None.
   - **Supports:** SU-01 · Strategic plan implementation.
-- **Due January 22, 2027 (proposed)** · [W05](../open-follow-ups.md#w05) · Confirm the evaluation form, written criteria, and feedback dates. The secretary records the dates.
+
+### Waiting
+
+- **Due January 22, 2027 (proposed)** · [W05](../open-follow-ups.md#w05) · Record the public feedback dates once confirmed.
   - **Proposed / pending.** Proposed Board review: January 25, 2027. Closeout: Open.
+  - **Waiting for:** Confirmation of the current evaluation form and mutually agreed written criteria.
   - **Supports:** SU-01, SU-02, and SU-03 · Reporting, feedback, and evaluation evidence.
+
+### Past due
+
+None.
+
+### Done
+
+None.
 
 ## Business Office lead
 
-- **Due February 19, 2027 (proposed)** · [W04](../open-follow-ups.md#w04) · Bring final FY26 unused spending authority if published, bring the line-by-line reconciliation from Certified Annual Report spending to audited spending, and update the funding estimate and multi-year forecast. Show effects on staffing, courses, and student support.
+### Do next
+
+None.
+
+### Waiting
+
+- **Due February 19, 2027 (proposed)** · [W04](../open-follow-ups.md#w04) · Update the funding estimate and forecast as evidence becomes available. Show the effects on staffing, courses, and student support.
   - **Proposed / pending.** Proposed Board review: January 25, 2027 if ready. Otherwise, February 22, 2027 (proposed). Closeout: Open.
+  - **Waiting for:** Winter enrollment count, any final state figure, and a line-by-line FY26 reconciliation.
   - **Supports:** SU-03 · Enrollment and finance evidence.
+
+### Past due
+
+None.
+
+### Done
+
+None.
 
 ## Communications lead
 
-- **Due January 22, 2027 (proposed)** · [W10](../open-follow-ups.md#w10) · Check the prior family survey for the same question about knowing where to get help. Bring the number who agreed, answered the question, were invited, and responded.
+### Do next
+
+None.
+
+### Waiting
+
+- **Due January 22, 2027 (proposed)** · [W10](../open-follow-ups.md#w10) · Check the question about finding help, count answers, and bring invite and response totals.
   - **Proposed / pending.** Proposed Board review: January 25, 2027. Closeout: Open.
+  - **Waiting for:** Prior family survey wording and response counts.
   - **Supports:** SU-01 · Proposed Roadmap community starting-number check.
+
+### Past due
+
+None.
+
+### Done
+
+None.
 
 ## Counseling
 
-- **Due January 22, 2027 (proposed)** · [W06](../open-follow-ups.md#w06) · Compare the grading policy and handbook. Bring a fictional grade example and point out the wording that needs clarification.
+### Do next
+
+- **Due January 22, 2027 (proposed)** · [W06](../open-follow-ups.md#w06) · Prepare a grade calculation using fictional grades.
   - **Proposed / pending.** Proposed Board review: January 25, 2027. Closeout: Open.
+  - **Waiting for:** None.
   - **Supports:** Separate policy and handbook follow-up. No direct link to an approved superintendent goal is documented.
+
+### Waiting
+
+None.
+
+### Past due
+
+None.
+
+### Done
+
+None.
 
 ## Human Resources lead
 
-- **Due January 22, 2027 (proposed)** · [W09](../open-follow-ups.md#w09) · Verify the fall 2026 teacher retention starting number using prior-year and fall 2026 staffing rosters. Bring eligible prior-year teachers, returning teachers, and unfilled teaching positions as of the fall count date.
+### Do next
+
+None.
+
+### Waiting
+
+- **Due January 22, 2027 (proposed)** · [W09](../open-follow-ups.md#w09) · Check eligible and returning teachers and fall vacancies.
   - **Proposed / pending.** Proposed Board review: January 25, 2027. Closeout: Open.
+  - **Waiting for:** Prior-year and fall 2026 staff rosters.
   - **Supports:** SU-01 · Proposed Roadmap staff starting-number check. A staffing link to SU-03 depends on the forecast evidence.
+
+### Past due
+
+None.
+
+### Done
+
+None.
 
 ## Operations lead
 
-- **Due January 22, 2027 (proposed)** · [W03](../open-follow-ups.md#w03) · Bring the bid and construction schedule, spending against budget, and any effects on classes.
+### Do next
+
+- **Due January 22, 2027 (proposed)** · [W03](../open-follow-ups.md#w03) · Bring the project dates, spending against budget, and effects on classes.
   - **Proposed / pending.** Proposed Board review: January 25, 2027, then monthly. Closeout: Open.
+  - **Waiting for:** None.
   - **Supports:** SU-02 · Phase I facilities evidence.
-- **Due January 22, 2027 (proposed)** · [W11](../open-follow-ups.md#w11) · Verify the starting schedule and budget for the high school addition from the approved project records. Bring the approved design, bid release, and construction start dates and the approved budget, with record dates.
+
+### Waiting
+
+- **Due January 22, 2027 (proposed)** · [W11](../open-follow-ups.md#w11) · Find the approved design, bid and construction start dates and budget, with source dates.
   - **Proposed / pending.** Proposed Board review: January 25, 2027. Closeout: Open.
+  - **Waiting for:** Approved high school project schedule and budget records.
   - **Supports:** SU-01 and SU-02 · Proposed Roadmap operations starting-number check and Phase I starting schedule and budget.
+
+### Past due
+
+None.
+
+### Done
+
+None.
 
 ## Student Services lead
 
-- **Due January 22, 2027 (proposed)** · [W08](../open-follow-ups.md#w08) · Verify the fall 2026 support starting number in dated assignment and service logs. Count eligible students with a full 10-school-day window and how many started within it. Use skill-check records to count matched results and missing checks.
+### Do next
+
+None.
+
+### Waiting
+
+- **Due January 22, 2027 (proposed)** · [W08](../open-follow-ups.md#w08) · Count eligible students and how many began support within ten school days.
   - **Proposed / pending.** Proposed Board review: January 25, 2027. Closeout: Open.
+  - **Waiting for:** Dated assignment and service logs and comparable skill checks.
   - **Supports:** SU-01 · Proposed Roadmap student support starting-number check.
+
+### Past due
+
+None.
+
+### Done
+
+None.
 
 ## Superintendent
 
-- **Due January 22, 2027 (proposed)** · [W01](../open-follow-ups.md#w01) · Find the latest improvement and readiness plans. Check the minutes for any Board action on each plan.
+### Do next
+
+- **Due January 22, 2027 (proposed)** · [W01](../open-follow-ups.md#w01) · Bring the latest improvement and readiness plan versions.
   - **Proposed / pending.** Proposed Board review: January 25, 2027. Closeout: Open.
+  - **Waiting for:** None.
   - **Supports:** SU-01 · Strategic plan implementation.
-- **Due January 22, 2027 (proposed)** · [W05](../open-follow-ups.md#w05) · Confirm the evaluation form, written criteria, and feedback dates. The secretary records the dates.
+
+### Waiting
+
+- **Due January 22, 2027 (proposed)** · [W05](../open-follow-ups.md#w05) · Confirm the current form, written criteria, and feedback dates with the president.
   - **Proposed / pending.** Proposed Board review: January 25, 2027. Closeout: Open.
+  - **Waiting for:** Confirmation of the current evaluation form and mutually agreed written criteria.
   - **Supports:** SU-01, SU-02, and SU-03 · Reporting, feedback, and evaluation evidence.
+
+### Past due
+
+None.
+
+### Done
+
+None.
 
 ## Teaching and Learning lead
 
-- **Due January 22, 2027 (proposed)** · [W02](../open-follow-ups.md#w02) · Bring group results. Show which high school teams and solo teachers were expected to report unit checks, who reported, and what changed in teaching.
+### Do next
+
+- **Due January 22, 2027 (proposed)** · [W06](../open-follow-ups.md#w06) · Compare the policy and handbook and identify the wording to clarify.
   - **Proposed / pending.** Proposed Board review: January 25, 2027. Closeout: Open.
-  - **Supports:** SU-01 · Learning and readiness evidence.
-- **Due January 22, 2027 (proposed)** · [W06](../open-follow-ups.md#w06) · Compare the grading policy and handbook. Bring a fictional grade example and point out the wording that needs clarification.
-  - **Proposed / pending.** Proposed Board review: January 25, 2027. Closeout: Open.
+  - **Waiting for:** None.
   - **Supports:** Separate policy and handbook follow-up. No direct link to an approved superintendent goal is documented.
-- **Due January 22, 2027 (proposed)** · [W07](../open-follow-ups.md#w07) · Verify the spring 2026 grade 3 reading starting number in the district assessment export. Bring the counts who met the mark, had a valid score, and were eligible, plus the test and scoring rule.
+
+### Waiting
+
+- **Due January 22, 2027 (proposed)** · [W02](../open-follow-ups.md#w02) · Compile group results and show which teams and solo teachers reported, and what changed in teaching.
   - **Proposed / pending.** Proposed Board review: January 25, 2027. Closeout: Open.
+  - **Waiting for:** Comparable group results and high school unit-check coverage records.
+  - **Supports:** SU-01 · Learning and readiness evidence.
+- **Due January 22, 2027 (proposed)** · [W07](../open-follow-ups.md#w07) · Verify the grade 3 reading starting number, test, and scoring rule.
+  - **Proposed / pending.** Proposed Board review: January 25, 2027. Closeout: Open.
+  - **Waiting for:** District assessment export with eligible, valid-score, and meeting-the-mark counts.
   - **Supports:** SU-01 · Proposed Roadmap learning starting-number check.
-- **Due January 22, 2027 (proposed)** · [W08](../open-follow-ups.md#w08) · Verify the fall 2026 support starting number in dated assignment and service logs. Count eligible students with a full 10-school-day window and how many started within it. Use skill-check records to count matched results and missing checks.
+- **Due January 22, 2027 (proposed)** · [W08](../open-follow-ups.md#w08) · Count matched skill results and missing checks.
   - **Proposed / pending.** Proposed Board review: January 25, 2027. Closeout: Open.
+  - **Waiting for:** Dated assignment and service logs and comparable skill checks.
   - **Supports:** SU-01 · Proposed Roadmap student support starting-number check.
+
+### Past due
+
+None.
+
+### Done
+
+None.

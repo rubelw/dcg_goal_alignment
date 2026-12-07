@@ -4,7 +4,11 @@
 
 [See all assignments by owner](follow-ups/by-owner.md). Use a middle dot between roles on a shared item. Staff reports go through the superintendent. For W05, the secretary records the dates.
 
-Edit this tracker on a branch in this repository. After you push, the **Refresh follow-up owner view** Action updates the owner page on that branch. Wait for it to finish and include its update in the pull request. If you edit on GitHub, choose the option to start a new branch.
+**Status checked as of:** 2026-12-07
+
+Update this check date when reviewing assignments. After editing, run `python3 scripts/update_follow_up_views.py` and include the updated owner page in the same pull request. The playbook check verifies that the page matches this tracker.
+
+Use **Role tasks** for what each owner does now. Use **Waiting for** for a missing input that holds up the work, or enter **None.** when owners can act. In the owner view, a confirmed staff deadline before the check date is **Past due**. A passed proposed date says **Date needs review**. Keep Board review dates separate. If a deadline moves, keep the original date and reason in the tracker. To close a row, record the completion date and link to the evidence.
 
 Each public follow-up names the [approved superintendent goal](goals-and-progress.md) it supports, or identifies a separate policy question.
 
@@ -20,6 +24,10 @@ The [monthly log](2026-27-monthly-log.md) points to these same records. Use the 
 
 - **Supports:** SU-01 · Strategic plan implementation.
 - **Owner:** Superintendent · Board secretary
+- **Role tasks:**
+  - Superintendent: Bring the latest improvement and readiness plan versions.
+  - Board secretary: Check the minutes for any action on each plan.
+- **Waiting for:** None.
 - **Next step:** Find the latest improvement and readiness plans. Check the minutes for any Board action on each plan.
 - **Staff due:** 2027-01-22 (proposed). **Proposed Board review:** January 25, 2027.
 - **Evidence to review:** Final or latest version of each school improvement and readiness plan, with any matching motion, vote, or other official status record. Flag any item that needs action.
@@ -31,6 +39,9 @@ The [monthly log](2026-27-monthly-log.md) points to these same records. Use the 
 
 - **Supports:** SU-01 · Learning and readiness evidence.
 - **Owner:** Teaching and Learning lead
+- **Role tasks:**
+  - Teaching and Learning lead: Compile group results and show which teams and solo teachers reported, and what changed in teaching.
+- **Waiting for:** Comparable group results and high school unit-check coverage records.
 - **Next step:** Bring group results. Show which high school teams and solo teachers were expected to report unit checks, who reported, and what changed in teaching.
 - **Staff due:** 2027-01-22 (proposed). **Proposed Board review:** January 25, 2027.
 - **Evidence to review:** Group results with definitions, starting numbers, and current counts. For high school unit checks, report expected and actual coverage by unit for teams and solo teachers and summarize what changed in teaching. Keep all three draft high school goals unverified until matching records are available. Teaching and Learning can ask the career education lead for the dated Portrait of a Graduate framework and any readiness evidence. Its adoption, measures, and use for SU-01 remain unverified.
@@ -42,6 +53,9 @@ The [monthly log](2026-27-monthly-log.md) points to these same records. Use the 
 
 - **Supports:** SU-02 · Phase I facilities evidence.
 - **Owner:** Operations lead
+- **Role tasks:**
+  - Operations lead: Bring the project dates, spending against budget, and effects on classes.
+- **Waiting for:** None.
 - **Next step:** Bring the bid and construction schedule, spending against budget, and any effects on classes.
 - **Staff due:** 2027-01-22 (proposed). **Proposed Board review:** January 25, 2027, then monthly.
 - **Evidence to review:** Design and bid schedule, budget comparison, school-day impacts, and the next Board action if needed.
@@ -53,6 +67,9 @@ The [monthly log](2026-27-monthly-log.md) points to these same records. Use the 
 
 - **Supports:** SU-03 · Enrollment and finance evidence.
 - **Owner:** Business Office lead
+- **Role tasks:**
+  - Business Office lead: Update the funding estimate and forecast as evidence becomes available. Show the effects on staffing, courses, and student support.
+- **Waiting for:** Winter enrollment count, any final state figure, and a line-by-line FY26 reconciliation.
 - **Next step:** Bring final FY26 unused spending authority if published, bring the line-by-line reconciliation from Certified Annual Report spending to audited spending, and update the funding estimate and multi-year forecast. Show effects on staffing, courses, and student support.
 - **Staff due:** 2027-02-19 (proposed). **Proposed Board review:** January 25, 2027 if ready. Otherwise, February 22, 2027 (proposed).
 - **Evidence to review:** Iowa’s FY26 workbook for DCG (district 1576) reconciles \$80,482,529 of maximum authorized budget less \$48,618,131 of worksheet expenditures to \$31,864,398 of estimated unused authority. DCG’s FY26 Certified Annual Report shows \$48,618,131.14 for expenditures and other financing uses. Rounded to whole dollars, it matches the state worksheet. The audit shows \$48,599,926 in General Fund expenditures. The October minutes record acceptance of the audit. The audit communication identifies an accounts-payable adjustment without an amount tied to the CAR difference. The October and November packets reviewed supplied no revised CAR or line-by-line reconciliation for the \$18,205.14 difference. [Saved October minutes, item e](../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/attachment%20%2812%29.pdf#page=7) · [October audit communication](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=623867&MID=33184#page=5) The state workbook still labels FY26 Estimated. No final figure was found as of December 5, 2026. [DCG FY26 Certified Annual Report, PDF p. 10, line 12](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=614805&MID=32842#page=10) [Iowa Department of Management school data](https://dom.iowa.gov/local-government/school-resources#school-data) Bring the FY27 policy projections and FY28 funding estimate when ready. [Iowa FY26 spending authority workbook](https://drive.google.com/uc?export=download&id=19rG7pafGN8WWd9mpJTKizfyQpLsvz-pY)
@@ -66,6 +83,11 @@ The [monthly log](2026-27-monthly-log.md) points to these same records. Use the 
 
 - **Supports:** SU-01, SU-02, and SU-03 · Reporting, feedback, and evaluation evidence.
 - **Owner:** Board president · Superintendent · Board secretary
+- **Role tasks:**
+  - Board president: Confirm the evaluation process and proposed feedback dates with the superintendent.
+  - Superintendent: Confirm the current form, written criteria, and feedback dates with the president.
+  - Board secretary: Record the public feedback dates once confirmed.
+- **Waiting for:** Confirmation of the current evaluation form and mutually agreed written criteria.
 - **Next step:** Confirm the evaluation form, written criteria, and feedback dates. The secretary records the dates.
 - **Staff due:** 2027-01-22 (proposed). **Proposed Board review:** January 25, 2027.
 - **Evidence to review:** Confirm the current form and mutually agreed written criteria under Policy 302.05 (revised June 22, 2026). Show how each approved goal connects to the job description, district goals, Iowa Standards for School Leaders and individual professional development goals, what evidence will be used, and when the Board will provide feedback. Keep individual review materials in the district's approved records.
@@ -77,6 +99,10 @@ The [monthly log](2026-27-monthly-log.md) points to these same records. Use the 
 
 - **Supports:** Separate policy and handbook follow-up. No direct link to an approved superintendent goal is documented.
 - **Owner:** Teaching and Learning lead · Counseling
+- **Role tasks:**
+  - Teaching and Learning lead: Compare the policy and handbook and identify the wording to clarify.
+  - Counseling: Prepare a grade calculation using fictional grades.
+- **Waiting for:** None.
 - **Next step:** Compare the grading policy and handbook. Bring a fictional grade example and point out the wording that needs clarification.
 - **Staff due:** 2027-01-22 (proposed). **Proposed Board review:** January 25, 2027.
 - **Evidence to review:** Compare current Policy 505.09 with the high school handbook. Regulation 505.05-R(1) already confirms transcript credit and GPA inclusion for early high school courses. Bring a sample calculation with fictional grades showing how weighting, rank and honors work. Clarify the missing second weighting condition in Policy 505.09 and bring proposed wording or a later action item if needed. [Policy and handbook comparison](../analysis/research/2026-27-dcg-student-handbook-review.md#december-4-policy-and-handbook-check)
@@ -94,6 +120,9 @@ These proposed checks support [SU-01 and the five Roadmap measures](goals-and-pr
 
 - **Supports:** SU-01 · Proposed Roadmap learning starting-number check.
 - **Owner:** Teaching and Learning lead
+- **Role tasks:**
+  - Teaching and Learning lead: Verify the grade 3 reading starting number, test, and scoring rule.
+- **Waiting for:** District assessment export with eligible, valid-score, and meeting-the-mark counts.
 - **Next step:** Verify the spring 2026 grade 3 reading starting number in the district assessment export. Bring the counts who met the mark, had a valid score, and were eligible, plus the test and scoring rule.
 - **Staff due:** 2027-01-22 (proposed). **Proposed Board review:** January 25, 2027.
 - **Evidence to review:** Check that the numerator and denominator use the same test and rules. Explain any change that affects comparison with spring 2027.
@@ -105,6 +134,10 @@ These proposed checks support [SU-01 and the five Roadmap measures](goals-and-pr
 
 - **Supports:** SU-01 · Proposed Roadmap student support starting-number check.
 - **Owner:** Student Services lead · Teaching and Learning lead
+- **Role tasks:**
+  - Student Services lead: Count eligible students and how many began support within ten school days.
+  - Teaching and Learning lead: Count matched skill results and missing checks.
+- **Waiting for:** Dated assignment and service logs and comparable skill checks.
 - **Next step:** Verify the fall 2026 support starting number in dated assignment and service logs. Count eligible students with a full 10-school-day window and how many started within it. Use skill-check records to count matched results and missing checks.
 - **Staff due:** 2027-01-22 (proposed). **Proposed Board review:** January 25, 2027.
 - **Evidence to review:** Bring aggregate counts and the rules for counting start dates and matched skill checks.
@@ -116,6 +149,9 @@ These proposed checks support [SU-01 and the five Roadmap measures](goals-and-pr
 
 - **Supports:** SU-01 · Proposed Roadmap staff starting-number check. A staffing link to SU-03 depends on the forecast evidence.
 - **Owner:** Human Resources lead
+- **Role tasks:**
+  - Human Resources lead: Check eligible and returning teachers and fall vacancies.
+- **Waiting for:** Prior-year and fall 2026 staff rosters.
 - **Next step:** Verify the fall 2026 teacher retention starting number using prior-year and fall 2026 staffing rosters. Bring eligible prior-year teachers, returning teachers, and unfilled teaching positions as of the fall count date.
 - **Staff due:** 2027-01-22 (proposed). **Proposed Board review:** January 25, 2027.
 - **Evidence to review:** Bring the eligibility rules and count date. Keep the fall 2027 retention result separate from the June 2027 interim update.
@@ -127,6 +163,9 @@ These proposed checks support [SU-01 and the five Roadmap measures](goals-and-pr
 
 - **Supports:** SU-01 · Proposed Roadmap community starting-number check.
 - **Owner:** Communications lead
+- **Role tasks:**
+  - Communications lead: Check the question about finding help, count answers, and bring invite and response totals.
+- **Waiting for:** Prior family survey wording and response counts.
 - **Next step:** Check the prior family survey for the same question about knowing where to get help. Bring the number who agreed, answered the question, were invited, and responded.
 - **Staff due:** 2027-01-22 (proposed). **Proposed Board review:** January 25, 2027.
 - **Evidence to review:** Use the survey question and response export. If the question is new or wording prevents comparison, use the first comparable survey as the starting number.
@@ -138,6 +177,9 @@ These proposed checks support [SU-01 and the five Roadmap measures](goals-and-pr
 
 - **Supports:** SU-01 and SU-02 · Proposed Roadmap operations starting-number check and Phase I starting schedule and budget.
 - **Owner:** Operations lead
+- **Role tasks:**
+  - Operations lead: Find the approved design, bid and construction start dates and budget, with source dates.
+- **Waiting for:** Approved high school project schedule and budget records.
 - **Next step:** Verify the starting schedule and budget for the high school addition from the approved project records. Bring the approved design, bid release, and construction start dates and the approved budget, with record dates.
 - **Staff due:** 2027-01-22 (proposed). **Proposed Board review:** January 25, 2027.
 - **Evidence to review:** Use the Board-approved project schedule and budget where available. Link to [W03](#w03) for actual project milestones and costs. Keep the staff bid-readiness estimate labeled.
