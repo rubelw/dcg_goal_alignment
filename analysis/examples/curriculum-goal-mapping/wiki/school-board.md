@@ -4,7 +4,7 @@
 
 [Start with the school board role guide](../../../../roles/school-board.md).
 
-[See how the 2026–27 DCG draft goals fit](../../../research/2026-27-dcg-goal-map.md). Check the plan status, school assignments and evidence before using a goal in live work.
+[Follow the approved 2026–27 superintendent goals](../../../../dcg-current/goals-and-progress.md). The Board approved three goals on November 23, 2026. Use the [open follow-ups](../../../../dcg-current/open-follow-ups.md) for evidence still due.
 
 **Independent practice guide. No affiliation with Dallas Center–Grimes Community School District.** All case decisions and results are fictional.
 
@@ -31,3 +31,6 @@
 **Try the October review.** Bring the group report. Ask which gaps still need help and when staff will report back. Save the request and the next date in the minutes. Give that record to the superintendent. [Read the sample report and minutes](../districtwide-curriculum-review-example.md#superintendent-report-and-sample-minutes).
 
 [Back to the wiki start](README.md) · [All blank forms](../templates.md)
+## Practice the April 14 follow-up
+
+Start with the [March partial-evidence rehearsal](../../../guides/2027-28-start/board-packet-forms.md#march-3-partial-evidence-rehearsal). At the [fictional April 14 review](../../../guides/2027-28-start/board-packet-forms.md#april-14-follow-up), the Board keeps the June reading target. The secretary closes the schedule check and district access count and carries the remaining evidence into the [June decision packet](../../../guides/2027-28-start/board-packet-forms.md#june-23-2028--decision-packet).

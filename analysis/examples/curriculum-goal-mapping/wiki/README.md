@@ -8,9 +8,11 @@
 
 [Choose your role](../../../../README.md#choose-your-role) · [Pick a month](../../../../annual-cycle/README.md) · [Copy a form](../../../../forms/README.md) · [Follow a completed goal](../../../../examples/README.md)
 
-[See how the 2026–27 DCG draft goals fit](../../../research/2026-27-dcg-goal-map.md). Check the plan status, school assignments and evidence before using a goal in live work.
+[Follow DCG public records](../../../../dcg-current/README.md). See the three superintendent goals approved November 23, 2026, and the evidence still due.
 
-**Independent practice guide. No affiliation with Dallas Center–Grimes Community School District.** Iowa sources and district site names are real. Plans, targets, actions, votes, and results are fictional. Teaching maps and assessments still need local confirmation.
+[Practice the reading handoff from March to June](school-board.md#practice-the-april-14-follow-up). See which evidence closes a question and what the secretary carries forward.
+
+**Independent practice guide. No affiliation with Dallas Center–Grimes Community School District.** Practice plans, targets, actions, votes, and results are fictional. The Follow DCG path links to reviewed public records. Teaching maps and assessments still need local confirmation.
 
 ## Pick a practice example
 
