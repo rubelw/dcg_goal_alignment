@@ -2647,7 +2647,7 @@
       "kind": "Workflow step",
       "status": "",
       "year": "",
-      "detail": "Trigger: A new goal is drafted or its test, scoring rule, or student group changes. Lead: District data and program leads check the source, period, who counts, and missing results. Decision authority: Superintendent checks evidence and brings options. The Board decides on adoption or revision of its goals. Input: Draft target, starting number, source, and counting rule. District staff roles Output: Comparable starting number or a named owner and return date for missing evidence. Progress form",
+      "detail": "Trigger: A new goal is drafted or its test, scoring rule, or student group changes. Lead: The Data lead gathers group counts from schools and program leads, agrees on definitions and dates with district staff, and checks sources, who counts, and missing results. Data lead role Decision authority: Superintendent checks evidence and brings options. The Board decides on adoption or revision of its goals. Input: Draft target, starting number, source, and counting rule. District staff roles Output: Comparable starting number or a named owner and return date for missing evidence. Progress form",
       "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-02-check-the-measure",
       "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-02-check-the-measure"
     },
@@ -2680,7 +2680,7 @@
       "kind": "Workflow step",
       "status": "",
       "year": "",
-      "detail": "Trigger: A classroom, school, district, or Board check is due. Lead: Teachers collect results. Principals and district leads check group evidence. Superintendent reports public results. Decision authority: Staff adjust the work within their authority. The Board checks district results and gives direction when needed. Input: Active goal and version, current counts, missing evidence, and support provided. Monthly packets Output: Public scorecard and a clear next question or action. Progress form",
+      "detail": "Trigger: A classroom, school, district, or Board check is due. Lead: Teachers collect results. Principals and program leads share group counts. The Data lead checks the figures and sends a group summary and any gaps to Teaching and Learning and the superintendent. The superintendent reports public results. Decision authority: Staff adjust the work within their authority. The Board checks district results and gives direction when needed. Input: Active goal and version, current counts, missing evidence, and support provided. Monthly packets Output: Public scorecard and a clear next question or action. Progress form",
       "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-05-check-progress-and-report",
       "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-05-check-progress-and-report"
     },
@@ -2872,6 +2872,41 @@
       "start": "high",
       "end": "superintendent",
       "label": "shares group school results with"
+    },
+    {
+      "start": "elementary",
+      "end": "data",
+      "label": "provides group counts and missing-score information to"
+    },
+    {
+      "start": "middle",
+      "end": "data",
+      "label": "provides group counts and missing-score information to"
+    },
+    {
+      "start": "high",
+      "end": "data",
+      "label": "provides group counts and missing-score information to"
+    },
+    {
+      "start": "services",
+      "end": "data",
+      "label": "provides attendance and support counts to"
+    },
+    {
+      "start": "data",
+      "end": "administrator",
+      "label": "coordinates definitions and reporting dates with"
+    },
+    {
+      "start": "data",
+      "end": "teaching",
+      "label": "provides checked starting numbers and progress summaries to"
+    },
+    {
+      "start": "data",
+      "end": "superintendent",
+      "label": "provides verified group evidence and flags gaps for"
     },
     {
       "start": "high",
@@ -5532,6 +5567,16 @@
       "start": "MC-R-01-C",
       "end": "WF-02",
       "label": "check the proposed measure"
+    },
+    {
+      "start": "data",
+      "end": "WF-02",
+      "label": "checks starting numbers and counting rules"
+    },
+    {
+      "start": "data",
+      "end": "WF-05",
+      "label": "provides verified results and missing counts"
     },
     {
       "start": "WF-03",

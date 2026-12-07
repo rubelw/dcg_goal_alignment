@@ -20,7 +20,7 @@ The step headings and **Next** rows feed the [overview](../docs/dcg-map/workflow
 | Field | Record |
 | --- | --- |
 | Trigger | A new goal is drafted or its test, scoring rule, or student group changes. |
-| Lead | District data and program leads check the source, period, who counts, and missing results. |
+| Lead | The Data lead gathers group counts from schools and program leads, agrees on definitions and dates with district staff, and checks sources, who counts, and missing results. [Data lead role](../analysis/guides/2027-28-start/district-staff-roles.md) |
 | Decision authority | Superintendent checks evidence and brings options. The Board decides on adoption or revision of its goals. |
 | Input | Draft target, starting number, source, and counting rule. [District staff roles](../roles/district-staff.md) |
 | Output | Comparable starting number or a named owner and return date for missing evidence. [Progress form](../examples/new-district-starter/03-progress-report.md) |
@@ -53,7 +53,7 @@ The step headings and **Next** rows feed the [overview](../docs/dcg-map/workflow
 | Field | Record |
 | --- | --- |
 | Trigger | A classroom, school, district, or Board check is due. |
-| Lead | Teachers collect results. Principals and district leads check group evidence. Superintendent reports public results. |
+| Lead | Teachers collect results. Principals and program leads share group counts. The Data lead checks the figures and sends a group summary and any gaps to Teaching and Learning and the superintendent. The superintendent reports public results. |
 | Decision authority | Staff adjust the work within their authority. The Board checks district results and gives direction when needed. |
 | Input | Active goal and version, current counts, missing evidence, and support provided. [Monthly packets](README.md#pick-a-month) |
 | Output | Public scorecard and a clear next question or action. [Progress form](../examples/new-district-starter/03-progress-report.md) |
