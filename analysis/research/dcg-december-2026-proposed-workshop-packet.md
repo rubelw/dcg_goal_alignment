@@ -131,6 +131,42 @@ The Board approved these long-term targets on June 23, 2025, in the plan present
 
 [Teaching and Learning report](../../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Teaching%20and%20Learning%20Board%20Report%20-%20Nov_631462l3gopba1re3sblvzndz4z2gl.pdf) · [Operations report](../../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Operations%20Board%20Report%20-%20Nov_632263l3gopba1re3sblvzndz4z2gl.pdf) · [Certified enrollment summary](../../sources/dcg/board_meetings/public_packets/2026-10-26/regular%20meeting/Certified%20Enrollment%20Board%20Summary_623090l3gopba1re3sblvzndz4z2gl.pdf) · [November packet and budget comparison](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620)
 
+## Three years of superintendent goals
+
+This comparison uses the June 2025 year-end presentation, the October 2025 packet attachment, and the goals approved November 23, 2026. The source status matters. A presentation or packet attachment documents the wording. The public materials reviewed leave the original Board votes on the 2024–25 and 2025–26 superintendent goal wording unverified.
+
+| Area | 2024–25 | 2025–26 | 2026–27 |
+| --- | --- | --- | --- |
+| Strategic plan | Develop, gain approval for, and begin implementing a three-year plan with stakeholder input and measurable goals. | Put the plan into practice. Align department plans by June 2026. Hold midyear and year-end reviews and monthly leadership sessions. Report progress and recommend year-two changes. | **SU-01.** Continue the work. Align department plans and complete the annual review by June 2027. Report progress across the five Roadmap areas. |
+| Facilities | Develop and begin carrying out a districtwide Facilities Master Plan. | Lead Phase I, including the bond referendum and project work. Report monthly, track dates and spending, and limit school-day disruption. | **SU-02.** Design, bid, and start the high school addition and renovation by year-end. Continue monthly reporting. |
+| Finance and enrollment | Financial sustainability was part of strategic planning. | Financial stewardship continued in the strategic plan, with project spending tracked under facilities. | **SU-03.** A separate goal adds enrollment-based multi-year projections, financial health measures, and review of staff, programs, and services. |
+
+[2024–25 goal review, PDF pp. 2 and 8](../../sources/dcg/board_meetings/public_packets/2025-6-10/special_meeting/attachments/Dr.%20Scott%20Blum%2024-25%20Superintendent%20Goals%20Review.pptx_437512bzvrv21pvceipieoxqsi1tbm.pdf) · [2025–26 goal attachment](../../sources/dcg/board_meetings/public_packets/2025-10-27/regular_meeting/attachments/2025-2026%20Superintendent%20Goal%20Areas%20-%20Dr.%20Scott%20Blum_479351bzvrv21pvceipieoxqsi1tbm.pdf) · [Approved 2026–27 goals](../../dcg-current/goals-and-progress.md).
+
+### Prior milestones and remaining evidence
+
+| Prior goal | What public records verify | What remains unverified |
+| --- | --- | --- |
+| 2024–25 strategic plan | The June 10 presentation shows stakeholder work, the Roadmap, and a draft operational plan. The Board approved the Roadmap July 21, 2025. | Full launch by the 2024–25 year-end. The recorded approval came after the June review. |
+| 2024–25 facilities | DCG reports that it completed the Facilities Master Plan in spring 2025. | How much of the plan was carried out by year-end. |
+| 2025–26 strategic plan | The June 4, 2026 minutes record a superintendent goal review. The June 22 school improvement report shows district and building implementation activity. | Whether all departments completed aligned plans, all planned reviews took place, and the annual Roadmap review documented results and year-two changes. |
+| 2025–26 facilities | Voters approved the bond in November 2025. DCG reported closeout of the first group of bond projects on September 11, 2026. | The exact completion dates against the 2025–26 deadline, spending against plan, and the post-project review. Match projects by name when comparing the district’s September closeout with the current high school goal. |
+
+[July Roadmap approval and June review audit](2026-27-dcg-plan-record-check.md) · [Facilities plan](https://dcgschools.com/2025-dcg-csd-bond-referendum/) · [Bond results](https://dcgschools.com/2025-election-results-at-dallas-center-grimes/) · [September project closeout](https://dcgschools.com/phase-one-complete/).
+
+### How the June 2026 improvement plan fits
+
+The June 22 packet, item 9.c.ii, includes the final **2025–26** school improvement plan and a separate district goals attachment. The public record reviewed shows a progress report and no separate adoption vote at that item. The plan is evidence of district and school work under the 2025–26 strategic plan goal. Its four areas also give the Board a starting point for the 2026–27 SU-01 review. The plan supplies no closeout evidence for the facilities or finance goals. [June final plan](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=588804&MID=30199) · [June district goals](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=588803&MID=30199) · [Saved plan comparison and meeting audit](2026-27-dcg-plan-record-check.md#what-changed-in-the-final-202526-building-goals).
+
+| June 2026 plan area | How it fits SU-01 and what the Board can check |
+| --- | --- |
+| **Academic · Roadmap A** | The district proficiency goal and the revised high school growth goal use different measures. Staff said they could not yet determine the district academic result. The May 2026 district result and the revised high school growth result remain **unverified**. Ask for dated, comparable results with who was counted. |
+| **Academic and behavior support · Roadmap B** | Staff reported missing the district annual goal for growth across all ten support capacities. The high school’s separate 20-point Tier 1 behavior inventory goal remains **unverified** without both scores. |
+| **Climate and culture · Roadmap B and D** | The district survey goal stayed in the plan. The final high school row omits its standalone climate goal. Request comparable survey results and response counts before judging district progress. |
+| **Teacher practice · Roadmap C** | Staff reported meeting the district teacher-learning goal. The revised high school collaboration goal remains **unverified** without counts and team records showing coverage. The May 2029 staff goals-and-feedback target calls for separate evidence. |
+
+**Proposed December handoff.** Use [W01](../../dcg-current/open-follow-ups.md#w01) to confirm which 2026–27 plan is in use and any Board action. Use [W02](../../dcg-current/open-follow-ups.md#w02) to ask for the remaining June evidence and proposed June 2027 checkpoints for confirmed targets. January 25 is proposed. The December agenda remains pending.
+
 ## Review calendar
 
 | When | What comes back | What the Board does with it |
