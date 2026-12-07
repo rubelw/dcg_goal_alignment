@@ -147,6 +147,28 @@ Use this staff sheet with a missed check or a proposed change. Give the Board th
 | --- | --- | --- | --- | --- |
 | DEMO-READ-01 · January evidence handoff | March 3 district result, 237 of 300. Practice log, 18 of 20 sessions held. | Eligibility and participation counts, remaining schedule checks, effects on other support, and comparable group results that can be shared. | Superintendent, with principals and the data lead · April 14, 2028, proposed for practice. | **Open · partial evidence.** |
 
+[Continue to the April 14 follow-up](#april-14-follow-up).
+
+### April 14 follow-up
+
+**Fictional practice · DEMO-READ-01 · April 14, 2028.** Use this assumed review date to practice the March handoff. The added counts and dialogue below are made up. The June target and decision come from the existing worked example.
+
+| March question | What the superintendent brings on April 14 | Secretary’s disposition |
+| --- | --- | --- |
+| Did the earlier sessions take time from core reading or other help? | Principals bring the remaining school schedule checks. Staff logs show no canceled core reading lessons or other scheduled support due to the shift during the review window. | **Closed April 14 in practice.** Record the checked schedules and logs. |
+| How many eligible students got reading help? | **37 of 40** students assigned help attended at least one session in the review window. Three had no recorded start. The district total gives no breakdown by school or reason for the missing starts. | **Close the district count request.** Carry the start barriers and school-level access question into June. |
+| Which student groups still need help? | The March district reading result remains **237 of 300**. One reportable group has a March count but lacks a comparable January count. Another group’s result is withheld for privacy. Staff bring no new district learning result. | **Open.** Ask for comparable, reportable group results or a note on what is still missing or withheld. |
+
+**Board decision in this practice discussion.** Keep school-day reading help and the June 16 target of **246 of 300**. Ask the superintendent to bring the June reading result and explain what staff know about access barriers and group progress. Principals decide how to help the students who missed a start. The practice records shared feedback with no vote or change to the target.
+
+**Secretary’s read-back.** “For DEMO-READ-01, I’ll close the schedule check and the request for the district access count. Staff reported that 37 of 40 students assigned help took part. Access barriers and comparable group results stay open. The superintendent brings what can be shared, plus the June 16 reading result, to the June 23 review. The June target stays 246 of 300.”
+
+| Practice tracker item | Owner | Evidence still due | Next Board check |
+| --- | --- | --- | --- |
+| DEMO-READ-01 · Access barriers and group results | Superintendent, with principals and the data lead | What kept students from starting, what school-level access evidence is ready, and comparable group results or a note explaining what is missing or withheld. | **June 23, 2028 · Open in practice.** |
+
+[Open the existing June decision packet](#june-23-2028--decision-packet). It records **249 of 300** against the June target and the Board’s request for a school-by-school access report. It gives no comparable group results to close that part of this added rehearsal.
+
 ### Filled staff sheet for science makeup time
 
 **Fictional practice · PRACTICE-SCI-FALL · February 1, 2030.** This extra practice check starts from the January tracker. The February figures and March plan are made up for this sheet. [January tracker record](../../examples/goal-tracker/README.md#find-a-missing-science-count)

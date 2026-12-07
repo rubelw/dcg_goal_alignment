@@ -43,6 +43,8 @@ Use group results in public reports. Use confirmed meeting records for any real 
 
 [Continue to the fictional March 3 rehearsal](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#march-3-partial-evidence-rehearsal). Read what came back, what the Board decided, and what the secretary keeps open.
 
+[Try the fictional April 14 follow-up](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#april-14-follow-up). Close the schedule check and district access count, then see what the secretary carries into June.
+
 [Open the editable goal and review forms](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/live-cycle-working-packet.md)
 
 [Find a form by task and see who gets it next](https://github.com/rubelw/dcg_goal_alignment/blob/main/forms/README.md).
