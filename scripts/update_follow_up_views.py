@@ -12,7 +12,9 @@ OWNER_VIEW = Path("dcg-current/follow-ups/by-owner.md")
 
 
 def render_owner_view(source):
-    assignments = defaultdict(list)
+    as_of = date.fromisoformat(re.search(r"(?m)^\*\*Status checked as of:\*\* (\d{4}-\d{2}-\d{2})$", source)[1])
+    sections = ("Do next", "Waiting", "Past due", "Done")
+    assignments = defaultdict(lambda: defaultdict(list))
     seen = set()
     for action, record in re.findall(r"(?ms)^## (W\d+)\n(.*?)(?=^## |\Z)", source):
         if action in seen:
@@ -21,7 +23,6 @@ def render_owner_view(source):
         fields = dict(re.findall(r"(?m)^- \*\*([^*]+):\*\* (.+)$", record))
         try:
             owners = [owner.strip() for owner in fields["Owner"].split("·")]
-            step = fields["Next step"]
             status, closure = fields["Status"].split(" **Closed on and evidence:** ", 1)
             due, review = fields["Staff due"].split(" **Proposed Board review:** ", 1)
         except (KeyError, ValueError) as error:
@@ -39,12 +40,32 @@ def render_owner_view(source):
             due_label = "Unconfirmed"
         else:
             raise ValueError(f"Use YYYY-MM-DD or Unconfirmed for the staff due date on {action}")
-        entry = (f"- **Due {due_label}** · [{action}](../open-follow-ups.md#{action.lower()}) · {step}\n"
-                 f"  - **{status}** Proposed Board review: {review} Closeout: {closure}")
-        if "Supports" in fields:
-            entry += f"\n  - **Supports:** {fields['Supports']}"
+        proposed = "(proposed)" in due
+        waiting = fields["Waiting for"]
+        if closure.rstrip(".") != "Open":
+            section = "Done"
+        elif due_date < as_of and not proposed:
+            section = "Past due"
+        elif waiting != "None.":
+            section = "Waiting"
+        else:
+            section = "Do next"
+        if due_date < as_of and proposed and section != "Done":
+            due_label += " · Date needs review"
+        elif due_match and not proposed:
+            due_label += " (confirmed)"
+        tasks = dict(re.findall(r"(?m)^  - (.+?): (.+)$", record))
+        if set(tasks) != set(owners):
+            raise ValueError(f"Role tasks must match owners for {action}")
         for owner in dict.fromkeys(owners):
-            assignments[owner].append((due_date, action, entry))
+            entry = (
+                f"- **Due {due_label}** · [{action}](../open-follow-ups.md#{action.lower()}) · {tasks[owner]}\n"
+                f"  - **{status}** Proposed Board review: {review} Closeout: {closure}\n"
+                f"  - **Waiting for:** {waiting}"
+            )
+            if "Supports" in fields:
+                entry += f"\n  - **Supports:** {fields['Supports']}"
+            assignments[owner][section].append((due_date, action, entry))
     if not seen:
         raise ValueError("No follow-up records found")
 
@@ -55,11 +76,15 @@ def render_owner_view(source):
         "Staff reports go through the superintendent. For W05, the secretary records the dates.",
         "",
         "This page is generated from [Open follow-ups](../open-follow-ups.md).",
-        "Edit the tracker on a branch in this repository. GitHub refreshes this page after you push.",
+        f"**Status checked as of:** {as_of.isoformat()}",
+        "After editing the tracker or changing its check date, run `python3 scripts/update_follow_up_views.py`.",
         "",
     ]
     for owner, entries in sorted(assignments.items()):
-        lines.extend([f"## {owner}", "", *(entry for _, _, entry in sorted(entries)), ""])
+        lines.extend([f"## {owner}", ""])
+        for section in sections:
+            items = entries[section]
+            lines.extend([f"### {section}", "", *(entry for _, _, entry in sorted(items)), *(["None."] if not items else []), ""])
     return "\n".join(lines)
 
 
