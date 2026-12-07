@@ -17,6 +17,8 @@ Your job in this example is to help the Board see what it needs, save what it do
 | 5. Check and adjust | Put the group scorecard and open requests in the packet. Check with the superintendent that counts and dates match. | Record what the Board heard, follow-up it requested and any formal action. Use the district’s designated process for individual review materials. |
 | 6. Close the year | Match the final scorecard to the goal and prior decision. Check open items and any reply promised to SIAC. | Record what the Board voted to keep or change. Give the president and superintendent the final record and carry open work into the next cycle. |
 
+[Practice what to record in the goal-setting workshop](goal-setting-workshop.md).
+
 [Six-step tutorial](one-goal-tutorial.md) · [Copy Board packet forms](board-packet-forms.md) · [Secretary prompts](codex-prompts.md#board-secretary) · [Monthly packets](../../examples/board-calendar/README.md)
 
 ## Filled example · DEMO-READ-01

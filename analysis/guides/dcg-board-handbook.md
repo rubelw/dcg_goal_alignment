@@ -120,7 +120,7 @@ These are planning windows. The [month-by-month meeting packets](../examples/boa
 
 **First orientation session.** Read the role chart, walk through one posted agenda and one completed action tracker, and practice stating a district goal and the next progress check. Review public participation, conflicts, access to official records, evaluation responsibilities, and training with the secretary. **DCG policy check** — 215 and 216.02.
 
-Use the 12-minute Board learning check during orientation. Revisit the shared Board habit at midyear. [Board learning check](2027-28-start/board-learning-check.md).
+Run the [20-minute goal-setting workshop](2027-28-start/goal-setting-workshop.md) with the Board and superintendent to practice choosing a target, checking a miss, and recording follow-up. Use the 12-minute Board learning check during orientation. Revisit the shared Board habit at midyear. [Board learning check](2027-28-start/board-learning-check.md).
 
 ### Hand off Board work when members change
 
