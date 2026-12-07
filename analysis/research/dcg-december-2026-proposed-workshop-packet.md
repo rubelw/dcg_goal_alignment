@@ -70,7 +70,7 @@ Use this script if the goal discussion is on the posted agenda. The saved-record
 
 ### Four Board-approved May 2029 targets
 
-The Board approved these long-term targets on June 23, 2025, in the plan presented for 2025–26. The Roadmap connections below explain how **SU-01** supports them. The **measures and evidence requests are proposed**. Ask the superintendent and secretary to verify under [W01](../../dcg-current/open-follow-ups.md#w01) which plan is in use and whether any later Board action kept or changed the targets. [Approval and adopted wording](2026-27-dcg-plan-record-check.md#the-202526-goals-were-approved-june-23-2025) · [Roadmap and district goals](../../dcg-current/district-goals.md).
+The Board approved these long-term targets on June 23, 2025, in the plan presented for 2025–26. The Roadmap connections below explain how **SU-01** supports them. The **measures and evidence requests are proposed**. Ask the superintendent and secretary to verify under [W01](../../dcg-current/open-follow-ups.md#w01) which plan is in use and whether any later Board action kept or changed the targets. [Saved June 23 goal table, PDF p. 2](../../sources/dcg/board_meetings/public_packets/2025-6-23/regular_meeting/attachments/%28DRAFT%29%20DC-G%20School%20Improvement%20Plan%20%282025-2026%29_440979bzvrv21pvceipieoxqsi1tbm.pdf#page=2) · [Board approval record](2026-27-dcg-plan-record-check.md#the-202526-goals-were-approved-june-23-2025) · [Roadmap and district goals](../../dcg-current/district-goals.md).
 
 | Approved May 2029 target | Roadmap and superintendent link | Proposed measure and evidence to bring |
 | --- | --- | --- |
