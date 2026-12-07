@@ -13,4 +13,15 @@ These objectives guide the playbook. DCG's actual goals stay in the public recor
 | Make AI optional and useful | Ask one clear question at a time, draft editable records, and keep the goal, evidence, and next assignment visible across handoffs. Keep forms-only practice available. |
 | Maintain a public, reusable guide | Keep the README, wiki, forms, and prompts linked to one maintained record. Verify links and the public copy. Label fictional, proposed, public, and unverified records clearly. |
 
+## What to verify next
+
+| Objective | What counts as done | Evidence now and next check |
+| --- | --- | --- |
+| **Reusable K–12 cycle** | A first-time reader can run a year from goal selection through a missed check, June decision, and next-year handoff with one shared scorecard and tracker. | [Small-district quick start](../analysis/guides/small-district-quick-start.md) and [goal-change example](../analysis/examples/board-calendar/goal-change-year-end-example.md). At the next starter-kit review, replay the cycle in a fresh session and record time, unclear steps and roles one person can cover. |
+| **Measures that can be checked** | Each result shows who counts, what is missing, the source, test or scoring rule, and whether the comparison is valid. | [January handoff](../dcg-current/upcoming-agendas/2027-january/w02-w08-handoff.md) shows Iowa's test change. At the next forms review, test a changed measure and a missing score. |
+| **DCG strategy and current priorities** | Each proposed 2051 outcome has an evidence source, Roadmap or Portrait connection where supported, a three- to five-year milestone or reason to defer, and a next check. | [2051 framework](../analysis/research/proposed-dcg-board-long-range-goal-framework.md) and [starting-number register](../analysis/research/dcg-baseline-assignment-register.md). At the next strategy review, check early learning, career pathways and outcomes after graduation. |
+| **Monthly actual-to-proposed check** | A reader can attach an actual agenda, goals and supporting records, then trace a material change from source to scorecard, Board question, tracker and map where shown. | [Monthly record review](../dcg-current/monthly-record-review.md) provides the prompt and a replay. For the next public packet and minutes, save a dated comparison and check whether the evidence supports an update. |
+| **Optional AI handoff** | A fresh desktop session recovers the active goal version, evidence, open action, owner and next date. A reader can also finish using only forms. | [Desktop rehearsal](../analysis/guides/2027-28-start/desktop-board-meeting-rehearsal.md) remains unverified. Run the check when the app is available for testing. |
+| **Public reuse and maintenance** | Both README paths reach their source records and forms. Links and the public build pass. | Use [checks and handoffs](HANDOFF.md#verify-before-sharing) whenever navigation or source paths change. |
+
 [Long-term Socratic assistant objective](../analysis/guides/socratic-goal-planning-objective.md) · [Work index](INDEX.md)

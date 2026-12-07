@@ -1,6 +1,6 @@
 # Current DCG goals and progress
 
-[Proposed policy watch and goal review](legislative-watch.md).
+[Add this month’s public Board records and check the goals](monthly-record-review.md) · [Proposed policy watch and goal review](legislative-watch.md).
 
 **Independent public-record review · 2026–27 · Checked December 5, 2026.** This project has no affiliation with Dallas Center–Grimes Community School District. The official records linked here belong to the district. A proposed date is a suggested check. **Unverified** means the records reviewed did not establish the result.
 

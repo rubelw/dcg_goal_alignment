@@ -8,6 +8,12 @@
 - **Fictional closeout:** The [practice handoff](../dcg-current/upcoming-agendas/2026-july/start-here.md) ends in November 2036. W78 closed, and W79 is a proposed January 2037 handoff. Preserve that endpoint.
 - **Desktop verification:** Save and resume in Codex desktop remains unverified. Use the [forms-only path and rehearsal guide](../analysis/guides/2027-28-start/board-meeting-with-codex.md) while the desktop check is open.
 
+## Next project checks
+
+- **When a new public DCG packet arrives:** Use the [monthly record review](../dcg-current/monthly-record-review.md) to compare actual files with the proposed agenda and goals. Recheck when the minutes arrive. Start with the [January evidence handoff](../dcg-current/upcoming-agendas/2027-january/w02-w08-handoff.md) for open learning and support questions.
+- **At the next starter-kit review:** Replay the small-district cycle in a fresh session. Test a measure change and a missing score. Save any timing or role gaps against the [project objectives](OBJECTIVES.md#what-to-verify-next).
+- **At the next strategy review:** Compare the proposed 2051 outcomes with verified evidence and give each a milestone or a reason to wait. Keep proposed strategy changes distinct from current approved goals.
+
 ## Verify before sharing
 
 Review the diff. If the tracker changes, run `python3 scripts/update_follow_up_views.py` and then run it with `--check`. Run `git diff --check` and `python3 scripts/build_public_review.py "$(mktemp -d)/public"` from the repo root. Follow the README path and test the workflow that changed. Report which checks ran locally and which ran live. Update this handoff when the next action changes.
