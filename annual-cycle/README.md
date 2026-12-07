@@ -25,6 +25,8 @@ Use this July–June calendar to prepare meetings and pass work from one month t
 
 ## Choose a practice path
 
+[Practice setting a goal as a Board–superintendent team](../analysis/guides/2027-28-start/goal-setting-workshop.md). Compare two targets and try a missed check.
+
 [Try one January review with the forms](../analysis/guides/2027-28-start/forms-only-pilot-checklist.md#practice-with-the-january-reading-packet). Check the reading result and hand off the next report.
 
 - [Recurring July–June handoffs](../analysis/examples/board-calendar/annual-cycle-tracker.md#suggested-julyjune-handoffs) show the full year and where each record goes.

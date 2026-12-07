@@ -2,6 +2,8 @@
 
 **Independent practice guide.** The DCG results below come from published Iowa data. The targets, questions and follow-up examples are for practice. They do not describe a DCG Board decision.
 
+[Practice setting a goal with the superintendent](goal-setting-workshop.md) before using the short progress check below.
+
 ## July orientation · Practice, get feedback, try again
 
 **1. Try it · 3 minutes.** In spring 2025, **245 of 293 DCG third graders tested (83.6%)** met the state mark in English language arts. Try a sample target of **85%**. Did the result meet that mark? What would you ask the superintendent? [Iowa proficiency workbook, English language arts sheet, DCG row 86](https://educate.iowa.gov/media/11701/download) · [DCG data notes](../../research/dcg-state-data-baseline.md)
