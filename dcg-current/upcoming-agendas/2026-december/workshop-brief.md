@@ -1,0 +1,36 @@
+# December 14 Board workshop · One-page brief
+
+[Board goals and best-practice comparison](board-goal-review.md). Start by confirming the four May 2029 targets and asking what would show each is on pace. [Scorecard for the four targets and proposed evidence requests](../../../analysis/research/dcg-december-2026-proposed-workshop-packet.md#four-board-approved-may-2029-targets).
+
+**Independent preparation brief · December 7, 2026.** DCG lists December 14 as tentative. The official Simbli listing was inaccessible during this check, and a December 14 agenda or packet could not be verified from the public sources reviewed. All questions below are proposed. Discussion and action classifications are pending the posted agenda. [District meeting calendar](https://dcgschools.com/school-board/) · [Official agenda and minutes listing](https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031143).
+
+| Approved superintendent goal | What the saved records show | Ask at the workshop if the agenda includes goal review |
+| --- | --- | --- |
+| **SU-01 · Carry out the Strategic Roadmap** | The Board approved the Roadmap and its five directions in July 2025. The four May 2029 improvement targets came from a separate June 2025 vote. The July 2026 plan is a draft and the September readiness attachment is labeled FINAL. Current plan status and any later Board action on the targets are unverified. Spring 2025 district math proficiency was 1,994 of 2,433 (81.96%), a historical result. | “Which May 2029 targets still apply? What starting numbers and comparable results can we share across the Roadmap?” Ask for the current plan, who was counted, source dates, and the next check. [District targets](../../district-goals.md) · [Iowa evidence](iowa-profile-evidence-brief.md). |
+| **SU-02 · Lead Phase I of the high school addition and renovation** | November Operations estimated January or February for bid-ready documents. Actual bid release and construction start remain unverified. The goal calls for monthly updates. | “How do dates and spending compare with the plan? What could affect classes, and when might the Board need to act?” [Project evidence](../../open-follow-ups.md#w03). |
+| **SU-03 · Plan for enrollment and long-term finances** | The fall funding count and in-seat count serve different purposes. The winter count informs the FY28 funding estimate. Final FY26 unused spending authority and the exact cause of the $18,205.14 spending difference remain unverified. | “What could the forecast mean for staffing, courses, and student help? Which figures are ready to use?” Keep the detailed reconciliation with W04. [Finance evidence](../../open-follow-ups.md#w04). |
+
+**Discussion or action.** Use discussion to ask for evidence, a reporting format, and proposed return dates. If the Board wants to change an approved goal or adopt a new target, record the proposal for properly posted action. When the agenda posts, mark each matching item as discussion or action using its posted wording. After the meeting, use the minutes to verify any motion and vote. [November approval record](../../goals-and-progress.md) · [Facilitator agenda](facilitator-agenda.md).
+
+## Secretary’s read-back · Choose the version that fits
+
+**If goal review is posted for discussion**
+
+> “I’ll record the evidence we heard under the existing follow-up IDs. For each item still open, I’ll read back who brings what from the list below. January 25 is proposed. For W04, Business Office brings the forecast and finance evidence January 25 if ready, otherwise February 22, both proposed. I’ll record any proposed goal change for a later posted action.”
+
+**If goal review is deferred**
+
+> “The goal review will carry forward. For the proposed January 25 review, I’ll use the owners and evidence requests below for SU-01 through SU-03 and the related follow-ups. W04 goes to January 25 if the Business Office report is ready, otherwise February 22, both proposed. I’ll confirm the agenda and dates before recording any Board direction.”
+
+### Owners and evidence for either read-back
+
+**January 25, 2027, proposed, for W01–W03 and W05–W11.** Staff prepare those items by January 22, proposed. Staff reports go through the superintendent.
+
+- **W01 and W02.** The superintendent and secretary bring current plans and matching Board actions. Teaching and Learning brings comparable group results and the evidence still missing for the May 2029 targets. Include expected and actual coverage of high school unit checks for teams and teachers who teach a course alone, and what changed in teaching. [W01](../../open-follow-ups.md#w01) · [W02](../../open-follow-ups.md#w02) · [January handoff](../2027-january/w02-w08-handoff.md).
+- **W03 and W05.** Operations brings bid and construction dates, spending against budget, and effects on classes, then reports monthly. The president and superintendent confirm the evaluation form, written criteria, and feedback dates. The secretary records the dates. [W03](../../open-follow-ups.md#w03) · [W05](../../open-follow-ups.md#w05).
+- **W04.** The Business Office brings the FY28 funding estimate, FY27 forecast and service effects, plus final FY26 unused spending authority if published and the line-by-line spending reconciliation. Bring it **January 25 if ready, otherwise February 22**, both proposed. February staff preparation is proposed for February 19. [W04](../../open-follow-ups.md#w04).
+- **Other open items.** Teaching and Learning and Counseling compare the grading policy and handbook and bring a fictional grade calculation. For the Roadmap starting numbers, Teaching and Learning brings spring 2026 grade 3 reading counts for eligible students, valid scores, and students who met the mark, plus the test and scoring rule (W07). Student Services and Teaching and Learning bring attendance, support starts within ten school days among those with a full window, and matched and missing skill checks (W08). Human Resources brings eligible and returning teacher counts and fall vacancies (W09). Communications brings the family survey question and counts invited, responding, answering that question, and agreeing (W10). Operations brings the approved design, bid, and construction start dates and the approved budget, with record dates (W11). January 25 is proposed for these items. [W06](../../open-follow-ups.md#w06) · [W07–W11 owners and tasks](../../open-follow-ups.md#roadmap-starting-numbers).
+
+When the records are available, record what came back, what is still due, who owns it, and the next date in the [central tracker](../../open-follow-ups.md#record-the-boards-response).
+
+[Five-minute solo rehearsal and W02 sample partial answer](read-back-rehearsal.md).
