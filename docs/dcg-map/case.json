@@ -2816,62 +2816,142 @@
     {
       "start": "superintendent",
       "end": "elementary",
-      "label": "assigns work and support"
+      "label": "assigns work and support",
+      "resources": [
+        {
+          "label": "Blank work and support plan",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/02-work-and-support.md"
+        }
+      ]
     },
     {
       "start": "elementary",
       "end": "teachers",
-      "label": "sets school goals and supports"
+      "label": "sets school goals and supports",
+      "resources": [
+        {
+          "label": "Blank work and support plan",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/02-work-and-support.md"
+        }
+      ]
     },
     {
       "start": "teachers",
       "end": "elementary",
-      "label": "shares group classroom results with"
+      "label": "shares group classroom results with",
+      "resources": [
+        {
+          "label": "Blank progress report",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/03-progress-report.md"
+        },
+        {
+          "label": "Fictional MC-R-01 scorecard",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/solo-small-district-cycle.md#one-scorecard--mc-r-01"
+        }
+      ]
     },
     {
       "start": "elementary",
       "end": "superintendent",
-      "label": "shares group school results with"
+      "label": "shares group school results with",
+      "resources": [
+        {
+          "label": "Blank progress report",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/03-progress-report.md"
+        },
+        {
+          "label": "Fictional MC-R-01 scorecard",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/solo-small-district-cycle.md#one-scorecard--mc-r-01"
+        }
+      ]
     },
     {
       "start": "superintendent",
       "end": "middle",
-      "label": "assigns work and support"
+      "label": "assigns work and support",
+      "resources": [
+        {
+          "label": "Blank work and support plan",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/02-work-and-support.md"
+        }
+      ]
     },
     {
       "start": "middle",
       "end": "teachers",
-      "label": "sets school goals and supports"
+      "label": "sets school goals and supports",
+      "resources": [
+        {
+          "label": "Blank work and support plan",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/02-work-and-support.md"
+        }
+      ]
     },
     {
       "start": "teachers",
       "end": "middle",
-      "label": "shares group classroom results with"
+      "label": "shares group classroom results with",
+      "resources": [
+        {
+          "label": "Blank progress report",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/03-progress-report.md"
+        }
+      ]
     },
     {
       "start": "middle",
       "end": "superintendent",
-      "label": "shares group school results with"
+      "label": "shares group school results with",
+      "resources": [
+        {
+          "label": "Blank progress report",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/03-progress-report.md"
+        }
+      ]
     },
     {
       "start": "superintendent",
       "end": "high",
-      "label": "assigns work and support"
+      "label": "assigns work and support",
+      "resources": [
+        {
+          "label": "Blank work and support plan",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/02-work-and-support.md"
+        }
+      ]
     },
     {
       "start": "high",
       "end": "teachers",
-      "label": "sets school goals and supports"
+      "label": "sets school goals and supports",
+      "resources": [
+        {
+          "label": "Blank work and support plan",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/02-work-and-support.md"
+        }
+      ]
     },
     {
       "start": "teachers",
       "end": "high",
-      "label": "shares group classroom results with"
+      "label": "shares group classroom results with",
+      "resources": [
+        {
+          "label": "Blank progress report",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/03-progress-report.md"
+        }
+      ]
     },
     {
       "start": "high",
       "end": "superintendent",
-      "label": "shares group school results with"
+      "label": "shares group school results with",
+      "resources": [
+        {
+          "label": "Blank progress report",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/03-progress-report.md"
+        }
+      ]
     },
     {
       "start": "elementary",
@@ -2901,12 +2981,32 @@
     {
       "start": "data",
       "end": "teaching",
-      "label": "provides checked starting numbers and progress summaries to"
+      "label": "provides checked starting numbers and progress summaries to",
+      "resources": [
+        {
+          "label": "Blank progress report",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/03-progress-report.md"
+        },
+        {
+          "label": "Fictional MC-R-01 scorecard",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/solo-small-district-cycle.md#one-scorecard--mc-r-01"
+        }
+      ]
     },
     {
       "start": "data",
       "end": "superintendent",
-      "label": "provides verified group evidence and flags gaps for"
+      "label": "provides verified group evidence and flags gaps for",
+      "resources": [
+        {
+          "label": "Blank progress report",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/03-progress-report.md"
+        },
+        {
+          "label": "Fictional MC-R-01 scorecard",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/solo-small-district-cycle.md#one-scorecard--mc-r-01"
+        }
+      ]
     },
     {
       "start": "high",
@@ -2936,12 +3036,40 @@
     {
       "start": "board",
       "end": "superintendent",
-      "label": "sets goals and checks progress"
+      "label": "sets goals and checks progress",
+      "resources": [
+        {
+          "label": "Blank goal card",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/01-goal-card.md"
+        },
+        {
+          "label": "Fictional MC-R-01 decision and tracker",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/solo-small-district-cycle.md#one-decision-and-follow-up-record--mc-r-01"
+        },
+        {
+          "label": "Approved superintendent goals",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/goals-and-progress.md"
+        }
+      ]
     },
     {
       "start": "superintendent",
       "end": "board",
-      "label": "reports district results and next steps to"
+      "label": "reports district results and next steps to",
+      "resources": [
+        {
+          "label": "Blank progress report",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/03-progress-report.md"
+        },
+        {
+          "label": "Fictional MC-R-01 scorecard",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/solo-small-district-cycle.md#one-scorecard--mc-r-01"
+        },
+        {
+          "label": "SU-03 finance scorecard",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/dcg-finance-scorecard.md"
+        }
+      ]
     },
     {
       "start": "board",
@@ -3066,7 +3194,25 @@
     {
       "start": "secretary",
       "end": "superintendent",
-      "label": "shares recorded decisions and return dates with"
+      "label": "shares recorded decisions and return dates with",
+      "resources": [
+        {
+          "label": "Blank decision and follow-up form",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/04-decision-and-follow-up.md"
+        },
+        {
+          "label": "Fictional MC-R-01 decision and tracker",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/solo-small-district-cycle.md#one-decision-and-follow-up-record--mc-r-01"
+        },
+        {
+          "label": "Record the Board’s response",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md#record-the-boards-response"
+        },
+        {
+          "label": "W04 evidence, owner and dates",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md#w04"
+        }
+      ]
     },
     {
       "start": "administrator",
@@ -3106,7 +3252,17 @@
     {
       "start": "finance",
       "end": "superintendent",
-      "label": "reports forecasts, budget options and service effects to"
+      "label": "reports forecasts, budget options and service effects to",
+      "resources": [
+        {
+          "label": "SU-03 finance scorecard",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/dcg-finance-scorecard.md"
+        },
+        {
+          "label": "W04 evidence, owner and dates",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md#w04"
+        }
+      ]
     },
     {
       "start": "career",
@@ -3471,12 +3627,32 @@
     {
       "start": "W04",
       "end": "january",
-      "label": "proposed review if ready"
+      "label": "proposed review if ready",
+      "resources": [
+        {
+          "label": "W04 evidence, owner and dates",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md#w04"
+        },
+        {
+          "label": "Proposed January agenda",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2027-january/2027-01-25.md"
+        }
+      ]
     },
     {
       "start": "W04",
       "end": "february",
-      "label": "proposed review if not ready in January"
+      "label": "proposed review if not ready in January",
+      "resources": [
+        {
+          "label": "W04 evidence, owner and dates",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md#w04"
+        },
+        {
+          "label": "Proposed February agenda",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2027-february/2027-02-22.md"
+        }
+      ]
     },
     {
       "start": "SU-01",
@@ -3656,7 +3832,17 @@
     {
       "start": "winter-secretary-handoff",
       "end": "W04",
-      "label": "update evidence, status and return date"
+      "label": "update evidence, status and return date",
+      "resources": [
+        {
+          "label": "Record the Board’s response",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md#record-the-boards-response"
+        },
+        {
+          "label": "W04 evidence, owner and dates",
+          "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md#w04"
+        }
+      ]
     },
     {
       "start": "roadmap-A",

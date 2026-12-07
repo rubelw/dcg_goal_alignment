@@ -98,6 +98,8 @@ School and district teams pass group results, service effects, and open question
 
 City and county plans can inform school access, enrollment, and facilities planning. District staff can share school needs through public processes. Each organization keeps its own authority. The arrows describe potential input and public evidence. [Cross-organization review](../analysis/workflow/04_cross_organization_alignment/README.md)
 
+In the interactive map, select a role and look under **What connects to this item**. For the reading and finance routes, the form or record sits beside the arrow description. The link belongs to the handoff even when you start from the receiving role.
+
 ## Walk both routes side by side
 
 The overview shows the workflow IDs. The detailed map uses those same IDs and links to the case records. At each stop, check who acts, what they bring, who decides, and where the result goes.
