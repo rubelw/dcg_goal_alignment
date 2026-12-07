@@ -21,6 +21,8 @@ Use the checklist when the Board has little time, needs clearer evidence or is u
 
 **[Open the one-page Board scorecard](../analysis/guides/2027-28-start/board-packet-forms.md).**
 
+[Use GitHub to publish Board work](../analysis/guides/board-github-publishing.md) if your district wants to share policies, goals, and follow-ups online.
+
 Use the [four checks for a goal review](../analysis/guides/2027-28-start/board-packet-forms.md#four-checks-for-a-goal-review). Ask what the evidence means for feedback, what the plan costs in money and staff time, who still needs help, and what the Board should follow up on.
 
 [Open the full role guide](../analysis/guides/2027-28-start/board.md) · [Copy a form](../forms/README.md) · [Pick a month](../annual-cycle/README.md) · [Follow a worked goal](../examples/README.md)

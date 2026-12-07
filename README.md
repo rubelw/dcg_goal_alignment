@@ -98,6 +98,8 @@ Check that the draft says the school missed the target by one student and shows 
 | [Teachers](roles/teachers.md) | Try one teaching change and check that skill again. |
 | [Families and community](roles/community.md) | Read a Board update and see how to share an idea. |
 
+[Use GitHub to publish Board policies, goals, and follow-ups](analysis/guides/board-github-publishing.md).
+
 ## See how it works
 
 [![How a school goal moves from public input to a decision, work, progress checks and year-end handoff](docs/dcg-map/workflow.svg)](annual-cycle/workflow-register.md)
