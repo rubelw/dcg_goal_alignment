@@ -1,0 +1,37 @@
+# Use GitHub to publish Board work
+
+**Independent practice guide.** A district can give readers one place to find public policies, goals, and follow-ups. Use the district’s official records to verify what the Board decided. This guide describes a setup a district could adopt.
+
+## Start with one goal and one follow-up
+
+| What to publish | Where to put it | Who does the work |
+| --- | --- | --- |
+| Policy wording | Keep the current version in `policies/`. Staff can open a pull request to show the exact proposed changes. Label it **Proposed**, link the packet, and identify the item for Board review. | The superintendent or designated staff prepare the draft. The secretary or designated maintainer publishes the adopted text after checking the official decision and effective date. |
+| District plan and results | Keep the multi-year plan and annual scorecards together. In this playbook, start with [Set several years of goals](board-goal-portfolio.md) and the [Board packet forms](2027-28-start/board-packet-forms.md). Use the same goal ID each time. | Staff verify the numbers and privacy. The superintendent brings the report. The secretary or maintainer posts approved public materials and links the meeting record. |
+| Public follow-up | Use a GitHub Issue for each public task if the district chooses Issues as its tracker. Include the goal ID, meeting and item, role that owns the work, evidence due, and return date. | The secretary opens or updates the Issue from the meeting record. Staff route public evidence through the superintendent. The secretary closes it when the requested evidence or recorded disposition supports closure. |
+| Community input | Invite residents to report broken links, ask for a clearer explanation, or suggest changes in Issues or pull requests. Publish the district’s channels for formal comment and records requests on its own site. | A designated staff moderator routes input and records how it was handled. Board members read the material and bring policy questions to the meeting. |
+
+Choose one place to update the status of a follow-up. If the district uses Issues, link to them from packets and scorecards. If it uses a Markdown tracker, put the status there and link to its matching row from any related Issue. Record partial evidence and a next date while the item stays open. [Copy a tracker row](../examples/board-calendar/annual-cycle-tracker.md#copyable-cycle-record).
+
+## Before giving anyone access
+
+- Use a district-owned repository and designate maintainers and a records custodian. Give Board members read access for this workflow. Give the secretary and designated staff the access needed to publish. Protect the main branch and review changes before publishing. GitHub reviews check the text and source references. Board votes take place through the applicable meeting process.
+- Keep staff drafting and editing within approved district tools. Board members can read public drafts and prepare questions individually. Send questions through the district’s approved process. Save Board deliberation for the applicable meeting process. Avoid using Issues, comments, reactions, approvals, forks, or relayed messages to debate wording, poll members, or build agreement before a meeting. [Iowa Code Chapter 21](../../sources/iowa-law/21.pdf) · [Iowa Public Information Board meeting guidance](https://ipib.iowa.gov/open-meetings/chapter-21-frequently-asked-questions-0).
+- Publish only material cleared for public release. Keep private student and personnel records, closed-session materials, and credentials in approved district systems. A draft branch and its history can expose content. A personal fork is suitable for practicing with public materials. Use approved district tools for official work and follow the records policy for any records created there.
+- Have the records custodian decide what to capture from commits, Issues, pull requests, comments, and attachments, and keep exports or backups in the district’s approved system. Follow applicable retention schedules, records requests, and holds. Chapter 22 covers access and confidentiality. It sets no general retention period. Use a new commit for ordinary corrections so readers can see what changed. If sensitive material is posted, alert the custodian and administrator promptly so they can limit exposure and preserve the required record. [Iowa Public Information Board records guidance](https://ipib.iowa.gov/public-records/chapter-22-frequently-asked-questions-0) · [Guidance on records in electronic apps](https://ipib.iowa.gov/informal-deleting-apps).
+
+## Try it with the fictional January reading review
+
+1. **Open the follow-up.** The Board hears **231 of 300** met the reading mark, six short of the January checkpoint. Use the [January progress packet](2027-28-start/board-packet-forms.md#january-21-2028--progress-packet) as the practice meeting record. Follow the public copy or type the row below into a practice Issue.
+2. **Read it back.** The secretary confirms the superintendent owns the March 3 report. The Board asks for a comparable district result and an update on help and participation. The January item is a discussion.
+3. **Check the return.** The fictional March result is **237 of 300**. The update still leaves access questions. Record what arrived and keep the remaining request open with an owner and next date from the meeting record. When the Board records a disposition or the requested evidence arrives in full, link that record before closing the Issue. [March progress example](2027-28-start/board-packet-forms.md#why-this-plan-and-how-will-we-know).
+
+| Copy into a practice Issue | Filled fictional example |
+| --- | --- |
+| Goal ID, meeting and item | DEMO-READ-01 · January 21, 2028 progress discussion |
+| Owner and return date | Superintendent · March 3, 2028 |
+| Evidence to bring | Comparable district reading result and a report on support and participation |
+| What came back and status | 237 of 300 met the mark in March. Access evidence still due. Open in this practice Issue. |
+| Closeout | Add the packet or decision reference, completion date, and evidence that answers the request. |
+
+Before publishing a policy change, confirm that the text, decision reference, and effective date agree with the official record. Publish that version on the main branch. A GitHub merge updates the public copy.

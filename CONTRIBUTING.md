@@ -24,6 +24,8 @@ A merge publishes a change to this guide. For a change to official district poli
 
 For a policy idea, use the [DCG policy workspace](policies/README.md) to find the source and draft wording. Cite a published district decision if one becomes available.
 
+If you are setting up a district-owned repository, see [Use GitHub to publish Board work](analysis/guides/board-github-publishing.md). This project’s public Issues are for playbook feedback and examples. Districts designate their own records custodian and publish their own channels for formal Board business.
+
 ## Share the guide with educators
 
 Use the [public playbook](https://rubelw.github.io/dcg_goal_alignment/) as the link when sharing the guide. Here is a short note you can adapt for an education group or resource list.
