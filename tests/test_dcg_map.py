@@ -11,6 +11,33 @@ SPEC.loader.exec_module(graph)
 
 
 class DCGMapTest(TestCase):
+    def test_workflow_register_drives_overview_and_case_routes(self):
+        case = graph.build_case()
+        files = graph.outputs(case)
+        for step in range(1, 9):
+            id = f"WF-{step:02}"
+            self.assertIn(f'id="node-{id}"', files["workflow.dot"])
+            self.assertIn(f'id="node-{id}"', files["case.dot"])
+            self.assertIn("annual-cycle/workflow-register.md#", case.nodes[id]["url"])
+        links = {(edge["start"], edge["end"]) for edge in case.edges}
+        for route in (
+            ("MC-R-01", "WF-03", "WF-04", "WF-05", "WF-07"),
+            ("WF-05", "WF-02", "WF-03"),
+            ("WF-05", "WF-06", "WF-08", "WF-07"),
+            ("WF-08", "MC-R-01-C", "WF-02"),
+            ("WF-07", "MC-R-01-A"),
+            ("WF-03", "approval", "SU-03"),
+            ("WF-05", "finance-score", "W04", "february"),
+            ("WF-07", "W04", "january", "winter-secretary-handoff", "W04"),
+        ):
+            for connection in zip(route, route[1:]):
+                self.assertIn(connection, links)
+        self.assertIn("Closed Feb. 14", case.nodes["MC-R-01-A"]["detail"])
+        self.assertIn("Oct. 16, 2028", case.nodes["MC-R-01-C"]["detail"])
+        self.assertIn("Open.", case.nodes["MC-R-01-C"]["detail"])
+        self.assertEqual(case.nodes["MC-R-01"]["status"], "Fictional")
+        self.assertEqual(case.nodes["SU-03"]["status"], "Approved")
+
     def test_tracks_public_goals_and_fictional_handoffs(self):
         case = graph.build_case()
         for id in ("SU-01", "SU-02", "SU-03"):

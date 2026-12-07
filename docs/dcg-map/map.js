@@ -90,7 +90,7 @@ async function init() {
     const detail = byId("detail");
     detail.replaceChildren();
     append(detail, "h2", `${id.replace(/^practice-/, "")} · ${node.label}`);
-    const laneTitle = {public: "Public record", practice: "Fictional practice", roles: "Role or partner"};
+    const laneTitle = {public: "Public record", practice: "Fictional practice", roles: "Role or partner", workflow: "Workflow step"};
     append(detail, "p", [laneTitle[node.lane], node.status, node.year].filter(Boolean).join(" · "));
     if (node.detail) append(detail, "p", node.detail);
     append(detail, "a", "Open source record").href = node.url;
@@ -126,7 +126,7 @@ async function init() {
     const lane = byId("lane").value;
     const year = byId("year").value;
     const search = byId("search").value.trim().toLowerCase();
-    visible = data.nodes.filter((n) => (!lane || n.lane === lane || n.lane === "roles") &&
+    visible = data.nodes.filter((n) => (!lane || n.lane === lane || (lane !== "workflow" && n.lane === "roles")) &&
       (!year || !n.year || n.year === year));
     const active = new Set(visible.map((n) => n.id));
     for (const [id, shape] of shapes) shape.classList.toggle("excluded", !active.has(id));

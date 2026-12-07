@@ -2628,6 +2628,138 @@
       "detail": "Staff due: January 23, 2037 · proposed. Board review: January 26, 2037 · proposed. Next: January winter report; beyond this walkthrough.",
       "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-july/fictional-finance-handoffs-2032-36.md#final-practice-owner-page-excerpt",
       "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-july/fictional-finance-handoffs-2032-36.md#final-practice-owner-page-excerpt"
+    },
+    {
+      "id": "WF-01",
+      "label": "Listen and draft",
+      "lane": "workflow",
+      "kind": "Workflow step",
+      "status": "",
+      "year": "",
+      "detail": "Trigger: A new planning cycle starts or the Board asks for options. Lead: Superintendent and district leads gather evidence. Students, families, staff, and the School Improvement Advisory Committee (SIAC) give input. Decision authority: The Board decides its planning direction. The advisory committee makes recommendations. Input: Long-term direction, prior results, needs, costs, and public input. Community role · SIAC example Output: Draft goal card and a note on what changed after input. Blank goal card",
+      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-01-listen-and-draft",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-01-listen-and-draft"
+    },
+    {
+      "id": "WF-02",
+      "label": "Check the measure",
+      "lane": "workflow",
+      "kind": "Workflow step",
+      "status": "",
+      "year": "",
+      "detail": "Trigger: A new goal is drafted or its test, scoring rule, or student group changes. Lead: District data and program leads check the source, period, who counts, and missing results. Decision authority: Superintendent checks evidence and brings options. The Board decides on adoption or revision of its goals. Input: Draft target, starting number, source, and counting rule. District staff roles Output: Comparable starting number or a named owner and return date for missing evidence. Progress form",
+      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-02-check-the-measure",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-02-check-the-measure"
+    },
+    {
+      "id": "WF-03",
+      "label": "Record the decision",
+      "lane": "workflow",
+      "kind": "Workflow step",
+      "status": "",
+      "year": "",
+      "detail": "Trigger: A goal or goal change is ready for a Board decision. Lead: President leads the item. Secretary records what happened and links any formal action to the minutes. Secretary guide Decision authority: The Board acts through its meeting process. Staff carry out the approved direction. Input: Proposed wording and version, measure, staff recommendation, support and service effects. Board role Output: Decision record, approved version and start date if adopted, or disposition if deferred. Decision form",
+      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-03-record-the-decision",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-03-record-the-decision"
+    },
+    {
+      "id": "WF-04",
+      "label": "Assign work and support",
+      "lane": "workflow",
+      "kind": "Workflow step",
+      "status": "",
+      "year": "",
+      "detail": "Trigger: Direction is recorded or staff receive a new implementation assignment. Lead: Superintendent assigns district leads and principals. Principals plan with teachers, including teachers who teach a course alone. Decision authority: Superintendent and staff choose work and support within their roles and district rules. Input: Approved goal, group needs, checks, and available support. Superintendent · Principals · Teachers Output: Linked school or department work plan. Use the active goal ID and name who reports and when. Work plan",
+      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-04-assign-work-and-support",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-04-assign-work-and-support"
+    },
+    {
+      "id": "WF-05",
+      "label": "Check progress and report",
+      "lane": "workflow",
+      "kind": "Workflow step",
+      "status": "",
+      "year": "",
+      "detail": "Trigger: A classroom, school, district, or Board check is due. Lead: Teachers collect results. Principals and district leads check group evidence. Superintendent reports public results. Decision authority: Staff adjust the work within their authority. The Board checks district results and gives direction when needed. Input: Active goal and version, current counts, missing evidence, and support provided. Monthly packets Output: Public scorecard and a clear next question or action. Progress form",
+      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-05-check-progress-and-report",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-05-check-progress-and-report"
+    },
+    {
+      "id": "WF-06",
+      "label": "Give individual feedback",
+      "lane": "workflow",
+      "kind": "Workflow step",
+      "status": "",
+      "year": "",
+      "detail": "Trigger: An agreed feedback or evaluation check is due. Lead: Board reviews the superintendent. The designated evaluator leads administrator and teacher reviews under district rules. Decision authority: The assigned evaluator uses the applicable instrument, criteria, and district process. Input: Agreed duties and evidence of the person’s work, support, and results. Output: Individual feedback and agreed next work in designated records. Keep group progress on the public scorecard. Evaluation crosswalk",
+      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-06-give-individual-feedback",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-06-give-individual-feedback"
+    },
+    {
+      "id": "WF-07",
+      "label": "Track open work",
+      "lane": "workflow",
+      "kind": "Workflow step",
+      "status": "",
+      "year": "",
+      "detail": "Trigger: A result is missing, evidence is partial, or a report or action is requested. Lead: Secretary records Board follow-up. Superintendent and assigned staff bring the evidence. Decision authority: Close work when the named evidence answers it. Refer a change to an approved Board goal back to the Board. Input: Goal ID, request, evidence received and still due, owner and return date. Output: Open or closed tracker row with a source and date. Annual tracker · DCG tracker",
+      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-07-track-open-work",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-07-track-open-work"
+    },
+    {
+      "id": "WF-08",
+      "label": "Decide and hand off",
+      "lane": "workflow",
+      "kind": "Workflow step",
+      "status": "",
+      "year": "",
+      "detail": "Trigger: Year-end review or new-member handoff. Lead: Superintendent reports results. President leads discussion. Secretary records decisions and remaining work. Decision authority: Board decides district priorities and any formal goal change. Staff plan the work and bring evidence back. Input: Final scorecard, active goal version, Board record, and open tracker. Output: Year-end decision and next owner, date, and evidence. June packet · Small-district example",
+      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-08-decide-and-hand-off",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-08-decide-and-hand-off"
+    },
+    {
+      "id": "MC-R-01",
+      "label": "Small-district reading practice",
+      "lane": "practice",
+      "kind": "Worked example",
+      "status": "Fictional",
+      "year": "",
+      "detail": "",
+      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/solo-small-district-cycle.md",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/solo-small-district-cycle.md"
+    },
+    {
+      "id": "MC-R-01-A",
+      "label": "Check the missing winter score",
+      "lane": "practice",
+      "kind": "Follow-up",
+      "status": "Fictional",
+      "year": "",
+      "detail": "Owner: Elementary principal. Due: Feb. 14, 2028. Evidence: Makeup date, score and updated group count. Recipient: Superintendent. Closed Feb. 14. Fictional makeup report added one valid score and one student meeting the mark. The winter check still missed.",
+      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/solo-small-district-cycle.md#one-decision-and-follow-up-record--mc-r-01",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/solo-small-district-cycle.md#one-decision-and-follow-up-record--mc-r-01"
+    },
+    {
+      "id": "MC-R-01-B",
+      "label": "Check reading support and the spring result",
+      "lane": "practice",
+      "kind": "Follow-up",
+      "status": "Fictional",
+      "year": "",
+      "detail": "Owner: Superintendent, with principal. Due: Jun. 19, 2028. Evidence: Spring group count and evidence of support provided. Recipient: Board. Closed Jun. 19. Fictional spring report gives 84 of 100 and confirms reading help continued during the school day. June minutes record the direction.",
+      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/solo-small-district-cycle.md#one-decision-and-follow-up-record--mc-r-01",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/solo-small-district-cycle.md#one-decision-and-follow-up-record--mc-r-01"
+    },
+    {
+      "id": "MC-R-01-C",
+      "label": "Review proposed test change",
+      "lane": "practice",
+      "kind": "Follow-up",
+      "status": "Fictional",
+      "year": "",
+      "detail": "Owner: Superintendent, with principal. Due: Oct. 16, 2028 · proposed. Evidence: Fall pilot counts, test and scoring rules, and a proposed starting number and target if staff recommend changing the measure. Recipient: Board. Open. Carried forward June 19 and handed off September 18. June v1 result and decision stay in the scorecard and decision record above.",
+      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/solo-small-district-cycle.md#one-decision-and-follow-up-record--mc-r-01",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/solo-small-district-cycle.md#one-decision-and-follow-up-record--mc-r-01"
     }
   ],
   "edges": [
@@ -5280,6 +5412,156 @@
       "start": "practice-W07",
       "end": "practice-W23",
       "label": "informs first fall report"
+    },
+    {
+      "start": "WF-01",
+      "end": "WF-02",
+      "label": "Check the draft"
+    },
+    {
+      "start": "WF-02",
+      "end": "WF-03",
+      "label": "Ready for decision"
+    },
+    {
+      "start": "WF-02",
+      "end": "WF-07",
+      "label": "Evidence missing"
+    },
+    {
+      "start": "WF-03",
+      "end": "WF-04",
+      "label": "Approved or affirmed"
+    },
+    {
+      "start": "WF-03",
+      "end": "WF-07",
+      "label": "Deferred with work due"
+    },
+    {
+      "start": "WF-04",
+      "end": "WF-05",
+      "label": "Check progress"
+    },
+    {
+      "start": "WF-05",
+      "end": "WF-04",
+      "label": "Adjust staff support"
+    },
+    {
+      "start": "WF-05",
+      "end": "WF-02",
+      "label": "Proposed measure change"
+    },
+    {
+      "start": "WF-05",
+      "end": "WF-07",
+      "label": "Record an open check"
+    },
+    {
+      "start": "WF-05",
+      "end": "WF-06",
+      "label": "Evaluator check is due"
+    },
+    {
+      "start": "WF-05",
+      "end": "WF-08",
+      "label": "Year-end review"
+    },
+    {
+      "start": "WF-06",
+      "end": "WF-04",
+      "label": "Give support and follow up"
+    },
+    {
+      "start": "WF-06",
+      "end": "WF-08",
+      "label": "Carry public goal evidence to year-end"
+    },
+    {
+      "start": "WF-07",
+      "end": "WF-02",
+      "label": "Starting evidence arrives"
+    },
+    {
+      "start": "WF-07",
+      "end": "WF-05",
+      "label": "Progress evidence returns"
+    },
+    {
+      "start": "WF-07",
+      "end": "WF-08",
+      "label": "Carry open work at year-end"
+    },
+    {
+      "start": "WF-08",
+      "end": "WF-01",
+      "label": "Start the next cycle"
+    },
+    {
+      "start": "WF-08",
+      "end": "WF-07",
+      "label": "Carry an open task"
+    },
+    {
+      "start": "MC-R-01",
+      "end": "MC-R-01-A",
+      "label": "tracks"
+    },
+    {
+      "start": "MC-R-01",
+      "end": "MC-R-01-B",
+      "label": "tracks"
+    },
+    {
+      "start": "MC-R-01",
+      "end": "MC-R-01-C",
+      "label": "tracks"
+    },
+    {
+      "start": "WF-07",
+      "end": "MC-R-01-A",
+      "label": "See the closed makeup check"
+    },
+    {
+      "start": "WF-08",
+      "end": "MC-R-01-C",
+      "label": "See the open fall pilot"
+    },
+    {
+      "start": "MC-R-01-C",
+      "end": "WF-02",
+      "label": "check the proposed measure"
+    },
+    {
+      "start": "WF-03",
+      "end": "approval",
+      "label": "See DCG’s recorded approval"
+    },
+    {
+      "start": "WF-05",
+      "end": "finance-score",
+      "label": "See the SU-03 evidence check"
+    },
+    {
+      "start": "WF-06",
+      "end": "evaluator",
+      "label": "See designated evaluator"
+    },
+    {
+      "start": "WF-07",
+      "end": "W04",
+      "label": "See DCG’s open forecast check"
+    },
+    {
+      "start": "WF-08",
+      "end": "MC-R-01",
+      "label": "See the fictional fall handoff"
+    },
+    {
+      "start": "MC-R-01",
+      "end": "WF-03",
+      "label": "Start the worked route"
     }
   ]
 }

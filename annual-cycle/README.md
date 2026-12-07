@@ -4,6 +4,8 @@ Use this July–June calendar to prepare meetings and pass work from one month t
 
 **Start with one goal.** [Copy the four starter files](../examples/new-district-starter/README.md) and use the same goal ID all year. For each meeting, bring the last decision or report, save what happened, and give every open item an owner and a return date. [Copy the annual tracker](../analysis/examples/board-calendar/annual-cycle-tracker.md#copyable-cycle-record).
 
+[Open the workflow register](workflow-register.md) to see who leads each step and what the next person needs.
+
 ## Pick a month
 
 | Month | Bring | Do and save |
