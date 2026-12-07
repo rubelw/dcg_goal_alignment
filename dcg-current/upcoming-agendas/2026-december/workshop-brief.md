@@ -36,7 +36,12 @@ These are proposed priorities for discussion under the approved goals. June 2027
 
 **May 2029 long-term academic target.** The plan calls for 100% of students in grades 3–11 to demonstrate proficiency on each ISASP test. [June 23 goal table and source PDF](../../../analysis/research/dcg-december-2026-proposed-workshop-packet.md#four-board-approved-may-2029-targets).
 
-**Proposed June 2027 checkpoints.** Ask the superintendent and secretary to confirm under W01 which May 2029 targets still apply. Under W02, ask Teaching and Learning, through the superintendent, to bring a proposed June 2027 checkpoint for each confirmed target. Show the starting number and date, latest comparable result and date, and next check date. Flag any missing or noncomparable result.
+### W01 and W02 · What carried forward from June?
+
+**What June tells us.** The final 2025–26 plan gives the Board four areas to follow under SU-01: learning, student support, school climate, and staff practice. Staff reported that the district missed its annual support goal and met its teacher-learning goal. The May 2026 academic result remains unverified. The teacher-learning result does not establish progress on the May 2029 staff goals-and-feedback target. [June plan evidence and its limits](../../../analysis/research/dcg-december-2026-proposed-workshop-packet.md#how-the-june-2026-improvement-plan-fits).
+
+- **[W01 · Which work carried into this year’s plans?](../../open-follow-ups.md#w01)** The superintendent brings the latest improvement and readiness plans. The secretary checks for matching Board action. Use those records to confirm which May 2029 targets still apply and flag any plan status that remains unclear.
+- **[W02 · What can the Board verify about progress?](../../open-follow-ups.md#w02)** Teaching and Learning, through the superintendent, brings any comparable June results still due, including the academic cohort results and climate survey results with response counts. For each confirmed May 2029 target, bring the starting number, latest comparable result, dates and who counted, a proposed June 2027 checkpoint, and the next check date. Flag missing or noncomparable evidence.
 
 **Who was counted in the state results?** Iowa shows two views of the same test year. In 2025 ELA, **2,078 of 2,433 (85.41%)** met the mark in the Accountability View. The broader In Depth View shows **2,100 of 2,507 (83.77%)**. More students met the mark in the broader view, but the rate was lower because more students counted. Iowa’s participation report shows **2,508 assessed**, one more than the In Depth proficiency count. The public reports leave the reason unclear. The grade 5 science rate also swung across the three years. Each spring tested a different group of fifth graders, so the swing tells us where to look more closely.
 
@@ -46,7 +51,7 @@ These are proposed priorities for discussion under the approved goals. June 2027
 
 **If goal review is posted for discussion**
 
-> “I’ll record the evidence we heard under the existing follow-up IDs. For each item still open, I’ll read back who brings what. For W01, the superintendent and I confirm which May 2029 targets still apply. For W02, Teaching and Learning brings a proposed June 2027 checkpoint for each confirmed target, with the starting number, latest comparable result, and next check. January 25 is proposed. For W04, Business Office brings the forecast and finance evidence January 25 if ready, otherwise February 22, both proposed. I’ll record any proposed goal change for a later posted action.”
+> “Under W01, the superintendent brings the current plans and I check the Board record so we can confirm which May 2029 targets still apply. Under W02, Teaching and Learning reports through the superintendent on what is still due from June and brings starting numbers, comparable results, proposed June 2027 checkpoints, and next checks for the confirmed targets. January 22 for preparation and January 25 for Board review are both proposed. I’ll record what came back and leave missing evidence open. For W04, the Business Office brings the forecast and finance evidence January 25 if ready, otherwise February 22, both proposed. I’ll record any proposed goal change for a later posted action.”
 
 **If goal review is deferred**
 
