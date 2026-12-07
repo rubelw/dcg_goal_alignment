@@ -267,7 +267,8 @@ def add_public(case):
     case.edge("W03", "continues monthly · February update proposed", "february")
 
     previous = "public-log"
-    for path in sorted((ROOT / CURRENT / "upcoming-agendas").glob("20*/20*.md"), key=lambda p: p.stem):
+    agenda_drafts = (ROOT / CURRENT / "upcoming-agendas").glob("20*/20[0-9][0-9]-[0-9][0-9]-[0-9][0-9].md")
+    for path in sorted(agenda_drafts, key=lambda p: p.stem):
         id = "draft-" + path.stem
         case.node(id, f"{path.stem} · Agenda planning", "public", "Agenda example",
                   path.relative_to(ROOT), status="Proposed planning example", year=path.stem[:4])

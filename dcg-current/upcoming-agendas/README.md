@@ -23,6 +23,8 @@ Each month has proposed questions for the Board, superintendent, and community m
 
 ## Planning tools
 
+- [Compare the actual agenda and packet with this month’s plans](../monthly-record-review.md).
+
 - [Use the July–June monthly agenda templates](monthly-templates.md).
 - [Practice updating drafts after a fictional Board vote](fictional-goal-change.md).
 - [Copy the blank planning sheet](planning-sheet.md).
