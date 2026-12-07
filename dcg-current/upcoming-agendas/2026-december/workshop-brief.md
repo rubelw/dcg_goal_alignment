@@ -12,6 +12,8 @@
 | **SU-02 · Lead Phase I of the high school addition and renovation** | November Operations estimated January or February for bid-ready documents. Actual bid release and construction start remain unverified. The goal calls for monthly updates. | “How do dates and spending compare with the plan? What could affect classes, and when might the Board need to act?” [Project evidence](../../open-follow-ups.md#w03). |
 | **SU-03 · Plan for enrollment and long-term finances** | The fall funding count and in-seat count serve different purposes. The winter count informs the FY28 funding estimate. Final FY26 unused spending authority and the exact cause of the $18,205.14 spending difference remain unverified. | “What could the forecast mean for staffing, courses, and student help? Which figures are ready to use?” Keep the detailed reconciliation with W04. [Finance evidence](../../open-follow-ups.md#w04). |
 
+[Three-year superintendent goal comparison and June 2026 improvement plan](../../../analysis/research/dcg-december-2026-proposed-workshop-packet.md#three-years-of-superintendent-goals).
+
 ### Proposed priorities for discussion
 
 | Focus | Why it belongs in the review | What staff could bring next |
