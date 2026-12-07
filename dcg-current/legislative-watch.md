@@ -25,6 +25,49 @@ The superintendent’s designee checks these sources weekly during session, mont
 
 Save the dated text and check which students, schools, programs or funds it affects. Ask the relevant district lead for a local impact check. Bring material changes to the Board through the superintendent. See the [January brief](upcoming-agendas/2027-january/policy-watch-brief.md) and [state and federal source check](../sources/education-policy/2026-12-07-january-source-check.md).
 
+## When to bring a change to the Board
+
+| What changed | What staff do | When the superintendent brings it |
+| --- | --- | --- |
+| **Watch.** A bill, draft standard, or advisory report appears. | Save the source, mark its status, and name who checks next. | At the next planned review if it matters to a goal. Ask for a specific next check. |
+| **Prepare options.** A revised proposal or committee action could change what schools teach, what services they offer, or what they spend. | Show what would change locally, who would be affected, and what it might cost. | At the next Board review. Bring options and name any decision needed. |
+| **Act by a date.** A comment window, final rule, or other official deadline calls for a timely response. | Confirm who can act, what is required or optional, and the last day to act. | Early enough to meet the deadline if Board direction or action is needed. Use the district’s meeting process for any formal action. |
+
+### Solo test · Iowa’s draft computer science, AI, and data science standards
+
+**Practice handoff using a real public source.** The November 2026 standards are drafts. Iowa’s public comment closes **December 23, 2026**. The review team considers comments before making recommendations to the State Board of Education. Adoption and school start dates are unverified. [Official notice](https://educate.iowa.gov/events/public-comment-computer-science-data-science-and-ai-standards) · [Saved draft and comparison](../analysis/research/iowa-draft-standards/README.md)
+
+1. **Teaching and Learning checks.** Before December 23, note whether district input is worth considering and tell the superintendent in time if Board direction is needed. By **January 22, 2027 (proposed)**, check for revised text, a review team recommendation, and any State Board action or start date. Use the saved comparison to pick sample skills and look for a course or unit guide and a learning check for each one. Mark gaps in evidence as unverified. Note possible staff training needs.
+2. **The superintendent reports.** At the **January 25, 2027 proposed review**, bring the latest status and what it could mean for **SU-01** Roadmap learning work and future curriculum plans. If the draft still stands and no earlier action is needed, ask whether to keep watching or request a short plan for staff training and classroom readiness. If a final decision posts, bring the official text, dates and local effects. [January Board brief](upcoming-agendas/2027-january/policy-watch-brief.md)
+3. **The secretary records.** In this practice case, the January refresh finds no adoption record. The sample read-back is “Draft standards. Teaching and Learning will check for the state decision and bring the source, start date if set, and any changes for schools to the superintendent. The superintendent will report at the next proposed review. Confirm the date when the agenda is set.” For live use, record the actual direction, owner, return date and evidence to bring. Link any formal action to the minutes. Add an assignment to [Open follow-ups](open-follow-ups.md#record-the-boards-response) only when it has been recorded through the district’s process.
+
+**Practice result.** Check the comment deadline before January. At the proposed January review, keep the draft on watch and carry the next state decision forward. Close the draft watch when staff save the final state disposition and record the local next step. If implementation work is needed, give it its own owner and date. The sample read-back is a rehearsal record. No tracker row or goal was changed.
+
+### Solo test · Iowa school funding proposal
+
+**Fictional example · Prepare options.** In this rehearsal, a state committee advances a funding proposal. The proposal, counts, amounts and Board discussion below are invented. This example supports [SU-03 · Plan for enrollment and long-term finances](goals-and-progress.md). The source for the exercise is the fictional committee proposal modeled below. Its two funding amounts are planning assumptions.
+
+**Business Office brings two cases.** Both use 3,400 funded students, a balanced $50 million starting budget, and $900,000 in added costs to keep current services. The cases change only the assumed new funding per student.
+
+| Practice budget case | Added funding | Year-end result if services stay the same | Service choices to review |
+| --- | --- | --- | --- |
+| A · $200 more per student | $680,000 | $220,000 short | Test whether delaying $120,000 in planned purchases and holding a $100,000 vacant position could close the gap. Show who would cover the work and any effects on course seats or student support. |
+| B · $300 more per student | $1,020,000 | $120,000 left | Keep current staffing, course seats, and student support in the draft. Show how much would remain for unexpected costs. |
+
+**Superintendent asks for direction.** At the proposed January 25 review if ready, or February 22 otherwise, ask whether to use Case A as the working plan and keep Case B ready if funding comes in higher. Ask staff to check the service effects before recommending any budget action. In live use, Business Office would verify the bill version, funding formula, local estimate and effective date against official records. See [W04 for the live review timing](open-follow-ups.md#w04).
+
+**Secretary’s fictional read-back.** “Use Case A for planning and keep Case B for comparison. Business Office will bring the latest bill status, updated dollar estimate, and effects on staffing, course seats, and student support through the superintendent. In this rehearsal, January figures were ready, and the next proposed review is February 22. Any budget action will be recorded separately.” Keep the funding watch open while the bill is pending. Close it when staff save the final funding or bill disposition and reconcile the local forecast. Link minutes separately if the Board takes budget action.
+
+### Solo test · A report due before the next Board meeting
+
+**Fictional example · Act by a date.** A made-up Iowa rule posted February 1, 2027 calls for a districtwide count of students assigned reading support and how many started it. The practice filing is due **February 12 at 5 p.m. Central**, before the [proposed February 22 regular meeting](upcoming-agendas/2027-february/2027-02-22.md). All rule details, dates and records in this rehearsal are invented.
+
+1. **February 2 · Verify the rule and the filing.** The superintendent’s designee checks the final text, when it applies, who must file, the deadline, how to file, and who must sign. Teaching and Learning checks the reporting period, which students count and which records support the group totals.
+2. **February 10 · File through the superintendent.** In this rehearsal, the rule allows superintendent certification. Teaching and Learning prepares the report. The superintendent checks it, certifies it under the assumed authority, and files it. If the rule required Board approval, the superintendent would notify the Board president and secretary right away so they could arrange a properly posted meeting before the deadline. If timing remained tight, staff would check whether the agency offers a written extension and use the original deadline until an extension is confirmed.
+3. **February 11 · Record completion.** The secretary records the source and deadline, Teaching and Learning as the preparer, the superintendent as the filer, and the February 10 filing date. The secretary closes the practice entry on February 11 after checking the fictional acceptance receipt against the filed report. If only a submission receipt came back and acceptance was required, the entry would stay open with an owner and a date to check again. The superintendent can report the closeout at the proposed February 22 meeting.
+
+**Practice result.** The filing was completed before the deadline. The rehearsal records no Board vote. It adds no live assignment and changes no approved goal or tracker status.
+
 ## Start the watch list
 
 The following connections are for review. No row establishes a new district duty or Board decision.
