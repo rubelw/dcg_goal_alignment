@@ -2,6 +2,8 @@
 
 **Independent public-record review · December 7, 2026.** Use these figures for discussion if goal review is posted. The values describe historical district results. Approved goals, proposed review dates, and tracker statuses stay as recorded.
 
+[Check the numbers across Iowa’s public reports](iowa-reporting-consistency-check.md).
+
 ## What improved and what declined
 
 Each cell shows the percent and the count behind it. Changes are in percentage points and use the counts before rounding. Lower chronic absence is better.

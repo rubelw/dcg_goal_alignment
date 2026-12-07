@@ -26,6 +26,10 @@
 
 **Proposed June 2027 checkpoints.** Ask the superintendent and secretary to confirm under W01 which May 2029 targets still apply. Under W02, ask Teaching and Learning, through the superintendent, to bring a proposed June 2027 checkpoint for each confirmed target. Show the starting number and date, latest comparable result and date, and next check date. Flag any missing or noncomparable result.
 
+**Who was counted in the state results?** Iowa shows two views of the same test year. In 2025 ELA, **2,078 of 2,433 (85.41%)** met the mark in the Accountability View. The broader In Depth View shows **2,100 of 2,507 (83.77%)**. More students met the mark in the broader view, but the rate was lower because more students counted. Iowa’s participation report shows **2,508 assessed**, one more than the In Depth proficiency count. The public reports leave the reason unclear. The grade 5 science rate also swung across the three years. Each spring tested a different group of fifth graders, so the swing tells us where to look more closely.
+
+**Proposed W02 discussion question.** “Can you show how many students were eligible, how many tested, how many had a score that counted, and why those counts differ?” [W02 · Results](../../open-follow-ups.md#w02) · [Three-year consistency check](iowa-reporting-consistency-check.md). The May 2026 goal result remains **unverified**.
+
 ## Secretary’s read-back · Choose the version that fits
 
 **If goal review is posted for discussion**
