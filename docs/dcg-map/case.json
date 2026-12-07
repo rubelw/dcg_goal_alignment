@@ -3044,6 +3044,201 @@
       "label": "records decisions for"
     },
     {
+      "start": "board",
+      "end": "president",
+      "label": "provides direction and review questions to"
+    },
+    {
+      "start": "superintendent",
+      "end": "president",
+      "label": "plans agenda and brings draft packet to"
+    },
+    {
+      "start": "president",
+      "end": "secretary",
+      "label": "passes agenda order and follow-up read-back to"
+    },
+    {
+      "start": "board",
+      "end": "secretary",
+      "label": "supplies decisions and requests for"
+    },
+    {
+      "start": "secretary",
+      "end": "superintendent",
+      "label": "shares recorded decisions and return dates with"
+    },
+    {
+      "start": "administrator",
+      "end": "superintendent",
+      "label": "returns district results and open requests to"
+    },
+    {
+      "start": "teaching",
+      "end": "superintendent",
+      "label": "reports curriculum checks and group findings to"
+    },
+    {
+      "start": "services",
+      "end": "superintendent",
+      "label": "reports access, support starts and barriers to"
+    },
+    {
+      "start": "hr",
+      "end": "superintendent",
+      "label": "reports group staffing, vacancies and retention to"
+    },
+    {
+      "start": "communications",
+      "end": "superintendent",
+      "label": "reports family feedback and response counts to"
+    },
+    {
+      "start": "communications",
+      "end": "families",
+      "label": "shares public updates and ways to respond with"
+    },
+    {
+      "start": "operations",
+      "end": "superintendent",
+      "label": "reports project schedule, cost and service effects to"
+    },
+    {
+      "start": "finance",
+      "end": "superintendent",
+      "label": "reports forecasts, budget options and service effects to"
+    },
+    {
+      "start": "career",
+      "end": "high",
+      "label": "brings work-based learning requests, placements and gaps to"
+    },
+    {
+      "start": "counseling",
+      "end": "high",
+      "label": "brings course requests, placements and access gaps to"
+    },
+    {
+      "start": "technology",
+      "end": "teaching",
+      "label": "shares tool access, safeguards and pilot evidence with"
+    },
+    {
+      "start": "support",
+      "end": "teachers",
+      "label": "shares group intervention results and barriers with"
+    },
+    {
+      "start": "students",
+      "end": "teachers",
+      "label": "provide learning evidence through class work to"
+    },
+    {
+      "start": "teachers",
+      "end": "evaluator",
+      "label": "shares agreed individual evidence privately with"
+    },
+    {
+      "start": "solo",
+      "end": "evaluator",
+      "label": "shares agreed individual evidence privately with"
+    },
+    {
+      "start": "teaching",
+      "end": "elementary",
+      "label": "shares common tasks and scoring support with"
+    },
+    {
+      "start": "services",
+      "end": "elementary",
+      "label": "shares student support plans with"
+    },
+    {
+      "start": "operations",
+      "end": "elementary",
+      "label": "shares school-day impacts and readiness dates with"
+    },
+    {
+      "start": "elementary",
+      "end": "evaluator",
+      "label": "shares agreed individual evidence privately with"
+    },
+    {
+      "start": "teaching",
+      "end": "middle",
+      "label": "shares common tasks and scoring support with"
+    },
+    {
+      "start": "services",
+      "end": "middle",
+      "label": "shares student support plans with"
+    },
+    {
+      "start": "operations",
+      "end": "middle",
+      "label": "shares school-day impacts and readiness dates with"
+    },
+    {
+      "start": "middle",
+      "end": "evaluator",
+      "label": "shares agreed individual evidence privately with"
+    },
+    {
+      "start": "teaching",
+      "end": "high",
+      "label": "shares common tasks and scoring support with"
+    },
+    {
+      "start": "services",
+      "end": "high",
+      "label": "shares student support plans with"
+    },
+    {
+      "start": "operations",
+      "end": "high",
+      "label": "shares school-day impacts and readiness dates with"
+    },
+    {
+      "start": "high",
+      "end": "evaluator",
+      "label": "shares agreed individual evidence privately with"
+    },
+    {
+      "start": "administrator",
+      "end": "evaluator",
+      "label": "shares agreed individual evidence privately with"
+    },
+    {
+      "start": "grimes",
+      "end": "operations",
+      "label": "public plans inform district growth and access checks"
+    },
+    {
+      "start": "operations",
+      "end": "grimes",
+      "label": "can share school access and capacity needs through public processes"
+    },
+    {
+      "start": "dallas-center",
+      "end": "operations",
+      "label": "public plans inform district growth and access checks"
+    },
+    {
+      "start": "operations",
+      "end": "dallas-center",
+      "label": "can share school access and capacity needs through public processes"
+    },
+    {
+      "start": "county",
+      "end": "operations",
+      "label": "public plans inform district growth and access checks"
+    },
+    {
+      "start": "operations",
+      "end": "county",
+      "label": "can share school access and capacity needs through public processes"
+    },
+    {
       "start": "grimes",
       "end": "partners",
       "label": "offers context within its own authority"
