@@ -52,6 +52,8 @@ If the Board wants to see how it uses meeting time, the secretary can note minut
 
 [Superintendent review steps](../dcg-board-handbook.md#how-to-review-the-superintendent) · [Board self-check practice](board-learning-check.md#shared-board-goal-and-january-self-check).
 
+[Continue to the fictional March 3 partial-evidence rehearsal](#march-3-partial-evidence-rehearsal).
+
 ### Record the goal version and evidence
 
 Use this companion row on the same scorecard when a target changes or the Board needs to see what will settle the result. Keep the original goal in the tracker. The Board sees district or school group results as appropriate. Keep individual records in the district’s approved system.
@@ -124,6 +126,26 @@ Use this staff sheet with a missed check or a proposed change. Give the Board th
 | **237 of 300** met the reading mark, up from **231 of 300** in January. | Keep earlier small-group practice. Check who can attend and how much practice took place. | Review the June 16 result against **246 of 300**. Decide whether to keep or change support. |
 
 [See the original reading checks](tutorial-practice-records.md#reading--demo-read-01) · [Continuous improvement toolkit for schools and districts](https://ies.ed.gov/use-work/resource-library/resource/other-resource/continuous-improvement-education-toolkit-schools-and-districts)
+
+### March 3 partial-evidence rehearsal
+
+**Fictional practice · DEMO-READ-01 · March 3, 2028.** Use the [January handoff](../../examples/board-calendar/annual-cycle-tracker.md#new-member-handoff--fictional-reading). The district reading counts come from the worked example. The session counts, added evidence request, proposed return date, and dialogue below are made up for this rehearsal.
+
+| What the superintendent brings | What the Board can say |
+| --- | --- |
+| **Learning.** On the comparable district check, **237 of 300** met the mark, up six from January and equal to the March checkpoint. | The checkpoint was met. Keep the June 16 target of **246 of 300**. The result alone leaves the cause of the gain unclear. |
+| **Help delivered.** The principal’s practice log shows **18 of 20** planned sessions took place at the earlier time. Two were canceled. | The logs show how often staff provided help. They leave open how many eligible students could attend. |
+| **Access and student groups.** Staff checked two school schedules and found no canceled core reading lessons there. The other schedules, the count of eligible students who received help, effects on other support, and comparable group results are still due. | Keep the access question open. Staff check remaining schedules and bring the group results that can be shared. Mark missing evidence and figures withheld for privacy. |
+
+**Superintendent’s recommendation.** Keep the earlier practice where staff can protect core instruction and other help. Ask principals to check access and fix the scheduling conflicts. Bring the rest of the evidence before deciding whether to expand the change.
+
+**Board decision in this practice discussion.** The Board agrees to keep the current reading plan and June target, and asks the superintendent to return with the missing evidence. The practice item records shared feedback. No vote or goal change is recorded.
+
+**Secretary’s read-back.** “We received the district reading result and the session log under DEMO-READ-01. The March checkpoint was met and the June target stays at 246 of 300. The follow-up stays open for access, effects on other help, and student group results. The superintendent brings the remaining evidence on April 14, proposed for this rehearsal. I’ll record what comes back and keep any gaps open.”
+
+| Practice tracker item | What came back | What is still due | Owner and next report | Status |
+| --- | --- | --- | --- | --- |
+| DEMO-READ-01 · January evidence handoff | March 3 district result, 237 of 300. Practice log, 18 of 20 sessions held. | Eligibility and participation counts, remaining schedule checks, effects on other support, and comparable group results that can be shared. | Superintendent, with principals and the data lead · April 14, 2028, proposed for practice. | **Open · partial evidence.** |
 
 ### Filled staff sheet for science makeup time
 
