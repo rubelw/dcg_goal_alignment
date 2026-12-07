@@ -12,6 +12,10 @@
 
 **Discussion or action.** Use discussion to ask for evidence, a reporting format, and proposed return dates. If the Board wants to change an approved goal or adopt a new target, record the proposal for properly posted action. When the agenda posts, mark each matching item as discussion or action using its posted wording. After the meeting, use the minutes to verify any motion and vote. [November approval record](../../goals-and-progress.md) · [Facilitator agenda](facilitator-agenda.md).
 
+**May 2026 annual academic goal · prior cycle.** Each grade 4–11 was to increase the percentage proficient on both the English language arts (ELA) and math subtests of the Iowa Statewide Assessment of Student Progress (ISASP), using cohort data. The plan gives no minimum increase.
+
+**May 2029 long-term academic target.** The plan calls for 100% of students in grades 3–11 to demonstrate proficiency on each ISASP test. [June 23 goal table and source PDF](../../../analysis/research/dcg-december-2026-proposed-workshop-packet.md#four-board-approved-may-2029-targets).
+
 **Proposed June 2027 checkpoints.** Ask the superintendent and secretary to confirm under W01 which May 2029 targets still apply. Under W02, ask Teaching and Learning, through the superintendent, to bring a proposed June 2027 checkpoint for each confirmed target. Show the starting number and date, latest comparable result and date, and next check date. Flag any missing or noncomparable result.
 
 ## Secretary’s read-back · Choose the version that fits
