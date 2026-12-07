@@ -12,7 +12,7 @@
 
 | Follow-up and missing evidence | Owner | Proposed Board check | Local result and dated source |
 | --- | --- | --- | --- |
-| **W02 · Math.** Comparable school and grade results, who counts, proficiency and growth, what staff will try, and the next check. | Teaching and Learning lead with Student Services | January 25, 2027 | |
+| **W02 · Math.** Comparable school and grade results, who counts, proficiency and growth, what staff will try, and the next check. [Blank math report](w02-math-report.md) | Teaching and Learning lead with Student Services | January 25, 2027 | |
 | **W02 · Work-based learning.** Who qualifies, how participation is counted, and the latest requests, placements, unmet requests, and known barriers. | Teaching and Learning lead with career education | January 25, 2027 | |
 | **W02 · Other learning and readiness evidence.** Comparable group results and unit-check coverage for high school teams and teachers who teach a course alone. Bring expected and actual counts and what changed in teaching. Check the status of the Portrait of a Graduate and available readiness evidence. | Teaching and Learning lead with career education for readiness | January 25, 2027 | |
 | **W08 · Attendance and access to help.** Current group attendance and known barriers. Separately bring dated help assignments, the count with a full ten-school-day window, and how many started within that time. | Student Services lead | January 25, 2027 | |
