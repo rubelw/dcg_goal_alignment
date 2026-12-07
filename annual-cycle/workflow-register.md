@@ -92,6 +92,12 @@ The step headings and **Next** rows feed the [overview](../docs/dcg-map/workflow
 | Output | Year-end decision and next owner, date, and evidence. [June packet](../analysis/examples/board-calendar/06-june/README.md) · [Small-district example](../examples/new-district-starter/solo-small-district-cycle.md) |
 | Next | WF-01 · Start the next cycle<br>WF-07 · Carry an open task |
 
+## Read the People and partners arrows
+
+School and district teams pass group results, service effects, and open questions to the superintendent. The superintendent brings the district report and requests to the Board. The secretary gives the superintendent the recorded decision and return dates. Individual review evidence goes through the designated evaluator. [District staff roles](../analysis/guides/2027-28-start/district-staff-roles.md) · [Secretary guide](../analysis/guides/2027-28-start/board-secretary.md)
+
+City and county plans can inform school access, enrollment, and facilities planning. District staff can share school needs through public processes. Each organization keeps its own authority. The arrows describe potential input and public evidence. [Cross-organization review](../analysis/workflow/04_cross_organization_alignment/README.md)
+
 ## Walk both routes side by side
 
 The overview shows the workflow IDs. The detailed map uses those same IDs and links to the case records. At each stop, check who acts, what they bring, who decides, and where the result goes.

@@ -75,6 +75,23 @@ class DCGMapTest(TestCase):
         self.assertIn(("data", "WF-05"), links)
         self.assertNotIn(("data", "board"), links)
 
+    def test_people_and_partners_roles_have_inputs_and_outputs(self):
+        case = graph.build_case()
+        roles = {id for id, node in case.nodes.items() if node["lane"] == "roles"}
+        links = {(edge["start"], edge["end"]) for edge in case.edges
+                 if {edge["start"], edge["end"]} <= roles}
+        self.assertEqual({start for start, _ in links}, roles)
+        self.assertEqual({end for _, end in links}, roles)
+        for route in (
+            ("finance", "superintendent", "board", "secretary", "superintendent"),
+            ("technology", "teaching", "high", "teachers", "evaluator"),
+            ("career", "high", "superintendent"),
+            ("counseling", "high", "superintendent"),
+            ("county", "operations", "superintendent"),
+        ):
+            for edge in zip(route, route[1:]):
+                self.assertIn(edge, links)
+
     def test_preview_shows_the_board_and_its_decision(self):
         preview = graph.outputs(graph.build_case())["preview.dot"]
         self.assertIn('id="node-board", label="School Board"', preview)

@@ -147,6 +147,39 @@ def add_roles(case):
     case.edge("president", "leads meetings for", "board")
     case.edge("secretary", "records decisions for", "board")
 
+    for start, label, end in (
+        ("board", "provides direction and review questions to", "president"),
+        ("superintendent", "plans agenda and brings draft packet to", "president"),
+        ("president", "passes agenda order and follow-up read-back to", "secretary"),
+        ("board", "supplies decisions and requests for", "secretary"),
+        ("secretary", "shares recorded decisions and return dates with", "superintendent"),
+        ("administrator", "returns district results and open requests to", "superintendent"),
+        ("teaching", "reports curriculum checks and group findings to", "superintendent"),
+        ("services", "reports access, support starts and barriers to", "superintendent"),
+        ("hr", "reports group staffing, vacancies and retention to", "superintendent"),
+        ("communications", "reports family feedback and response counts to", "superintendent"),
+        ("communications", "shares public updates and ways to respond with", "families"),
+        ("operations", "reports project schedule, cost and service effects to", "superintendent"),
+        ("finance", "reports forecasts, budget options and service effects to", "superintendent"),
+        ("career", "brings work-based learning requests, placements and gaps to", "high"),
+        ("counseling", "brings course requests, placements and access gaps to", "high"),
+        ("technology", "shares tool access, safeguards and pilot evidence with", "teaching"),
+        ("support", "shares group intervention results and barriers with", "teachers"),
+        ("students", "provide learning evidence through class work to", "teachers"),
+        ("teachers", "shares agreed individual evidence privately with", "evaluator"),
+        ("solo", "shares agreed individual evidence privately with", "evaluator"),
+    ):
+        case.edge(start, label, end)
+    for principal in ("elementary", "middle", "high"):
+        case.edge("teaching", "shares common tasks and scoring support with", principal)
+        case.edge("services", "shares student support plans with", principal)
+        case.edge("operations", "shares school-day impacts and readiness dates with", principal)
+        case.edge(principal, "shares agreed individual evidence privately with", "evaluator")
+    case.edge("administrator", "shares agreed individual evidence privately with", "evaluator")
+    for partner in ("grimes", "dallas-center", "county"):
+        case.edge(partner, "public plans inform district growth and access checks", "operations")
+        case.edge("operations", "can share school access and capacity needs through public processes", partner)
+
 
 def add_public(case):
     case.node("vision", "DCG vision and Strategic Roadmap", "public", "Plan", GOALS,
