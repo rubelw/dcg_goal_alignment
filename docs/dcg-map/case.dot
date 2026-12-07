@@ -275,6 +275,13 @@ edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, a
 "high" -> "teachers" [label="sets school goals and supports", constraint=true];
 "teachers" -> "high" [label="shares group classroom results with", constraint=true];
 "high" -> "superintendent" [label="shares group school results with", constraint=true];
+"elementary" -> "data" [label="provides group counts and missing-score information to", constraint=true];
+"middle" -> "data" [label="provides group counts and missing-score information to", constraint=true];
+"high" -> "data" [label="provides group counts and missing-score information to", constraint=true];
+"services" -> "data" [label="provides attendance and support counts to", constraint=true];
+"data" -> "administrator" [label="coordinates definitions and reporting dates with", constraint=true];
+"data" -> "teaching" [label="provides checked starting numbers and progress summaries to", constraint=true];
+"data" -> "superintendent" [label="provides verified group evidence and flags gaps for", constraint=true];
 "high" -> "solo" [label="sets school goals and arranges scoring support for", constraint=true];
 "solo" -> "high" [label="shares group classroom results with", constraint=true];
 "teachers" -> "students" [label="checks learning with", constraint=true];
@@ -807,6 +814,8 @@ edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, a
 "WF-07" -> "MC-R-01-A" [label="See the closed makeup check", constraint=true];
 "WF-08" -> "MC-R-01-C" [label="See the open fall pilot", constraint=true];
 "MC-R-01-C" -> "WF-02" [label="check the proposed measure", constraint=true];
+"data" -> "WF-02" [label="checks starting numbers and counting rules", constraint=true];
+"data" -> "WF-05" [label="provides verified results and missing counts", constraint=true];
 "WF-03" -> "approval" [label="See DCG’s recorded approval", constraint=true];
 "WF-05" -> "finance-score" [label="See the SU-03 evidence check", constraint=true];
 "WF-06" -> "evaluator" [label="See designated evaluator", constraint=true];

@@ -63,6 +63,18 @@ class DCGMapTest(TestCase):
         self.assertIn('"high" -> "solo" [label="sets school goals and arranges scoring support for"', view)
         self.assertIn('"solo" -> "high" [label="shares group classroom results with"', view)
 
+    def test_data_lead_receives_counts_and_hands_off_checked_evidence(self):
+        case = graph.build_case()
+        view = graph.dot(case, {id for id, node in case.nodes.items() if node["lane"] == "roles"})
+        for provider in ("elementary", "middle", "high", "services"):
+            self.assertIn(f'"{provider}" -> "data"', view)
+        for recipient in ("administrator", "teaching", "superintendent"):
+            self.assertIn(f'"data" -> "{recipient}"', view)
+        links = {(edge["start"], edge["end"]) for edge in case.edges}
+        self.assertIn(("data", "WF-02"), links)
+        self.assertIn(("data", "WF-05"), links)
+        self.assertNotIn(("data", "board"), links)
+
     def test_preview_shows_the_board_and_its_decision(self):
         preview = graph.outputs(graph.build_case())["preview.dot"]
         self.assertIn('id="node-board", label="School Board"', preview)

@@ -122,6 +122,12 @@ def add_roles(case):
         case.edge(child, "sets school goals and supports", "teachers")
         case.edge("teachers", "shares group classroom results with", child)
         case.edge(child, "shares group school results with", "superintendent")
+    for principal in ("elementary", "middle", "high"):
+        case.edge(principal, "provides group counts and missing-score information to", "data")
+    case.edge("services", "provides attendance and support counts to", "data")
+    case.edge("data", "coordinates definitions and reporting dates with", "administrator")
+    case.edge("data", "provides checked starting numbers and progress summaries to", "teaching")
+    case.edge("data", "provides verified group evidence and flags gaps for", "superintendent")
     case.edge("high", "sets school goals and arranges scoring support for", "solo")
     case.edge("solo", "shares group classroom results with", "high")
     case.edge("teachers", "checks learning with", "students")
@@ -511,6 +517,8 @@ def add_workflow(case):
     case.edge("WF-08", "See the open fall pilot", "MC-R-01-C")
     case.edge("MC-R-01-C", "check the proposed measure", "WF-02")
     for step, record, label in (
+        ("data", "WF-02", "checks starting numbers and counting rules"),
+        ("data", "WF-05", "provides verified results and missing counts"),
         ("WF-03", "approval", "See DCG’s recorded approval"),
         ("WF-05", "finance-score", "See the SU-03 evidence check"),
         ("WF-06", "evaluator", "See designated evaluator"),
