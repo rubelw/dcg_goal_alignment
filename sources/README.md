@@ -1,5 +1,7 @@
 # Public sources
 
+[Saved Iowa School Performance Profiles · DCG 2024 and 2025 and Iowa 2025](iowa-school-performance/README.md).
+
 [Open saved Iowa statutes and rules](iowa-law/README.md).
 
 Use these links to check what Dallas Center–Grimes published. An agenda shows what was planned. The minutes show what the Board recorded. Find the goal or result in the named attachment or report.

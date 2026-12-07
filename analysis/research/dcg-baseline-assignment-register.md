@@ -1,6 +1,6 @@
 # DCG baseline and evidence assignments
 
-The verified values below come from the existing [Iowa baseline](dcg-state-data-baseline.md) and [state metrics inventory](dcg-state-metric-inventory.md). The deadlines and owners are proposed. For an actual cycle, assign named owners and convert the checkpoints to dates when agreeing on the July calendar.
+The verified values below come from the existing [Iowa baseline](dcg-state-data-baseline.md) and [state metrics inventory](dcg-state-metric-inventory.md). The deadlines and owners are proposed. For an actual cycle, assign named owners and convert the checkpoints to dates when agreeing on the July calendar. [Use the saved report comparisons](dcg-iowa-performance-profile-audit.md) to check a figure’s scope before using it.
 
 | Measure | Verified value and period | Source | Owner and proposed checkpoint |
 |---|---|---|---|
@@ -12,12 +12,12 @@ The verified values below come from the existing [Iowa baseline](dcg-state-data-
 | Graduate employment intentions | Class of 2026: 23/229 reported plans for employment | [Intentions workbook](https://educate.iowa.gov/media/13577/download), row 85 | Counseling, May readiness review. Intentions are separate from verified placements. |
 | Teacher vacancies | 2025–26 report: 0.75% (2/265), with fall 2024 employment denominator | [Vacancy workbook](https://educate.iowa.gov/media/12743/download), row 84 | HR, August workforce review. Vacancy and retention are distinct. |
 | CTE participation and concentration | Open | Authorized district CTE and Perkins extracts | CTE lead, October workshop. Supply unique students, pathway, cohort and denominator. |
-| Work-based learning | Open | State profile and Perkins 5S3 extracts | CTE lead, January interim review. Provide separate eligible-graduate and concentrator counts as applicable. |
+| Work-based learning | 2025 profile: 6.60% (14/212), 2024–25 seniors. Current local and Perkins cohorts remain open. | [Saved profile audit](dcg-iowa-performance-profile-audit.md#what-changed-in-the-two-profiles) and applicable Perkins extracts | CTE lead, January interim review. Provide separate eligible-graduate and concentrator counts as applicable. |
 | Observed employment or combined placement | Open | Authorized aggregate longitudinal and Perkins 3S1 records | CTE lead, May SIAC evidence review. Specify time window, eligible cohort and unresolved records. |
 | Postsecondary persistence | Open | Iowa Postsecondary Readiness Reports | Counseling, May SIAC evidence review. Capture school, graduating class and follow-up period. |
 | Students earning at least one industry-recognized credential | Open. The draft proposes growth over the prior year. | District reporting to Iowa Department of Education. [Draft review](2026-27-dcg-improvement-and-readiness-draft-review.md) | Career and Technical Education lead and data lead, May readiness review. Confirm unique earners, prior-year count and coverage. |
 | Industry visits and SchooLinks use | Open. The draft proposes at least one visit per career and technical education teacher and 100% use by grade 6–12 teachers by May 2027. | Staff visit logs and teacher surveys. [Draft review](2026-27-dcg-improvement-and-readiness-draft-review.md) | Career and Technical Education lead and Counseling, May readiness review. Confirm eligible staff, counts and survey nonresponse. |
-| Staff retention | Open | District HR cohort and state profile | HR, August workforce review. Define return to DCG and eligible staff. The Iowa comparators in the inventory remain context. |
+| Staff retention | 2025 profile: 89.6% (242/270) full-time licensed staff from 2023–24 to 2024–25. Fall 2026 local cohort remains open. | [Saved profile audit](dcg-iowa-performance-profile-audit.md#what-changed-in-the-two-profiles) and district HR cohort | HR, August workforce review. Define return to DCG and eligible staff. Keep teacher-only and all licensed staff counts distinct. |
 | Inquiry and independent reasoning | Open | Local rubric, paired tasks and participation records | Teaching and Learning, January calibration review. Report participation and missing results separately. |
 | School levy, funding and reserves | Open | Certified levy components, financial reports and district policy | Business office, November finance review. Record legal authority, audited year and revenue restrictions. |
 

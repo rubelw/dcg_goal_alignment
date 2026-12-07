@@ -55,6 +55,10 @@ def build(out):
     tracker = [tracker_dir / "index.html", tracker_dir / "tracker.js"]
     assets = [ROOT / "reference/iowa-standards-for-school-leaders.pdf", ROOT / "sources/dcg/board_meetings/public_packets/2026-05-18/regular meeting/Regular Meeting agenda 20260518.pdf", *diagram_files, assistant, ROOT / "scripts/update_follow_up_views.py", *simulation_files, *curriculum_maps, *tracker]
     assets.extend(sorted((ROOT / "sources/iowa-law").glob("*.pdf")))
+    profile_dir = ROOT / "sources/iowa-school-performance"
+    docs.append(profile_dir / "README.md")
+    assets.extend(sorted(profile_dir.glob("*.json")))
+    assets.extend(sorted(profile_dir.glob("*.pdf")))
     assets.extend([
         ROOT / "sources/iowa-draft-standards/2026-11-computer-science-ai-data-science-draft.pdf",
         ROOT / "analysis/research/iowa-draft-standards/inventory.csv",

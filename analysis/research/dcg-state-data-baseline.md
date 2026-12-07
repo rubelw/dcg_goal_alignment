@@ -1,5 +1,7 @@
 # DCG baseline from Iowa state data
 
+[See the saved 2024–25 profile comparison and how to use it](dcg-iowa-performance-profile-audit.md).
+
 **Checked November 27, 2026.** District 1576. The table uses the latest district releases located in the state sources reviewed. The assessment aggregates below are calculated from Iowa's published grade counts.
 
 | Measure | DCG baseline | Source and definition |
