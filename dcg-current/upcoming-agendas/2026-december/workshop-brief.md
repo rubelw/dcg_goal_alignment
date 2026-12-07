@@ -12,15 +12,17 @@
 
 **Discussion or action.** Use discussion to ask for evidence, a reporting format, and proposed return dates. If the Board wants to change an approved goal or adopt a new target, record the proposal for properly posted action. When the agenda posts, mark each matching item as discussion or action using its posted wording. After the meeting, use the minutes to verify any motion and vote. [November approval record](../../goals-and-progress.md) · [Facilitator agenda](facilitator-agenda.md).
 
+**Proposed June 2027 checkpoints.** Ask the superintendent and secretary to confirm under W01 which May 2029 targets still apply. Under W02, ask Teaching and Learning, through the superintendent, to bring a proposed June 2027 checkpoint for each confirmed target. Show the starting number and date, latest comparable result and date, and next check date. Flag any missing or noncomparable result.
+
 ## Secretary’s read-back · Choose the version that fits
 
 **If goal review is posted for discussion**
 
-> “I’ll record the evidence we heard under the existing follow-up IDs. For each item still open, I’ll read back who brings what from the list below. January 25 is proposed. For W04, Business Office brings the forecast and finance evidence January 25 if ready, otherwise February 22, both proposed. I’ll record any proposed goal change for a later posted action.”
+> “I’ll record the evidence we heard under the existing follow-up IDs. For each item still open, I’ll read back who brings what. For W01, the superintendent and I confirm which May 2029 targets still apply. For W02, Teaching and Learning brings a proposed June 2027 checkpoint for each confirmed target, with the starting number, latest comparable result, and next check. January 25 is proposed. For W04, Business Office brings the forecast and finance evidence January 25 if ready, otherwise February 22, both proposed. I’ll record any proposed goal change for a later posted action.”
 
 **If goal review is deferred**
 
-> “The goal review will carry forward. For the proposed January 25 review, I’ll use the owners and evidence requests below for SU-01 through SU-03 and the related follow-ups. W04 goes to January 25 if the Business Office report is ready, otherwise February 22, both proposed. I’ll confirm the agenda and dates before recording any Board direction.”
+> “The goal review will carry forward. For the proposed January 25 review, I’ll carry forward the owners and evidence requests below. Under W01, the superintendent and I confirm which May 2029 targets still apply. Under W02, Teaching and Learning brings proposed June 2027 checkpoints for those targets, with the starting numbers, latest comparable results, and next checks. W04 goes to January 25 if the Business Office report is ready, otherwise February 22, both proposed. I’ll confirm the agenda and dates before recording any Board direction.”
 
 ### Owners and evidence for either read-back
 
