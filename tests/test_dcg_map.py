@@ -38,6 +38,26 @@ class DCGMapTest(TestCase):
         self.assertEqual(case.nodes["MC-R-01"]["status"], "Fictional")
         self.assertEqual(case.nodes["SU-03"]["status"], "Approved")
 
+    def test_reading_and_finance_handoff_arrows_link_to_work_records(self):
+        case = graph.build_case()
+        for start, end, suffix in (
+            ("board", "superintendent", "01-goal-card.md"),
+            ("superintendent", "elementary", "02-work-and-support.md"),
+            ("elementary", "teachers", "02-work-and-support.md"),
+            ("teachers", "elementary", "solo-small-district-cycle.md#one-scorecard--mc-r-01"),
+            ("elementary", "superintendent", "03-progress-report.md"),
+            ("superintendent", "board", "dcg-finance-scorecard.md"),
+            ("secretary", "superintendent", "solo-small-district-cycle.md#one-decision-and-follow-up-record--mc-r-01"),
+            ("finance", "superintendent", "open-follow-ups.md#w04"),
+            ("W04", "january", "2027-01-25.md"),
+            ("W04", "february", "2027-02-22.md"),
+            ("winter-secretary-handoff", "W04", "open-follow-ups.md#record-the-boards-response"),
+        ):
+            urls = [resource["url"] for edge in case.edges
+                    if (edge["start"], edge["end"]) == (start, end)
+                    for resource in edge.get("resources", ())]
+            self.assertTrue(any(url.endswith(suffix) for url in urls), (start, end, suffix))
+
     def test_tracks_public_goals_and_fictional_handoffs(self):
         case = graph.build_case()
         for id in ("SU-01", "SU-02", "SU-03"):

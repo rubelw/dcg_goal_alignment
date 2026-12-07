@@ -108,6 +108,10 @@ async function init() {
       if (shapes.get(other.id).classList.contains("excluded")) {
         append(line, "span", " · Outside this view. Select to show it.");
       }
+      for (const resource of edge.resources ?? []) {
+        append(line, "span", " · ");
+        append(line, "a", resource.label).href = resource.url;
+      }
       button.addEventListener("click", () => {
         if (shapes.get(other.id).classList.contains("excluded")) {
           byId("lane").value = "";

@@ -562,6 +562,52 @@ def add_workflow(case):
         case.edge(step, label, record)
 
 
+def add_handoff_records(case):
+    starter = Path("examples/new-district-starter")
+    reading = starter / "solo-small-district-cycle.md"
+    reading_score = ("Fictional MC-R-01 scorecard", reading, "one-scorecard--mc-r-01")
+    reading_tracker = ("Fictional MC-R-01 decision and tracker", reading, "one-decision-and-follow-up-record--mc-r-01")
+    work = ("Blank work and support plan", starter / "02-work-and-support.md", "")
+    progress = ("Blank progress report", starter / "03-progress-report.md", "")
+    decision = ("Blank decision and follow-up form", starter / "04-decision-and-follow-up.md", "")
+    finance_score = ("SU-03 finance scorecard", Path("analysis/research/dcg-finance-scorecard.md"), "")
+    w04 = ("W04 evidence, owner and dates", TRACKER, "w04")
+    response = ("Record the Board’s response", TRACKER, "record-the-boards-response")
+    records = {
+        ("board", "sets goals and checks progress", "superintendent"): (
+            ("Blank goal card", starter / "01-goal-card.md", ""), reading_tracker,
+            ("Approved superintendent goals", GOALS, "")),
+        ("superintendent", "reports district results and next steps to", "board"): (
+            progress, reading_score, finance_score),
+        ("secretary", "shares recorded decisions and return dates with", "superintendent"): (
+            decision, reading_tracker, response, w04),
+        ("data", "provides checked starting numbers and progress summaries to", "teaching"): (progress, reading_score),
+        ("data", "provides verified group evidence and flags gaps for", "superintendent"): (progress, reading_score),
+        ("finance", "reports forecasts, budget options and service effects to", "superintendent"): (
+            finance_score, w04),
+        ("winter-secretary-handoff", "update evidence, status and return date", "W04"): (response, w04),
+        ("W04", "proposed review if ready", "january"): (
+            w04, ("Proposed January agenda", CURRENT / "upcoming-agendas/2027-january/2027-01-25.md", "")),
+        ("W04", "proposed review if not ready in January", "february"): (
+            w04, ("Proposed February agenda", CURRENT / "upcoming-agendas/2027-february/2027-02-22.md", "")),
+    }
+    for principal in ("elementary", "middle", "high"):
+        reading_examples = (reading_score,) if principal == "elementary" else ()
+        records.update({
+            ("superintendent", "assigns work and support", principal): (work,),
+            (principal, "sets school goals and supports", "teachers"): (work,),
+            ("teachers", "shares group classroom results with", principal): (progress, *reading_examples),
+            (principal, "shares group school results with", "superintendent"): (progress, *reading_examples),
+        })
+    for edge in case.edges:
+        key = (edge["start"], edge["label"], edge["end"])
+        if key in records:
+            edge["resources"] = [dict(label=label, url=source(path, anchor))
+                                 for label, path, anchor in records.pop(key)]
+    if records:
+        raise ValueError(f"Missing handoff arrows: {', '.join(map(str, records))}")
+
+
 def build_case():
     case = Case()
     add_roles(case)
@@ -570,6 +616,7 @@ def build_case():
     add_practice(case)
     add_actions(case)
     add_workflow(case)
+    add_handoff_records(case)
     expected = {f"practice-W{n}" for n in range(12, 80)}
     if missing := expected - case.nodes.keys():
         raise ValueError(f"Missing practice follow-ups: {', '.join(sorted(missing))}")
