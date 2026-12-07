@@ -10,3 +10,5 @@
 | **Check federal notices and rules.** The July Title VI final rule took effect. The December notice lists withdrawn guidance. The August grant-rule proposal needs a new status check. | **SU-01** student support and **SU-03** grant planning. | Student Services and the policy lead identify any local materials that need review. Business Office checks the grant docket and awards. Bring the applicable text, dates and next steps by January 22. |
 
 **Board discussion.** Ask which item has a firm deadline, which needs options, and which can wait for better evidence. Ask the superintendent to bring the local impact and any decision needed. If evidence warrants a change to an approved goal, prepare it for a later posted action. The secretary records any actual direction, owner and return date in the [follow-up tracker](../../open-follow-ups.md). This draft records no assignments or changes to approved goals.
+
+[Try the three policy-watch rehearsals](../../legislative-watch.md#when-to-bring-a-change-to-the-board) to see when to watch, prepare options, or act by a deadline.
