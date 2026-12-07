@@ -1,5 +1,7 @@
 # Iowa results · One-page brief for the December workshop
 
+[Supporting evidence · DCG trends from spring 2023 to spring 2025](iowa-three-year-trends.md).
+
 **Proposed discussion aid · December 7, 2026.** Use this brief if the posted agenda includes goal review. The [saved Iowa profiles](../../../sources/iowa-school-performance/README.md) give the Board starting numbers for some measures. The [approved goals](../../goals-and-progress.md) and [open follow-ups](../../open-follow-ups.md) remain the working records.
 
 **Ask:** “Which number fits the result we want to check, and what should staff bring back?”

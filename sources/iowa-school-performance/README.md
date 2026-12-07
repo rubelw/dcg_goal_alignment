@@ -15,3 +15,15 @@ These are report-page snapshots. The school-level bulk export did not complete i
 [Saved technical guide](technical-guide.pdf) · [Official technical guide](https://www.iaschoolperformance.gov/ECP/Home/TechGuide) · [Saved download specifications](download-specifications.pdf) · [Official download specifications](https://www.iaschoolperformance.gov/ECP/Content/files/DatadownloadSpec.pdf)
 
 [Read the goal-setting audit and two-year comparison](../../analysis/research/dcg-iowa-performance-profile-audit.md)
+
+## State district workbooks
+
+The Iowa Department of Education workbooks below provide DCG district code **1576** and statewide district rows. The proficiency files give tested and proficient counts by grade and subject. The chronic absence files give K–8 and K–12 counts. These files are public aggregate releases, saved unchanged on December 7, 2026. The 2023 profile pages did not load during this check. Coverage for 2023 here comes from the workbooks. [Official state download index](https://educate.iowa.gov/pk-12/data/education-statistics).
+
+| School year | Proficiency by district and grade | Chronic absence by district |
+| --- | --- | --- |
+| 2022–23 | [Saved workbook](iowa-isasp-district-2023.xlsx) · [Iowa original](https://educate.iowa.gov/media/8748/download) | [Saved workbook](iowa-chronic-absence-district-2023.xlsx) · [Iowa original](https://educate.iowa.gov/media/11854/download) |
+| 2023–24 | [Saved workbook](iowa-isasp-district-2024.xlsx) · [Iowa original](https://educate.iowa.gov/media/10529/download) | [Saved workbook](iowa-chronic-absence-district-2024.xlsx) · [Iowa original](https://educate.iowa.gov/media/11855/download) |
+| 2024–25 | [Saved workbook](iowa-isasp-district-2025.xlsx) · [Iowa original](https://educate.iowa.gov/media/11701/download) | [Saved workbook](iowa-chronic-absence-district-2025.xlsx) · [Iowa original](https://educate.iowa.gov/media/11856/download) |
+
+[December workshop · What improved and what declined](../../dcg-current/upcoming-agendas/2026-december/iowa-three-year-trends.md)

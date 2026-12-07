@@ -73,6 +73,10 @@ Use these if the posted agenda includes goal review. The dates below are propose
 
 [W01 · Plan status](../../open-follow-ups.md#w01) · [W02 · Results](../../open-follow-ups.md#w02). Proposed review January 25, 2027.
 
+**Why the state numbers can look different.** Iowa shows two views of the same test year. In 2025 ELA, **2,078 of 2,433 (85.41%)** met the mark in the Accountability View. The broader In Depth View shows **2,100 of 2,507 (83.77%)**. More students met the mark in the broader view, but the rate was lower because more students counted. Iowa’s participation report shows **2,508 assessed**, one more than the In Depth proficiency count. The public reports leave the reason unclear. The grade 5 science rate also swung across the three years. Each spring tested a different group of fifth graders, so the swing tells us where to look more closely.
+
+**Another question families can ask under W02.** “Can you show how many students were eligible, how many tested, how many had a score that counted, and why those counts differ?” [W02 · Results](../../open-follow-ups.md#w02) · [Three-year consistency check](iowa-reporting-consistency-check.md). The May 2026 goal result remains **unverified**.
+
 ### SU-02 · High school addition and renovation
 
 - What dates and budget did the Board approve, and how does the project compare today? What is the next decision the Board needs to make?
