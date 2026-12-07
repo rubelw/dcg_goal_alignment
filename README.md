@@ -88,7 +88,7 @@ Check that the draft says the school missed the target by one student and shows 
 
 | I am a… | What I do |
 | --- | --- |
-| [School Board](roles/school-board.md) | Pick the district result and set the next report date. |
+| [School Board](roles/school-board.md) | Set district goals, adopt a budget that supports them, check student progress, and evaluate the superintendent. |
 | [Board secretary](analysis/guides/2027-28-start/board-secretary.md) | Get the packet ready, write down what the Board decides, and track who does what next. |
 | [Superintendent](roles/superintendent.md) | Set the district work, give principals support, and set check dates. |
 | [District staff](roles/district-staff.md) | Check who was counted. Explain what changed and what help schools need. |

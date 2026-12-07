@@ -37,6 +37,19 @@ The Board monitors district goals. The superintendent leads staff work and bring
 | Review progress | [Board scorecard](#one-page-board-scorecard). Add a [progress report](#3-progress-report) when more detail will help. |
 | Review the year and plan what comes next | [Year-end report and follow-up list](#4-year-end-report-and-follow-up-list). Add a decision sheet if a vote is planned. |
 
+### Four checks for a goal review
+
+Copy the checks beside the scorecard. Use the same goal ID in the scorecard, decision sheet, and any evidence the district uses in the superintendent review.
+
+| Check to complete | Filled practice · January 21, 2028 · DEMO-READ-01 |
+| --- | --- |
+| **Feedback and evaluation.** What does the result show? What did the superintendent lead, what support was available, and when will the Board check again? Use the agreed criteria for the formal review. | 231 of 300 met the mark, six short of 237 of 300. Ask the superintendent how staff will use the earlier practice time and what evidence will show whether it helped. Ask for the next report on March 3. Save the public result and shared feedback under DEMO-READ-01. Use the district’s approved process for individual review materials and formal judgments. |
+| **Money and staff time.** What will the response cost, what work could move or pause, and what would students gain or lose? Use the decision sheet if Board action is needed. | **Fictional planning assumption:** try moving two 20-minute blocks a week into the existing school-day support schedule, with no new paid hours or purchase in the trial. Principals check which activity moves and whether any students would lose other help. If staff cannot protect access within current resources, the superintendent brings options, costs, and effects for Board review. The January item is a discussion. |
+| **Student groups and access.** Who was eligible, tested, and missing? Which reportable groups improved or fell behind on the same measure? What will staff check next? | The practice record gives 300 tested and 231 meeting the mark. Eligible and missing counts and group trends are unverified. For March 3, ask the superintendent to bring comparable group results and access counts that can be shared. Check whether totals or earlier reports could reveal a small group’s result. Withhold figures as required and explain what staff will check next. |
+| **Board self-check.** Did we review the result, ask for evidence, and agree on an owner, evidence, and a return date? What should we do differently next time? | In the solo practice, the Board identifies the six-student gap, asks about participation and the learning result, and leaves the teaching plan with staff. The secretary reads back the superintendent, March 3, and the comparable district result and participation update. Keep the read-back habit and put the eligible and tested counts side by side at the next review. |
+
+[Superintendent review steps](../dcg-board-handbook.md#how-to-review-the-superintendent) · [Board self-check practice](board-learning-check.md#shared-board-goal-and-january-self-check).
+
 ### Record the goal version and evidence
 
 Use this companion row on the same scorecard when a target changes or the Board needs to see what will settle the result. Keep the original goal in the tracker. The Board sees district or school group results as appropriate. Keep individual records in the district’s approved system.
@@ -155,6 +168,7 @@ The sample public row leaves out the updated exact counts and the name of the af
 | --- | --- |
 | Meeting, item, goal ID and requested action | September 17, 2027 · Item 4 · DEMO-READ-01. Consider the annual reading goal and ask for progress and participation reports. |
 | Staff recommendation, other choices and student or resource effects | Approve the goal and protect school-day reading time. The Board could ask for more evidence before acting. Check school schedules for access and report any staffing or cost concern. The example gives no cost estimate. |
+| Budget and staff time. What will this cost? What could stop, move, or wait? What would students gain or lose? | For the September decision, ask the superintendent to identify the time and costs needed to protect school-day reading help. If access or costs change after the missed January check, use the fictional scheduling trial above to compare options. Bring any change that needs Board approval back on a posted action item. |
 | Proposed motion to review before the meeting | **New fictional draft wording:** “Move to approve the third-grade reading goal of 246 of 300 tested students by June 16, 2028, and request progress and participation reports from the superintendent.” |
 | After the meeting, record the decision reference, vote, owner and next date | The existing fictional item 4 records approval **7–0**. It gives no exact adopted motion or individual votes. The superintendent owns the January 21 progress report. |
 
