@@ -4,6 +4,8 @@
 
 **Leave with three things.** Name what staff should report, who brings missing evidence and when, and what needs a later Board decision. Use the saved [approved goals and November minutes links](../../goals-and-progress.md) and the [public scorecard](../../../analysis/research/dcg-december-2026-proposed-workshop-packet.md#one-page-public-scorecard).
 
+[Bring the one-page Iowa evidence brief](iowa-profile-evidence-brief.md) for the starting numbers and evidence still needed.
+
 | Time and approved goal | President asks | What the saved records answer |
 | --- | --- | --- |
 | **0–5 min · Open** | “Tonight, what do we need to see to check the three goals?” | The November 23 record shows approval of all three goals. The workshop can discuss how to report progress. Record any proposed goal change separately for the district’s decision process. |
