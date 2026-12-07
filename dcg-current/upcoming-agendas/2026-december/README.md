@@ -56,6 +56,14 @@ The December 5 precheck did not locate the December 14 packet or minutes. Meetin
 
 Use these if the posted agenda includes goal review. The dates below are proposed.
 
+**Three priority questions**
+
+1. **SU-01 · Roadmap.** Which May 2029 targets still apply, and what result should families expect to see by June 2027?
+2. **SU-02 · High school project.** How do the current dates and costs compare with the approved plan, and could construction affect classes or access?
+3. **SU-03 · Finances.** What could the enrollment forecast mean for staffing, courses, and student support, and when will families see the options?
+
+**Full question list**
+
 ### SU-01 · Learning, student support, school climate, and staff
 
 - Which of the four May 2029 goals are still in use? Where can families read the current plan and see any Board decision that changed it?
