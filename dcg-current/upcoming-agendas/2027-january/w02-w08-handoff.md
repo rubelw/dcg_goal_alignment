@@ -1,6 +1,31 @@
 # January handoff · Math, attendance, and readiness
 
+[District goal reference](../../district-goals.md). Use W01 to confirm which May 2029 targets still apply or were revised. Use W02 and W08 to match evidence to the confirmed targets and leave unsupported fields open.
+
 **Proposed Board review · January 25, 2027.** Staff preparation is proposed for January 22. Reports go through the superintendent. The Iowa figures below are verified historical results. Staff can fill the blank cells with local group results and dated sources. [December evidence brief](../2026-december/iowa-profile-evidence-brief.md) · [Saved Iowa comparison](../../../analysis/research/dcg-iowa-performance-profile-audit.md)
+
+## May 2029 targets · W01 and W02
+
+**Proposed dates.** Staff prepare by January 22, 2027. Board review is January 25, 2027. Reports go through the superintendent. Fill the blank cells only from dated evidence. [District goals](../../district-goals.md#four-may-2029-targets) · [December rehearsal](../2026-december/facilitator-rehearsal.md#solo-check--the-four-may-2029-district-targets).
+
+**[W01 · Which targets apply?](../../open-follow-ups.md#w01)** The June 23, 2025 vote approved the four May 2029 targets as presented for 2025–26. The July 2026 improvement plan is labeled draft. The September readiness attachment says FINAL. **The superintendent** supplies the current plan version and date for each target. **The Board secretary** supplies any later action and what it says about keeping or changing the target. [Saved plan and action review](../../../analysis/research/2026-27-dcg-plan-record-check.md).
+
+**[W02 · What do the results show?](../../open-follow-ups.md#w02)** The middle column gives verified historical evidence. Use the blank results column for the starting number and latest comparable result, including who counted, dates, sources, and the next check. Keep individual staff records out of this public handoff.
+
+| May 2029 target | Verified evidence to start with | W01 · Current plan and later Board action | W02 · Who brings the missing evidence | W02 · Starting number, comparable result, counts, dates, sources, and next check |
+| --- | --- | --- | --- | --- |
+| 100% of grades 3–11 proficient on each state assessment, as worded in the plan | Spring 2025 district math was 1,994 of 2,433 (81.96%). [Iowa evidence brief](../2026-december/iowa-profile-evidence-brief.md) | | Teaching and Learning and the Data lead bring results by grade and subject, eligible and tested counts, missing scores, and shareable group results. Explain comparability after the test change. | |
+| 100% of buildings have a research-aligned academic and behavior support process | The June 2026 report describes fall and spring Capacity Matrix reviews and a missed annual growth goal across all ten capacities. | | Student Services and principals define a process in use, count buildings expected to report and buildings that meet the standard, and show dated evidence. Report access and learning separately. | |
+| 100% of schools improve favorable responses in all five Conditions for Learning categories | The January 2026 report describes climate work, including student-led training in development at the high school. | | Student Services, the Data lead, and principals bring comparable results for all five categories by school, with the starting year, survey version, and response counts and rates. | |
+| 100% of district staff use the Stronge framework for annual performance goals and take part in feedback | The June 2025 plan sets an annual staff learning goal. The January 2026 report describes teacher-team learning. | | Human Resources and Teaching and Learning confirm who counts and bring group counts for staff who completed both steps, with the period and source. | |
+
+**If evidence is still missing.** Keep the affected item open. The secretary records what came back, the remaining question, who will answer it, and the next date agreed at review. The historical evidence above leaves progress toward each May 2029 target unverified.
+
+**Follow the fictional example.** [January · partial return](w01-w02-partial-return-rehearsal.md) → [February · close W01](../2027-february/w01-w02-practice-scorecard.md) → [March · close W02](../2027-march/w01-w02-practice-closeout.md) → [April · review new work](../2027-april/w01-w02-practice-follow-ups.md) → [May · close two items](../2027-may/w01-w02-practice-follow-ups.md) → [June · year-end closeout](../2027-june/w01-w02-practice-year-end.md).
+
+The example ends in June. [See what closed and what goes to the superintendent for fall](../2027-june/w01-w02-practice-year-end.md#final-practice-disposition).
+
+## Math, attendance, and readiness
 
 | Follow-up | What Iowa’s profiles show |
 | --- | --- |

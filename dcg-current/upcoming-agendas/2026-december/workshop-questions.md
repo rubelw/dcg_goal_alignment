@@ -1,5 +1,9 @@
 # December 14 workshop · Questions to ask or resolve
 
+**Ask what the Board should see.** Which results belong in the annual scorecard? Which show that students benefited, which show that staff completed the work, and which show that a budget or project limit is at risk? [Board goal comparison](board-goal-review.md).
+
+**Ask first.** Which [May 2029 district targets](../../district-goals.md#four-may-2029-targets) still apply? Where is any change recorded? For each target, who counts, what was the starting number, and what result should we see this year? Ask which Roadmap directions still need their own measures. Use [W01](../../open-follow-ups.md#w01) for the record and [W02](../../open-follow-ups.md#w02) for results.
+
 [Local workshop source summaries](source-summaries.md)
 
 [Optional fictional exercise · Proposed measures, what the superintendent leads, and who brings the evidence](fictional-objectives.md)
@@ -20,7 +24,7 @@ The full list below can be used to prepare the packet and assign follow-up. Use 
 
 ## The three approved goals and what to ask about each
 
-Use the [November 23 approved goal attachment, pages 1–3](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=632711&MID=33620) and [Board minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620&T=1) to confirm the wording and approval. The questions use the playbook's approach to measuring results and following up. Any new measure, target, or review date is a proposal until the applicable district record confirms it.
+Use the [November 23 approved goal attachment, pages 1–3](../../../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/2026-2027%20Superintendent%20Goal%20Areas%20-%20Dr.%20Scott%20Blum%20%282%29%20%281%29_632711l3gopba1re3sblvzndz4z2gl.pdf) and [Board minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620&T=1) to confirm the wording and approval. The questions use the playbook's approach to measuring results and following up. Any new measure, target, or review date is a proposal until the applicable district record confirms it.
 
 | Approved goal | What the goal calls for | What the Board should ask staff to show |
 | --- | --- | --- |
@@ -28,7 +32,7 @@ Use the [November 23 approved goal attachment, pages 1–3](https://simbli.eboar
 | **SU-02 · Lead Phase I of the facilities plan** | Design, bid, and begin the high school work by year-end. Report milestones and spending monthly, limit school disruption, communicate with families, and review lessons after the project. | Approved scope, dates, and budget alongside actual progress, spending, risks, and effects on classes. Identify the next milestone and any decision that needs to come back to the Board. |
 | **SU-03 · Plan for enrollment and long-term finances** | Develop a fiscal strategy and multi-year projections. Track fiscal health, analyze enrollment, and check staffing, services, and operating efficiencies. | Separate enrollment counts by purpose. Show the forecast assumptions and policy measures. Compare what each option would mean for available funds, staffing, courses, and student supports. |
 
-[DCG Strategic Roadmap](https://dcgschools.com/dallas-center-grimes-csd-strategic-plan/) · [Proposed reporting measures for the five Roadmap directions](../../goals-and-progress.md#proposed-roadmap-measures)
+[DCG Strategic Roadmap](../../../sources/external/dcgschools.com/dallas-center-grimes-csd-strategic-plan-56a28880.txt) · [Proposed reporting measures for the five Roadmap directions](../../goals-and-progress.md#proposed-roadmap-measures)
 
 **Question for the Board.** What result should the public see for each of the five published Roadmap areas? Which results can staff show now, and which need a starting number? Record any proposed reporting change and the next discussion date.
 
@@ -51,7 +55,7 @@ Use the [November 23 approved goal attachment, pages 1–3](https://simbli.eboar
 
 **Follow-up to Q08 · Portrait of a Graduate.** Staff discussed the Portrait at the October 26 workshop. Ask the superintendent, Teaching and Learning, and the career education lead to bring the dated version, its status, and any evidence of what graduates can do. If a measure is proposed, ask how it would be scored, who would count, and when the Board could see group results. Report access, participation, and demonstrated skills separately. Keep the link to SU-01 proposed and any unsupported results open under [W02](../../open-follow-ups.md#w02). [October workshop record check](../../../analysis/research/2026-27-dcg-plan-record-check.md)
 
-[School improvement and readiness audit](../../../analysis/research/2026-27-dcg-plan-record-check.md) · [Board follow-through and source reports](../../../analysis/research/dcg-superintendent-board-follow-through.md) · [Official DCG Roadmap](https://dcgschools.com/dallas-center-grimes-csd-strategic-plan/) · [W01](../../open-follow-ups.md#w01) · [W02](../../open-follow-ups.md#w02) · [W07–W11](../../open-follow-ups.md#roadmap-starting-numbers)
+[School improvement and readiness audit](../../../analysis/research/2026-27-dcg-plan-record-check.md) · [Board follow-through and source reports](../../../analysis/research/dcg-superintendent-board-follow-through.md) · [Official DCG Roadmap](../../../sources/external/dcgschools.com/dallas-center-grimes-csd-strategic-plan-56a28880.txt) · [W01](../../open-follow-ups.md#w01) · [W02](../../open-follow-ups.md#w02) · [W07–W11](../../open-follow-ups.md#roadmap-starting-numbers)
 
 ## SU-02 · High school addition and renovation
 
@@ -63,7 +67,7 @@ Use the [November 23 approved goal attachment, pages 1–3](https://simbli.eboar
 | **Q16 · How will staff protect classes, access, and safety during construction?** How will families hear about changes? | Operations brings the school-day and safety plan, family communication schedule, and the next update. Report delays and disruptions in the monthly summary. **W03** |
 | **Q17 · What will each monthly report show, and when will lessons from Phase I be reviewed?** | Agree on the recurring milestone, spending, risks, and next decision report. Name the post-project review owner and timing when applicable. **W03** |
 
-[November Operations report](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=632263&MID=33620) · [W03](../../open-follow-ups.md#w03) · [W11](../../open-follow-ups.md#w11)
+[November Operations report](../../../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Operations%20Board%20Report%20-%20Nov_632263l3gopba1re3sblvzndz4z2gl.pdf) · [W03](../../open-follow-ups.md#w03) · [W11](../../open-follow-ups.md#w11)
 
 ## SU-03 · Enrollment, finances, and services
 
@@ -76,7 +80,7 @@ Use the [November 23 approved goal attachment, pages 1–3](https://simbli.eboar
 | **Q22 · What would each budget option mean for staffing, classes, courses, transportation, and student supports? Which Roadmap work could each option sustain?** | Show service counts and impacts by school or program where available, recurring versus one-time savings, and which effects have been measured. Identify the source and status of any levy or reserve figure used. **W04** |
 | **Q23 · When does the Board need to act, and what will staff track between decisions?** | Name the forecast owner, next public check, risks that trigger an update, and any budget or policy item that needs a posted action. **W04** |
 
-[October certified enrollment summary](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=623090&MID=33184) · [November packet and budget comparison](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620) · [Finance scorecard and policy sources](../../../analysis/research/dcg-finance-scorecard.md) · [W04](../../open-follow-ups.md#w04)
+[October certified enrollment summary](../../../sources/dcg/board_meetings/public_packets/2026-10-26/regular%20meeting/Certified%20Enrollment%20Board%20Summary_623090l3gopba1re3sblvzndz4z2gl.pdf) · [November packet and budget comparison](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620) · [Finance scorecard and policy sources](../../../analysis/research/dcg-finance-scorecard.md) · [W04](../../open-follow-ups.md#w04)
 
 ## Evaluation and follow-through on the three goals
 

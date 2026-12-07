@@ -1,5 +1,9 @@
 # December 14 workshop · One-page guide
 
+[One-page Board brief · saved evidence, workshop questions, and secretary’s read-back](workshop-brief.md).
+
+**Start here.** Open the [district goals and gaps](../../district-goals.md). The Board approved four May 2029 targets in June 2025 and the five Roadmap directions in July 2025. In December, ask which targets still apply and what matching evidence staff can bring. The secretary routes plan status to [W01](../../open-follow-ups.md#w01) and results to [W02](../../open-follow-ups.md#w02) for the proposed January 25 review.
+
 **Proposed discussion · Independent public-record review.** Use this guide if the goal discussion appears on the posted agenda. The saved-record rehearsal below assumes the December packet and minutes are still unavailable. It records no Board action.
 
 **Leave with three things.** Name what staff should report, who brings missing evidence and when, and what needs a later Board decision. Use the saved [approved goals and November minutes links](../../goals-and-progress.md) and the [public scorecard](../../../analysis/research/dcg-december-2026-proposed-workshop-packet.md#one-page-public-scorecard).

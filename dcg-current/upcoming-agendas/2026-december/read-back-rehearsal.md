@@ -1,0 +1,36 @@
+# December secretary read-back · Five-minute solo rehearsal
+
+**Practice only · December 7, 2026.** I used an estimated five-minute clock to walk through both scripts in the [workshop brief](workshop-brief.md#secretarys-read-back--choose-the-version-that-fits). The sample response is fictional dialogue using a real historical figure. It records no Board action.
+
+| Clock | Rehearsal step and result |
+| --- | --- |
+| 0:00–0:30 | Select the posted-discussion script for the first pass. Identify W02 as an evidence request under SU-01. |
+| 0:30–2:00 | Read the sample W02 response below. Record what arrived, what stays open, the owner, and the proposed date. |
+| 2:00–4:30 | Switch to the deferral script. Match the owners, evidence, and dates for W01–W11 to the central tracker. |
+| 4:30–5:00 | Read W04’s two dates aloud. Verify that the deferral leaves all requests as recorded. |
+
+## Posted discussion · Sample W02 partial answer
+
+> “For W02, staff showed the saved spring 2025 Iowa profile. District math proficiency was 1,994 of 2,433 students (81.96%). Record this as historical evidence. The current results by grade, school, and group and the comparable measure are still due. We also need the expected and actual high school unit-check coverage for teams and teachers who teach a course alone, and what staff changed in teaching. Teaching and Learning brings the remaining evidence through the superintendent for January 25, proposed. W02 stays open in this practice copy.”
+
+[Iowa evidence brief](iowa-profile-evidence-brief.md) · [W02](../../open-follow-ups.md#w02).
+
+## Deferred review · Tracker check
+
+Every row below uses **January 22 staff preparation and January 25 Board review, proposed**, except W04. Staff reports go through the superintendent.
+
+| ID | Owner and evidence to carry forward | Proposed timing check |
+| --- | --- | --- |
+| W01 | Superintendent and secretary · Current improvement and readiness plans and matching Board action records. | January |
+| W02 | Teaching and Learning · Group results, who counted, unit-check coverage, and changes in teaching. | January |
+| W03 | Operations · Bid and construction schedule, spending against budget, and effects on classes. | January, then monthly |
+| W04 | Business Office · Funding estimate, forecast and service effects, final FY26 authority if published, and line-by-line spending reconciliation. | January 25 if ready, otherwise February 22, both proposed. Tracker lists February 19 as proposed staff preparation. |
+| W05 | Board president, superintendent, and secretary · Evaluation form, written criteria, feedback dates, and record of those dates. | January |
+| W06 | Teaching and Learning and Counseling · Policy and handbook comparison, fictional grade calculation, and wording to clarify. | January |
+| W07 | Teaching and Learning · Spring 2026 grade 3 reading counts, test, and scoring rule. | January |
+| W08 | Student Services and Teaching and Learning · Dated starts within ten school days, full-window count, matched and missing skill checks, and attendance evidence. | January |
+| W09 | Human Resources · Eligible and returning teachers and fall vacancies. | January |
+| W10 | Communications · Same survey question and counts invited, responding, answering, and agreeing. | January |
+| W11 | Operations · Approved design, bid, and construction start dates and budget, with source dates. | January |
+
+[Central tracker](../../open-follow-ups.md). The brief now spells out the unit-check request and the starting-number evidence. Its January 22 preparation line applies to W01–W03 and W05–W11. Approved goals and live statuses stay as recorded.
