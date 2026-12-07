@@ -6,6 +6,8 @@ Independent practice guide. The examples use made-up goals, results and votes.
 
 [Practice setting a goal with the Board](../analysis/guides/2027-28-start/goal-setting-workshop.md).
 
+[Practice with three real DCG public records](../analysis/guides/2027-28-start/superintendent-public-record-examples.md). See what staff bring, what the superintendent says, and what the secretary saves.
+
 Send each principal the work, help available, and next check date.
 
 **Follow the fictional reading goal.** [Open the Board decision](../analysis/guides/2027-28-start/one-goal-tutorial.md#3-record-the-decision) · [See what goes to schools](../analysis/guides/2027-28-start/one-goal-tutorial.md#4-plan-the-school-and-class-work).
