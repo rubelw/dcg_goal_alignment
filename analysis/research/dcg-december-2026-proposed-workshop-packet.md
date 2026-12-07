@@ -74,6 +74,10 @@ The Board approved these long-term targets on June 23, 2025, in the plan present
 
 **May 2026 annual academic goal · prior cycle.** Each grade 4–11 was to increase the percentage proficient on both the English language arts (ELA) and math subtests of the Iowa Statewide Assessment of Student Progress (ISASP), using cohort data. The plan gives no minimum increase.
 
+**May 2026 result · unverified.** Iowa replaced ISASP with Iowa LEAD in spring 2026, with new content, achievement levels, and cut scores. Iowa says the 2026 results set a new starting point. A direct comparison of 2025 and 2026 proficiency rates cannot show whether each grade cohort improved in both subjects. At the June 22, 2026 Board meeting, staff said they could not yet determine the district academic result. [Iowa assessment guidance](https://educate.iowa.gov/pk-12/standards/assessment) · [June 22 Board report at 2:30:35](https://www.youtube.com/watch?v=XPwDCsq9evk&t=9035s).
+
+**December request · proposed.** Under [W02](../../dcg-current/open-follow-ups.md#w02), ask Teaching and Learning for any documented year-end finding and comparable cohort evidence, with the measure and who was counted. If staff bring 2026 Iowa LEAD results, show them separately as the new starting point for a proposed June 2027 checkpoint.
+
 | Approved May 2029 target | Roadmap and superintendent link | Proposed measure and evidence to bring |
 | --- | --- | --- |
 | **Learning.** 100% of students in grades 3–11 demonstrate proficiency on each ISASP test, as worded in the plan. | A · Learning → **SU-01** | Teaching and Learning and the Data lead bring starting and latest comparable proficiency by grade and subject, eligible and tested counts, missing scores, and shareable group results. Explain what can be compared after the test change and propose a yearly checkpoint. The 2025 district math result of 1,994 of 2,433 (81.96%) is historical context. [W02](../../dcg-current/open-follow-ups.md#w02) · [Iowa evidence brief](../../dcg-current/upcoming-agendas/2026-december/iowa-profile-evidence-brief.md). |
