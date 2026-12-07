@@ -1,5 +1,7 @@
 # December 2026 · Agenda questions
 
+[December goal-setting audit and proposed discussion page](goal-setting-usability-audit.md).
+
 [Read local summaries of the Roadmap, evaluation policy, and finance evidence](source-summaries.md)
 
 [Optional fictional exercise · Add measurable objectives and follow them through June](fictional-objectives.md)
