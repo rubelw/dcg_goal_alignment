@@ -41,6 +41,8 @@ Use group results in public reports. Use confirmed meeting records for any real 
 
 **Try the fictional January reading check.** Of 300 tested students, 231 met the mark. The checkpoint was 237. Group results are unverified. The superintendent brings comparable evidence and an update on help and access on March 3, 2028. [Open the filled progress report and student group results row](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#3-progress-report) · [Run the two-minute Board self-check](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#four-checks-for-a-goal-review).
 
+[Continue to the fictional March 3 rehearsal](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#march-3-partial-evidence-rehearsal). Read what came back, what the Board decided, and what the secretary keeps open.
+
 [Open the editable goal and review forms](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/live-cycle-working-packet.md)
 
 [Find a form by task and see who gets it next](https://github.com/rubelw/dcg_goal_alignment/blob/main/forms/README.md).
