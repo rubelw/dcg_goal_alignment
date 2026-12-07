@@ -17,6 +17,8 @@ Copy this folder into your own workspace. The files are editable Markdown. You c
 
 **Just reviewing a public Board packet?** Use files 03 and 04 as your scorecard and tracker. Open the [public-packet solo replay](public-packet-replay/README.md) to try the handoff. You can open these files from the unzipped folder without Git or Codex. The public replay links to official source records online.
 
+[Try the small-district solo cycle](solo-small-district-cycle.md) to practice a missed check, a missing score, and a proposed change to the test.
+
 [See a filled example](worked-example.md). It uses a fictional district and follows the same four files.
 
 Before live use, confirm your district’s current policies, meeting process, data rules and review forms. Keep student details and individual staff reviews in approved district records.
