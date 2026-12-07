@@ -2,13 +2,15 @@
 title: School Board Goal Templates and Progress Report Forms
 description: Copy school board goal templates for K–12 planning, progress reports, Board decisions, and follow-up.
 permalink: /forms/
-last_modified: 2026-12-05
+last_modified: 2026-12-07
 ---
 **[Copy the four-file starter kit](https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/README.md).** [Download the ZIP]({{ '/new-district-starter.zip' | relative_url }}) or [open the filled fictional example](https://github.com/rubelw/dcg_goal_alignment/blob/main/examples/new-district-starter/worked-example.md).
 
 On a goal card, write the result you want, the starting number and its source, the target, the owner, and the next check date.
 
 For a decision, write down the choices, community input, and official action if there is one. Use the progress report to show actual results. Add each open task to a list with an owner, date, and the evidence due back.
+
+[Copy the decision sheet](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#2-decision-sheet) to record what the goal costs in money and staff time, what could move or pause, and how each choice affects students.
 
 ## Copy a school district goal card
 
@@ -29,12 +31,15 @@ When will staff check progress and report back?
 Goal ID and date:
 Expected result and actual group result:
 How many were eligible and how many took part?
+Student group results: comparable result, missing, or withheld for privacy:
 What did staff change?
 What is the Board asked to do?
 Who checks next, and on what date?
 ```
 
 Use group results in public reports. Use confirmed meeting records for any real motion or vote. [See the annual review cycle]({{ '/annual-cycle/' | relative_url }}).
+
+**Try the fictional January reading check.** Of 300 tested students, 231 met the mark. The checkpoint was 237. Group results are unverified. The superintendent brings comparable evidence and an update on help and access on March 3, 2028. [Open the filled progress report and student group results row](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#3-progress-report) · [Run the two-minute Board self-check](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#four-checks-for-a-goal-review).
 
 [Open the editable goal and review forms](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/live-cycle-working-packet.md)
 

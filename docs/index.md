@@ -2,7 +2,7 @@
 title: K–12 School Board Goal-Setting Playbook
 description: Set K–12 school district goals with Board packet templates, AI planning prompts, and a worked example from the Board to the classroom.
 permalink: /
-last_modified: 2026-12-05
+last_modified: 2026-12-07
 ---
 {% assign examples = 'https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md' %}
 
@@ -62,6 +62,8 @@ last_modified: 2026-12-05
     <li>Staff check results</li>
     <li>Board reviews</li>
   </ol>
+  <p>Before adopting a goal, ask what work could move or pause and how to protect student services. <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#2-decision-sheet">Check budget and staff time</a>.</p>
+  <p>When the Board reviews results, ask which groups still need help. End with a <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-packet-forms.md#four-checks-for-a-goal-review">two-minute Board self-check</a>. <a href="{{ '/forms/' | relative_url }}#copy-a-short-board-progress-report">Copy the progress form and try the missed reading check</a>.</p>
   <a href="{{ '/annual-cycle/' | relative_url }}">See the full school year</a>
 </section>
 
@@ -76,6 +78,7 @@ last_modified: 2026-12-05
 
 <section class="home-section" aria-labelledby="roles-title">
   <h2 id="roles-title">Find your role</h2>
+  <p><strong>Public meeting and records rules.</strong> Use AI on your own to prepare questions. Staff publish through the district’s approved process. Save Board discussion and decisions for the applicable meeting process. <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-meeting-with-codex.md#prepare-questions-on-your-own">AI meeting safeguard</a> · <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/board-github-publishing.md#before-giving-anyone-access">GitHub publishing and records</a>.</p>
   <ul class="roles">
     <li><a href="{{ '/board-handbook/' | relative_url }}">I’m a Board member</a><span>Set direction and check progress.</span></li>
     <li><a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-secretary.md">I’m a Board secretary</a><span>Save decisions and track what comes next.</span></li>
