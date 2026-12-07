@@ -49,6 +49,15 @@ These are proposed priorities for discussion under the approved goals. June 2027
 
 **Proposed W02 discussion question.** “Can you show how many students were eligible, how many tested, how many had a score that counted, and why those counts differ?” [W02 · Results](../../open-follow-ups.md#w02) · [Three-year consistency check](iowa-reporting-consistency-check.md). The May 2026 goal result remains **unverified**.
 
+### W04 · Four proposed finance questions
+
+If finance is on the posted agenda, ask the superintendent for a one-page Business Office report. [Three-year audit handout](finance-audit-trends.md) · [W04 tracker](../../open-follow-ups.md#w04).
+
+1. **What drove the FY26 shortfall, and what could repeat?** General Fund spending exceeded revenue by **245,593 dollars** before asset-sale proceeds. Which changes in revenue or spending were one-time, and which are built into the forecast?
+2. **What would different enrollment counts mean for students?** Show the enrollment assumptions, updated funding estimate, and effects of each budget option on staffing, course access, and student support. Which Board policy thresholds apply, and what would trigger a decision?
+3. **Can we verify unused spending authority?** Bring the final state figure if available and a line-by-line explanation of the **18,205.14-dollar** difference between the Certified Annual Report and audited General Fund spending. The audit confirms an accounts-payable adjustment. Whether it explains the exact difference remains unverified.
+4. **How will the Board know the audit fixes work?** Who independently checks year-end payables and certified enrollment, what evidence shows the checks happened, and when will the Board see it? The FY26 corrective plans list June 30, 2027 as the planned completion date. [FY26 corrective plans](../../../sources/dcg/financial-audits/fy2026.pdf#page=88).
+
 ## Secretary’s read-back · Choose the version that fits
 
 **If goal review is posted for discussion**
@@ -58,6 +67,10 @@ These are proposed priorities for discussion under the approved goals. June 2027
 **If goal review is deferred**
 
 > “The goal review will carry forward. For the proposed January 25 review, I’ll carry forward the owners and evidence requests below. Under W01, the superintendent and I confirm which May 2029 targets still apply. Under W02, Teaching and Learning brings proposed June 2027 checkpoints for those targets, with the starting numbers, latest comparable results, and next checks. W04 goes to January 25 if the Business Office report is ready, otherwise February 22, both proposed. I’ll confirm the agenda and dates before recording any Board direction.”
+
+**W04 read-back if finance is discussed**
+
+> “Under W04, the Business Office reports through the superintendent on the FY26 shortfall, what enrollment and budget options mean for student services, the spending reconciliation and final state figure if available, and evidence that the audit fixes are working. The return is January 25 if ready, otherwise February 22, both proposed. I’ll record what came back, what is still due, and the next check date. W04 stays open while evidence is missing.”
 
 ### Owners and evidence for either read-back
 
