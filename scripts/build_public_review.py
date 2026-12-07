@@ -69,7 +69,7 @@ def build(out):
         ROOT / "analysis/research/iowa-draft-standards/dcg-planning-crosswalk.csv",
     ])
     assets.append(ROOT / "dcg-current/upcoming-agendas/2026-december/goals-from-source.svg")
-    assets.append(ROOT / "docs/dcg-map/preview.svg")
+    assets.extend(ROOT / "docs/dcg-map" / name for name in ("preview.svg", "workflow.svg"))
     included = set(docs + assets + policy_copies)
 
     def adapt(doc, match):

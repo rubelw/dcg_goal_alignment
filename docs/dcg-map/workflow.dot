@@ -1,0 +1,31 @@
+digraph dcg {
+graph [rankdir=TB, bgcolor="#fcfdff", pad="0.25", nodesep="0.2", ranksep="0.6", splines=polyline];
+node [shape=box, style="rounded,filled", color="#536b85", fontname="sans-serif", fontsize=11, margin="0.13,0.09"];
+edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, arrowsize=0.65];
+"WF-01" [id="node-WF-01", label="WF-01 · Listen and draft", fillcolor="#e7ebff", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-01-listen-and-draft", target="_blank"];
+"WF-02" [id="node-WF-02", label="WF-02 · Check the measure", fillcolor="#e7ebff", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-02-check-the-measure", target="_blank"];
+"WF-03" [id="node-WF-03", label="WF-03 · Record the decision", fillcolor="#e7ebff", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-03-record-the-decision", target="_blank"];
+"WF-04" [id="node-WF-04", label="WF-04 · Assign work and\nsupport", fillcolor="#e7ebff", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-04-assign-work-and-support", target="_blank"];
+"WF-05" [id="node-WF-05", label="WF-05 · Check progress and\nreport", fillcolor="#e7ebff", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-05-check-progress-and-report", target="_blank"];
+"WF-06" [id="node-WF-06", label="WF-06 · Give individual\nfeedback", fillcolor="#e7ebff", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-06-give-individual-feedback", target="_blank"];
+"WF-07" [id="node-WF-07", label="WF-07 · Track open work", fillcolor="#e7ebff", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-07-track-open-work", target="_blank"];
+"WF-08" [id="node-WF-08", label="WF-08 · Decide and hand off", fillcolor="#e7ebff", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/annual-cycle/workflow-register.md#wf-08-decide-and-hand-off", target="_blank"];
+"WF-01" -> "WF-02" [label="Check the draft", constraint=true];
+"WF-02" -> "WF-03" [label="Ready for decision", constraint=true];
+"WF-02" -> "WF-07" [label="Evidence missing", constraint=true];
+"WF-03" -> "WF-04" [label="Approved or affirmed", constraint=true];
+"WF-03" -> "WF-07" [label="Deferred with work due", constraint=true];
+"WF-04" -> "WF-05" [label="Check progress", constraint=true];
+"WF-05" -> "WF-04" [label="Adjust staff support", constraint=true];
+"WF-05" -> "WF-02" [label="Proposed measure change", constraint=true];
+"WF-05" -> "WF-07" [label="Record an open check", constraint=true];
+"WF-05" -> "WF-06" [label="Evaluator check is due", constraint=true];
+"WF-05" -> "WF-08" [label="Year-end review", constraint=true];
+"WF-06" -> "WF-04" [label="Give support and follow up", constraint=true];
+"WF-06" -> "WF-08" [label="Carry public goal evidence to year-end", constraint=true];
+"WF-07" -> "WF-02" [label="Starting evidence arrives", constraint=true];
+"WF-07" -> "WF-05" [label="Progress evidence returns", constraint=true];
+"WF-07" -> "WF-08" [label="Carry open work at year-end", constraint=true];
+"WF-08" -> "WF-01" [label="Start the next cycle", constraint=true];
+"WF-08" -> "WF-07" [label="Carry an open task", constraint=true];
+}

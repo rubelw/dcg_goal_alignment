@@ -16,6 +16,7 @@ JULY = CURRENT / "upcoming-agendas/2026-july"
 DEC = CURRENT / "upcoming-agendas/2026-december"
 GUIDES = Path("analysis/guides/2027-28-start")
 TRACKER = CURRENT / "open-follow-ups.md"
+WORKFLOW = Path("annual-cycle/workflow-register.md")
 GOALS = CURRENT / "goals-and-progress.md"
 READING = GUIDES / "one-goal-tutorial.md"
 ANNUAL = JULY / "fictional-objectives-through-2036.md"
@@ -472,6 +473,54 @@ def add_actions(case):
         case.edge(id, "informs first fall report", "practice-W23")
 
 
+def add_workflow(case):
+    sections = re.split(r"^## (WF-\d+ .+)$", read(WORKFLOW), flags=re.M)
+    required = ("Trigger", "Lead", "Decision authority", "Input", "Output", "Next")
+    transitions = {}
+    for title, body in zip(sections[1::2], sections[2::2], strict=True):
+        id, label = title.split(" ", 1)
+        fields = dict(rows(body.split("\n## ", 1)[0]))
+        if any(not fields.get(field) for field in required):
+            raise ValueError(f"Incomplete workflow step: {id}")
+        detail = " ".join(f"{field}: {plain(fields[field])}" for field in required[:-1])
+        case.node(id, label, "workflow", "Workflow step", WORKFLOW, slug(title), detail=detail)
+        transitions[id] = fields["Next"]
+    if not transitions:
+        raise ValueError("No workflow steps found")
+    for id, next_steps in transitions.items():
+        for step in next_steps.split("<br>"):
+            target, separator, label = step.partition(" · ")
+            if not separator or not label:
+                raise ValueError(f"Missing workflow transition label: {id}")
+            case.edge(id, label, target)
+
+    practice = Path("examples/new-district-starter/solo-small-district-cycle.md")
+    case.node("MC-R-01", "Small-district reading practice", "practice", "Worked example", practice,
+              status="Fictional")
+    practice_tracker = "one-decision-and-follow-up-record--mc-r-01"
+    for row in rows(read(practice)):
+        if len(row) != 6 or not row[0].startswith("MC-R-01-"):
+            continue
+        name, owner, due, evidence, recipient, status = map(plain, row)
+        id, label = name.split(" · ", 1)
+        case.node(id, label, "practice", "Follow-up", practice, practice_tracker,
+                  status="Fictional", detail=f"Owner: {owner}. Due: {due}. "
+                  f"Evidence: {evidence}. Recipient: {recipient}. {status}")
+        case.edge("MC-R-01", "tracks", id)
+    case.edge("WF-07", "See the closed makeup check", "MC-R-01-A")
+    case.edge("WF-08", "See the open fall pilot", "MC-R-01-C")
+    case.edge("MC-R-01-C", "check the proposed measure", "WF-02")
+    for step, record, label in (
+        ("WF-03", "approval", "See DCG’s recorded approval"),
+        ("WF-05", "finance-score", "See the SU-03 evidence check"),
+        ("WF-06", "evaluator", "See designated evaluator"),
+        ("WF-07", "W04", "See DCG’s open forecast check"),
+        ("WF-08", "MC-R-01", "See the fictional fall handoff"),
+        ("MC-R-01", "WF-03", "Start the worked route"),
+    ):
+        case.edge(step, label, record)
+
+
 def build_case():
     case = Case()
     add_roles(case)
@@ -479,23 +528,24 @@ def build_case():
     add_learning(case)
     add_practice(case)
     add_actions(case)
+    add_workflow(case)
     expected = {f"practice-W{n}" for n in range(12, 80)}
     if missing := expected - case.nodes.keys():
         raise ValueError(f"Missing practice follow-ups: {', '.join(sorted(missing))}")
     return case
 
 
-def dot(case, ids, preview=False):
-    colors = {"public": "#dceff5", "practice": "#f7e8d3", "roles": "#e1efdf"}
+def dot(case, ids, preview=False, *, vertical=False):
+    colors = {"public": "#dceff5", "practice": "#f7e8d3", "roles": "#e1efdf", "workflow": "#e7ebff"}
     quoted = lambda value: json.dumps(value, ensure_ascii=False)
     lines = ["digraph dcg {",
-             'graph [rankdir=LR, bgcolor="#fcfdff", pad="0.25", nodesep="0.2", ranksep="0.6", splines=polyline];',
+             f'graph [rankdir={"TB" if vertical else "LR"}, bgcolor="#fcfdff", pad="0.25", nodesep="0.2", ranksep="0.6", splines=polyline];',
              'node [shape=box, style="rounded,filled", color="#536b85", fontname="sans-serif", fontsize=11, margin="0.13,0.09"];',
              'edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, arrowsize=0.65];']
     for id, node in case.nodes.items():
         if id not in ids:
             continue
-        prefixes = ("SU-", "W", "DEMO-", "practice-W")
+        prefixes = ("SU-", "W", "DEMO-", "practice-W", "MC-")
         title = (id.removeprefix("practice-") + " · " if id.startswith(prefixes) else "") + node["label"]
         label = "\n".join(textwrap.wrap(title, 24 if preview else 30))
         if node["status"]:
@@ -517,7 +567,8 @@ def render(expression):
 def index(case):
     h = html.escape
     groups = []
-    for lane, label in (("public", "Public records"), ("practice", "Fictional practice"), ("roles", "People and partners")):
+    for lane, label in (("public", "Public records"), ("practice", "Fictional practice"), ("roles", "People and partners"),
+                        ("workflow", "Workflow steps")):
         items = []
         for node in case.nodes.values():
             if node["lane"] != lane:
@@ -539,6 +590,8 @@ def outputs(case):
         "case.json": json.dumps(dict(nodes=list(case.nodes.values()), edges=case.edges), ensure_ascii=False, indent=2) + "\n",
         "case.dot": dot(case, case.nodes),
         "preview.dot": dot(case, preview, preview=True),
+        "workflow.dot": dot(case, {id for id, node in case.nodes.items() if node["lane"] == "workflow"},
+                            vertical=True),
         "text-index.html": index(case),
     }
 
@@ -554,13 +607,13 @@ def main():
         for name, value in result.items():
             if (OUT / name).read_text() != value:
                 raise ValueError(f"{name} is stale. Run python3 scripts/build_dcg_map.py")
-        for name in ("case", "preview"):
+        for name in ("case", "preview", "workflow"):
             svg = render(result[f"{name}.dot"])
             if 'viewBox="' not in svg:
                 raise ValueError(f"Missing viewBox in {name}.svg")
         print(f"DCG map: {len(case.nodes)} nodes, {len(case.edges)} links")
         return
-    for name in ("case", "preview"):
+    for name in ("case", "preview", "workflow"):
         result[f"{name}.svg"] = render(result[f"{name}.dot"])
     args.output.mkdir(parents=True, exist_ok=True)
     for name, value in result.items():

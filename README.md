@@ -98,7 +98,9 @@ Check that the draft says the school missed the target by one student and shows 
 
 ## See how it works
 
-![School goal workflow showing who takes part, what they bring, how decisions are made, and what happens next](analysis/guides/diagrams/codex-simulation-flow.svg)
+[![How a school goal moves from public input to a decision, work, progress checks and year-end handoff](docs/dcg-map/workflow.svg)](annual-cycle/workflow-register.md)
+
+[Open the workflow register](annual-cycle/workflow-register.md) for who does each step, what to bring, and what to save.
 
 ### Watch a fictional practice run
 
