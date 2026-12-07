@@ -61,6 +61,8 @@ def build(out):
     assets.append(policy_sources / "iasb-2027-public-policy-agenda.pdf")
     profile_dir = ROOT / "sources/iowa-school-performance"
     docs.append(profile_dir / "README.md")
+    for pattern in ("iowa-isasp-district-*.xlsx", "iowa-chronic-absence-district-*.xlsx"):
+        assets.extend(sorted(profile_dir.glob(pattern)))
     assets.extend(sorted(profile_dir.glob("*.json")))
     assets.extend(sorted(profile_dir.glob("*.pdf")))
     assets.extend([
