@@ -2,6 +2,8 @@
 
 [Supporting evidence · DCG trends from spring 2023 to spring 2025](iowa-three-year-trends.md).
 
+[Finance evidence · What changed across three years of DCG audits](finance-audit-trends.md).
+
 [Board goals and best-practice comparison](board-goal-review.md). Start by confirming the four May 2029 targets and asking what would show each is on pace. [Scorecard for the four targets and proposed evidence requests](../../../analysis/research/dcg-december-2026-proposed-workshop-packet.md#four-board-approved-may-2029-targets).
 
 **Independent preparation brief · December 7, 2026.** DCG lists December 14 as tentative. The official Simbli listing was inaccessible during this check, and a December 14 agenda or packet could not be verified from the public sources reviewed. All questions below are proposed. Discussion and action classifications are pending the posted agenda. [District meeting calendar](https://dcgschools.com/school-board/) · [Official agenda and minutes listing](https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031143).
