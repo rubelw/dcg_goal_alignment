@@ -6,6 +6,8 @@ Carry the Board priority and goal ID into staff assignments. Say what support an
 
 **Your job:** Turn the Board’s goal into work schools can do. Give schools support and show the Board what changed.
 
+[Practice with three real DCG public records](superintendent-public-record-examples.md). See what staff bring, what the superintendent says, and what the secretary saves.
+
 ## What to do
 
 1. **Bring two things:** The Board’s recorded goal or draft and the district’s starting result. If the goal is still a draft, say so.

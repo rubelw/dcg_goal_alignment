@@ -13,6 +13,8 @@
 
 These are training options. The practice record gives no account of training completed by DCG staff or Board members.
 
+[Practice with three real DCG public records](superintendent-public-record-examples.md). See what staff bring, what the superintendent says, and what the secretary saves.
+
 ## Run the workshop in 20 minutes
 
 Bring the [blank goal card](../../../examples/new-district-starter/01-goal-card.md), [progress report](../../../examples/new-district-starter/03-progress-report.md), and [decision and follow-up form](../../../examples/new-district-starter/04-decision-and-follow-up.md). Use the same ID, **MC-R-01**, on all three.
