@@ -2,6 +2,14 @@
 
 Open the playbook once. Use the same Codex chat as the Board moves from item to item. Codex helps you find what the packet says and think of a question. You choose what to ask. The Board makes decisions through its meeting process.
 
+## Prepare questions on your own
+
+Before the meeting, use AI on your own to read the public packet and draft questions. Send questions to the secretary through the district’s approved process. Save Board discussion and decisions for the applicable meeting process. Avoid using shared AI chats, document comments, GitHub issues or pull requests, or messages passed from member to member to debate wording, poll members, or reach agreement before a meeting.
+
+This is a playbook safeguard. When a majority of Board members deliberates or acts on Board business, Iowa’s definition of a meeting can apply to an electronic gathering. Ask the district how to handle a planned exchange if the proper process is unclear. [Iowa Code Chapter 21](../../../sources/iowa-law/21.pdf) · [Iowa Public Information Board guidance](https://ipib.iowa.gov/open-meetings/chapter-21-frequently-asked-questions-0).
+
+**Try it with the fictional January reading packet.** A member sees 231 of 300 met the mark against a checkpoint of 237 of 300. Draft this question individually: “What help will staff move earlier, and how will we know it helped?” Send it through the approved process. If a member posts proposed wording in a shared chat and asks others to agree, save the question for the meeting and use the [packet’s four checks](board-packet-forms.md#four-checks-for-a-goal-review) during the review.
+
 ## Run a meeting with the forms
 
 Use the [one-page pilot checklist](forms-only-pilot-checklist.md) to try this with one goal and record what needs work.

@@ -26,6 +26,8 @@ Set goals for the next few years. Pick what to check this year. Write down who w
 
 [More setup help without Git](analysis/guides/quick-start-no-git.md). [Continue maintaining this project in Codex](.codex/README.md).
 
+**For Board members.** Use AI on your own to prepare questions. Send them through the district’s approved process. Save Board discussion and decisions for the applicable meeting process. [Open-meetings safeguard for AI use](analysis/guides/2027-28-start/board-meeting-with-codex.md#prepare-questions-on-your-own).
+
 **First prompt for Codex**
 
 ```text
