@@ -46,6 +46,14 @@ An Iowa district could designate a district-owned repository as its public goal 
 | [Chapter 21](../../sources/iowa-law/21.pdf) and [§ 291.6 · Board proceedings](https://www.legis.iowa.gov/docs/code/2026/291.6.pdf) | Use the applicable meeting process for votes and keep a complete record of proceedings. The secretary verifies the action before staff publish the adopted goal. Before using GitHub as the sole proceedings repository, have the district confirm that its design meets the statute’s recordkeeping requirements. |
 | [§ 279.35](https://www.legis.iowa.gov/docs/code/2026/279.35.pdf) and [§ 279.36 · Publication](https://www.legis.iowa.gov/docs/code/2026/279.36.pdf) | Continue the required publication of covered Board proceedings. The 2026 Code specifies newspaper publication. The repository can provide an additional way to find the record. |
 
+### Run the register alongside the Board’s work
+
+If a district adopts this model, host its copy in a district-controlled GitHub organization and link to it from the district website. The [Follow DCG example](../../dcg-current/README.md#public-goal-register--start-with-su-03) shows how a reader can trace a real goal using public records.
+
+1. **Before the meeting.** Staff prepare the packet and follow the applicable meeting notice rules. Link to the official agenda and label items for discussion or proposed action when the agenda supports that label. Board members use GitHub to read the packet and bring their questions to the meeting. Use the applicable meeting process for deliberation and votes. [2026 Iowa notice amendment](https://www.legis.iowa.gov/legislation/billTracking/billHistory?billName=HF2490&enhanced=true&ga=91).
+2. **After the meeting.** The secretary checks the register against the official record. Keep the old wording and link any new goal version to the action that approved it. If the Board asks for evidence, update the existing tracker row with the owner, return date, and evidence due. Link the closeout record when the item is done. Continue required publication of covered proceedings using the method in the Iowa references above.
+3. **Keep records available.** Link to the district’s records request page. The designated custodian checks what can be posted and keeps a district-controlled export with the exact public attachments and any GitHub records the district must retain. Test a restore without GitHub access. [Backup and restore steps](public-goal-register-pilot.md#back-up-and-restore).
+
 [Try the public goal register](public-goal-register-pilot.md). It includes a source catalog and a backup and restore plan. Use the district’s approved retention schedule and holds for live work.
 
 ## Try it with the fictional January reading review
