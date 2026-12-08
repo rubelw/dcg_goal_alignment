@@ -26,7 +26,9 @@
 
 These are proposed priorities for discussion under the approved goals. June 2027 checkpoints remain proposed. The May 2026 matched-cohort result remains unverified. [Three-year evidence](iowa-three-year-trends.md).
 
-**Discussion or action.** Use discussion to ask for evidence, a reporting format, and proposed return dates. If the Board wants to change an approved goal or adopt a new target, record the proposal for properly posted action. When the agenda posts, mark each matching item as discussion or action using its posted wording. After the meeting, use the minutes to verify any motion and vote. [November approval record](../../goals-and-progress.md) · [Facilitator agenda](facilitator-agenda.md).
+**November approval.** Item l records unanimous approval of the three 2026–27 superintendent goals. Later Board approval of the November 23 minutes themselves remains unverified.
+
+**Discussion or action.** Use discussion to ask for evidence, a reporting format, and proposed return dates. If the Board wants to change an approved goal or adopt a new target, record the proposal for properly posted action. When the agenda posts, mark each matching item as discussion or action using its posted wording. After the meeting, use the minutes to verify any motion and vote. [Saved November minutes, PDF p. 5](../../../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/minutes_and_transcripts/DCG-2026-11-23-Simbli-minutes.pdf#page=5) · [Official Simbli minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620&T=1) · [Facilitator agenda](facilitator-agenda.md).
 
 **May 2026 annual academic goal · prior cycle.** Each grade 4–11 was to increase the percentage proficient on both the English language arts (ELA) and math subtests of the Iowa Statewide Assessment of Student Progress (ISASP), using cohort data. The plan gives no minimum increase.
 
