@@ -13,6 +13,21 @@
 
 Choose one place to update the status of a follow-up. If the district uses Issues, link to them from packets and scorecards. If it uses a Markdown tracker, put the status there and link to its matching row from any related Issue. Record partial evidence and a next date while the item stays open. [Copy a tracker row](../examples/board-calendar/annual-cycle-tracker.md#copyable-cycle-record).
 
+## Show how a public decision was made
+
+Use the existing scorecard, meeting record, and tracker. Give each public update a short summary that leads to those records.
+
+| A reader should be able to ask | What to show |
+| --- | --- |
+| What did we want to improve? | Goal ID, wording and version in effect, starting number, target, and next check. Label proposals and link any earlier approved version. |
+| What did we learn? | Dated source, comparable result, who was counted, what was missing or withheld, and what the result can support. Give the plain-language summary alongside the reportable figures. |
+| Why did we choose this? | Material options, public input, and trade-offs when documented. Link the official decision and vote where applicable. Mark the reason or decision unverified where the public record leaves it unclear. |
+| What happens next? | Owner, evidence still due, next date, and where readers can find the update. When a request closes, link the dated record that answers it. |
+
+Ask people to challenge a claim with evidence and explain their reasoning. Give relevant expertise weight when judging evidence. Formal votes follow the Board’s applicable rules. Keep individual ratings, student information, and confidential records in approved systems. Publish meeting recordings when the district’s process provides for public release.
+
+**Practice check.** In the [fictional March reading review](2027-28-start/board-packet-forms.md#march-3-partial-evidence-rehearsal), 237 of 300 met the mark and staff held 18 of 20 planned sessions. The Board kept the June target. The district result leaves open who could get help. The secretary names the superintendent and the proposed April 14 return. Check [what closed in April](2027-28-start/board-packet-forms.md#april-14-follow-up) and what carried into June.
+
 ## Before giving anyone access
 
 - Use a district-owned repository and designate maintainers and a records custodian. Give Board members read access for this workflow. Give the secretary and designated staff the access needed to publish. Protect the main branch and review changes before publishing. GitHub reviews check the text and source references. Board votes take place through the applicable meeting process.

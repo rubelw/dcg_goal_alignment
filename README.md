@@ -4,6 +4,8 @@ Set goals for the next few years. Pick what to check this year. Write down who w
 
 **Independent practice guide.** This project has no affiliation with Dallas Center–Grimes Community School District. Practice meetings, votes, and results are fictional. Use your district’s rules and verified numbers for real decisions.
 
+**Radical transparency is a playbook objective.** Make it easy for anyone to see the public evidence, what the Board decided, and what happens next. [See how to publish a decision and its follow-up](analysis/guides/board-github-publishing.md#show-how-a-public-decision-was-made).
+
 ## Use the playbook in any district
 
 1. [Copy the starter kit](examples/new-district-starter/README.md). Use four editable files to write one goal, plan the work, check progress, and record the next decision. [Download the starter ZIP](https://raw.githubusercontent.com/rubelw/dcg_goal_alignment/main/docs/new-district-starter.zip).
