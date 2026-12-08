@@ -8,6 +8,8 @@
 
 **Independent preparation brief · December 7, 2026.** DCG lists December 14 as tentative. The official Simbli listing was inaccessible during this check, and a December 14 agenda or packet could not be verified from the public sources reviewed. All questions below are proposed. Discussion and action classifications are pending the posted agenda. [District meeting calendar](https://dcgschools.com/school-board/) · [Official agenda and minutes listing](https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031143).
 
+[Proposed 2027–28 goal calendar](2027-28-goal-calendar.md) · Who brings evidence, what the Board considers, and what carries forward.
+
 ### What carried forward and what staff should bring
 
 The November 23 vote approved three goals. Ask staff to show what is on pace, what still needs proof, and when the Board will see the next result.
