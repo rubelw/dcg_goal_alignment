@@ -215,3 +215,18 @@ The physical-phone, VoiceOver, and real second-publisher checks remain unverifie
 After the skip link, one, two, and three Tabs reached the decision, evidence, and report-status links. Enter focused the matching heading. From the evidence heading, the third Tab reached the correction and the fourth reached the original report. The labels put the current figure first and identified the original figure as previously reported. From Report status, one Tab reached the closeout record. All three records opened by keyboard. The scripted routes took about 0.3 seconds after Chrome launched.
 
 The physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
+
+### Solo offline correction restore · December 8, 2026
+
+**Passed in a temporary fictional ZIP.** I extracted five HTML files into a fresh folder, checked that they matched the export byte for byte, then removed the staging copy. A fresh desktop Chrome session opened the restored `index.html` with the browser network disabled. The test used a small HTML copy of the correction rehearsal.
+
+| What the reader verified | File in the restored ZIP |
+| --- | --- |
+| **10 of 16** is the current result after reading help. The fictional August 2 correction explains the counting error. | `correction.html` |
+| **11 of 16** stays in the history as previously reported. | `july-report.html` |
+| The goal stays at **73 of 100**. The follow-up stays **closed July 26** because the matched checks answered the June 28 request. | `index.html` and `july-minutes.html` |
+| **June 28** stays in the history as the partial-report date. | `june-report.html` |
+
+From the restored homepage, Tab reached the skip link and Enter moved focus to the main content. One to four more Tabs reached the four source links in the order listed above. Enter opened each local record. All links in the export resolved locally. Chrome made zero HTTP requests. The scripted check took about 0.2 seconds after the reader opened. The temporary ZIP and extracted files were removed after the test.
+
+The physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
