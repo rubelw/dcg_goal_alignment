@@ -243,3 +243,16 @@ The physical-phone, VoiceOver, and real second-publisher checks remain unverifie
 After the skip link, one, two, and three Tabs reached the correction, original report, and minutes. The first scripted run tried to leave before Chrome finished loading its missing-file error page. The rerun used a fresh offline page for each route and verified both states with zero HTTP requests. The temporary copy was removed after the test.
 
 The physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
+
+### Solo stale correction file check · December 8, 2026
+
+**Passed in a temporary fictional copy with Chrome offline.** The test saved a SHA-256 checksum for the verified `correction.html` in a local manifest. It then put an older file at the same path and checked it against that manifest before opening the reader.
+
+| State | Checksum result | What opened by keyboard |
+| --- | --- | --- |
+| Stale file | **Mismatch.** The file at `correction.html` had checksum `3d5f58a047d46b473f881b078bfa1dabcd9d13167b989e0026c65e7e2f838814`. The temporary reader marked the source unverified. | The link opened the older file showing **11 of 16**. The reader homepage kept **10 of 16** as the current recorded result and **11 of 16** as previously reported. |
+| Verified file restored | **Match.** The restored file matched the saved checksum `a9305161553967a8312365b324b900344af5f20b8c1a2afdeb3d2768248f037d`. The temporary reader marked the source verified. | The link opened the August 2 correction showing **10 of 16** as current and **11 of 16** as previously reported. |
+
+In both states, Enter on the skip link focused the main content. One more Tab reached **Open correction file**. Enter opened the local file. The homepage kept the **73 of 100** goal and the **July 26** closeout in both states. Chrome made zero HTTP requests. The temporary files were removed after the test.
+
+Physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
