@@ -256,3 +256,16 @@ The physical-phone, VoiceOver, and real second-publisher checks remain unverifie
 In both states, Enter on the skip link focused the main content. One more Tab reached **Open correction file**. Enter opened the local file. The homepage kept the **73 of 100** goal and the **July 26** closeout in both states. Chrome made zero HTTP requests. The temporary files were removed after the test.
 
 Physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
+
+### Solo two-ZIP release check · December 8, 2026
+
+**Passed in a temporary fictional export with Chrome offline.** Each ZIP was extracted into a fresh folder. Both passed the SHA-256 checks for `index.html` and `result.html` against their own `manifest.sha256`. A separate `release-note.html` identified which export was current.
+
+| Restored ZIP | Checksum result | What the reader showed |
+| --- | --- | --- |
+| `v1.zip` · July 26, 2027 | **Pass.** Both files matched the v1 manifest. | The homepage showed **v1** and July 26. The result was **11 of 16**, the figure reported on July 26. |
+| `v2.zip` · August 2, 2027 | **Pass.** Both files matched the v2 manifest. | The homepage showed **v2** and August 2. The result showed **10 of 16** as current and **11 of 16** as previously reported. |
+
+From the release note, Enter on the skip link focused the main content. One more Tab reached the latest export and two Tabs reached the earlier snapshot. Enter opened each homepage. Its version and date matched the release note. The skip link and one more Tab then reached **Open result**. Both homepages retained the **73 of 100** goal and the **July 26** closeout. Chrome made zero HTTP requests. The version came from the release note, and the checksums verified the files within each copy. The temporary ZIPs and release note were removed after the test.
+
+Physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
