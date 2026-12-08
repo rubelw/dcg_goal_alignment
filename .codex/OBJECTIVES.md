@@ -6,6 +6,8 @@ These objectives guide the playbook. DCG's actual goals stay in the public recor
 
 Make public decisions easy to follow. A reader should be able to see what was proposed, what evidence and public input mattered, what the Board decided and why where the record says, and who reports back. Follow this objective across goal setting, progress checks, budgets, policy changes, and year-end reviews.
 
+- **Make public goals easy to follow.** Use [Follow DCG](../dcg-current/README.md#public-goal-register--start-with-su-03) to show what the Board approved, what the latest evidence shows, who owes the next report, and when it comes back. Link each answer to the record and use the existing tracker. Show how a district can publish the register alongside its meeting notices, official minutes, records access, and required publication. Test the route from SU-03 approval to finance evidence, W04, and its proposed review.
+
 - **Show the record.** Link the goal ID and version to the dated packet, scorecard, confirmed decision, and follow-up. Make the approved wording, proposed changes, missed checks, and missing evidence easy to find.
 - **Make room for disagreement.** Invite people to question evidence and explain options through the district’s approved process. Record material public concerns and how they were addressed when the record shows it. Explain the strength and limits of the evidence. Board votes follow the applicable rules.
 - **Protect people and the meeting process.** Share public records and reportable group results. Keep confidential records in approved systems. Use the applicable meeting process for Board deliberation and decisions.
