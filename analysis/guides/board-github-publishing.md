@@ -35,6 +35,19 @@ Ask people to challenge a claim with evidence and explain their reasoning. Give 
 - Publish only material cleared for public release. Keep private student and personnel records, closed-session materials, and credentials in approved district systems. A draft branch and its history can expose content. A personal fork is suitable for practicing with public materials. Use approved district tools for official work and follow the records policy for any records created there.
 - Have the records custodian decide what to capture from commits, Issues, pull requests, comments, and attachments, and keep exports or backups in the district’s approved system. Follow applicable retention schedules, records requests, and holds. Chapter 22 covers access and confidentiality. It sets no general retention period. Use a new commit for ordinary corrections so readers can see what changed. If sensitive material is posted, alert the custodian and administrator promptly so they can limit exposure and preserve the required record. [Iowa Public Information Board records guidance](https://ipib.iowa.gov/public-records/chapter-22-frequently-asked-questions-0) · [Guidance on records in electronic apps](https://ipib.iowa.gov/informal-deleting-apps).
 
+## Iowa requirements for a public goal register
+
+An Iowa district could designate a district-owned repository as its public goal register. The district decides which records it will keep there and who can certify or publish the final copies. This is a proposed setup for practice.
+
+| Iowa reference | What to check before using the setup |
+| --- | --- |
+| [§§ 554D.114 and 554D.120 · Electronic records](https://www.legis.iowa.gov/docs/code/2026/554D.pdf) | Keep an electronic copy that accurately reflects the final record and remains accessible. A third-party service can hold it if those conditions are met. Define which electronic copies the district relies on. |
+| [Chapter 22 and § 22.3A · Public access](https://www.legis.iowa.gov/docs/code/2026/22.3A.pdf) | Make public records available for examination and copying. Keep usable exports and a district-controlled copy. The custodian handles requests and confidentiality even when a vendor stores the files. [Iowa Public Information Board guidance](https://ipib.iowa.gov/public-records/chapter-22-frequently-asked-questions-0). |
+| [Chapter 21](../../sources/iowa-law/21.pdf) and [§ 291.6 · Board proceedings](https://www.legis.iowa.gov/docs/code/2026/291.6.pdf) | Use the applicable meeting process for votes and keep a complete record of proceedings. The secretary verifies the action before staff publish the adopted goal. Before using GitHub as the sole proceedings repository, have the district confirm that its design meets the statute’s recordkeeping requirements. |
+| [§ 279.35](https://www.legis.iowa.gov/docs/code/2026/279.35.pdf) and [§ 279.36 · Publication](https://www.legis.iowa.gov/docs/code/2026/279.36.pdf) | Continue the required publication of covered Board proceedings. The 2026 Code specifies newspaper publication. The repository can provide an additional way to find the record. |
+
+[Try the public goal register](public-goal-register-pilot.md). It includes a source catalog and a backup and restore plan. Use the district’s approved retention schedule and holds for live work.
+
 ## Try it with the fictional January reading review
 
 1. **Open the follow-up.** The Board hears **231 of 300** met the reading mark, six short of the January checkpoint. Use the [January progress packet](2027-28-start/board-packet-forms.md#january-21-2028--progress-packet) as the practice meeting record. Follow the public copy or type the row below into a practice Issue.
