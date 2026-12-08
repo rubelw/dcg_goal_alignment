@@ -7,6 +7,14 @@ Use this page when a new Dallas Center–Grimes (DCG) agenda, packet, goal docum
 3. **Run the prompt below.** Review the draft comparison. A posted agenda shows what was planned. An attachment shows what was presented or proposed. Use the minutes or another official decision record to confirm action.
 4. **Save one comparison in the matching month folder.** Use the name `YYYY-MM-DD-record-check.md` with the meeting date. Link to the comparison from that month’s index. If minutes come later, add a dated update and keep the earlier finding visible. Keep sensitive files out of shared uploads and public drafts.
 
+## Before you finish the meeting update
+
+- [ ] Open the matching [Board portal meeting page](https://rubelw.github.io/dcg_goal_alignment/board-portal/) and the dated record review. Check the date **inside** every new PDF. A later packet can contain earlier minutes. Save a cleared copy with the meeting it records.
+- [ ] Link the official record and the saved copy with its item or page. Record the motion and vote separately from any later Board approval of the minutes. If the minutes do not give a tally or name a mover, leave that detail unverified.
+- [ ] Check the [source catalog](public-evidence.md#source-catalog), [goal register](README.md#public-goal-register), monthly log, and any active workshop material that used the earlier evidence. Add a dated note where an old check needs new evidence.
+- [ ] Link any existing follow-up by ID. Verify its owner, proposed or confirmed date, and status against [Open follow-ups](open-follow-ups.md). Keep open requests open when the new record does not answer them. If it does answer a request, identify the row, exact evidence, and proposed update in the dated review.
+- [ ] Run the playbook checks. Open the new links and compare the summary with the motion. The automated link check verifies destinations. The reader verifies what the record says.
+
 ## Intake checklist for a workshop or meeting
 
 - [ ] Write down the meeting date, meeting type, official agenda or packet link, and date you checked it.
@@ -48,7 +56,8 @@ For each follow-up show what came back, what is still due, who brings it,
 and when. Keep proposed dates labeled and leave partial or unsupported items
 open. Save both passes in one YYYY-MM-DD-record-check.md in the matching month.
 Suggest changes there. Leave approved goals, live tracker statuses, and original
-source files intact.
+source files intact. Complete the meeting update checklist above and include
+which portal, catalog, goal, and workshop references were checked.
 ```
 
 ## Copy one row for each item
@@ -61,7 +70,7 @@ source files intact.
 
 ## Quick replay using records already saved
 
-[Open the filled November 23 record check](upcoming-agendas/2026-november/2026-11-23-record-check.md) to see how the packet, prior minutes review, and proposed handoff fit together.
+[Open the filled November 23 record check](upcoming-agendas/2026-november/2026-11-23-record-check.md) to see how the packet, saved minutes, and proposed handoff fit together.
 
 [Open the public register rehearsal](upcoming-agendas/2026-november/public-register-rehearsal.md) to see where the decision, staff evidence, and open follow-ups go.
 

@@ -8,7 +8,7 @@
 
 ## Public goal register
 
-The Board approved all three superintendent goals on November 23, 2026. Open the [official minutes, new business item l](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620&T=1) to see the decision.
+The Board approved all three superintendent goals on November 23, 2026. See the [saved minutes, item l, PDF page 5](../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/minutes_and_transcripts/DCG-2026-11-23-Simbli-minutes.pdf#page=5) or the [official Simbli minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620&T=1). The [November portal page](https://rubelw.github.io/dcg_goal_alignment/board-portal/2026-11-23.html) links the meeting records and goal attachment.
 
 [SU-01 · Roadmap](#su-01--carry-out-the-strategic-roadmap) · [SU-02 · High school project](#su-02--advance-the-high-school-addition-and-renovation) · [SU-03 · Finance](#public-goal-register--start-with-su-03)
 

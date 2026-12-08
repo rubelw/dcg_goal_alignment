@@ -6,6 +6,8 @@
 
 The [saved agenda, page 8](../../../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Regular%20Meeting%20-%2011-23-2026%20-%20Agenda.pdf#page=8) lists the goals under new business item l. At the packet stage, record the item as proposed. The [earlier minutes review](2026-11-23-record-check.md#november-23-2026--monthly-record-check) records unanimous approval under item l, so the practice decision entry shows all three goals approved on November 23. The [official November minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620&T=1) could not be reopened for this rehearsal. The two minutes PDFs in the saved packet are dated October 26. The approval finding carries forward the earlier review.
 
+**December 8 source update.** The [saved November minutes, item l, PDF page 5](../../../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/minutes_and_transcripts/DCG-2026-11-23-Simbli-minutes.pdf#page=5) now verify the unanimous goal vote directly. Later Board approval of these minutes remains unverified.
+
 | Goal | Approved attachment |
 | --- | --- |
 | SU-01 · Carry out the Strategic Roadmap | [Page 1](../../../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/2026-2027%20Superintendent%20Goal%20Areas%20-%20Dr.%20Scott%20Blum%20%282%29%20%281%29_632711l3gopba1re3sblvzndz4z2gl.pdf#page=1) |

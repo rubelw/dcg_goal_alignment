@@ -12,7 +12,9 @@
 
 **Independent planning draft.** This checklist covers the three superintendent goals approved November 23, 2026. Use it if the posted agenda includes the goal discussion. January and February review dates are proposed. [Approved goals, pages 1–3](../../../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/2026-2027%20Superintendent%20Goal%20Areas%20-%20Dr.%20Scott%20Blum%20%282%29%20%281%29_632711l3gopba1re3sblvzndz4z2gl.pdf) · [November minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620&T=1)
 
-**Pre-filled from the saved records.** The December 5 precheck found no December 14 packet or minutes. The evidence below comes from earlier records. The saved recording transcript supports passage of the November goal motion at about **1:23:42**. The official minutes could not be reopened for an independent tally. [Recording locator](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=5013s) The boxes are proposed workshop or follow-up checks. [December precheck](../../../analysis/research/dcg-december-2026-proposed-workshop-packet.md#combined-checklist-for-both-scorecards)
+**December 5 precheck.** No December 14 packet or minutes were found in that check. At the time, the recording transcript supported passage of the November motion at about **1:23:42**. [Recording locator](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=5013s) · [December precheck](../../../analysis/research/dcg-december-2026-proposed-workshop-packet.md#combined-checklist-for-both-scorecards)
+
+**December 8 source update.** The [saved November minutes, item l, PDF page 5](../../../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/minutes_and_transcripts/DCG-2026-11-23-Simbli-minutes.pdf#page=5) record unanimous approval of the three superintendent goals. The minutes give the vote result as unanimous. They do not give a numerical tally or name a mover or seconder for this item. Later Board approval of the November minutes remains unverified. The boxes below are proposed workshop or follow-up checks.
 
 ## What we can answer now and what the Board can settle
 
