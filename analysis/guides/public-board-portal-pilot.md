@@ -2,6 +2,14 @@
 
 **Independent practice · December 8, 2026.** The motion, votes, and correction submissions below are fictional. The DCG record check at the end uses saved public evidence. This pilot uses the district's existing notice, minutes, publication, records-request, and restricted evaluation processes as separate steps. See the [publishing guide](board-github-publishing.md#run-the-register-alongside-the-boards-work).
 
+Start with the [solo practice path](#continue-the-fictional-pilot-solo) or the [manual check card](#manual-check-card).
+
+## Continue the fictional pilot solo
+
+The fictional pilot can continue using the [maintainer solo restore](#maintainer-solo-restore-of-the-handoff-zip). It recovered all six handoff items and passed all 18 checksums. To rehearse another fictional change, use a temporary copy, compare the update with the meeting record, then check the reader and restore the export. Record the result in the [solo check summary](#solo-check-summary--december-8-2026).
+
+The real second-publisher handoff remains **unverified**. Leave its results blank until an independent run takes place. The fictional response remains a filled practice example.
+
 ## Rehearse the decision
 
 | Step | Practice record |
@@ -38,7 +46,7 @@ At a 390 × 844 desktop-emulated viewport, the public sandbox README and all fiv
 
 In a Tab sequence from page entry, GitHub's skip link received focus first. Without activating it, the Current goal link took 34 Tab presses. The link had a solid focus outline. This was a spot check of keyboard access and link activation. A physical phone, a fresh reader, a screen reader, and other attachment formats still need separate checks.
 
-For the next timed handoff, give the backup publisher only the export ZIP. Ask them to recover the proposal, adopted wording, vote, exact evidence, correction, and next report without opening GitHub. Record elapsed time and any missing or confusing step.
+If a second-publisher handoff is scheduled, give the backup publisher only the export ZIP. Ask them to recover the proposal, adopted wording, vote, exact evidence, correction, and next report without opening GitHub. Record elapsed time and any missing or confusing step.
 
 ## Backup-publisher handoff · Export instructions retest
 
@@ -46,9 +54,47 @@ The second publisher’s elapsed time, recovered items, and sticking points rema
 
 The automated cold read found one extra lookup. The restored README links to the corrected summary, while the Issue's closed status lives in the export's separate metadata folder. The revised export README now points to both files, shows where to run the local clone command, and gives a clear stop point for timing. The revised ZIP restored locally and all 11 hashes matched. The six records were recovered from the ZIP alone. Keep the scripted restore result separate from the next timed handoff by a second person.
 
+### Maintainer solo restore of the handoff ZIP
+
+The maintainer extracted `fictional-board-portal-second-publisher.zip` into a fresh folder and ran `shasum -a 256 -c manifest.sha256`. The terminal transcript shows **18 of 18 checksums passed** and all six handoff items recovered from the extracted files.
+
+| Item | What the solo run recovered | Source in the ZIP |
+| --- | --- | --- |
+| Original proposal | Staff proposed **72 of 100 by May 2027** on the same reading check. | `readable-records/agenda.md`, item 4 |
+| Adopted goal | Raise grade 3 reading to **73 of 100 by May 2027** on the common reading check. Version 2 took effect February 23, 2027. | `readable-records/goal.md` |
+| Board vote | The amended motion passed **6–1**. Seats 1–6 voted yes. Seat 7 voted no. | `readable-records/minutes.md`, item 4 |
+| Evidence attachment | **64 of 100** met the winter reading mark against a checkpoint of **68 of 100**. | `readable-records/winter-evidence.md` |
+| Correction and status | The corrected summary showed **64 of 100**. Issue #2 was **closed**. | `readable-records/summary.md` and `metadata/issue-2.json` |
+| Next report | **DEMO-PORTAL-01** remains open. The superintendent brings intervention starts and matched skill checks. **March 29, 2027** is proposed. | `readable-records/tracker.md` |
+
+The actual second-publisher handoff remains **unverified**. Its results template is still blank.
+
 ## Fictional second-publisher result
 
-**Illustrative result only.** A practice publisher takes **6 minutes 20 seconds** and recovers all six items. They pause at the Git clone command and initially find the corrected figure without finding the Issue status. This entry shows how to record a result. The actual second-person timing and outcome remain unverified.
+**Practice example.** The tester, timing, and actions below are invented. The expected answers use the verified fictional ZIP. The real second-publisher handoff and all other manual checks remain unverified.
+
+| Field | Sample response |
+| --- | --- |
+| ZIP | `fictional-board-portal-second-publisher.zip` |
+| Start and stop | 10:00:00 to 10:07:15, simulated |
+| Elapsed time | 7 minutes 15 seconds, simulated |
+| Checksums | 18 of 18 passed in this example. |
+| Offline throughout | Yes, in this example. |
+
+| Item | Sample answer | Source in the ZIP |
+| --- | --- | --- |
+| Original proposal | Staff proposed 72 of 100 by May 2027 on the same reading check. | `readable-records/agenda.md`, item 4 |
+| Adopted goal | Raise grade 3 reading to 73 of 100 by May 2027 on the common reading check. Version 2 took effect February 23, 2027. | `readable-records/goal.md` |
+| Board vote | The amended motion passed 6–1. Seats 1–6 voted yes and seat 7 voted no. | `readable-records/minutes.md`, item 4 |
+| Exact evidence attachment | 64 of 100 met the reading mark against a checkpoint of 68 of 100. | `readable-records/winter-evidence.md` |
+| Correction and status | The packet summary was corrected from 46 to 64 of 100. Issue #2 was closed. | `readable-records/summary.md` and `metadata/issue-2.json` |
+| Next report | DEMO-PORTAL-01 is open. The superintendent brings intervention starts and matched skill checks. March 29, 2027 is proposed. | `readable-records/tracker.md` |
+
+**Where I got stuck:** I found the corrected figure in the summary, then used the README's separate Issue record link to confirm the closed status.
+
+**Help given:** None in this example. All six items were recovered independently in the scenario.
+
+**Practice score:** Complete and independent in this fictional example.
 
 The updated export opens with a readable copy of the published documents in `readable-records/`. Readers can use those files directly and see where to confirm the Issue status. The Git bundle stays available for restoring history. In the offline retest, the readable files matched the restored Git copies, all six answers were present, and all 18 checksums matched.
 
@@ -391,3 +437,258 @@ Physical-phone, VoiceOver, and real second-publisher checks remain unverified. T
 The August 2 correction showed **10 of 16** as current and **11 of 16** as previously reported. Chrome made zero HTTP requests. The recovery page and temporary files were removed after the test.
 
 Physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
+
+### Solo correction bookmark repair check · December 8, 2026
+
+**Passed in a temporary fictional copy with Chrome offline.** Both states used the same bookmarked address, `august-9/correction.html`.
+
+| State | What opened |
+| --- | --- |
+| Before repair | The August 9 address showed the hold notice. Two Tabs, with Enter on the skip link between them, reached **Open verified August 2 correction**. Enter opened the August 2 correction. |
+| After repair | The staged file passed its checksum check and matched the August 9 heading and both figures in the fictional correction record. The recovery page stayed in place until those checks passed. The same bookmark then opened the repaired **August 9 correction** directly. |
+
+Both corrections showed **10 of 16** as current and **11 of 16** as previously reported. The August 2 file still opened after the switch and matched its original bytes. Chrome made zero HTTP requests. The temporary files were removed after the test.
+
+Physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
+
+### Solo reload after bookmark repair · December 8, 2026
+
+**Passed in a temporary fictional copy with Chrome offline.** One tab stayed open on the August 9 hold page while the test replaced the file at that address with the repaired correction.
+
+| State | What the reader showed |
+| --- | --- |
+| Already-open tab | The hold notice stayed visible after the file was replaced. Before reload, the skip link and the next Tab reached the August 2 fallback. |
+| Fresh visit | A second tab opened the repaired August 9 correction at the bookmarked address. |
+| Original tab reloaded | The hold notice cleared. The repaired August 9 correction showed **10 of 16** as current and **11 of 16** as previously reported. Chrome kept the `#main` fragment from the skip link. |
+
+The first scripted run compared the entire address without accounting for the skip-link fragment. The rerun checked that fragment and the repaired content. The August 2 fallback still opened and matched its original bytes. Chrome made zero HTTP requests. The temporary copy was removed after the rehearsal.
+
+Physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
+
+### Solo competing-source restore check · December 8, 2026
+
+**Passed in a temporary fictional export with Chrome offline.** The reader listed three figures with their source status. The **73 of 100** goal stayed in effect and the **July 26** follow-up stayed closed.
+
+| Label | Figure | Source opened after restore | Tabs from main content |
+| --- | --- | --- | --- |
+| Current verified correction | **10 of 16** | `correction.html` | 1 |
+| Previously reported result | **11 of 16** | `original.html` | 2 |
+| Staff draft awaiting verification | **9 of 16** | `draft.html` | 3 |
+
+The ZIP was extracted into a fresh folder. All **four** file checksums matched, including the reader index. In the restored reader, Enter on the skip link focused main content. Each source link opened by keyboard and showed the same label and figure as the index. Chrome made zero HTTP requests, and the temporary files were removed after the check.
+
+The actual second-publisher handoff and other manual checks remain unverified. The published reader, DCG records, and live tracker were unchanged.
+
+### Solo draft withdrawal restore check · December 8, 2026
+
+**Passed in a temporary fictional export with Chrome offline.** The restored reader showed that no draft was awaiting verification. The **73 of 100** goal stayed in effect and the **July 26** follow-up stayed closed.
+
+| Label | Figure | Source opened after restore | Tabs from main content |
+| --- | --- | --- | --- |
+| Current verified correction | **10 of 16** | `current.html` | 1 |
+| Previously reported result | **11 of 16** | `previous.html` | 2 |
+| Withdrawn staff draft | **9 of 16** | `withdrawn.html` | 3 |
+
+After the skip link moved focus to main content, each source opened with Enter. From the withdrawn draft, one more Tab reached the **August 16, 2027 withdrawal notice** in `withdrawal.html`. Enter opened the notice. It confirmed that staff withdrew **9 of 16** and that **10 of 16** stayed current. All **five checksums** passed after a fresh extraction. Chrome made zero HTTP requests, and the temporary files were removed after the test.
+
+The actual second-publisher handoff and other manual checks remain unverified. The published reader, DCG records, and live tracker were unchanged.
+
+### Solo old draft bookmark check · December 8, 2026
+
+**Passed in a temporary fictional copy with Chrome offline.** The saved address opened `draft.html` directly. It showed **9 of 16** as a withdrawn staff draft and gave **August 16, 2027** as the withdrawal date.
+
+| Link from the old draft | Tabs from main content | Total Tabs including the skip link | What opened |
+| --- | --- | --- | --- |
+| Read the August 16 withdrawal notice | 1 | 2 | `withdrawal.html` confirmed that staff withdrew **9 of 16** and kept **10 of 16** current. |
+| Open the current verified correction | 2 | 3 | `correction.html` showed **10 of 16** as current, the **73 of 100** goal, and the closed **July 26** follow-up. |
+| Open evidence history | 3 | 4 | `history.html` showed **11 of 16** as previously reported. |
+
+Each route started from the saved draft address. The first Tab reached the skip link and Enter focused main content. Enter activated each focused source link. Chrome made zero HTTP requests. The temporary copy was removed after the test.
+
+The actual second-publisher handoff and other manual checks remain unverified. The published reader, DCG records, and live tracker were unchanged.
+
+### Solo missing withdrawal notice check · December 8, 2026
+
+**Passed in a temporary fictional copy with Chrome offline.** Each route started at the old draft bookmark. The draft page kept **9 of 16** labeled **Withdrawn**, with **August 16, 2027** as the withdrawal date, in both states.
+
+| State | Keyboard results |
+| --- | --- |
+| Notice missing | One Tab from main content reached **Read the withdrawal notice**. Enter returned a file-not-found error for `withdrawal.html`. Two Tabs from main reached the current correction (**10 of 16**), and three reached the history (**11 of 16** previously reported). Both opened. |
+| Notice restored | After restoring the original file, the same one-Tab route opened the dated notice. It confirmed that **9 of 16** was withdrawn and **10 of 16** remains current. |
+
+In each run, the first Tab reached **Skip to main content**, and Enter focused main content before counting the Tabs above. The current correction still showed the **73 of 100** goal and the closed **July 26** follow-up. The draft page remained identical in both states. Chrome made zero HTTP requests, and the temporary copy was removed after the test.
+
+The actual second-publisher handoff and other manual checks remain unverified. The published reader, DCG records, and live tracker were unchanged.
+
+### Solo verified correction after draft withdrawal · December 8, 2026
+
+**Passed in a temporary fictional copy with Chrome offline.** A separate correction was staged while the original draft remained withdrawn. The reader changed its current result only after a new fictional record documented independent verification and staff sign-off.
+
+| State | Evidence index | Old draft bookmark |
+| --- | --- | --- |
+| Before sign-off | One Tab from main content opened the August 2 correction in `august-2.html`. **10 of 16** was current. | `draft.html` showed **9 of 16** as withdrawn August 16. One Tab opened `withdrawal.html`. |
+| After sign-off | One Tab opened `august-23.html`, the new signed-off correction showing **9 of 16** current. Two and three Tabs opened the prior **10 of 16** and original **11 of 16**, respectively. | The same bookmark still showed **Withdrawn** and linked to the August 16 notice. Two Tabs from main reached the separate August 23 correction. |
+
+Each route started with Tab to the skip link and Enter to focus main content. The **August 23, 2027** record documented that the verified matched checks still answered the original request. The **73 of 100** goal stayed in effect and the **July 26** follow-up stayed closed. Chrome made zero HTTP requests. The temporary copy was removed after the test.
+
+The actual second-publisher handoff and other manual checks remain unverified. The published reader, DCG records, and live tracker were unchanged.
+
+### Solo missing matched check and new follow-up · December 8, 2026
+
+**Passed in a temporary fictional copy with Chrome offline.** The August 30 correction showed **9 of 15** students with matched checks met the reading mark. One of the original **16** checks was missing. The **73 of 100** goal stayed in effect.
+
+| State | What the reader showed | What opened by keyboard |
+| --- | --- | --- |
+| Correction posted | The missing check was visible. The July 26 follow-up remained **closed**. There was no new Board assignment yet. | One Tab from main opened `correction.html`. Two Tabs opened the closed record in `july-26.html`. |
+| After fictional Board action | September 27 minutes assigned **DEMO-PORTAL-02** to the superintendent to bring the missing matched check on **October 25, 2027**. This new item was **open**. The July 26 item remained **closed**. | The first two routes still opened the same records. Three Tabs from main opened `minutes.html`, which documented the owner, evidence due, and date. |
+
+Each route started with Tab to the skip link and Enter to focus main content. The second state showed exactly one new open follow-up. Chrome made zero HTTP requests. The temporary copy was removed after the test.
+
+The actual second-publisher handoff and other manual checks remain unverified. The published reader, DCG records, and live tracker were unchanged.
+
+## Solo check summary · December 8, 2026
+
+| What to review | Result |
+| --- | --- |
+| Decision and evidence | The [two-pass reader check](#solo-two-pass-reader-check--december-8-2026) verified the change from a staff proposal to a recorded deferral. The [July closeout](#solo-july-26-closeout-check--december-8-2026) verified that the follow-up closed when the missing evidence arrived. |
+| Correction and offline copy | The [offline restore](#solo-offline-correction-restore--december-8-2026) recovered **10 of 16** as current and **11 of 16** as previously reported. The [two-ZIP check](#solo-two-zip-release-check--december-8-2026) showed that each copy can pass its checksums. The release note identifies which copy is current. |
+| Release and recovery | The [full release check](#solo-full-pre-publication-check--december-8-2026) caught a wrong link, a changed file, and swapped figures. The [failed release](#solo-failed-release-handoff-check--december-8-2026) left the verified copy in place. The [rollback](#solo-post-release-rollback-check--december-8-2026) restored access to August 2. The [bookmark repair](#solo-correction-bookmark-repair-check--december-8-2026) and [reload check](#solo-reload-after-bookmark-repair--december-8-2026) verified the path back to the repaired correction. |
+| Reader at narrow width | In offline desktop Chrome at **320 CSS pixels** with the root text size doubled, the local reader had no horizontal page overflow. The forward Tab route showed a visible outline. Shift+Tab returned from **Find the next report** to **Read the winter evidence**. Enter focused the evidence heading. The saved winter result and proposed report date remained visible. Axe reported zero violations in the tested WCAG 2.1 A and AA rule set. |
+| Local automated checks | All **25** playbook tests and the public-copy link check passed. All **three** Chrome reader tests passed, including requesting the tagged PDF by keyboard. |
+
+The [physical-phone check](#physical-phone-test-card-for-the-pdf-link), [VoiceOver checks](#voiceover-test-script-for-the-live-reader), real second-publisher handoff, and a first-time reader trial with another person remain unverified. The scripted narrow-width check used desktop Chrome. It adds evidence about layout and keyboard focus for this one reader page.
+
+The published reader, DCG records, and live tracker were unchanged.
+
+## Manual check card
+
+**Status: Unverified for every row.** Use the fictional [public reader](https://rubelw.github.io/dcg_goal_alignment/board-portal/) and sandbox export. Record each result after someone runs the steps. Use a fresh signed-out browser for the reader trials.
+
+| Check | Steps | Pass criteria | What to record |
+| --- | --- | --- | --- |
+| Physical phone | On a physical phone in portrait view, open the reader. Tap **Read the winter evidence**, open the tagged PDF, then return and find **Next report**. | The PDF opens or downloads without sign-in. The reader can find **64 of 100**, the **68 of 100** check, and the next report. The return route works. | Phone, browser, PDF viewer, taps or zoom needed, and where Back or Close landed. |
+| VoiceOver on the reader | With VoiceOver on, use the rotor to list headings and links. Read from the decision through the next report. Open the decision, evidence, and follow-up links. [Detailed steps](#voiceover-test-script-for-the-live-reader) | The title comes first, followed by **Proposal and decision**, **Winter evidence**, and **Next report**. VoiceOver reads the figures and the proposed March 29 date in order. Links announce their destinations and open the named records. | macOS and browser versions, spoken headings and links, any missing or repeated text, and where focus landed. |
+| VoiceOver on the PDF | Open the tagged winter evidence PDF in the chosen viewer. Use the rotor to find headings and read from the top through **Next report**. [Detailed steps](#voiceover-test-script-for-the-tagged-pdf) | The title, **Winter result**, and **Next report** are reachable by heading. Spoken order matches the report. The figures and proposed date are clear. | macOS and viewer versions, heading and reading-order results separately, and exact spoken output at any difference. |
+| First-time reader | Give someone unfamiliar with the pilot only the reader link. Start timing when they open it. Ask them to find the proposal, vote, winter evidence, and next report. Let them work without hints. | They find **74 of 100** proposed, the **7–0 deferral**, **64 of 100** against **68 of 100**, and the superintendent's open report with **March 29, 2027 proposed**. They can open the supporting records. | Time, device and browser, which answers and sources they found, and where they paused or asked for help. |
+| Real second publisher | Give a different person only the fictional export ZIP. Start timing when they receive it. With GitHub unavailable, extract it, verify the checksums, and use its index to recover the records. | The checksums match. The tester recovers the original proposal, adopted **73 of 100**, vote, exact evidence attachment, correction and its recorded status, and next report from the ZIP. | Elapsed time, files used, any missing item, and the first step that needed help. Keep this result separate from the illustrative timing in the pilot. |
+
+Copy one line per check when recording results:
+
+```text
+Check / date / tester role / device and app / result (Pass, Issue, or Not tested)
+Evidence or exact output / where the tester got stuck / fix and retest date
+```
+
+### Second-publisher results template
+
+**Status: Unverified.** Use this template if a second publisher runs the offline handoff.
+
+```text
+Second-publisher handoff results
+
+Date and ZIP filename:
+Start time (ZIP received):
+Stop time (all six found or unable to continue):
+Elapsed time:
+Checksums (pass / fail / not run):
+Worked offline throughout (yes / no):
+
+For each item, record the answer and source file, or mark it “not found.”
+1. Original proposal:
+2. Adopted goal wording:
+3. Board vote:
+4. Exact evidence attachment:
+5. Correction and its status:
+6. Next report (who owes it and when):
+
+Where they first got stuck:
+Help given, if any:
+Items recovered before help:
+```
+
+### Physical-phone results template
+
+**Status: Unverified.**
+
+```text
+Date:
+Phone and OS:
+Browser and PDF viewer:
+Signed out and in portrait view (yes / no):
+
+Open (Pass / Issue / Not tested):
+Did the PDF open or download? Any sign-in prompt or extra taps?
+Read (Pass / Issue / Not tested):
+Could you find 64 of 100, the 68 of 100 checkpoint, and Next report?
+Any zoom, sideways scrolling, or clipped text?
+Return (Pass / Issue / Not tested):
+Where did Back or Close take you? Could you reach Next report?
+
+First issue (tap, expected result, actual result):
+```
+
+### VoiceOver reader results template
+
+**Status: Unverified.**
+
+```text
+Date:
+macOS and browser versions:
+
+Headings (Pass / Issue / Not tested):
+Spoken names, levels, and order:
+Where focus landed when jumping to a heading:
+
+Reading order (Pass / Issue / Not tested):
+Sequence heard through the decision, winter evidence, and next report:
+Figures, open status, and proposed date heard:
+Any missing, repeated, or out-of-order text:
+
+Links (Pass / Issue / Not tested):
+Spoken link names and records each link opened:
+
+Issue details (heading or link, keys, expected and actual output, repeatable?):
+```
+
+### VoiceOver PDF results template
+
+**Status: Unverified.**
+
+```text
+Date:
+macOS and PDF viewer versions:
+
+Headings (Pass / Issue / Not tested):
+Did the viewer offer Headings in the rotor?
+Spoken names, levels, and order:
+Where focus landed when jumping to Winter result and Next report:
+
+Reading order (Pass / Issue / Not tested):
+Sequence heard from the title through Next report:
+Figures, proposed date, and follow-up status heard:
+Any missing, repeated, or out-of-order text:
+
+Issue details (page or heading, keys, expected and actual output, repeatable?):
+```
+
+### First-time reader results template
+
+**Status: Unverified.**
+
+```text
+Date, device, and browser:
+Start time (reader opened the link):
+Stop time (done or unable to continue):
+Elapsed time:
+
+For each item, record the answer and source opened, or mark it “not found.”
+1. Staff proposal:
+2. Board decision and vote:
+3. Winter evidence:
+4. Next report (who, when, and whether the date was proposed):
+
+Where the reader paused, got stuck, or misread something:
+Help given, if any:
+Answers and sources found before help:
+Result (Pass / Issue / Not tested):
+```
