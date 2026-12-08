@@ -2,6 +2,8 @@
 
 **Independent fictional practice.** This pilot uses DEMO-READ-01 from the playbook. The goal, votes, and results below are fictional. Use the [publishing guide](board-github-publishing.md#iowa-requirements-for-a-public-goal-register) to plan a district-owned register.
 
+[Try the one-item Board portal pilot](public-board-portal-pilot.md) to rehearse an amended vote, corrections, and offline recovery.
+
 ## Find the goal and the next report
 
 | Goal ID and version | What is in effect | Decision that authorized it | Last result | Next report |

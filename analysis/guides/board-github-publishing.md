@@ -56,6 +56,20 @@ If a district adopts this model, host its copy in a district-controlled GitHub o
 
 [Try the public goal register](public-goal-register-pilot.md). It includes a source catalog and a backup and restore plan. Use the district’s approved retention schedule and holds for live work.
 
+## Publishing and restore checklist
+
+Use this checklist for one agenda item at a time. The publisher prepares the public update. A backup publisher checks the final wording and tests recovery.
+
+| When | What to do | What to keep |
+| --- | --- | --- |
+| Before the meeting | Post the cleared agenda and attachments through the district's notice process. If wording may change, link a pull request that shows the current and proposed text. | Meeting date and item, exact public attachments, and the proposal version. |
+| After a Board decision | Match the published text to the recorded motion and any amendments. Preserve the prior version. If the item was deferred, keep the current version in effect. Use the existing tracker for assignments and return dates. | Motion, vote, effective date if given, published version, and a link to any follow-up. |
+| After a correction | Have staff check the record and clear the public correction. Keep the original source. If an Issue tracks the correction, link it to the correction record. | What changed, why, the source, and the Issue disposition if applicable. |
+| After publishing | Export the exact public files and attachments, the published commit and its history, and any related pull request or Issue records the custodian has designated for retention. Keep the export in district-controlled storage. | A plain-language index, readable copies with working relative links, Git history if used, exported metadata, and a checksum list. |
+| At the restore check | Give the backup publisher only the export. Disconnect from GitHub. Verify the checksums and use the index to find the proposal, adopted wording, vote, exact attachment, correction, and next report. Restore Git history separately if required. | Date, elapsed time, what was recovered, and any problem to fix and retest. |
+
+[Read the one-item portal pilot notes](public-board-portal-pilot.md) for a worked example. Keep the sandbox separate until the second-publisher handoff and remaining reader and accessibility checks pass.
+
 ## Try it with the fictional January reading review
 
 1. **Open the follow-up.** The Board hears **231 of 300** met the reading mark, six short of the January checkpoint. Use the [January progress packet](2027-28-start/board-packet-forms.md#january-21-2028--progress-packet) as the practice meeting record. Follow the public copy or type the row below into a practice Issue.
