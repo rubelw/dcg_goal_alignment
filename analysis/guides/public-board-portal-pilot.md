@@ -336,3 +336,17 @@ Physical-phone, VoiceOver, and real second-publisher checks remain unverified. T
 In offline Chrome, Tab reached the skip link, Enter focused the main content, and one more Tab reached **Open August 2 export**. Enter opened the clean copy. It showed **10 of 16** as current and **11 of 16** as previously reported, with the **73 of 100** goal and **July 26** closeout still visible. Chrome made zero HTTP requests. The temporary files were removed after the rehearsal.
 
 Physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
+
+### Solo failed-release handoff check · December 8, 2026
+
+**Passed in a temporary fictional portal with Chrome offline.** The rehearsal used August 9, 2027 as the date of the staged replacement. A local script compared its current and historical figures with the expected correction before it could change the reader link.
+
+| State | Check and keyboard result |
+| --- | --- |
+| Before staging | **Open available export** opened the verified **August 2, 2027** copy. |
+| After rejection | The staged August 9 copy showed **11 of 16** as current and **10 of 16** as historical. The check rejected it. The reader link stayed the same and still opened **August 2, 2027**. |
+| After the fix passed | The staged figures matched the correction. The script switched the reader link only after that check passed. The same keyboard route opened **August 9, 2027**. The August 2 file remained intact. |
+
+In all three states, Tab reached the skip link, Enter focused the main content, and one more Tab reached **Open available export**. Enter opened the available copy. Each opened copy showed **10 of 16** current, **11 of 16** previously reported, the **73 of 100** goal, and the **July 26** closeout. Chrome made zero HTTP requests. The temporary portal was removed after the rehearsal.
+
+Physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
