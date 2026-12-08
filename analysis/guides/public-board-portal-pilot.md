@@ -230,3 +230,16 @@ The physical-phone, VoiceOver, and real second-publisher checks remain unverifie
 From the restored homepage, Tab reached the skip link and Enter moved focus to the main content. One to four more Tabs reached the four source links in the order listed above. Enter opened each local record. All links in the export resolved locally. Chrome made zero HTTP requests. The scripted check took about 0.2 seconds after the reader opened. The temporary ZIP and extracted files were removed after the test.
 
 The physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
+
+### Solo missing correction file check · December 8, 2026
+
+**Passed in a temporary fictional HTML copy with Chrome offline.** The rehearsal used a file check to set the source status on the temporary reader. It tested the reader in two states.
+
+| State | File check | What opened by keyboard |
+| --- | --- | --- |
+| Correction missing | The check named `correction.html` as missing. The reader kept **10 of 16** labeled as the current recorded result and marked its correction source unavailable in this copy. | Enter on **Open correction** returned a file-not-found error. **Previously reported: 11 of 16** opened `july-report.html` with the history label intact. `july-minutes.html` still showed the **73 of 100** goal and the **July 26** closeout. |
+| Correction restored | The original `correction.html` bytes were restored. The check found all three source files, and the reader showed the correction source as available. | Enter on **Open correction** opened the restored local file. It showed **10 of 16** as current and **11 of 16** as originally reported. |
+
+After the skip link, one, two, and three Tabs reached the correction, original report, and minutes. The first scripted run tried to leave before Chrome finished loading its missing-file error page. The rerun used a fresh offline page for each route and verified both states with zero HTTP requests. The temporary copy was removed after the test.
+
+The physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
