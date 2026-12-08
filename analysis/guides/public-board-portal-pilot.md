@@ -169,3 +169,18 @@ The physical-phone, VoiceOver, and real second-publisher checks remain unverifie
 After activating the skip link, one, two, and three Tabs reached the decision, evidence, and next-report links. Enter focused the matching heading. The next Tab reached each source link. Enter opened the temporary May minutes from the decision and the return-date section from the next report. The script verified the winter evidence link destination. The scripted routes took about 0.2 seconds after Chrome launched.
 
 The physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
+
+### Solo June 28 partial-report check · December 8, 2026
+
+**Passed in a temporary desktop Chrome copy.** In the fictional June 28, 2027 minutes, the mock Board received part of the superintendent's report and kept Version 2 in effect.
+
+| What readers need | What the reader showed |
+| --- | --- |
+| Goal in effect | **73 of 100** students by May 2027. |
+| Latest learning result | **64 of 100** met the winter reading mark against a checkpoint of **68 of 100**. This remained the latest learning result, with its original source link. |
+| June partial report | **16 of 20** assigned students started reading help. This shows who got help. The matched skill checks were still missing. |
+| Next report | **Open.** The superintendent brings the missing matched skill checks on **July 26, 2027**, confirmed in the fictional minutes. June 28 stays in the history as the partial report date. March 29 stays visible as the original proposed date. |
+
+After the skip link, one, two, and three Tabs reached the decision, evidence, and next-report links. Enter moved focus to each matching heading. From Winter evidence, the first Tab reached the winter source, the second reached the PDF, and the third reached the separate June support report. The June minutes and their support and follow-up sections opened by keyboard. The scripted routes took about 0.3 seconds after Chrome launched.
+
+The physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
