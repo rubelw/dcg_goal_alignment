@@ -364,3 +364,17 @@ Physical-phone, VoiceOver, and real second-publisher checks remain unverified. T
 From the reader and export pages, Tab reached the skip link, Enter focused main content, and one more Tab reached the next link. The restored August 2 route showed **10 of 16** as current, **11 of 16** as previously reported, the **73 of 100** goal, and the **July 26** closeout. Chrome made zero HTTP requests. The temporary portal was removed after the test.
 
 Physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
+
+### Solo old-bookmark recovery check · December 8, 2026
+
+**Passed in a temporary fictional copy with Chrome offline.** The test opened the saved address for **August 9, 2027** directly. The page said the copy was held for repair. Its required correction file remained missing.
+
+| Step | Keyboard result |
+| --- | --- |
+| Find the recovery link | The first Tab focused **Skip to main content**. Enter moved focus to the main content. The second Tab focused **Open the verified August 2 copy**, ahead of the broken correction link. |
+| Open August 2 | Enter opened the **August 2, 2027** page. It showed **10 of 16** as current, **11 of 16** as previously reported, the **73 of 100** goal, and the **July 26** closeout. |
+| Open the correction | From August 2, Tab and Enter activated the skip link. The next Tab focused **Open required correction**. Enter opened the August 2 correction with both figures intact. |
+
+Chrome made zero HTTP requests and never requested the missing August 9 correction. The temporary files were removed after the test.
+
+Physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
