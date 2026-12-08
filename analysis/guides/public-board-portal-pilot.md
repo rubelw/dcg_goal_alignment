@@ -350,3 +350,17 @@ Physical-phone, VoiceOver, and real second-publisher checks remain unverified. T
 In all three states, Tab reached the skip link, Enter focused the main content, and one more Tab reached **Open available export**. Enter opened the available copy. Each opened copy showed **10 of 16** current, **11 of 16** previously reported, the **73 of 100** goal, and the **July 26** closeout. Chrome made zero HTTP requests. The temporary portal was removed after the rehearsal.
 
 Physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
+
+### Solo post-release rollback check · December 8, 2026
+
+**Passed in a temporary fictional portal with Chrome offline.** The reader started on the August 9 copy. The test removed its required correction file after verifying that it opened.
+
+| State | What opened by keyboard |
+| --- | --- |
+| Before failure | **August 9, 2027** and its required correction both opened. |
+| Source missing | The **August 9** homepage still opened. **Open required correction** failed with a file-not-found error for `august-9/correction.html`. |
+| After rollback | The reader link opened **August 2, 2027**, and its required correction opened. August 9 stayed out of the reader route and its source remained missing in the test copy. |
+
+From the reader and export pages, Tab reached the skip link, Enter focused main content, and one more Tab reached the next link. The restored August 2 route showed **10 of 16** as current, **11 of 16** as previously reported, the **73 of 100** goal, and the **July 26** closeout. Chrome made zero HTTP requests. The temporary portal was removed after the test.
+
+Physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
