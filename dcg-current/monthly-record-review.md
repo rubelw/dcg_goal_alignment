@@ -39,6 +39,8 @@ and original source files intact. Record what minutes would be needed to confirm
 
 [Open the filled November 23 record check](upcoming-agendas/2026-november/2026-11-23-record-check.md) to see how the packet, prior minutes review, and proposed handoff fit together.
 
+[Open the public register rehearsal](upcoming-agendas/2026-november/public-register-rehearsal.md) to see where the decision, staff evidence, and open follow-ups go.
+
 | Goal or follow-up ID | Proposed item, target or guide check | Actual record, date and page | Result and calculation | What changed or stays open | Owner, next date and evidence |
 | --- | --- | --- | --- | --- | --- |
 | **SU-01 · W02** | Bring math proficiency and growth together. Ask for a verified spring 2026 starting number before proposing a new target. | The [January handoff](upcoming-agendas/2027-january/w02-w08-handoff.md) links the saved 2024 and 2025 state profiles and Iowa’s guidance on the new test. | 1,928 ÷ 2,404 = 80.20% and 1,994 ÷ 2,433 = 81.96% rounded. The share meeting the mark rose **1.76 percentage points**. Median growth moved from 51 to 49. | Keep the historical comparison. Leave the spring 2026 starting number and any goal gap blank until the matching Iowa LEAD evidence is verified. | Teaching and Learning through the superintendent. Proposed January 25 review. Bring the verified test, date, group and counts. |
