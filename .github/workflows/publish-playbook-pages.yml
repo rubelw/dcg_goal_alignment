@@ -28,6 +28,17 @@ jobs:
         with:
           source: ./docs
           destination: ./_site
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: tests/accessibility/package-lock.json
+      - name: Check Board portal accessibility
+        working-directory: tests/accessibility
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+          PLAYBOOK_SITE_DIR=../../_site npm test
       - uses: actions/upload-pages-artifact@v4
 
   deploy:

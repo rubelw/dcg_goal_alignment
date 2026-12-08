@@ -19,7 +19,7 @@ def build(out):
     verified_manual = policy_dir / "verified" / "manual-2026-12-04"
     policy_copies = sorted(p for p in snapshot.glob("*.md") if p.name != "README.md")
     verified_copies = sorted(verified_manual.glob("*.md"))
-    docs = [ROOT / "README.md", ROOT / "CONTRIBUTING.md", ROOT / "sources/README.md", ROOT / "sources/iowa-law/README.md",
+    docs = [ROOT / "README.md", ROOT / "CONTRIBUTING.md", ROOT / "ACCESSIBILITY.md", ROOT / "sources/README.md", ROOT / "sources/iowa-law/README.md",
             *(ROOT / ".codex" / name for name in ("README.md", "PROJECT.md", "OBJECTIVES.md", "INDEX.md", "HANDOFF.md", "GOAL-CHECKLIST.md")),
             *sorted((ROOT / "analysis").rglob("*.md")),
             *sorted(p for folder in ("roles", "annual-cycle", "forms", "examples", "reference", "dcg-current")
@@ -72,6 +72,7 @@ def build(out):
         ROOT / "analysis/research/iowa-draft-standards/dcg-planning-crosswalk.csv",
     ])
     assets.append(ROOT / "dcg-current/upcoming-agendas/2026-december/goals-from-source.svg")
+    assets.append(ROOT / "docs/board-portal/index.html")
     assets.extend(ROOT / "docs/dcg-map" / name for name in ("preview.svg", "workflow.svg"))
     included = set(docs + assets + policy_copies)
 
