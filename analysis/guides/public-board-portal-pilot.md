@@ -2,7 +2,23 @@
 
 **Independent practice · December 8, 2026.** The motion, votes, and correction submissions below are fictional. The DCG record check at the end uses saved public evidence. This pilot uses the district's existing notice, minutes, publication, records-request, and restricted evaluation processes as separate steps. See the [publishing guide](board-github-publishing.md#run-the-register-alongside-the-boards-work).
 
-Start with the [solo practice path](#continue-the-fictional-pilot-solo) or the [manual check card](#manual-check-card).
+Start with the [one-item readiness checklist](#one-item-readiness-checklist), the [solo practice path](#continue-the-fictional-pilot-solo), or the [manual check card](#manual-check-card).
+
+## One-item readiness checklist
+
+Use **fictional February 22, 2027, item 4 (DEMO-PORTAL-READ-01)**. Staff proposed **72 of 100**. The mock Board adopted **73 of 100** by a **6–1** vote. The superintendent's follow-up was open, with **March 29, 2027 proposed**. The roles below are proposed for a district pilot. Record the person, date, and supporting evidence when each check runs.
+
+| Check | Proposed owner | Pass criteria | Status and evidence to record |
+| --- | --- | --- | --- |
+| First-time reader | Community volunteer | Finds the proposal, adopted goal, vote, winter evidence, and next report. Opens their sources without help. | **Unverified.** Date, time, answers, source links, and any help ___ |
+| Physical phone | Volunteer with a physical phone | Opens the reader and winter PDF signed out, reads **64 of 100** against **68 of 100**, returns to the reader, and finds the next report. | **Unverified.** Device, browser, PDF viewer, opening and return results ___ |
+| VoiceOver | Tester who uses VoiceOver | Finds the headings and hears the decision, evidence, and next report in order. Tests the HTML reader and tagged PDF separately. | **Unverified.** Viewer or browser, headings, spoken order, and issues for each ___ |
+| Independent restore | Backup publisher | Uses only the fictional ZIP offline, passes all **18 checksums**, and finds the proposal, adopted wording, vote, exact evidence, correction and status, and next report with sources. | **Unverified.** ZIP, elapsed time, checksum output, sources, and help used ___ |
+| Meeting and publishing workflow | Board secretary and superintendent, with a backup publisher | Identify who prepares and clears the packet, who checks the published **73 of 100** against the recorded **6–1** motion, who publishes, and who restores the prior verified copy if a link fails. Show where the district would handle notice, minutes, records access, and publication. | **Unverified for district use.** Named owners, meeting record, publication steps, and recovery location ___ |
+
+**Pilot decision:** Date ___ · Decision owner ___ · Run one item or hold ___ · Evidence and remaining conditions ___
+
+The [solo rehearsal](#solo-check-summary--december-8-2026) is complete through closeout. The [manual check card](#manual-check-card) has the detailed steps and blank forms. The actual second-publisher handoff remains unverified.
 
 ## Continue the fictional pilot solo
 
