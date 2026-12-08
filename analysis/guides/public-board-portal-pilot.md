@@ -546,6 +546,17 @@ Each route started with Tab to the skip link and Enter to focus main content. Th
 
 The actual second-publisher handoff and other manual checks remain unverified. The published reader, DCG records, and live tracker were unchanged.
 
+### Solo October 25 closeout and restore · December 8, 2026
+
+**Passed in a temporary fictional copy with Chrome offline.** The August correction stayed at **9 of 15** matched checks, with one of the original **16** still missing. The **73 of 100** goal stayed in effect.
+
+| State | What the reader showed | Source opened by keyboard |
+| --- | --- | --- |
+| Before closeout | **DEMO-PORTAL-02** was open. The superintendent owed the missing matched check on **October 25, 2027**. | `september.html`, the assignment from the September 27 meeting. |
+| After fictional Board action | The mock Board accepted the superintendent's report that no comparable matched check existed for the remaining student. It closed **DEMO-PORTAL-02** on **October 25, 2027**. The missing count remained one, the result stayed **9 of 15**, and the July 26 follow-up stayed **closed**. No report remained open in this exercise. | `october.html` recorded the decision and linked to `staff-report.html` for the reason. The August correction and July closeout remained available in `correction.html` and `july.html`. |
+
+After Enter on the skip link, one through four Tabs reached the August correction, July closeout, September assignment, and October minutes. One more Tab after opening the minutes reached the superintendent's report. The finished export was extracted into a fresh folder, and all **six checksums** passed. All five record pages opened by keyboard from the restored copy. Chrome made zero HTTP requests. The temporary files were removed after the test.
+
 ## Solo check summary · December 8, 2026
 
 | What to review | Result |
@@ -555,6 +566,8 @@ The actual second-publisher handoff and other manual checks remain unverified. T
 | Release and recovery | The [full release check](#solo-full-pre-publication-check--december-8-2026) caught a wrong link, a changed file, and swapped figures. The [failed release](#solo-failed-release-handoff-check--december-8-2026) left the verified copy in place. The [rollback](#solo-post-release-rollback-check--december-8-2026) restored access to August 2. The [bookmark repair](#solo-correction-bookmark-repair-check--december-8-2026) and [reload check](#solo-reload-after-bookmark-repair--december-8-2026) verified the path back to the repaired correction. |
 | Reader at narrow width | In offline desktop Chrome at **320 CSS pixels** with the root text size doubled, the local reader had no horizontal page overflow. The forward Tab route showed a visible outline. Shift+Tab returned from **Find the next report** to **Read the winter evidence**. Enter focused the evidence heading. The saved winter result and proposed report date remained visible. Axe reported zero violations in the tested WCAG 2.1 A and AA rule set. |
 | Local automated checks | All **25** playbook tests and the public-copy link check passed. All **three** Chrome reader tests passed, including requesting the tagged PDF by keyboard. |
+
+**Solo rehearsal complete through closeout.** The [October closeout and restore](#solo-october-25-closeout-and-restore--december-8-2026) closes the last open item in this fictional route. The restored copy shows the goal in effect, each evidence version, the reason for closing the missing-check request, and the preserved July closeout. The earlier solo checks cover publication, correction, rollback, and recovery. This completes the solo fictional objective.
 
 The [physical-phone check](#physical-phone-test-card-for-the-pdf-link), [VoiceOver checks](#voiceover-test-script-for-the-live-reader), real second-publisher handoff, and a first-time reader trial with another person remain unverified. The scripted narrow-width check used desktop Chrome. It adds evidence about layout and keyboard focus for this one reader page.
 
