@@ -200,3 +200,18 @@ The physical-phone, VoiceOver, and real second-publisher checks remain unverifie
 After the skip link, one, two, and three Tabs reached the decision, evidence, and report-status links. Enter focused each matching heading. From the evidence heading, three Tabs reached the June support report and four reached the July matched checks. Enter opened each record. From Report status, one Tab reached the closeout link and Enter opened the matching section in the minutes. The scripted routes took about 0.3 seconds after Chrome launched.
 
 The physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
+
+### Solo correction after closeout · December 8, 2026
+
+**Passed in a temporary desktop Chrome copy.** A fictional August 2, 2027 correction explains that one below-mark score was counted as meeting the mark. The correction uses the same 16 students.
+
+| What readers need | What the reader showed |
+| --- | --- |
+| Current result | **10 of 16** met the mark after reading help. **6 of the same 16** met it before help. The evidence section labels the current result and links to the dated correction. |
+| Original result | **11 of 16** after help remains visible under **Previously reported**, with a separate link to the original July 26 report. |
+| Goal in effect | **73 of 100** students by May 2027. The year-end result for the full goal remains unverified. |
+| Follow-up | **Closed July 26.** The corrected checks still answer the June 28 request. The reader shows no open report for this request. June 28 remains in the history as the partial-report date. |
+
+After the skip link, one, two, and three Tabs reached the decision, evidence, and report-status links. Enter focused the matching heading. From the evidence heading, the third Tab reached the correction and the fourth reached the original report. The labels put the current figure first and identified the original figure as previously reported. From Report status, one Tab reached the closeout record. All three records opened by keyboard. The scripted routes took about 0.3 seconds after Chrome launched.
+
+The physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
