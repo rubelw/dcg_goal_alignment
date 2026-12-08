@@ -34,6 +34,17 @@ Keep live assignments in [Open follow-ups](../dcg-current/open-follow-ups.md). U
 3. **Match the handoff to the last review.** Each open item needs an owner, evidence to bring, and a next date. Each closed item needs dated evidence. Keep proposed dates and fictional results labeled.
 4. **Check the tables as readers see them.** Match the number of cells to the headers. Make sure each row tells readers what happened and what comes next.
 
+## Check public transparency
+
+Before sharing a public goal update, use the existing scorecard, minutes link, and tracker:
+
+1. Can a reader find the dated source, goal version, target, latest comparable result, and who was counted?
+2. Can they tell what was proposed, what was decided, and what concerns or trade-offs the public record shows? If the reason or vote is missing, mark it unverified.
+3. Can they find who owes the next report, when it is due, and what evidence would close the request?
+4. Is the copy clear about fictional, proposed, approved, and unverified information? Check reportable group counts for privacy and keep individual evaluations in approved records.
+
+[Try the check on the March reading rehearsal](../analysis/guides/board-github-publishing.md#show-how-a-public-decision-was-made).
+
 ## December example
 
 - **SU-01:** Ask for progress evidence for all five Roadmap areas. Keep proposed measures labeled. [Goals and progress](../dcg-current/goals-and-progress.md#roadmap-items-and-the-district-vision)

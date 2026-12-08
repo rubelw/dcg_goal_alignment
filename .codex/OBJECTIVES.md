@@ -2,6 +2,15 @@
 
 These objectives guide the playbook. DCG's actual goals stay in the public records.
 
+## Overall objective · Radical transparency
+
+Make public decisions easy to follow. A reader should be able to see what was proposed, what evidence and public input mattered, what the Board decided and why where the record says, and who reports back. Follow this objective across goal setting, progress checks, budgets, policy changes, and year-end reviews.
+
+- **Show the record.** Link the goal ID and version to the dated packet, scorecard, confirmed decision, and follow-up. Make the approved wording, proposed changes, missed checks, and missing evidence easy to find.
+- **Make room for disagreement.** Invite people to question evidence and explain options through the district’s approved process. Record material public concerns and how they were addressed when the record shows it. Explain the strength and limits of the evidence. Board votes follow the applicable rules.
+- **Protect people and the meeting process.** Share public records and reportable group results. Keep confidential records in approved systems. Use the applicable meeting process for Board deliberation and decisions.
+- **Check that a reader can follow it.** Start with the public summary and find the source, result, decision or reason it remains open, and next assignment. Use the [publishing guide](../analysis/guides/board-github-publishing.md#show-how-a-public-decision-was-made) and [release checks](GOAL-CHECKLIST.md#check-public-transparency).
+
 | Objective | What a reader should be able to do |
 | --- | --- |
 | Keep it simple | Find their role, a filled example, and a blank form. Tell who picks the goal, who does the work, and how they will know it helped. |
