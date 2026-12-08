@@ -73,3 +73,22 @@ The [fictional reader view](../../docs/board-portal/index.html) puts the decisio
 The local axe scan found no violations in the tested WCAG 2.1 A and AA rule set at 390 and 1280 pixels. The browser test reached all three headings and their source links by keyboard. The checks run on the reader source for pull requests and on the built page before a Pages deployment. See [Accessibility](../../ACCESSIBILITY.md) for scope and how to report a barrier.
 
 A physical-phone touch test, a fresh reader, a screen-reader check, and a tagged PDF test remain open. The rest of the playbook, maps, forms, and archived attachments still need separate review. The real second-publisher handoff remains unverified. No actual DCG records or live tracker rows changed.
+
+## Live reader VoiceOver attempt · December 8, 2026
+
+VoiceOver was turned on for the live Chrome check and turned off after the attempt. The available controls did not expose its spoken output or rotor results, so the VoiceOver test remains unverified.
+
+The browser accessibility tree exposed one level-one page heading, followed by level-two headings for Proposal and decision, Winter evidence, and Next report. The proposal and deferral were grouped before the winter result and checkpoint, followed by the superintendent's next report. The three source links had distinct names that identify the April 26 decision, winter evidence, and follow-up. This verifies the exposed structure and link names in Chrome. It leaves actual VoiceOver announcements and rotor navigation open.
+
+The physical-phone touch test still needs a phone. The tagged PDF test still needs an attachment with document tags and a separate reading-order check. The untagged PDF sample and the Chrome tree check do not close those tests. The real second-publisher handoff remains unverified.
+
+### VoiceOver test script for the live reader
+
+1. Open the [live reader view](https://rubelw.github.io/dcg_goal_alignment/board-portal/) in Safari or Chrome. Turn on VoiceOver with Command–F5. Write down the browser, macOS version, and test date. In the steps below, VO means Control–Option with the default modifier.
+2. Open the rotor with VO–U and select Headings. The expected list is **What did the Board decide about the reading goal?** (level 1), then **Proposal and decision**, **Winter evidence**, and **Next report** (all level 2).
+3. Jump to **Proposal and decision**. Move forward with VO–Right Arrow and listen through the next two sections. Expect the **74 of 100** proposal and **7–0** deferral, with **73 of 100** still in effect from the opening summary. Then expect the winter result **64 of 100** against **68 of 100**, followed by the superintendent's open report with **March 29, 2027 proposed**.
+4. In the Links rotor, listen for **Read the fictional April 26 decision record**, **Read the fictional winter evidence record**, and **Read the fictional follow-up record**. Activate each and confirm it opens the named record. Return to the reader view between checks.
+
+For each difference, record the heading or link, the keys pressed, what you expected, what VoiceOver actually said or where focus went, and whether it happened again. Mark headings, reading order, and links separately as **Pass**, **Issue**, or **Not tested**. This script covers the live HTML reader. The physical-phone, tagged PDF, and second-publisher checks have their own results.
+
+[Apple VoiceOver rotor guide](https://support.apple.com/guide/voiceover/voiceover-rotor-mchlp2719/mac)
