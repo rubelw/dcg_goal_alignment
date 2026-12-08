@@ -73,6 +73,8 @@ def build(out):
     ])
     assets.append(ROOT / "dcg-current/upcoming-agendas/2026-december/goals-from-source.svg")
     assets.append(ROOT / "docs/board-portal/index.html")
+    assets.append(ROOT / "docs/board-portal/records.html")
+    assets.append(ROOT / "docs/board-portal/fictional-sandbox-archive.zip")
     assets.append(ROOT / "docs/board-portal/fictional-winter-reading.pdf")
     assets.extend(ROOT / "docs/dcg-map" / name for name in ("preview.svg", "workflow.svg"))
     included = set(docs + assets + policy_copies)
