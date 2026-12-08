@@ -2,7 +2,7 @@
 
 **Independent review of public records · December 5, 2026.** FY26 ended June 30, 2026. FY27 runs July 2026 through June 2027.
 
-**Budget vote verified.** On April 27, 2026, under New Business item 10.b, the Board voted to “Approve the 2026-27 Certified Budget as presented.” Meg Dickinson moved and Julie Quandt seconded. The minutes record unanimous approval. The hearing notice proposed **\$18.95491 per \$1,000** of taxable value. The July levy report lists **\$18.95521**, including **\$4.04940** for debt service. Use the published rate for FY27 levy reporting. [April minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=29576&T=1) · [April hearing notice](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=550170&MID=29576) · [July levy report](https://dcgschools.com/wp-content/uploads/2026/07/Outstanding-Property-Tax-Levies-and-Maximum-Levy-Limits-FY-2027.pdf)
+**Budget vote verified.** On April 27, 2026, under New Business item 11(b), the Board voted to “Approve the 2026-27 Certified Budget as presented.” Meg Dickinson moved and Julie Quandt seconded. The minutes record unanimous approval. The hearing notice proposed **\$18.95491 per \$1,000** of taxable value. The July levy report lists **\$18.95521**, including **\$4.04940** for debt service. Use the published rate for FY27 levy reporting. [April minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=29576&T=1) · [April hearing notice](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=550170&MID=29576) · [July levy report](https://dcgschools.com/wp-content/uploads/2026/07/Outstanding-Property-Tax-Levies-and-Maximum-Levy-Limits-FY-2027.pdf)
 
 ### General Fund solvency
 
