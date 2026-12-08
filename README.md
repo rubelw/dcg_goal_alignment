@@ -102,6 +102,19 @@ Check that the draft says the school missed the target by one student and shows 
 
 [Use GitHub to publish Board policies, goals, and follow-ups](analysis/guides/board-github-publishing.md).
 
+## Board portal quick start
+
+From the repository root, run:
+
+```sh
+python3 -m http.server 8765 --bind 127.0.0.1 --directory docs
+```
+
+Open `http://127.0.0.1:8765/board-portal/` to view the fictional decision, evidence, and follow-up. Press **Ctrl+C** in the terminal to stop the server.
+
+- [Open the live fictional reader](https://rubelw.github.io/dcg_goal_alignment/board-portal/).
+- [Use the publishing and restore checklist](analysis/guides/board-github-publishing.md#publishing-and-restore-checklist).
+
 ## See how it works
 
 [![How a school goal moves from public input to a decision, work, progress checks and year-end handoff](docs/dcg-map/workflow.svg)](annual-cycle/workflow-register.md)
