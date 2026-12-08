@@ -1,5 +1,7 @@
 # Goals and progress
 
+[See the 2024–25 and 2025–26 superintendent goals and Board votes](district-goals.md#goal-history).
+
 The Board approved the three superintendent goals on November 23, 2026. The summaries below use the IDs in the existing goal map. The links lead to the approved wording and latest reviewed evidence. [Goal attachment](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=632711&MID=33620) · [Official minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620&T=1)
 
 | Goal | Where it stands in the reviewed records | Proposed next check |

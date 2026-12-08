@@ -2,6 +2,7 @@
 
 - [Official DCG meeting calendar](../sources/external/dcgschools.com/school-board-6e3dd130.txt) and [packet and minutes archive](https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031143)
 - [Saved public packet files and audit meeting index](../sources/README.md)
+- [Historical district and superintendent goal votes, plans, and reports](district-goals.md#goal-history)
 - [Current policy copies and historical snapshots](../policies/README.md)
 - [Six-area Board scorecard](../analysis/research/dcg-six-area-board-scorecard.md) and [finance scorecard](../analysis/research/dcg-finance-scorecard.md)
 - [December side-by-side check and combined checklist](../analysis/research/dcg-december-2026-proposed-workshop-packet.md#december-14-side-by-side-check)
