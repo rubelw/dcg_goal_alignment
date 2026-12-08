@@ -51,3 +51,9 @@ The automated cold read found one extra lookup. The restored README links to the
 **Illustrative result only.** A practice publisher takes **6 minutes 20 seconds** and recovers all six items. They pause at the Git clone command and initially find the corrected figure without finding the Issue status. This entry shows how to record a result. The actual second-person timing and outcome remain unverified.
 
 The updated export opens with a readable copy of the published documents in `readable-records/`. Readers can use those files directly and see where to confirm the Issue status. The Git bundle stays available for restoring history. In the offline retest, the readable files matched the restored Git copies, all six answers were present, and all 18 checksums matched.
+
+## GitHub deferral test · December 8, 2026
+
+[Fictional PR #3](https://github.com/rubelw/board-portal-fictional-sandbox/pull/3) proposed **74 of 100 by May 2027**. In the [mock April 26 record](https://github.com/rubelw/board-portal-fictional-sandbox/blob/main/deferral.md), item 5, the Board voted **7–0 to defer**. The secretary published the deferral separately and closed the PR without merging. The goal in effect stayed **73 of 100**. The February follow-up still shows March 29 as a proposed report date. The rehearsal supplies no report result or new date.
+
+The signed-out check found the deferral from the sandbox homepage and opened the closed proposal, current goal, and tracker. The offline ZIP restored the readable records, Git history, and closed PR record, diff, and timeline. The restored copy showed the 74 proposal separately from the 73 goal in effect. All **22** checksums matched. The real second-publisher test remains unverified.
