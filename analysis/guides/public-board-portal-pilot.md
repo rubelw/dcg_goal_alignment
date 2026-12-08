@@ -184,3 +184,19 @@ The physical-phone, VoiceOver, and real second-publisher checks remain unverifie
 After the skip link, one, two, and three Tabs reached the decision, evidence, and next-report links. Enter moved focus to each matching heading. From Winter evidence, the first Tab reached the winter source, the second reached the PDF, and the third reached the separate June support report. The June minutes and their support and follow-up sections opened by keyboard. The scripted routes took about 0.3 seconds after Chrome launched.
 
 The physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
+
+### Solo July 26 closeout check · December 8, 2026
+
+**Passed in a temporary desktop Chrome copy.** The fictional July 26, 2027 minutes record that the matched skill checks answered the June 28 request. The mock Board closed the follow-up and kept Version 2 in effect.
+
+| What readers need | What the reader showed |
+| --- | --- |
+| Goal in effect | **73 of 100** students by May 2027. The year-end result for the full goal remains unverified. |
+| Winter learning result | **64 of 100** met the reading mark against a checkpoint of **68 of 100**. The reader kept its original source link. |
+| June support delivery | **16 of 20** assigned students started reading help. A separate link opened the fictional June support report. |
+| July matched skill checks | **6 of 16** met the skill mark before help. **11 of the same 16** met it after help. A separate link opened the fictional July results. |
+| Follow-up | **Closed July 26.** June 28 remains in the history as the partial-report date. The reader shows no open report for this request and links to the closeout in the fictional minutes. |
+
+After the skip link, one, two, and three Tabs reached the decision, evidence, and report-status links. Enter focused each matching heading. From the evidence heading, three Tabs reached the June support report and four reached the July matched checks. Enter opened each record. From Report status, one Tab reached the closeout link and Enter opened the matching section in the minutes. The scripted routes took about 0.3 seconds after Chrome launched.
+
+The physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
