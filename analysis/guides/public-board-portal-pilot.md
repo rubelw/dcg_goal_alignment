@@ -378,3 +378,16 @@ Physical-phone, VoiceOver, and real second-publisher checks remain unverified. T
 Chrome made zero HTTP requests and never requested the missing August 9 correction. The temporary files were removed after the test.
 
 Physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
+
+### Solo correction bookmark check · December 8, 2026
+
+**Passed in a temporary fictional copy with Chrome offline.** The bookmark pointed directly to `august-9/correction.html`. It skipped the August 9 homepage.
+
+| State | What opened |
+| --- | --- |
+| Recovery page absent | Opening the bookmarked August 9 correction returned a file-not-found error. |
+| Recovery page added | The same bookmark opened a page that said **August 9 correction held for repair**. From that page, the first Tab reached **Skip to main content**. Enter focused the main content. The second Tab reached **Open the verified August 2 correction**. Enter opened `august-2/correction.html`. |
+
+The August 2 correction showed **10 of 16** as current and **11 of 16** as previously reported. Chrome made zero HTTP requests. The recovery page and temporary files were removed after the test.
+
+Physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
