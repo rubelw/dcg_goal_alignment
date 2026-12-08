@@ -1,0 +1,53 @@
+# Public Board portal pilot · One agenda item
+
+**Independent practice · December 8, 2026.** The motion, votes, and correction submissions below are fictional. The DCG record check at the end uses saved public evidence. This pilot uses the district's existing notice, minutes, publication, records-request, and restricted evaluation processes as separate steps. See the [publishing guide](board-github-publishing.md#run-the-register-alongside-the-boards-work).
+
+## Rehearse the decision
+
+| Step | Practice record |
+| --- | --- |
+| Publish the agenda and proposed change | February 22, 2027, item 4, possible action on DEMO-PORTAL-READ-01. Version 1 remains in effect at **75 of 100** by May. The staff draft proposes **72 of 100** after a winter result of **64 of 100** against a checkpoint of **68 of 100**. Use the proposal branch to show the wording before the meeting. |
+| Discuss and vote in the meeting | The president calls item 4. In the script, the Board discusses the winter evidence and the time left to make progress. The amended motion adopts **73 of 100 by May**, effective February 23, using the same reading check. Seats 1–6 vote yes. Seat 7 votes no. The motion carries **6–1**. Board members leave PR approvals and reactions out of the process. |
+| Publish the text that passed | Compare the approved goal text with the motion before publishing. The local Git rehearsal preserved the original version and the draft at 72. The published practice version matches the recorded motion at 73. In a live pilot, a second publisher makes this comparison. |
+| Record the next check | **DEMO-PORTAL-01** stays open. The superintendent brings intervention starts and matched skill checks. **March 29 is the proposed return date.** Use the tracker row for the owner, date, and status. |
+| Try a deferral | In a separate scenario at item 4, the Board defers the proposal. Preserve the meeting outcome and the draft. Version 1 stays in effect if the initial proposal is deferred. If a later change is deferred after version 2 is in effect, version 2 stays in effect. The local check exercised the later deferral. |
+
+## Check corrections and recovery
+
+Use a staff-triaged form with fields for the page, what seems wrong, and the public source. In practice, staff fixed a broken evidence link and corrected a transposed **46** to **64 of 100** using the source. A synthetic submission containing private student information stayed in a separate restricted file and was excluded from the public export. The exercise used local files. It made no public Issue or external submission.
+
+The local recovery check copied an agenda, approved text, minutes, the exact practice attachment, tracker row, proposal record, cleared correction log, and Git history bundle into an export. It restored them to a fresh folder using local files, checked all **eight** SHA-256 hashes, and recovered the **73 of 100** target, **6–1** vote, earlier goal version, and March 29 handoff. This used a simulated proposal record. A district pilot still needs to test exports from its actual PR and Issues setup.
+
+## Check the real public route
+
+Start at [Follow DCG](../../dcg-current/README.md#public-goal-register). The signed-out check reached the saved SU-03 wording and November budget report. The register links to the November 23 approval record and [W04](../../dcg-current/open-follow-ups.md#w04). The Business Office lead reports through the superintendent. W04 is open for **January 25 if ready, otherwise February 22, 2027**, both proposed.
+
+The local rehearsal and signed-out link check are complete. A new reader on a phone, keyboard and document accessibility checks, and a timed run by a secretary and backup publisher still need testing. Time the human steps from the recorded motion to a verified public update. Ask the new reader to find the proposal, vote, evidence, and next report without help.
+
+If those checks pass, consider GitHub as the publishing home for the public goal register. Any decision to make it the authoritative copy of another record type needs review by the district's custodian and counsel.
+
+## GitHub sandbox rehearsal · December 8, 2026
+
+The [public fictional sandbox](https://github.com/rubelw/board-portal-fictional-sandbox) is separate from the DCG case study. [PR #1](https://github.com/rubelw/board-portal-fictional-sandbox/pull/1) started at 72 of 100 and was updated to the fictional motion's 73 of 100. The vote is recorded in the sandbox minutes. The browser merge control stalled while checking the branch, so the publisher made a normal Git merge and pushed it to the sandbox. GitHub reports the PR as merged. [Correction Issue #2](https://github.com/rubelw/board-portal-fictional-sandbox/issues/2) closed when the corrected summary was published. Its source attachment stayed intact.
+
+The ZIP restore used a Git bundle and nine public GitHub API exports covering the PR, commits, changed files, reviews, comments, Issue, and Issue timeline. All 11 checksums matched in a fresh folder. With the ZIP alone, the restore recovered the prior 75-of-100 goal, the 72-of-100 proposal, the adopted 73-of-100 wording, the 6–1 vote, the original 64-of-100 evidence, the closed correction, and the open March 29 follow-up. This verifies the selected records for this sandbox. Separate checks remain for a timed handoff with a second publisher, a reader using a phone, and keyboard and attachment accessibility.
+
+## Signed-out reader check · December 8, 2026
+
+At a 390 × 844 desktop-emulated viewport, the public sandbox README and all five record pages fit the viewport without page-level horizontal overflow. Enter opened the goal, agenda, evidence, minutes, and follow-up links. The pages showed the adopted 73-of-100 goal, the 72-of-100 proposal, the 64-of-100 evidence, the 6–1 vote, and the proposed March 29 return. The evidence attachment rendered as selectable Markdown text.
+
+In a Tab sequence from page entry, GitHub's skip link received focus first. Without activating it, the Current goal link took 34 Tab presses. The link had a solid focus outline. This was a spot check of keyboard access and link activation. A physical phone, a fresh reader, a screen reader, and other attachment formats still need separate checks.
+
+For the next timed handoff, give the backup publisher only the export ZIP. Ask them to recover the proposal, adopted wording, vote, exact evidence, correction, and next report without opening GitHub. Record elapsed time and any missing or confusing step.
+
+## Backup-publisher handoff · Export instructions retest
+
+The second publisher’s elapsed time, recovered items, and sticking points remain unverified.
+
+The automated cold read found one extra lookup. The restored README links to the corrected summary, while the Issue's closed status lives in the export's separate metadata folder. The revised export README now points to both files, shows where to run the local clone command, and gives a clear stop point for timing. The revised ZIP restored locally and all 11 hashes matched. The six records were recovered from the ZIP alone. Keep the scripted restore result separate from the next timed handoff by a second person.
+
+## Fictional second-publisher result
+
+**Illustrative result only.** A practice publisher takes **6 minutes 20 seconds** and recovers all six items. They pause at the Git clone command and initially find the corrected figure without finding the Issue status. This entry shows how to record a result. The actual second-person timing and outcome remain unverified.
+
+The updated export opens with a readable copy of the published documents in `readable-records/`. Readers can use those files directly and see where to confirm the Issue status. The Git bundle stays available for restoring history. In the offline retest, the readable files matched the restored Git copies, all six answers were present, and all 18 checksums matched.
