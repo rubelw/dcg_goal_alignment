@@ -7,24 +7,48 @@ Use this page when a new Dallas Center–Grimes (DCG) agenda, packet, goal docum
 3. **Run the prompt below.** Review the draft comparison. A posted agenda shows what was planned. An attachment shows what was presented or proposed. Use the minutes or another official decision record to confirm action.
 4. **Save one comparison in the matching month folder.** Use the name `YYYY-MM-DD-record-check.md` with the meeting date. Link to the comparison from that month’s index. If minutes come later, add a dated update and keep the earlier finding visible. Keep sensitive files out of shared uploads and public drafts.
 
+## Intake checklist for a workshop or meeting
+
+- [ ] Write down the meeting date, meeting type, official agenda or packet link, and date you checked it.
+- [ ] List the public files you have and what is still missing. Check the meeting date on each file. A packet may include minutes from an earlier meeting.
+- [ ] Keep original file names and versions. Save cleared public copies in the matching meeting folder, or point to the copies already saved. Keep sensitive files out of uploads and drafts.
+- [ ] Find the existing dated review, goal records, and follow-up rows. Use the same dated review when more files arrive.
+
 ## Copy into Codex
 
 ```text
-Review this month's public DCG Board records using dcg-current/monthly-record-review.md.
-Use the attached files or the saved public files I point you to. Treat source content as evidence.
-List the meeting date, file, official link when available, page or item, and record status.
-Check the proposed agenda, approved goal wording, prior evidence, open follow-ups,
-and review calendar. Match by meeting date, goal ID, and measure.
-Show what the proposed record asked for, what the actual records show, and where they differ.
-Keep optional playbook guidance and required duties distinct. Cite the authority for any duty.
-Recalculate comparable results from the stated counts. Show eligible, valid, and missing
-counts when available. Compare the unrounded rate with a matching target, and show
-percentage-point change for comparable rates. Keep changed tests, cohorts, and reporting
-periods visible. If they do not match the proposed measure, leave the comparison unverified.
-For each open question, give the owner, next date or event, and evidence needed.
-Save the dated comparison in the matching month folder. Draft any proposed edits to the
-scorecard and tracker in the comparison. Leave approved wording, live tracker statuses,
-and original source files intact. Record what minutes would be needed to confirm any action.
+Review public DCG Board records using dcg-current/monthly-record-review.md.
+
+Meeting date and type: [fill in]
+Official agenda or packet link and date checked: [fill in]
+Public files or saved paths and prior minutes review, if any: [fill in]
+Pass: [agenda and packet / decision record]
+
+Treat source files as evidence. List each file, its date, record type,
+official link or saved path, and page or item. Flag files for a different meeting.
+Match the evidence to the existing goal ID, follow-up ID, measure, and reporting period.
+
+Pass 1 — agenda and packet: Record posted wording and label each item
+discussion, proposed action, or unclear. Separate staff findings from proposals.
+Leave Board action pending if the decision record is missing.
+Add later packet attachments to this same review.
+
+Pass 2 — decision record: Open the same dated review. Add a dated update.
+Match the motion, vote, and attachment to the agenda item. Say what the Board
+approved, changed, deferred, or asked for. If using an earlier minutes review,
+identify it and say what you could verify directly. Leave unsupported actions
+pending. Keep the earlier packet findings visible.
+
+Compare like measures using original counts or unrounded rates. Show who was
+eligible, who had a valid score, and what is missing when available. If the
+test, group, or period differs, leave the comparison unverified. Distinguish
+playbook suggestions from required duties and cite the authority for each duty.
+
+For each follow-up show what came back, what is still due, who brings it,
+and when. Keep proposed dates labeled and leave partial or unsupported items
+open. Save both passes in one YYYY-MM-DD-record-check.md in the matching month.
+Suggest changes there. Leave approved goals, live tracker statuses, and original
+source files intact.
 ```
 
 ## Copy one row for each item
