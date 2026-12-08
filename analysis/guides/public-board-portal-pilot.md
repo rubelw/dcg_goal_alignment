@@ -92,3 +92,9 @@ The physical-phone touch test still needs a phone. The tagged PDF test still nee
 For each difference, record the heading or link, the keys pressed, what you expected, what VoiceOver actually said or where focus went, and whether it happened again. Mark headings, reading order, and links separately as **Pass**, **Issue**, or **Not tested**. This script covers the live HTML reader. The physical-phone, tagged PDF, and second-publisher checks have their own results.
 
 [Apple VoiceOver rotor guide](https://support.apple.com/guide/voiceover/voiceover-rotor-mchlp2719/mac)
+
+## Tagged winter evidence PDF check · December 8, 2026
+
+The [fictional winter evidence PDF](../../docs/board-portal/fictional-winter-reading.pdf) uses the existing practice result of **64 of 100** against a **68 of 100** checkpoint. The proposed March 29 report and open follow-up carry forward from the sandbox tracker.
+
+Poppler confirmed that the PDF is tagged. The structure starts with the report title at level 1, then the practice label, **Winter result** at level 2 with its paragraph, and **Next report** at level 2 with its paragraph. The extracted text follows the same order, and the rendered page showed all content without clipping. The document language is set to English. These checks verify the tags, text order, and appearance for this sample. VoiceOver and spoken PDF heading navigation remain unverified. The physical-phone check and real second-publisher handoff remain open.
