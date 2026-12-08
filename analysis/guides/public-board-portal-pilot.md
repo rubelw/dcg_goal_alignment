@@ -126,3 +126,16 @@ Mark opening, reading, and returning separately as **Pass**, **Issue**, or **Not
 **Passed in signed-out desktop Chrome.** A fresh browser session blocked only the [live reader](https://rubelw.github.io/dcg_goal_alignment/board-portal/)'s PDF request. I used the skip link, reached **Winter evidence** by keyboard, and pressed Enter on the PDF link. Chrome showed a load-error page. The browser Back shortcut returned to **Winter evidence** with focus on its heading. Two Shift+Tabs reached **Find the next report**. Enter moved focus to **Next report**.
 
 The live HTML and saved tagged PDF agree on **64 of 100** against the **68 of 100** checkpoint, a gap of four students. Both say the superintendent brings intervention starts and matched skill checks, March 29, 2027 is proposed, and the follow-up remains open. The browser test changed no published files. The physical-phone, VoiceOver, and real second-publisher checks remain unverified. Actual DCG records and the live tracker were unchanged.
+
+### Solo two-pass reader check · December 8, 2026
+
+**Passed in a temporary Chrome rehearsal.** Both passes used copies of the same fictional reader. No reader page or sandbox record was published during this test.
+
+| Pass | What a reader sees |
+| --- | --- |
+| Packet only | Staff propose **74 of 100**. Board action is **pending**. The approved **73 of 100** stays in effect. The source link points to the [staff proposal](https://github.com/rubelw/board-portal-fictional-sandbox/pull/3/files). The page gives no vote. |
+| After the minutes | The [fictional item 5 record](https://github.com/rubelw/board-portal-fictional-sandbox/blob/main/deferral.md) shows a **7–0 deferral**. The reader links to that decision and still shows **73 of 100** in effect. |
+
+In both passes, Enter on the skip link focused main content. One, two, and three Tabs from there reached the proposal or decision, evidence, and next-report links. Enter focused the matching heading. The winter evidence remained **64 of 100** against **68 of 100**. The superintendent still brings intervention starts and matched skill checks. **March 29, 2027 remains proposed** and the existing follow-up stays open. Neither pass supplies a result or a new report date.
+
+The physical-phone, VoiceOver, and real second-publisher checks remain unverified. Actual DCG records and the live tracker were unchanged.
