@@ -110,9 +110,10 @@ From the repository root, run:
 python3 -m http.server 8765 --bind 127.0.0.1 --directory docs
 ```
 
-Open `http://127.0.0.1:8765/board-portal/` to view the fictional decision, evidence, and follow-up. Press **Ctrl+C** in the terminal to stop the server.
+Open `http://127.0.0.1:8765/board-portal/` to open Board portal home and browse the saved DCG meeting records. Press **Ctrl+C** in the terminal to stop the server.
 
-- [Open the live fictional reader](https://rubelw.github.io/dcg_goal_alignment/board-portal/).
+- [Open the live Board portal](https://rubelw.github.io/dcg_goal_alignment/board-portal/).
+- [Open the fictional decision practice](https://rubelw.github.io/dcg_goal_alignment/board-portal/fictional-practice.html).
 - [Use the publishing and restore checklist](analysis/guides/board-github-publishing.md#publishing-and-restore-checklist).
 
 ## See how it works

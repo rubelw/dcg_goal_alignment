@@ -4,7 +4,7 @@ const { AxeBuilder } = require('@axe-core/playwright');
 test('the fictional Board portal passes the automated WCAG scan at desktop and phone widths', async ({ page }) => {
   for (const width of [1280, 390]) {
     await page.setViewportSize({ width, height: 844 });
-    await page.goto('/board-portal/');
+    await page.goto('/board-portal/fictional-practice.html');
     const { violations } = await new AxeBuilder({ page })
       .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])
       .analyze();
@@ -14,7 +14,7 @@ test('the fictional Board portal passes the automated WCAG scan at desktop and p
 });
 
 async function openSectionByKeyboard(page, tabs, label, heading) {
-  await page.goto('/board-portal/');
+  await page.goto('/board-portal/fictional-practice.html');
   await page.keyboard.press('Tab');
   await expect(page.getByRole('link', { name: 'Skip to main content' })).toBeFocused();
   await page.keyboard.press('Enter');
@@ -57,4 +57,15 @@ test('a signed-out reader can request the tagged PDF by keyboard', async ({ page
   ]);
   expect(response.status()).toBe(200);
   expect(response.headers()['content-type']).toMatch(/^application\/pdf\b/);
+});
+
+test('Board portal home opens the DCG meeting list and links to practice separately', async ({ page }) => {
+  await page.goto('/board-portal/');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Dallas Center–Grimes Board portal');
+  await page.getByRole('link', { name: 'May 18, 2026 · Regular meeting' }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('May 18, 2026 DCG Board meeting');
+  await page.getByRole('link', { name: 'Board portal home' }).click();
+  await page.getByRole('link', { name: 'Open the fictional Board decision practice' }).click();
+  await expect(page).toHaveURL(/fictional-practice[.]html$/);
+  await expect(page.getByText('Independent fictional practice')).toBeVisible();
 });

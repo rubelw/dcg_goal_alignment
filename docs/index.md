@@ -8,7 +8,7 @@ last_modified: 2026-12-08
 
 <p><a href="#start-with-your-own-district">Use the playbook in any district</a> · <a href="#follow-dcg">Follow DCG public records</a> · <a href="#roles-title">Choose your role</a></p>
 
-<p><a href="{{ '/board-portal/' | relative_url }}">Practice following a Board decision</a> · Read the fictional vote, evidence, and next report.</p>
+<p><a href="{{ '/board-portal/' | relative_url }}">Open the DCG Board portal</a> · Find saved agendas, packets, and minutes.</p>
 
 <section class="hero" aria-labelledby="start-title">
   <div class="hero-copy">
