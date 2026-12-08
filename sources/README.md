@@ -8,7 +8,9 @@
 
 Use these links to check what Dallas Center–Grimes published. An agenda shows what was planned. The minutes show what the Board recorded. Find the goal or result in the named attachment or report.
 
-[Browse 497 saved Board packet PDFs by meeting folder](https://github.com/rubelw/dcg_goal_alignment/tree/main/sources/dcg/board_meetings/public_packets). These counts show what this repo has saved. For other attachments, open the meeting in the [official DCG meeting list](https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031143).
+[Browse 514 saved Board packet PDFs by meeting folder](https://github.com/rubelw/dcg_goal_alignment/tree/main/sources/dcg/board_meetings/public_packets). These counts show what this repo has saved. For other attachments, open the meeting in the [official DCG meeting list](https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031143).
+
+[Browse historical Board meetings from April 22, 2024](https://rubelw.github.io/dcg_goal_alignment/board-portal/#meetings). The portal labels archive gaps and uses the meeting date printed inside the record.
 
 ## Meetings used in the goal-setting audit
 
