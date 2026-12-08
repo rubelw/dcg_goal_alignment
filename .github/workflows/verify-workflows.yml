@@ -22,9 +22,10 @@ jobs:
           cache-dependency-path: tests/accessibility/package-lock.json
       - name: Check Board portal accessibility
         working-directory: tests/accessibility
+        env:
+          PLAYWRIGHT_BROWSER_CHANNEL: chrome
         run: |
           npm ci
-          npx playwright install --with-deps chromium
           npm test
       - name: Verify Graphviz output
         run: |
