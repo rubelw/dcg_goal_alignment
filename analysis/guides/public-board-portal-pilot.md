@@ -98,3 +98,13 @@ For each difference, record the heading or link, the keys pressed, what you expe
 The [fictional winter evidence PDF](../../docs/board-portal/fictional-winter-reading.pdf) uses the existing practice result of **64 of 100** against a **68 of 100** checkpoint. The proposed March 29 report and open follow-up carry forward from the sandbox tracker.
 
 Poppler confirmed that the PDF is tagged. The structure starts with the report title at level 1, then the practice label, **Winter result** at level 2 with its paragraph, and **Next report** at level 2 with its paragraph. The extracted text follows the same order, and the rendered page showed all content without clipping. The document language is set to English. These checks verify the tags, text order, and appearance for this sample. VoiceOver and spoken PDF heading navigation remain unverified. The physical-phone check and real second-publisher handoff remain open.
+
+### VoiceOver test script for the tagged PDF
+
+1. Open the PDF linked above in the PDF viewer you are testing. Download and open it directly if GitHub shows only a preview. Turn on VoiceOver with Command–F5. Record the test date, macOS version, and viewer name and version. VO means Control–Option with the default modifier.
+2. With focus inside the document, open the rotor with VO–U. If the viewer offers Headings, check for **Fictional winter reading report** at level 1, then **Winter result** and **Next report** at level 2. Try jumping to both section headings. If Headings is unavailable or heading navigation skips an item, record what happened for that viewer. Continue with the reading-order check.
+3. Start at the top of the document. Use VO–Right Arrow to move through the content. Expect the title, the sandbox practice label, the winter result (**64 of 100** against a **68 of 100** checkpoint, four short), and the next report (intervention starts and matched skill checks, **March 29, 2027 proposed**, follow-up open).
+
+Mark **Headings** and **Reading order** separately as **Pass**, **Issue**, or **Not tested**. For any difference, record the page and heading, keys pressed, expected text or focus, what VoiceOver said or where focus went, and whether repeating the step produced the same result. Note missing, repeated, or out-of-order text. The tagged structure was verified separately. VoiceOver remains **unverified** until someone runs this test and records the results.
+
+[Apple VoiceOver rotor guide](https://support.apple.com/guide/voiceover/voiceover-rotor-mchlp2719/mac)
