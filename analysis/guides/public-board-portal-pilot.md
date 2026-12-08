@@ -154,3 +154,18 @@ The physical-phone, VoiceOver, and real second-publisher checks remain unverifie
 The scripted Chrome run took about 0.2 seconds after the browser launched. From the skip link, the same one-, two-, and three-Tab routes reached the decision, evidence, and next report. Each route focused the matching heading and then the existing source link. The script verified those link destinations in the reader. The older March date needs its original-proposal label so readers can tell it is earlier than the new packet.
 
 The physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, sandbox records, actual DCG records, and live tracker were unchanged.
+
+### Solo May 24 minutes check · December 8, 2026
+
+**Passed in a temporary desktop Chrome copy.** The fictional May 24, 2027 minutes kept the reading goal in effect and set a return date for the missing superintendent report. The advance packet still listed March 29 as the original proposed date.
+
+| What readers need | What the reader showed |
+| --- | --- |
+| Goal in effect | **73 of 100** students by May 2027. Version 2 stays in effect. |
+| Latest Board decision | On May 24 the mock Board kept Version 2 and confirmed the return date. The reader still showed the April 26 **7–0 deferral** and its source link in the decision history. |
+| Latest learning evidence | The winter result still showed **64 of 100** against the **68 of 100** checkpoint, with its original source link. The May minutes reported no new learning results. |
+| Next report | **Open.** The superintendent brings intervention starts and matched skill checks on **June 28, 2027**, confirmed in the fictional minutes. March 29 remains visible as the original proposed date. |
+
+After activating the skip link, one, two, and three Tabs reached the decision, evidence, and next-report links. Enter focused the matching heading. The next Tab reached each source link. Enter opened the temporary May minutes from the decision and the return-date section from the next report. The script verified the winter evidence link destination. The scripted routes took about 0.2 seconds after Chrome launched.
+
+The physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
