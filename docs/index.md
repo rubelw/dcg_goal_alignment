@@ -1,8 +1,8 @@
 ---
-title: K–12 School Board Goal-Setting Playbook
-description: Set K–12 school district goals with Board packet templates, AI planning prompts, and a worked example from the Board to the classroom.
+title: K–12 School District Goal Alignment | School Board Playbook
+description: Set and track K–12 district goals with editable Board forms, optional AI prompts, and a Dallas Center–Grimes, Iowa, case study.
 permalink: /
-last_modified: 2026-12-07
+last_modified: 2026-12-08
 ---
 {% assign examples = 'https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md' %}
 
@@ -11,7 +11,7 @@ last_modified: 2026-12-07
 <section class="hero" aria-labelledby="start-title">
   <div class="hero-copy">
     <p class="eyebrow">Independent guide · No district affiliation</p>
-    <h1 id="start-title">Set one school goal.<br>See if it helped.</h1>
+    <h1 id="start-title">K–12 School Board Goal-Setting Playbook</h1>
     <p><a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/community.md">Families and community</a> · See what a Board update tells you.</p>
     <p>A K–12 school board goal-setting playbook with blank forms, AI planning prompts, and a fictional example set in Dallas Center–Grimes, Iowa.</p>
     <p><a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/2027-28-start/board-to-classroom-practice.md">From Board goals to classroom practice</a> · See how teachers check learning and report back.</p>
@@ -48,8 +48,9 @@ last_modified: 2026-12-07
 </section>
 
 <section class="home-section" aria-labelledby="follow-dcg">
-  <h2 id="follow-dcg">Follow DCG public records</h2>
+  <h2 id="follow-dcg">Dallas Center–Grimes goal-alignment case study</h2>
   <p>See what the Dallas Center–Grimes Board approved, what staff reported, and what still needs evidence. This is an independent review.</p>
+  <p><a href="{{ '/dcg-map/' | relative_url }}">Explore the DCG goal-alignment map</a>. Follow decisions, evidence, and who reports next.</p>
   <p><a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/README.md">Current goals and progress</a> · <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/public-evidence.md">Packets and minutes</a> · <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md">Open follow-ups</a></p>
 </section>
 

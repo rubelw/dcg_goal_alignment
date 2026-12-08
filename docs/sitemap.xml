@@ -13,4 +13,7 @@ permalink: /sitemap.xml
   </url>
 {% endunless %}
 {% endfor %}
+  <url>
+    <loc>{{ '/dcg-map/' | absolute_url | xml_escape }}</loc>
+  </url>
 </urlset>
