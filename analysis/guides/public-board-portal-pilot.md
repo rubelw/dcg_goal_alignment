@@ -295,3 +295,16 @@ Physical-phone, VoiceOver, and real second-publisher checks remain unverified. T
 In both runs, Tab reached the skip link, Enter moved focus to the main content, and one more Tab reached **Open August 2 export**. Enter opened the local page. Comparing its heading with the release note revealed the mismatch in the first run. Both pages kept the **73 of 100** goal and the **July 26** closeout visible. Chrome made zero HTTP requests. The temporary files were removed after the test.
 
 Physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
+
+### Solo release link check before publication · December 8, 2026
+
+**Passed in a temporary fictional copy.** Before opening Chrome, a local script read the release note's named version and date, followed its link to the local file, and compared that file's heading with the note.
+
+| State | Check output |
+| --- | --- |
+| Wrong link | **FAIL.** The release note expects **v2 · August 2, 2027**. The linked `v1/index.html` shows **v1 · July 26, 2027**. |
+| Link fixed | **PASS.** The linked `v2/index.html` matches **v2 · August 2, 2027**. |
+
+In offline Chrome, Tab reached the skip link, Enter focused the main content, and one more Tab reached **Open August 2 export**. Enter opened `v2/index.html`. It showed **10 of 16** as current and **11 of 16** as previously reported. It kept the **73 of 100** goal and **July 26** closeout visible. Chrome made zero HTTP requests. The check ran only in the temporary copy, which was removed after the rehearsal.
+
+Physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
