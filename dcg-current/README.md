@@ -6,7 +6,31 @@
 
 **Independent public-record review · 2026–27 · Checked December 5, 2026.** This project has no affiliation with Dallas Center–Grimes Community School District. The official records linked here belong to the district. A proposed date is a suggested check. **Unverified** means the records reviewed did not establish the result.
 
-## Public goal register · Start with SU-03
+## Public goal register
+
+The Board approved all three superintendent goals on November 23, 2026. Open the [official minutes, new business item l](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620&T=1) to see the decision.
+
+[SU-01 · Roadmap](#su-01--carry-out-the-strategic-roadmap) · [SU-02 · High school project](#su-02--advance-the-high-school-addition-and-renovation) · [SU-03 · Finance](#public-goal-register--start-with-su-03)
+
+### SU-01 · Carry out the Strategic Roadmap
+
+| Question | Answer from the reviewed records |
+| --- | --- |
+| **What did the Board approve?** | Lead the three-year strategic plan. Bring regular progress updates and complete aligned department plans and an annual review by June 2027. [Approved wording, page 1](../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/2026-2027%20Superintendent%20Goal%20Areas%20-%20Dr.%20Scott%20Blum%20%282%29%20%281%29_632711l3gopba1re3sblvzndz4z2gl.pdf#page=1). |
+| **What does the latest evidence show?** | The November report describes kindergarten literacy planning and work to clarify course proposals. It gives no comparable student results for those efforts. The September packet includes a readiness plan labeled **Final**. A separate Board vote on the improvement and readiness plans remains **unverified**. [November Teaching and Learning report](../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Teaching%20and%20Learning%20Board%20Report%20-%20Nov_631462l3gopba1re3sblvzndz4z2gl.pdf) · [Saved readiness plan](../sources/dcg/board_meetings/public_packets/2026-09-28/regular%20meeting/FINAL%2026-27%20DCG%20School%20Postsecondary%20Readiness%20Goals_615430l3gopba1re3sblvzndz4z2gl.pdf). |
+| **Who owes the next report?** | The **superintendent** brings the latest plan versions and the **Board secretary** checks for matching Board actions under [W01](open-follow-ups.md#w01). The **Teaching and Learning lead**, through the superintendent, brings comparable group results and high school unit-check coverage under [W02](open-follow-ups.md#w02). |
+| **When will it come back?** | **January 25, 2027, proposed** for both [W01](open-follow-ups.md#w01) and [W02](open-follow-ups.md#w02). |
+
+### SU-02 · Advance the high school addition and renovation
+
+| Question | Answer from the reviewed records |
+| --- | --- |
+| **What did the Board approve?** | Lead Phase I through design, bidding, and the start of construction by the end of the school year. Give the Board monthly updates on milestones, spending, and needed changes. [Approved wording, page 2](../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/2026-2027%20Superintendent%20Goal%20Areas%20-%20Dr.%20Scott%20Blum%20%282%29%20%281%29_632711l3gopba1re3sblvzndz4z2gl.pdf#page=2). |
+| **What does the latest evidence show?** | Operations reported design and phasing in November. January–February bid readiness was a staff estimate. The approved starting schedule and budget, bid release, and construction start remain **unverified** in the reviewed records. [November Operations report](../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Operations%20Board%20Report%20-%20Nov_632263l3gopba1re3sblvzndz4z2gl.pdf). |
+| **Who owes the next report?** | The **Operations lead**, through the superintendent, brings project dates, spending against budget, and effects on classes under [W03](open-follow-ups.md#w03). The same lead brings the approved starting schedule and budget under [W11](open-follow-ups.md#w11). |
+| **When will it come back?** | **January 25, 2027, proposed** for both. [W03](open-follow-ups.md#w03) continues monthly after that review. [W11](open-follow-ups.md#w11) is the starting schedule and budget check. |
+
+### Public goal register · Start with SU-03
 
 | Question | Answer from the reviewed records |
 | --- | --- |
