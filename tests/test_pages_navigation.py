@@ -27,7 +27,9 @@ class PagesNavigationTests(unittest.TestCase):
                 ):
                     self.assertTrue((ROOT / unquote(target)).is_file(), target)
                 for target in re.findall(r"\{\{\s*'(/[^']*)'\s*\|\s*relative_url", text):
+                    published = DOCS / target.lstrip("/")
                     self.assertTrue(
-                        target in routes or (DOCS / target.lstrip("/")).is_file(),
+                        target in routes or published.is_file()
+                        or (target.endswith("/") and (published / "index.html").is_file()),
                         target,
                     )
