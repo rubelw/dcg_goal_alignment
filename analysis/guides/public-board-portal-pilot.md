@@ -308,3 +308,16 @@ Physical-phone, VoiceOver, and real second-publisher checks remain unverified. T
 In offline Chrome, Tab reached the skip link, Enter focused the main content, and one more Tab reached **Open August 2 export**. Enter opened `v2/index.html`. It showed **10 of 16** as current and **11 of 16** as previously reported. It kept the **73 of 100** goal and **July 26** closeout visible. Chrome made zero HTTP requests. The check ran only in the temporary copy, which was removed after the rehearsal.
 
 Physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
+
+### Solo right-link, wrong-result check · December 8, 2026
+
+**Passed in temporary fictional copies.** Both ZIPs passed their rebuilt SHA-256 checks. The release link and destination heading matched **v2 · August 2, 2027** in each copy. A separate local check compared the two figures on the page with the dated fictional correction record.
+
+| State | Result check |
+| --- | --- |
+| Figures swapped | **FAIL.** The page showed **11 of 16** as current. The correction required **10 of 16**. The history showed **10 of 16** where the correction required **11 of 16**. |
+| Figures fixed | **PASS.** The page matched the correction with **10 of 16** current and **11 of 16** previously reported. |
+
+The first Chrome run reached the corrected page. Its scripted text check expected both figures on one line. The rerun checked each paragraph separately. From the fictional release note, Tab reached the skip link, Enter focused the main content, and one more Tab reached **Open August 2 export**. Enter opened the corrected page. The August 2 heading, both figures, the **73 of 100** goal, and the **July 26** closeout were visible. Chrome made zero HTTP requests on the rerun. The temporary files were removed after the rehearsal.
+
+Physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
