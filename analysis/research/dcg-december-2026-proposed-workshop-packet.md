@@ -133,7 +133,7 @@ The Board approved these long-term targets on June 23, 2025, in the plan present
 
 ## Three years of superintendent goals
 
-The minutes verify that the Board unanimously approved the superintendent goals on [October 28, 2024](https://rubelw.github.io/dcg_goal_alignment/board-portal/2024-10-28.html#superintendent-goals-2024-25-vote) and [October 27, 2025](https://rubelw.github.io/dcg_goal_alignment/board-portal/2025-10-27.html#superintendent-goals-2025-26-vote). The 2024–25 wording below comes from the June 2025 year-end presentation. The exact October 2024 wording remains unverified. The October 2025 agenda links the saved goal attachment at the vote item. The third column uses the November 23, 2026 approval. [Goal history and evidence gaps](../../dcg-current/district-goals.md#goal-history).
+The minutes verify that the Board unanimously approved the superintendent goals on [October 28, 2024](https://rubelw.github.io/dcg_goal_alignment/board-portal/2024-10-28.html#superintendent-goals-2024-25-vote) and [October 27, 2025](https://rubelw.github.io/dcg_goal_alignment/board-portal/2025-10-27.html#superintendent-goals-2025-26-vote). The October 2024 packet links the [original 2024–25 goals](../../sources/dcg/board_meetings/public_packets/2024-10-28/regular_meeting/attachments/2024-2025%20Superintendent%20Goals_390110l3gopba1re3sblvzndz4z2gl.pdf) under the superintendent’s report. The minutes name both goals there and record unanimous approval later in the meeting. The October 2025 agenda links the saved goal attachment at the vote item. The third column uses the November 23, 2026 approval. [Goal history and evidence gaps](../../dcg-current/district-goals.md#goal-history).
 
 | Area | 2024–25 | 2025–26 | 2026–27 |
 | --- | --- | --- | --- |
@@ -147,7 +147,7 @@ The minutes verify that the Board unanimously approved the superintendent goals 
 
 | Prior goal | What public records verify | What remains unverified |
 | --- | --- | --- |
-| 2024–25 strategic plan | The June 10 presentation shows stakeholder work, the Roadmap, and a draft operational plan. The Board approved the Roadmap July 21, 2025. | Full launch by the 2024–25 year-end. The recorded approval came after the June review. |
+| 2024–25 strategic plan | The June 10 presentation shows stakeholder work, the Roadmap, and a draft operational plan. The Board approved the Roadmap July 21, 2025. | The recorded Roadmap approval came after the May 2025 milestone. Evidence of two priority starts by August and a monitoring system by September remains unverified. |
 | 2024–25 facilities | DCG reports that it completed the Facilities Master Plan in spring 2025. | How much of the plan was carried out by year-end. |
 | 2025–26 strategic plan | The June 4, 2026 minutes record a superintendent goal review. The June 22 school improvement report shows district and building implementation activity. | Whether all departments completed aligned plans, all planned reviews took place, and the annual Roadmap review documented results and year-two changes. |
 | 2025–26 facilities | Voters approved the bond in November 2025. DCG reported closeout of the first group of bond projects on September 11, 2026. | The exact completion dates against the 2025–26 deadline, spending against plan, and the post-project review. Match projects by name when comparing the district’s September closeout with the current high school goal. |
