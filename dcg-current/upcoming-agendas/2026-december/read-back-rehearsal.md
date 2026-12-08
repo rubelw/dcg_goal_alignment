@@ -30,6 +30,22 @@
 
 [November Operations report, p. 3](../../../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Operations%20Board%20Report%20-%20Nov_632263l3gopba1re3sblvzndz4z2gl.pdf#page=3) · [W11 starting dates and budget](../../open-follow-ups.md#w11) · [W03 progress](../../open-follow-ups.md#w03) · [W04 finance](../../open-follow-ups.md#w04).
 
+## Agenda-to-brief crosswalk · Fill in when the official packet posts
+
+Copy the posted item number and wording. Use the agenda to identify discussion or action. In packet findings, cite the attachment and page, then note what evidence it gives and what is still missing. Use the minutes to confirm any Board direction or vote.
+
+| Approved goal | Official item number and wording | Item type | Packet findings | Evidence to look for and proposed handoff |
+| --- | --- | --- | --- | --- |
+| **SU-01 · Strategic Roadmap** | | | | Current improvement and readiness plans and any matching Board action ([W01](../../open-follow-ups.md#w01)). Look for starting numbers, comparable results, who was counted, and proposed June 2027 checkpoints for confirmed May 2029 targets ([W02](../../open-follow-ups.md#w02)). The superintendent and secretary check plan status. Teaching and Learning brings results through the superintendent. **January 25, proposed.** |
+| **SU-02 · High school addition and renovation** | | | | Look for the approved design, bid release and construction start dates and budget, with the dated approval record ([W11](../../open-follow-ups.md#w11)). Look for actual dates and spending against that plan, effects on classes, and the next decision needed ([W03](../../open-follow-ups.md#w03)). Label any staff bid estimate as an estimate. Operations brings both reports through the superintendent on **January 25, proposed**, with a **February 22 monthly W03 update, proposed**. |
+| **SU-03 · Enrollment and long-term finances** | | | | Look for enrollment and funding assumptions, a multi-year forecast against policy thresholds, effects on staffing, course access and student support, final FY26 unused spending authority if published, and a line-by-line spending reconciliation ([W04](../../open-follow-ups.md#w04)). The Business Office reports through the superintendent **January 25 if ready, otherwise February 22**, both proposed. |
+
+**Choose the [secretary read-back](workshop-brief.md#secretarys-read-back--choose-the-version-that-fits) for each item.**
+
+- **Discussed:** Use **If goal review is posted for discussion**. Record the evidence shared and what staff still owe.
+- **Deferred or left off the agenda:** Use **If goal review is deferred**. Carry the evidence request forward with its owner and proposed date.
+- **Posted for action:** Use the read-back that fits what happened. If the Board acts, add the exact motion and vote from the minutes when available.
+
 ## Posted discussion · Sample W02 partial answer
 
 > “For W02, staff showed the saved spring 2025 Iowa profile. District math proficiency was 1,994 of 2,433 students (81.96%). Record this as historical evidence. The current results by grade, school, and group and the comparable measure are still due. We also need the expected and actual high school unit-check coverage for teams and teachers who teach a course alone, and what staff changed in teaching. Teaching and Learning brings the remaining evidence through the superintendent for January 25, proposed. W02 stays open in this practice copy.”
