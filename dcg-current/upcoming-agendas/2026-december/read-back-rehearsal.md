@@ -30,6 +30,28 @@
 
 [November Operations report, p. 3](../../../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Operations%20Board%20Report%20-%20Nov_632263l3gopba1re3sblvzndz4z2gl.pdf#page=3) · [W11 starting dates and budget](../../open-follow-ups.md#w11) · [W03 progress](../../open-follow-ups.md#w03) · [W04 finance](../../open-follow-ups.md#w04).
 
+## Five-minute rehearsal · Proposed 2027–28 goal calendar
+
+**Practice only · December 8, 2026.** I walked through the [proposed goal calendar](2027-28-goal-calendar.md) on an estimated five-minute clock. The read-backs below are sample dialogue for either outcome. All windows are proposed.
+
+| Clock | Check |
+| --- | --- |
+| 0:00–1:00 | **January results.** The superintendent and Teaching and Learning bring current plans, starting numbers, and comparable results. The secretary checks the Board record. Staff use what is verified to frame the needs to discuss in February. |
+| 1:00–2:00 | **February input.** The superintendent brings School Improvement Advisory Committee input and reports what students, families, and staff have shared or still need to weigh in on. The Business Office brings early funding assumptions. |
+| 2:00–3:15 | **March cost options.** The superintendent and Business Office use those results and input to show costs, staffing needs, and effects on student services. In this practice run, one staffing cost is missing. The Business Office owns that estimate and proposes getting it back before the April packet is prepared. |
+| 3:15–4:00 | **April budget.** The handoff works if March options reach the budget packet in time. Show which options can be funded and which still have unresolved costs. Carry any unready priority into goal drafting with an owner and proposed return. |
+| 4:00–5:00 | Read both versions below. Check that each names the owner and next proposed window. |
+
+### Secretary read-back · If the calendar is discussed
+
+> “January is proposed for the superintendent and Teaching and Learning to bring current plans and comparable results. I’ll check the Board record. February is proposed for the superintendent to bring committee and community input and for the Business Office to bring funding assumptions. In March, proposed, they bring options with costs, staffing, and effects on services. The Business Office brings the missing staffing estimate before the proposed April budget review. If it’s still missing, I’ll record what remains open and when staff propose to return. Any budget action follows the posted agenda and minutes.”
+
+### Secretary read-back · If the calendar review is deferred
+
+> “I’ll carry the draft calendar to the proposed January review and ask the superintendent and Board president to bring any existing schedule. January results, February input, and March cost options remain proposed steps for the April budget discussion. I’ll bring back who owns each step and which dates staff propose. This rehearsal records no Board direction.”
+
+W04 remains **January 25 if ready, otherwise February 22**, both proposed. The sample staffing gap belongs to this rehearsal. [Live follow-ups](../../open-follow-ups.md#w04)
+
 ## Agenda-to-brief crosswalk · Fill in when the official packet posts
 
 Copy the posted item number and wording. Use the agenda to identify discussion or action. In packet findings, cite the attachment and page, then note what evidence it gives and what is still missing. Use the minutes to confirm any Board direction or vote.
