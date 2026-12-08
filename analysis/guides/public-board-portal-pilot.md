@@ -108,3 +108,15 @@ Poppler confirmed that the PDF is tagged. The structure starts with the report t
 Mark **Headings** and **Reading order** separately as **Pass**, **Issue**, or **Not tested**. For any difference, record the page and heading, keys pressed, expected text or focus, what VoiceOver said or where focus went, and whether repeating the step produced the same result. Note missing, repeated, or out-of-order text. The tagged structure was verified separately. VoiceOver remains **unverified** until someone runs this test and records the results.
 
 [Apple VoiceOver rotor guide](https://support.apple.com/guide/voiceover/voiceover-rotor-mchlp2719/mac)
+
+The local reader was tested in a fresh browser context without sign-in. From **Winter evidence**, the second Tab after the heading focused the PDF link. Enter returned the PDF with HTTP 200. The link is ready for the next Pages deployment.
+
+### Physical-phone test card for the PDF link
+
+**Status: Unverified.** Use a physical phone and a signed-out browser once the reader link is deployed. Record the phone, browser, date, and whether the PDF opened in the browser or downloaded.
+
+1. Open the [public reader](https://rubelw.github.io/dcg_goal_alignment/board-portal/), tap **Read the winter evidence**, then tap **Open the tagged winter evidence (PDF)**. Check that the file opens or downloads without asking you to sign in.
+2. In portrait view, find the report title, the **64 of 100** result, the **68 of 100** checkpoint, and **Next report**. Note any extra taps, zooming, or sideways scrolling needed.
+3. Use Back, or close the PDF viewer if the file opened separately. Check whether you return to **Winter evidence** and can continue to **Next report**. Record where you landed and how you got back if the expected route failed.
+
+Mark opening, reading, and returning separately as **Pass**, **Issue**, or **Not tested**. Record the exact step where anything went wrong. VoiceOver and the real second-publisher handoff remain unverified.
