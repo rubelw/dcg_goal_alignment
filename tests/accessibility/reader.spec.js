@@ -30,14 +30,17 @@ async function openSectionByKeyboard(page, tabs, label, heading) {
 
 test('the keyboard route reaches each record heading and source', async ({ page }) => {
   const routes = [
-    ['See the proposal and decision', 'Proposal and decision', 'Read the fictional April 26 decision record'],
-    ['Read the winter evidence', 'Winter evidence', 'Read the fictional winter evidence record'],
-    ['Find the next report', 'Next report', 'Read the fictional follow-up record'],
+    ['See the proposal and decision', 'Proposal and decision', 'Read the fictional April 26 decision record', 'april-decision', '7–0'],
+    ['Read the winter evidence', 'Winter evidence', 'Read the fictional winter evidence record', 'winter-evidence', '64 of 100'],
+    ['Find the next report', 'Next report', 'Read the fictional follow-up record', 'follow-up', 'March 29, 2027'],
   ];
-  for (const [index, [label, heading, source]] of routes.entries()) {
+  for (const [index, [label, heading, source, record, evidence]] of routes.entries()) {
     await openSectionByKeyboard(page, index + 1, label, heading);
     await page.keyboard.press('Tab');
     await expect(page.getByRole('link', { name: source, exact: true })).toBeFocused();
+    await page.keyboard.press('Enter');
+    await expect(page).toHaveURL(new RegExp('/board-portal/records[.]html#' + record + '$'));
+    await expect(page.locator('section[aria-labelledby="' + record + '"]')).toContainText(evidence);
   }
 });
 

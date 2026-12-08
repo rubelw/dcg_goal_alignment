@@ -52,7 +52,7 @@ If those checks pass, consider GitHub as the publishing home for the public goal
 
 ## GitHub sandbox rehearsal · December 8, 2026
 
-The [public fictional sandbox](https://github.com/rubelw/board-portal-fictional-sandbox) is separate from the DCG case study. [PR #1](https://github.com/rubelw/board-portal-fictional-sandbox/pull/1) started at 72 of 100 and was updated to the fictional motion's 73 of 100. The vote is recorded in the sandbox minutes. The browser merge control stalled while checking the branch, so the publisher made a normal Git merge and pushed it to the sandbox. GitHub reports the PR as merged. [Correction Issue #2](https://github.com/rubelw/board-portal-fictional-sandbox/issues/2) closed when the corrected summary was published. Its source attachment stayed intact.
+The [saved fictional source records](../../docs/board-portal/records.html) are separate from the DCG case study. [PR #1](../../docs/board-portal/records.html#february-pr) started at 72 of 100 and was updated to the fictional motion's 73 of 100. The vote is recorded in the sandbox minutes. The browser merge control stalled while checking the branch, so the publisher made a normal Git merge and pushed it to the sandbox. GitHub reports the PR as merged. [Correction Issue #2](../../docs/board-portal/records.html#correction-issue) closed when the corrected summary was published. Its source attachment stayed intact.
 
 The ZIP restore used a Git bundle and nine public GitHub API exports covering the PR, commits, changed files, reviews, comments, Issue, and Issue timeline. All 11 checksums matched in a fresh folder. With the ZIP alone, the restore recovered the prior 75-of-100 goal, the 72-of-100 proposal, the adopted 73-of-100 wording, the 6–1 vote, the original 64-of-100 evidence, the closed correction, and the open March 29 follow-up. This verifies the selected records for this sandbox. Separate checks remain for a timed handoff with a second publisher, a reader using a phone, and keyboard and attachment accessibility.
 
@@ -116,7 +116,7 @@ The updated export opens with a readable copy of the published documents in `rea
 
 ## GitHub deferral test · December 8, 2026
 
-[Fictional PR #3](https://github.com/rubelw/board-portal-fictional-sandbox/pull/3) proposed **74 of 100 by May 2027**. In the [mock April 26 record](https://github.com/rubelw/board-portal-fictional-sandbox/blob/main/deferral.md), item 5, the Board voted **7–0 to defer**. The secretary published the deferral separately and closed the PR without merging. The goal in effect stayed **73 of 100**. The February follow-up still shows March 29 as a proposed report date. The rehearsal supplies no report result or new date.
+[Fictional PR #3](../../docs/board-portal/records.html#april-pr) proposed **74 of 100 by May 2027**. In the [mock April 26 record](../../docs/board-portal/records.html#april-decision), item 5, the Board voted **7–0 to defer**. The secretary published the deferral separately and closed the PR without merging. The goal in effect stayed **73 of 100**. The February follow-up still shows March 29 as a proposed report date. The rehearsal supplies no report result or new date.
 
 The signed-out check found the deferral from the sandbox homepage and opened the closed proposal, current goal, and tracker. The offline ZIP restored the readable records, Git history, and closed PR record, diff, and timeline. The restored copy showed the 74 proposal separately from the 73 goal in effect. All **22** checksums matched. The real second-publisher test remains unverified.
 
@@ -130,7 +130,7 @@ A physical-phone touch check and a fresh-reader task remain open. The real secon
 
 ## Pages reader accessibility check · December 8, 2026
 
-The [fictional reader view](../../docs/board-portal/index.html) puts the decision, winter evidence, and next report on one page with links to the sandbox records. The local browser check at 390 × 844 showed no horizontal page scrolling. The skip link was the first Tab stop. Enter moved focus to main content. From there, the decision and evidence links took one and two Tabs, respectively, with a visible outline. Enter moved focus to the evidence heading. The earlier GitHub repository route required 43 Tabs after its skip link to reach the winter evidence in the tested desktop layout.
+The [fictional reader view](../../docs/board-portal/index.html) puts the decision, winter evidence, and next report on one page. The reader now links to the saved fictional records on Pages. The local browser check at 390 × 844 showed no horizontal page scrolling. The skip link was the first Tab stop. Enter moved focus to main content. From there, the decision and evidence links took one and two Tabs, respectively, with a visible outline. Enter moved focus to the evidence heading. The earlier GitHub repository route required 43 Tabs after its skip link to reach the winter evidence in the tested desktop layout.
 
 The local axe scan found no violations in the tested WCAG 2.1 A and AA rule set at 390 and 1280 pixels. The browser test reached all three headings and their source links by keyboard. The checks run on the reader source for pull requests and on the built page before a Pages deployment. See [Accessibility](../../ACCESSIBILITY.md) for scope and how to report a barrier.
 
@@ -195,8 +195,8 @@ The live HTML and saved tagged PDF agree on **64 of 100** against the **68 of 10
 
 | Pass | What a reader sees |
 | --- | --- |
-| Packet only | Staff propose **74 of 100**. Board action is **pending**. The approved **73 of 100** stays in effect. The source link points to the [staff proposal](https://github.com/rubelw/board-portal-fictional-sandbox/pull/3/files). The page gives no vote. |
-| After the minutes | The [fictional item 5 record](https://github.com/rubelw/board-portal-fictional-sandbox/blob/main/deferral.md) shows a **7–0 deferral**. The reader links to that decision and still shows **73 of 100** in effect. |
+| Packet only | Staff propose **74 of 100**. Board action is **pending**. The approved **73 of 100** stays in effect. The source link points to the [staff proposal](../../docs/board-portal/records.html#april-proposal). The page gives no vote. |
+| After the minutes | The [fictional item 5 record](../../docs/board-portal/records.html#april-decision) shows a **7–0 deferral**. The reader links to that decision and still shows **73 of 100** in effect. |
 
 In both passes, Enter on the skip link focused main content. One, two, and three Tabs from there reached the proposal or decision, evidence, and next-report links. Enter focused the matching heading. The winter evidence remained **64 of 100** against **68 of 100**. The superintendent still brings intervention starts and matched skill checks. **March 29, 2027 remains proposed** and the existing follow-up stays open. Neither pass supplies a result or a new report date.
 
