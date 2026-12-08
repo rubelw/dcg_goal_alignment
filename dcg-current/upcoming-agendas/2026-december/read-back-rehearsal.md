@@ -9,6 +9,27 @@
 | 2:00–4:30 | Switch to the deferral script. Match the owners, evidence, and dates for W01–W11 to the central tracker. |
 | 4:30–5:00 | Read W04’s two dates aloud. Verify that the deferral leaves all requests as recorded. |
 
+## December 8 follow-up · W11 and the three-year milestones
+
+**Practice only.** I used an estimated five-minute clock to rehearse both updated [secretary read-backs](workshop-brief.md#secretarys-read-back--choose-the-version-that-fits). The official agenda remains pending in the brief. The sample dialogue uses a saved staff estimate. It records no Board decision.
+
+| Clock | What the secretary checks |
+| --- | --- |
+| 0:00–0:45 | Start at the [milestone summary in the brief](workshop-brief.md#what-carried-forward-and-what-staff-should-bring). Find the evidence and next report for each approved goal. |
+| 0:45–2:30 | Read the posted-discussion version. Log the sample W11 answer below. Keep the approved starting dates and budget request under W11 and the progress report under W03. |
+| 2:30–4:15 | Read the deferral version. Carry the existing requests forward. In this version the sample answer was never given. Keep Operations on W11 for the proposed January review and W03 on its proposed monthly schedule. |
+| 4:15–5:00 | Compare both read-backs with the tracker. W01 and W02 return January 25, proposed. W03 returns January 25 with a February 22 monthly update, both proposed. W04 returns January 25 if ready, otherwise February 22, both proposed. |
+
+### Posted discussion · Sample W11 partial answer
+
+> **Operations, fictional dialogue.** “Our November report estimated that documents could be ready for bidding in January or February 2027. I have the staff estimate. I still need the Board-approved schedule and budget records for this project.”
+>
+> **Secretary, sample read-back.** “I’ll record the estimate as a staff update. W11 stays open in this practice copy. The Operations lead, through the superintendent, brings the records showing the approved design, bid release and construction start dates, and the approved budget. Include each source and its date. January 22 for preparation and January 25, 2027 for Board review are proposed. Under W03, bring actual dates and costs against the plan and any effects on classes. The February 22 monthly update is proposed.”
+
+**Deferral result.** Carry the same W11 request and owner into the proposed January 25 review. Record the sample answer only in the discussion rehearsal. If the approved records are still missing in January, log what is missing and record a proposed next check using the Board’s direction when available.
+
+[November Operations report, p. 3](../../../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Operations%20Board%20Report%20-%20Nov_632263l3gopba1re3sblvzndz4z2gl.pdf#page=3) · [W11 starting dates and budget](../../open-follow-ups.md#w11) · [W03 progress](../../open-follow-ups.md#w03) · [W04 finance](../../open-follow-ups.md#w04).
+
 ## Posted discussion · Sample W02 partial answer
 
 > “For W02, staff showed the saved spring 2025 Iowa profile. District math proficiency was 1,994 of 2,433 students (81.96%). Record this as historical evidence. The current results by grade, school, and group and the comparable measure are still due. We also need the expected and actual high school unit-check coverage for teams and teachers who teach a course alone, and what staff changed in teaching. Teaching and Learning brings the remaining evidence through the superintendent for January 25, proposed. W02 stays open in this practice copy.”
