@@ -120,3 +120,9 @@ The local reader was tested in a fresh browser context without sign-in. From **W
 3. Use Back, or close the PDF viewer if the file opened separately. Check whether you return to **Winter evidence** and can continue to **Next report**. Record where you landed and how you got back if the expected route failed.
 
 Mark opening, reading, and returning separately as **Pass**, **Issue**, or **Not tested**. Record the exact step where anything went wrong. VoiceOver and the real second-publisher handoff remain unverified.
+
+### Solo PDF fallback check · December 8, 2026
+
+**Passed in signed-out desktop Chrome.** A fresh browser session blocked only the [live reader](https://rubelw.github.io/dcg_goal_alignment/board-portal/)'s PDF request. I used the skip link, reached **Winter evidence** by keyboard, and pressed Enter on the PDF link. Chrome showed a load-error page. The browser Back shortcut returned to **Winter evidence** with focus on its heading. Two Shift+Tabs reached **Find the next report**. Enter moved focus to **Next report**.
+
+The live HTML and saved tagged PDF agree on **64 of 100** against the **68 of 100** checkpoint, a gap of four students. Both say the superintendent brings intervention starts and matched skill checks, March 29, 2027 is proposed, and the follow-up remains open. The browser test changed no published files. The physical-phone, VoiceOver, and real second-publisher checks remain unverified. Actual DCG records and the live tracker were unchanged.
