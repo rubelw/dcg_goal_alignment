@@ -33,7 +33,7 @@ The links below show how the goals fit. Evidence assignments are proposed and go
 
 Start with the vote to see what the Board approved. Open the plan or report to see the wording and results.
 
-### District goals 2024–25
+### District goals 2024-25
 
 On June 24, 2024, the Board unanimously approved the annual and long-term school improvement goals as presented. Page 4 of the plan shows the four May 2029 targets above and the district’s May 2025 goals below. Pages 4–8 also show school goals. [Vote 10(k), PDF page 8](https://rubelw.github.io/dcg_goal_alignment/board-portal/2024-06-24.html#district-goals-2024-25-vote) · [Saved plan, PDF page 4](../sources/dcg/board_meetings/public_packets/2024-6-24/regular_meeting/attachments/%28BOARD%29%20DC-G%20School%20Improvement%20Plan%20%282024-2025%29%20%281%29_368009l3gopba1re3sblvzndz4z2gl.pdf#page=4) · [Official attachment 368009](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=368009&MID=17871).
 
@@ -52,11 +52,11 @@ On June 23, 2025, the Board unanimously approved the annual and long-term school
 
 The saved and linked plan files carry different attachment IDs. Exact file identity and approval of the later school-by-school targets remain unverified. The June 2026 plan is a staff report. Staff reported missing the annual support goal and meeting the teacher-learning goal. The May 2026 matched-cohort academic result and comparable climate results still need evidence. [Source and June 2026 evidence review](../analysis/research/2026-27-dcg-plan-record-check.md#the-202526-goals-were-approved-june-23-2025).
 
-### Superintendent goals 2024–25
+### Superintendent goals 2024-25
 
 On October 28, 2024, the Board unanimously approved Scott Blum’s 2024–25 goals. His June 10 review describes two goals. Develop, gain approval for, and begin carrying out a three-year strategic plan. Develop and begin carrying out a districtwide Facilities Master Plan. The October agenda item has no separate goal attachment. Exact October wording and any edits before approval remain unverified. The July 2025 Roadmap vote verifies approval after the June review. The extent of implementation by year-end remains unverified. [Vote 11(m), PDF page 9](https://rubelw.github.io/dcg_goal_alignment/board-portal/2024-10-28.html#superintendent-goals-2024-25-vote) · [Superintendent year-end review, PDF pages 2 and 8](../sources/dcg/board_meetings/public_packets/2025-6-10/special_meeting/attachments/Dr.%20Scott%20Blum%2024-25%20Superintendent%20Goals%20Review.pptx_437512bzvrv21pvceipieoxqsi1tbm.pdf).
 
-### Superintendent goals 2025–26
+### Superintendent goals 2025-26
 
 On October 27, 2025, the Board unanimously approved Scott Blum’s 2025–26 goals. The packet at the vote item asks him to put the strategic plan into practice, align department plans and complete an annual review by June 2026, and lead Phase I of the Facilities Master Plan with monthly progress reporting. The Board vote and wording are verified. The full set of department plans, complete review cycle, and Phase I closeout against the original budget and schedule remain unverified. [Vote 10(p), PDF page 12](https://rubelw.github.io/dcg_goal_alignment/board-portal/2025-10-27.html#superintendent-goals-2025-26-vote) · [Saved goal attachment 479351](../sources/dcg/board_meetings/public_packets/2025-10-27/regular_meeting/attachments/2025-2026%20Superintendent%20Goal%20Areas%20-%20Dr.%20Scott%20Blum_479351bzvrv21pvceipieoxqsi1tbm.pdf) · [Official packet attachment](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=479351&MID=24354) · [Three-year comparison and milestone evidence](../analysis/research/dcg-december-2026-proposed-workshop-packet.md#three-years-of-superintendent-goals).
 
