@@ -130,7 +130,7 @@ A physical-phone touch check and a fresh-reader task remain open. The real secon
 
 ## Pages reader accessibility check · December 8, 2026
 
-The [fictional reader view](../../docs/board-portal/index.html) puts the decision, winter evidence, and next report on one page. The reader now links to the saved fictional records on Pages. The local browser check at 390 × 844 showed no horizontal page scrolling. The skip link was the first Tab stop. Enter moved focus to main content. From there, the decision and evidence links took one and two Tabs, respectively, with a visible outline. Enter moved focus to the evidence heading. The earlier GitHub repository route required 43 Tabs after its skip link to reach the winter evidence in the tested desktop layout.
+The [fictional reader view](../../docs/board-portal/fictional-practice.html) puts the decision, winter evidence, and next report on one page. The reader now links to the saved fictional records on Pages. The local browser check at 390 × 844 showed no horizontal page scrolling. The skip link was the first Tab stop. Enter moved focus to main content. From there, the decision and evidence links took one and two Tabs, respectively, with a visible outline. Enter moved focus to the evidence heading. The earlier GitHub repository route required 43 Tabs after its skip link to reach the winter evidence in the tested desktop layout.
 
 The local axe scan found no violations in the tested WCAG 2.1 A and AA rule set at 390 and 1280 pixels. The browser test reached all three headings and their source links by keyboard. The checks run on the reader source for pull requests and on the built page before a Pages deployment. See [Accessibility](../../ACCESSIBILITY.md) for scope and how to report a barrier.
 
@@ -146,7 +146,7 @@ The physical-phone touch test still needs a phone. The tagged PDF test still nee
 
 ### VoiceOver test script for the live reader
 
-1. Open the [live reader view](https://rubelw.github.io/dcg_goal_alignment/board-portal/) in Safari or Chrome. Turn on VoiceOver with Command–F5. Write down the browser, macOS version, and test date. In the steps below, VO means Control–Option with the default modifier.
+1. Open the [live reader view](https://rubelw.github.io/dcg_goal_alignment/board-portal/fictional-practice.html) in Safari or Chrome. Turn on VoiceOver with Command–F5. Write down the browser, macOS version, and test date. In the steps below, VO means Control–Option with the default modifier.
 2. Open the rotor with VO–U and select Headings. The expected list is **What did the Board decide about the reading goal?** (level 1), then **Proposal and decision**, **Winter evidence**, and **Next report** (all level 2).
 3. Jump to **Proposal and decision**. Move forward with VO–Right Arrow and listen through the next two sections. Expect the **74 of 100** proposal and **7–0** deferral, with **73 of 100** still in effect from the opening summary. Then expect the winter result **64 of 100** against **68 of 100**, followed by the superintendent's open report with **March 29, 2027 proposed**.
 4. In the Links rotor, listen for **Read the fictional April 26 decision record**, **Read the fictional winter evidence record**, and **Read the fictional follow-up record**. Activate each and confirm it opens the named record. Return to the reader view between checks.
@@ -177,7 +177,7 @@ The local reader was tested in a fresh browser context without sign-in. From **W
 
 **Status: Unverified.** Use a physical phone and a signed-out browser once the reader link is deployed. Record the phone, browser, date, and whether the PDF opened in the browser or downloaded.
 
-1. Open the [public reader](https://rubelw.github.io/dcg_goal_alignment/board-portal/), tap **Read the winter evidence**, then tap **Open the tagged winter evidence (PDF)**. Check that the file opens or downloads without asking you to sign in.
+1. Open the [public reader](https://rubelw.github.io/dcg_goal_alignment/board-portal/fictional-practice.html), tap **Read the winter evidence**, then tap **Open the tagged winter evidence (PDF)**. Check that the file opens or downloads without asking you to sign in.
 2. In portrait view, find the report title, the **64 of 100** result, the **68 of 100** checkpoint, and **Next report**. Note any extra taps, zooming, or sideways scrolling needed.
 3. Use Back, or close the PDF viewer if the file opened separately. Check whether you return to **Winter evidence** and can continue to **Next report**. Record where you landed and how you got back if the expected route failed.
 
@@ -185,7 +185,7 @@ Mark opening, reading, and returning separately as **Pass**, **Issue**, or **Not
 
 ### Solo PDF fallback check · December 8, 2026
 
-**Passed in signed-out desktop Chrome.** A fresh browser session blocked only the [live reader](https://rubelw.github.io/dcg_goal_alignment/board-portal/)'s PDF request. I used the skip link, reached **Winter evidence** by keyboard, and pressed Enter on the PDF link. Chrome showed a load-error page. The browser Back shortcut returned to **Winter evidence** with focus on its heading. Two Shift+Tabs reached **Find the next report**. Enter moved focus to **Next report**.
+**Passed in signed-out desktop Chrome.** A fresh browser session blocked only the [live reader](https://rubelw.github.io/dcg_goal_alignment/board-portal/fictional-practice.html)'s PDF request. I used the skip link, reached **Winter evidence** by keyboard, and pressed Enter on the PDF link. Chrome showed a load-error page. The browser Back shortcut returned to **Winter evidence** with focus on its heading. Two Shift+Tabs reached **Find the next report**. Enter moved focus to **Next report**.
 
 The live HTML and saved tagged PDF agree on **64 of 100** against the **68 of 100** checkpoint, a gap of four students. Both say the superintendent brings intervention starts and matched skill checks, March 29, 2027 is proposed, and the follow-up remains open. The browser test changed no published files. The physical-phone, VoiceOver, and real second-publisher checks remain unverified. Actual DCG records and the live tracker were unchanged.
 
@@ -591,7 +591,7 @@ The published reader, DCG records, and live tracker were unchanged.
 
 ## Manual check card
 
-**Status: Unverified for every row.** Use the fictional [public reader](https://rubelw.github.io/dcg_goal_alignment/board-portal/) and sandbox export. Record each result after someone runs the steps. Use a fresh signed-out browser for the reader trials.
+**Status: Unverified for every row.** Use the fictional [public reader](https://rubelw.github.io/dcg_goal_alignment/board-portal/fictional-practice.html) and sandbox export. Record each result after someone runs the steps. Use a fresh signed-out browser for the reader trials.
 
 | Check | Steps | Pass criteria | What to record |
 | --- | --- | --- | --- |
