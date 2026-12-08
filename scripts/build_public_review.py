@@ -26,6 +26,8 @@ def build(out):
                     for p in (ROOT / folder).rglob("*.md")),
             *sorted(p for p in policy_dir.rglob("*.md") if p not in policy_copies)]
     docs = [p for p in docs if p.relative_to(ROOT).as_posix() not in OMIT]
+    simbli_skill = ROOT / ".agents/skills/dcg-simbli-sync"
+    docs.extend([simbli_skill / "SKILL.md", simbli_skill / "references/november-replay.md"])
     diagram_files = sorted((ROOT / "analysis/guides/diagrams").glob("*.svg"))
     assistant = ROOT / "scripts/goal_assistant.py"
     media = ROOT / "analysis/examples/media"
@@ -55,6 +57,7 @@ def build(out):
     tracker = [tracker_dir / "index.html", tracker_dir / "tracker.js"]
     assets = [ROOT / "reference/iowa-standards-for-school-leaders.pdf", ROOT / "sources/dcg/board_meetings/public_packets/2026-05-18/regular meeting/Regular Meeting agenda 20260518.pdf", *diagram_files, assistant, ROOT / "scripts/update_follow_up_views.py", *simulation_files, *curriculum_maps, *tracker]
     assets.extend(sorted((ROOT / "sources/iowa-law").glob("*.pdf")))
+    assets.append(simbli_skill / "scripts/local_records.py")
     assets.extend(sorted((ROOT / "sources/dcg/financial-audits").glob("fy*.pdf")))
 
     policy_sources = ROOT / "sources/education-policy"
