@@ -321,3 +321,18 @@ Physical-phone, VoiceOver, and real second-publisher checks remain unverified. T
 The first Chrome run reached the corrected page. Its scripted text check expected both figures on one line. The rerun checked each paragraph separately. From the fictional release note, Tab reached the skip link, Enter focused the main content, and one more Tab reached **Open August 2 export**. Enter opened the corrected page. The August 2 heading, both figures, the **73 of 100** goal, and the **July 26** closeout were visible. Chrome made zero HTTP requests on the rerun. The temporary files were removed after the rehearsal.
 
 Physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
+
+### Solo full pre-publication check · December 8, 2026
+
+**Passed with four temporary fictional ZIPs.** After extraction, the same local check verified file checksums, compared the release note with the linked page, and compared the page's figures with the separate fictional correction record.
+
+| ZIP under test | Check output |
+| --- | --- |
+| Wrong link | **FAIL link.** The note expected **v2 · August 2, 2027**. The linked `old.html` showed **v1 · July 26, 2027**. |
+| File changed after checksums were saved | **FAIL checksum.** The check named `current.html` as the file that differed from the manifest. |
+| Swapped figures with rebuilt checksums | **FAIL result.** The current figure was **11 of 16** instead of **10 of 16**. The history showed **10 of 16** instead of **11 of 16**. The link and checksums passed. |
+| Clean copy | **PASS.** The checksums, release link, and both figures matched. |
+
+In offline Chrome, Tab reached the skip link, Enter focused the main content, and one more Tab reached **Open August 2 export**. Enter opened the clean copy. It showed **10 of 16** as current and **11 of 16** as previously reported, with the **73 of 100** goal and **July 26** closeout still visible. Chrome made zero HTTP requests. The temporary files were removed after the rehearsal.
+
+Physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
