@@ -133,7 +133,7 @@ The Board approved these long-term targets on June 23, 2025, in the plan present
 
 ## Three years of superintendent goals
 
-This comparison uses the June 2025 year-end presentation, the October 2025 packet attachment, and the goals approved November 23, 2026. The source status matters. A presentation or packet attachment documents the wording. The public materials reviewed leave the original Board votes on the 2024–25 and 2025–26 superintendent goal wording unverified.
+The minutes verify that the Board unanimously approved the superintendent goals on [October 28, 2024](https://rubelw.github.io/dcg_goal_alignment/board-portal/2024-10-28.html#superintendent-goals-2024-25-vote) and [October 27, 2025](https://rubelw.github.io/dcg_goal_alignment/board-portal/2025-10-27.html#superintendent-goals-2025-26-vote). The 2024–25 wording below comes from the June 2025 year-end presentation. The exact October 2024 wording remains unverified. The October 2025 agenda links the saved goal attachment at the vote item. The third column uses the November 23, 2026 approval. [Goal history and evidence gaps](../../dcg-current/district-goals.md#goal-history).
 
 | Area | 2024–25 | 2025–26 | 2026–27 |
 | --- | --- | --- | --- |

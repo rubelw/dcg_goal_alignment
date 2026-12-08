@@ -42,7 +42,7 @@ The Board approved all three superintendent goals on November 23, 2026. See the 
 | **Who owes the next report?** | The **Business Office lead**, through the superintendent, brings the funding estimate, forecast, effects on services, and any available evidence on the FY26 spending difference. [W04 · Owner and evidence due](open-follow-ups.md#w04). |
 | **When will it come back?** | **January 25, 2027 if ready. Otherwise February 22, 2027. Both dates are proposed.** [W04 · Review dates and open status](open-follow-ups.md#w04). |
 
-Use [District goals](district-goals.md) and [Goals and progress](goals-and-progress.md) for the approved wording and decisions. Use the [monthly log](2026-27-monthly-log.md) for reports and Board actions. Use [Open follow-ups](open-follow-ups.md) for assignments, dates, and proof that work is done. Find dated records in the [public source catalog](public-evidence.md#source-catalog).
+Use [District goals](district-goals.md) and [Goals and progress](goals-and-progress.md) for the approved wording and decisions. For prior years, open the [2024–25 and 2025–26 goal history and votes](district-goals.md#goal-history). Use the [monthly log](2026-27-monthly-log.md) for reports and Board actions. Use [Open follow-ups](open-follow-ups.md) for assignments, dates, and proof that work is done. Find dated records in the [public source catalog](public-evidence.md#source-catalog).
 
 ## Prepare for the proposed December 14 workshop
 
