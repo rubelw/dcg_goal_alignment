@@ -139,3 +139,18 @@ The live HTML and saved tagged PDF agree on **64 of 100** against the **68 of 10
 In both passes, Enter on the skip link focused main content. One, two, and three Tabs from there reached the proposal or decision, evidence, and next-report links. Enter focused the matching heading. The winter evidence remained **64 of 100** against **68 of 100**. The superintendent still brings intervention starts and matched skill checks. **March 29, 2027 remains proposed** and the existing follow-up stays open. Neither pass supplies a result or a new report date.
 
 The physical-phone, VoiceOver, and real second-publisher checks remain unverified. Actual DCG records and the live tracker were unchanged.
+
+### Solo newer-packet check · December 8, 2026
+
+**Passed in a temporary desktop Chrome copy.** A fictional May 24, 2027 advance packet listed the open reading report and repeated its original proposed March 29 date. The packet gave no new results, vote, or return date. The reader labeled it **Advance material**, and the packet link opened the temporary attachment.
+
+| What readers need | What the reader showed |
+| --- | --- |
+| Goal in effect | **73 of 100** students by May 2027. |
+| Last Board decision | The fictional April 26 **7–0 deferral** still linked to the decision record. |
+| Latest verified evidence in the rehearsal | **64 of 100** met the reading mark against the **68 of 100** winter checkpoint. The winter evidence kept its source link. |
+| Next report | The superintendent brings intervention starts and matched skill checks. The follow-up stays open. **March 29, 2027 was the original proposed date.** A new return date remains unverified. The link still points to the existing follow-up record. |
+
+The scripted Chrome run took about 0.2 seconds after the browser launched. From the skip link, the same one-, two-, and three-Tab routes reached the decision, evidence, and next report. Each route focused the matching heading and then the existing source link. The script verified those link destinations in the reader. The older March date needs its original-proposal label so readers can tell it is earlier than the new packet.
+
+The physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, sandbox records, actual DCG records, and live tracker were unchanged.
