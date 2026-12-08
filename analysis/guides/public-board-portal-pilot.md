@@ -269,3 +269,16 @@ Physical-phone, VoiceOver, and real second-publisher checks remain unverified. T
 From the release note, Enter on the skip link focused the main content. One more Tab reached the latest export and two Tabs reached the earlier snapshot. Enter opened each homepage. Its version and date matched the release note. The skip link and one more Tab then reached **Open result**. Both homepages retained the **73 of 100** goal and the **July 26** closeout. Chrome made zero HTTP requests. The version came from the release note, and the checksums verified the files within each copy. The temporary ZIPs and release note were removed after the test.
 
 Physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
+
+### Solo missing release note check · December 8, 2026
+
+**Passed with two temporary fictional ZIPs in offline Chrome.** Both copies were extracted into fresh folders and passed the SHA-256 check for their homepage and result file. The test removed the separate `release-note.html` before opening either snapshot.
+
+| State | What the reader showed | What opened by keyboard |
+| --- | --- | --- |
+| Release note missing | The homepages showed **v1 · July 26, 2027** and **v2 · August 2, 2027**. Both asked readers to check the separate note to confirm which export was current. Both kept the **73 of 100** goal and **July 26** closeout visible. | **Open snapshot result** showed **11 of 16** as reported July 26 in v1. In v2 it showed **10 of 16** as the corrected result in that snapshot and **11 of 16** as previously reported. |
+| Release note restored | The original note identified **v2 · August 2, 2027** as the latest export. | **Open August 2 export** opened `v2/index.html`. The homepage heading matched the version and date in the note. |
+
+In each route, Tab reached the skip link, Enter moved focus to the main content, and one more Tab reached the source link. Enter opened the local file. Chrome made zero HTTP requests. The temporary ZIPs, extracted files, and release note were removed after the test.
+
+Physical-phone, VoiceOver, and real second-publisher checks remain unverified. The published reader, actual DCG records, and live tracker were unchanged.
