@@ -32,6 +32,8 @@ Confirm the date, meeting type, and item against the posted agenda.
 
 ## Audit findings and source links
 
+**December 8 Simbli check.** The official Upcoming tab showed no meetings. The December 14 agenda and packet remain pending. [Official Simbli listing](https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031143).
+
 The December 5 precheck did not locate the December 14 packet or minutes. Meeting evidence is still pending in this review. [December 5 precheck](../../../analysis/research/dcg-december-2026-proposed-workshop-packet.md#combined-checklist-for-both-scorecards)
 
 | Open item | What the reviewed records show | Source |
