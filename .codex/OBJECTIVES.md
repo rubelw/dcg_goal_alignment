@@ -22,6 +22,7 @@ Make public decisions easy to follow. A reader should be able to see what was pr
 | Check evidence and learn from changes | Compare like measures, count who takes part, handle missing scores and enrollment changes, and record the reason and authority for goal changes. Keep private evaluations in approved records. |
 | Make meetings and handoffs usable | Use agendas, scorecards, minutes, and a shared tracker. Trace community and advisory committee input. Give each open task an owner, return date, and evidence to bring. |
 | Make AI optional and useful | Ask one clear question at a time, draft editable records, and keep the goal, evidence, and next assignment visible across handoffs. Keep forms-only practice available. |
+| Make the public playbook accessible | Reach the same decisions, evidence, and next steps by keyboard, screen reader, and phone. Aim for WCAG 2.1 Level AA and record the results and gaps in [Accessibility](../ACCESSIBILITY.md). |
 | Maintain a public, reusable guide | Keep the README, wiki, forms, and prompts linked to one maintained record. Verify links and the public copy. Label fictional, proposed, public, and unverified records clearly. |
 
 ## What to verify next

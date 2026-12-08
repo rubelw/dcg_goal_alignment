@@ -57,3 +57,19 @@ The updated export opens with a readable copy of the published documents in `rea
 [Fictional PR #3](https://github.com/rubelw/board-portal-fictional-sandbox/pull/3) proposed **74 of 100 by May 2027**. In the [mock April 26 record](https://github.com/rubelw/board-portal-fictional-sandbox/blob/main/deferral.md), item 5, the Board voted **7–0 to defer**. The secretary published the deferral separately and closed the PR without merging. The goal in effect stayed **73 of 100**. The February follow-up still shows March 29 as a proposed report date. The rehearsal supplies no report result or new date.
 
 The signed-out check found the deferral from the sandbox homepage and opened the closed proposal, current goal, and tracker. The offline ZIP restored the readable records, Git history, and closed PR record, diff, and timeline. The restored copy showed the 74 proposal separately from the 73 goal in effect. All **22** checksums matched. The real second-publisher test remains unverified.
+
+## Solo keyboard and PDF check · December 8, 2026
+
+In a fresh signed-out browser tab at its default desktop width, the first Tab focused **Skip to content**. Enter moved focus into the repository content. Counting only Tabs after that activation, the README's winter evidence link took **43 Tabs**, the February minutes link **44**, and the April deferral link **47**. Each link had a visible focus outline. Enter opened the winter evidence and April deferral on separate runs. The skip link works, but readers still tab through many repository controls before reaching the records. These counts are for the desktop layout; the earlier phone-width spot check used a different layout and route.
+
+A local, one-page fictional PDF copy of the winter evidence rendered clearly. Extracted text followed the visual order: title, practice label, **64 of 100** result, **68 of 100** checkpoint, gap, then next report. The sample PDF is untagged. This check establishes visual layout and text extraction order for the sample. Screen-reader reading order and PDF heading navigation remain unverified. The live sandbox evidence is still the existing Markdown attachment.
+
+A physical-phone touch check and a fresh-reader task remain open. The real second-publisher handoff remains unverified. The solo checks did not change actual DCG records or the live tracker.
+
+## Pages reader accessibility check · December 8, 2026
+
+The [fictional reader view](../../docs/board-portal/index.html) puts the decision, winter evidence, and next report on one page with links to the sandbox records. The local browser check at 390 × 844 showed no horizontal page scrolling. The skip link was the first Tab stop. Enter moved focus to main content. From there, the decision and evidence links took one and two Tabs, respectively, with a visible outline. Enter moved focus to the evidence heading. The earlier GitHub repository route required 43 Tabs after its skip link to reach the winter evidence in the tested desktop layout.
+
+The local axe scan found no violations in the tested WCAG 2.1 A and AA rule set at 390 and 1280 pixels. The browser test reached all three headings and their source links by keyboard. The checks run on the reader source for pull requests and on the built page before a Pages deployment. See [Accessibility](../../ACCESSIBILITY.md) for scope and how to report a barrier.
+
+A physical-phone touch test, a fresh reader, a screen-reader check, and a tagged PDF test remain open. The rest of the playbook, maps, forms, and archived attachments still need separate review. The real second-publisher handoff remains unverified. No actual DCG records or live tracker rows changed.
