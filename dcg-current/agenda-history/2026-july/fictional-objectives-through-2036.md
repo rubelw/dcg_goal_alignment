@@ -1,6 +1,6 @@
 # Fictional objectives · Monthly checks through 2036
 
-**Independent practice example.** Only the parent superintendent goals are from the actual November 23, 2026 approval. The added objectives, counts and staff responses are fictional. The extra checks below build on the [December exercise](../2026-december/fictional-objectives.md). The original financial decisions, votes and W items are preserved. Report each new practice check as a supplement to its monthly packet.
+**Independent practice example.** Only the parent superintendent goals are from the actual November 23, 2026 approval. The added objectives, counts and staff responses are fictional. The extra checks below build on the [December exercise](../../upcoming-agendas/2026-december/fictional-objectives.md). The original financial decisions, votes and W items are preserved. Report each new practice check as a supplement to its monthly packet.
 
 | Practice ID | Approved parent | Proposed measure for practice | What the superintendent leads | Who brings the evidence |
 | --- | --- | --- | --- | --- |

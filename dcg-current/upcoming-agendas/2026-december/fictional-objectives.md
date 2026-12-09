@@ -33,4 +33,4 @@
 
 **Copy forward:** Use the same practice ID, parent goal, evidence, status, owner, and next check in the next agenda or handoff. For later years, bring the June evidence and carry forward any open item before setting a new target. Keep this example out of the [public follow-up tracker](../../open-follow-ups.md). Use the [practice tracker](../../../analysis/examples/goal-tracker/README.md) for a rehearsal.
 
-[Continue the objectives through November 2036](../2026-july/fictional-objectives-through-2036.md).
+[Continue the objectives through November 2036](../../agenda-history/2026-july/fictional-objectives-through-2036.md).

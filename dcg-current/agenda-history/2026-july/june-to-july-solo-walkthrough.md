@@ -4,7 +4,7 @@
 
 [Start here · Walkthrough index](start-here.md)
 
-**Solo walkthrough · fictional.** This practice copy uses the three follow-ups named in the [July draft's June carryover section](2026-07-16.md#possible-june-carryover-into-the-next-school-year). Start with the [proposed June 28 review](../2027-june/2027-06-28.md#follow-ups-that-could-carry-forward). This scenario tests the July handoff. The other June follow-ups remain outside its scope.
+**Solo walkthrough · fictional.** This practice copy follows W01, W05, and W07 into July. Start with the [proposed June 28 review](../../upcoming-agendas/2027-june/2027-06-28.md#follow-ups-that-could-carry-forward). This scenario tests the July handoff. The other June follow-ups remain outside its scope.
 
 ## What June records
 
@@ -20,8 +20,8 @@
 
 | Agenda type | What to bring or check |
 | --- | --- |
-| **Regular business** | Use the [regular meeting checklist](../agenda-patterns.md#core-items-for-a-regular-meeting). |
-| **Observed July pattern** | Check secretary and treasurer appointments, approved banks and limits, and levy review against the [July agenda sources](README.md#what-to-put-on-the-draft-agenda). |
+| **Regular business** | Use the [regular meeting checklist](../../upcoming-agendas/agenda-patterns.md#core-items-for-a-regular-meeting). |
+| **Observed July pattern** | Check secretary and treasurer appointments, approved banks and limits, and levy review against the [July regular-meeting pattern](../../upcoming-agendas/agenda-patterns.md#what-to-look-for-by-month). |
 | **Proposed goal check · W05** | Review public reporting dates and the evidence expected at each check. Record any dates the Board confirms. |
 | **Proposed goal check · W07** | Review the counts and scoring rule. Keep the item open if comparable figures are still missing. |
 

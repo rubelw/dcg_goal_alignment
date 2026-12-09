@@ -4,15 +4,10 @@
 
 **Independent planning examples.** Find official DCG agendas and minutes in the [district meeting archive](https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031143).
 
-## July 2026–June 2027 · Monthly gaps and questions
+## December 2026–June 2027 · Monthly gaps and questions
 
 Each month has proposed questions for the Board, superintendent, and community members.
 
-- [July 2026](2026-july/README.md) · [Proposed draft](2026-july/2026-07-16.md)
-- [August 2026](2026-august/README.md) · [Proposed draft](2026-august/2026-08-24.md)
-- [September 2026](2026-september/README.md) · [Proposed draft](2026-september/2026-09-28.md)
-- [October 2026](2026-october/README.md) · [Proposed draft](2026-october/2026-10-26.md)
-- [November 2026](2026-november/README.md) · [Proposed draft](2026-november/2026-11-23.md)
 - [December 2026](2026-december/README.md) · [Proposed workshop draft](2026-december/2026-12-14.md)
 - [January 2027](2027-january/README.md) · [Proposed Roadmap review draft](2027-january/2027-01-25.md)
 - [February 2027](2027-february/README.md) · [Proposed draft](2027-february/2027-02-22.md)

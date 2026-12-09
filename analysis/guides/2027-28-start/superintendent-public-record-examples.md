@@ -1,6 +1,6 @@
 # Superintendent practice · From real evidence to a Board question
 
-**Independent guide · December 7, 2026.** The DCG goal decisions and figures below come from public records. The staff assignments, read-aloud lines, and requests are examples of how a superintendent could use those records. The proposed reviews are not confirmed agenda items. [Approved goals and November 23 decision](../../../dcg-current/goals-and-progress.md) · [Filled November record check](../../../dcg-current/upcoming-agendas/2026-november/2026-11-23-record-check.md)
+**Independent guide · December 7, 2026.** The DCG goal decisions and figures below come from public records. The staff assignments, read-aloud lines, and requests are examples of how a superintendent could use those records. The proposed reviews are not confirmed agenda items. [Approved goals and November 23 decision](../../../dcg-current/goals-and-progress.md) · [Filled November record check](../../../dcg-current/agenda-history/2026-november/2026-11-23-record-check.md)
 
 ## 1. Learning · Explain two results that tell different stories
 
@@ -12,7 +12,7 @@
 
 ## 2. Facilities · Report an estimate and show what would confirm it
 
-**SU-02 · W03.** The November Operations report describes design and phasing and gives January or February 2027 as the estimated bid window. Bid release and construction start remain unverified in the [November record check](../../../dcg-current/upcoming-agendas/2026-november/2026-11-23-record-check.md).
+**SU-02 · W03.** The November Operations report describes design and phasing and gives January or February 2027 as the estimated bid window. Bid release and construction start remain unverified in the [November record check](../../../dcg-current/agenda-history/2026-november/2026-11-23-record-check.md).
 
 - **Ask staff to bring:** Operations shows the planned date, latest estimate, actual date if recorded, costs, and effects on classes. Name any contract or other decision the Board may need to consider.
 - **Say at the Board table:** “Design and phasing were underway in the November report. The bid window was an estimate. We’ll bring the evidence of release when it is available, along with any change in cost or class schedules.”
@@ -20,7 +20,7 @@
 
 ## 3. Finance · Bring choices with the same assumptions
 
-**SU-03 · W04.** The saved October weighted enrollment count fell from **3,404.65 to 3,322.15**. The November count of **3,483 active students** uses a different definition. Use the comparable weighted counts to show the change. The winter funding estimate, updated forecast and service effects still need review. [November comparison](../../../dcg-current/upcoming-agendas/2026-november/2026-11-23-record-check.md) · [Finance scorecard](../../research/dcg-finance-scorecard.md)
+**SU-03 · W04.** The saved October weighted enrollment count fell from **3,404.65 to 3,322.15**. The November count of **3,483 active students** uses a different definition. Use the comparable weighted counts to show the change. The winter funding estimate, updated forecast and service effects still need review. [November comparison](../../../dcg-current/agenda-history/2026-november/2026-11-23-record-check.md) · [Finance scorecard](../../research/dcg-finance-scorecard.md)
 
 - **Ask staff to bring:** The Business Office prepares options using the same enrollment and cost assumptions. Show the expected effect on staffing, course seats, and student support. Label estimates and any missing financial evidence.
 - **Say at the Board table:** “The weighted count fell by 82.50. We’ll show how the winter count changes the forecast and what each option does to services. If the comparison is ready for January 25, we’ll bring it then. Otherwise, February 22 is the proposed return.”
