@@ -450,12 +450,14 @@ edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, a
 "public-log" -> "draft-2026-07-16" [label="planning sequence", constraint=true];
 "draft-2026-07-16" -> "W01" [label="check if outstanding", constraint=false];
 "draft-2026-07-16" -> "W05" [label="check if outstanding", constraint=false];
+"draft-2026-07-16" -> "W06" [label="check if outstanding", constraint=false];
 "draft-2026-07-16" -> "W07" [label="check if outstanding", constraint=false];
 "draft-2026-07-16" -> "draft-2026-08-24" [label="planning sequence", constraint=true];
 "draft-2026-08-24" -> "W06" [label="check if outstanding", constraint=false];
 "draft-2026-08-24" -> "W08" [label="check if outstanding", constraint=false];
 "draft-2026-08-24" -> "W09" [label="check if outstanding", constraint=false];
 "draft-2026-08-24" -> "draft-2026-09-28" [label="planning sequence", constraint=true];
+"draft-2026-09-28" -> "W01" [label="check if outstanding", constraint=false];
 "draft-2026-09-28" -> "W02" [label="check if outstanding", constraint=false];
 "draft-2026-09-28" -> "W09" [label="check if outstanding", constraint=false];
 "draft-2026-09-28" -> "W10" [label="check if outstanding", constraint=false];

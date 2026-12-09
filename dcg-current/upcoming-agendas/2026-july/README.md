@@ -2,7 +2,7 @@
 
 **Independent public-record review.** These are proposed questions. The posted agenda and minutes establish what the Board discussed or decided.
 
-[Monthly progress log](../../2026-27-monthly-log.md) · [Proposed agenda example](2026-07-16.md) · [Agenda template](../monthly-templates.md#july)
+[Monthly progress log](../../2026-27-monthly-log.md) · [Agenda example and public record check](2026-07-16.md) · [Agenda template](../monthly-templates.md#july)
 
 [Start here · Fictional Board follow-up walkthrough](start-here.md)
 

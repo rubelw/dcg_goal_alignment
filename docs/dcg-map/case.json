@@ -3936,6 +3936,11 @@
     },
     {
       "start": "draft-2026-07-16",
+      "end": "W06",
+      "label": "check if outstanding"
+    },
+    {
+      "start": "draft-2026-07-16",
       "end": "W07",
       "label": "check if outstanding"
     },
@@ -3963,6 +3968,11 @@
       "start": "draft-2026-08-24",
       "end": "draft-2026-09-28",
       "label": "planning sequence"
+    },
+    {
+      "start": "draft-2026-09-28",
+      "end": "W01",
+      "label": "check if outstanding"
     },
     {
       "start": "draft-2026-09-28",
