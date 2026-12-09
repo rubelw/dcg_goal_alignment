@@ -1,6 +1,7 @@
 # Assignments by owner
 
-**Independent public-record review.** Find your role to see your follow-ups in staff due-date order.
+**Independent case-study checklist.** Find suggested requests by reporting role. The roles and dates carry no authority as DCG staff assignments or Board directions.
+An open item means this review still needs evidence. The W07–W11 measures are case-study proposals.
 Staff reports go through the superintendent. For W05, the secretary records the dates.
 
 This page is generated from [Open follow-ups](../open-follow-ups.md).
@@ -85,6 +86,7 @@ None.
   - **Proposed / pending.** Proposed Board review: January 25, 2027. Closeout: Open.
   - **Waiting for:** Prior family survey wording and response counts.
   - **Supports:** SU-01 · Proposed Roadmap community starting-number check.
+  - **Case-study proposed measure:** Family survey responses about where to get help.
 
 ### Past due
 
@@ -127,6 +129,7 @@ None.
   - **Proposed / pending.** Proposed Board review: January 25, 2027. Closeout: Open.
   - **Waiting for:** Prior-year and fall 2026 staff rosters.
   - **Supports:** SU-01 · Proposed Roadmap staff starting-number check. A staffing link to SU-03 depends on the forecast evidence.
+  - **Case-study proposed measure:** Teacher retention and vacancies.
 
 ### Past due
 
@@ -151,6 +154,7 @@ None.
   - **Proposed / pending.** Proposed Board review: January 25, 2027. Closeout: Open.
   - **Waiting for:** Approved high school project schedule and budget records.
   - **Supports:** SU-01 and SU-02 · Proposed Roadmap operations starting-number check and Phase I starting schedule and budget.
+  - **Case-study proposed measure:** High school project schedule and costs compared with the approved plan.
 
 ### Past due
 
@@ -172,6 +176,7 @@ None.
   - **Proposed / pending.** Proposed Board review: January 25, 2027. Closeout: Open.
   - **Waiting for:** Dated assignment and service logs and comparable skill checks.
   - **Supports:** SU-01 · Proposed Roadmap student support starting-number check.
+  - **Case-study proposed measure:** Timely starts for assigned student support and matched skill checks.
 
 ### Past due
 
@@ -224,10 +229,12 @@ None.
   - **Proposed / pending.** Proposed Board review: January 25, 2027. Closeout: Open.
   - **Waiting for:** District assessment export with eligible, valid-score, and meeting-the-mark counts.
   - **Supports:** SU-01 · Proposed Roadmap learning starting-number check.
+  - **Case-study proposed measure:** Grade 3 reading proficiency.
 - **Due January 22, 2027 (proposed)** · [W08](../open-follow-ups.md#w08) · Count matched skill results and missing checks.
   - **Proposed / pending.** Proposed Board review: January 25, 2027. Closeout: Open.
   - **Waiting for:** Dated assignment and service logs and comparable skill checks.
   - **Supports:** SU-01 · Proposed Roadmap student support starting-number check.
+  - **Case-study proposed measure:** Timely starts for assigned student support and matched skill checks.
 
 ### Past due
 

@@ -65,6 +65,8 @@ def render_owner_view(source):
             )
             if "Supports" in fields:
                 entry += f"\n  - **Supports:** {fields['Supports']}"
+            if "Case-study proposed measure" in fields:
+                entry += f"\n  - **Case-study proposed measure:** {fields['Case-study proposed measure']}"
             assignments[owner][section].append((due_date, action, entry))
     if not seen:
         raise ValueError("No follow-up records found")
@@ -72,7 +74,8 @@ def render_owner_view(source):
     lines = [
         "# Assignments by owner",
         "",
-        "**Independent public-record review.** Find your role to see your follow-ups in staff due-date order.",
+        "**Independent case-study checklist.** Find suggested requests by reporting role. The roles and dates carry no authority as DCG staff assignments or Board directions.",
+        "An open item means this review still needs evidence. The W07–W11 measures are case-study proposals.",
         "Staff reports go through the superintendent. For W05, the secretary records the dates.",
         "",
         "This page is generated from [Open follow-ups](../open-follow-ups.md).",

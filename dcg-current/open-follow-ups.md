@@ -1,8 +1,8 @@
 # Open follow-ups
 
-**Independent public-record review.** This is the shared tracker for W01–W11. All items are **proposed and open**. Staff due dates and Board review dates are proposed. Staff due dates are suggested preparation dates. The December 14 packet check is a search for public evidence.
+**Independent case-study checklist.** The roles, tasks, and dates below are suggestions from this public-record review. Only DCG can assign work to its staff, and only the Board’s official record establishes Board action. All items are **proposed and open** in this tracker. An open item means the case study still needs evidence. December 14 is a public packet check.
 
-[See all assignments by owner](follow-ups/by-owner.md). Use a middle dot between roles on a shared item. Staff reports go through the superintendent. For W05, the secretary records the dates.
+[See all assignments by owner](follow-ups/by-owner.md). In each row, **Owner**, **Role tasks**, and **Staff due** mean suggested reporting roles, requests, and preparation dates. Use a middle dot between roles on a shared item. Staff reports go through the superintendent. For W05, the secretary records the dates.
 
 **Status checked as of:** 2026-12-07
 
@@ -110,7 +110,7 @@ The [monthly log](2026-27-monthly-log.md) points to these same records. Use the 
 
 ## Roadmap starting numbers
 
-These proposed checks support [SU-01 and the five Roadmap measures](goals-and-progress.md#proposed-roadmap-measures). Bring the source and count or explain what remains missing.
+These proposed checks support [SU-01 and the five Roadmap measures](goals-and-progress.md#proposed-roadmap-measures). W07–W11 use case-study proposed measures. Ask staff which measures DCG uses, where it reports them, and what the latest results show. Missing numbers for these proposals do not establish a district monitoring gap.
 
 [W07](#w07) · [W08](#w08) · [W09](#w09) · [W10](#w10) · [W11](#w11)
 
@@ -118,6 +118,7 @@ These proposed checks support [SU-01 and the five Roadmap measures](goals-and-pr
 
 **A · Learning · Verify the starting number.**
 
+- **Case-study proposed measure:** Grade 3 reading proficiency.
 - **Supports:** SU-01 · Proposed Roadmap learning starting-number check.
 - **Owner:** Teaching and Learning lead
 - **Role tasks:**
@@ -132,6 +133,7 @@ These proposed checks support [SU-01 and the five Roadmap measures](goals-and-pr
 
 **B · Student support · Verify the starting number.**
 
+- **Case-study proposed measure:** Timely starts for assigned student support and matched skill checks.
 - **Supports:** SU-01 · Proposed Roadmap student support starting-number check.
 - **Owner:** Student Services lead · Teaching and Learning lead
 - **Role tasks:**
@@ -147,6 +149,7 @@ These proposed checks support [SU-01 and the five Roadmap measures](goals-and-pr
 
 **C · Staff · Verify the starting number.**
 
+- **Case-study proposed measure:** Teacher retention and vacancies.
 - **Supports:** SU-01 · Proposed Roadmap staff starting-number check. A staffing link to SU-03 depends on the forecast evidence.
 - **Owner:** Human Resources lead
 - **Role tasks:**
@@ -161,6 +164,7 @@ These proposed checks support [SU-01 and the five Roadmap measures](goals-and-pr
 
 **D · Community · Verify the starting number.**
 
+- **Case-study proposed measure:** Family survey responses about where to get help.
 - **Supports:** SU-01 · Proposed Roadmap community starting-number check.
 - **Owner:** Communications lead
 - **Role tasks:**
@@ -175,6 +179,7 @@ These proposed checks support [SU-01 and the five Roadmap measures](goals-and-pr
 
 **E · Learning spaces and operations · Verify the starting number.**
 
+- **Case-study proposed measure:** High school project schedule and costs compared with the approved plan.
 - **Supports:** SU-01 and SU-02 · Proposed Roadmap operations starting-number check and Phase I starting schedule and budget.
 - **Owner:** Operations lead
 - **Role tasks:**

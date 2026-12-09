@@ -1,5 +1,7 @@
 # December 14 Board workshop · One-page brief
 
+**Independent case-study checklist.** The roles, tasks, and dates are suggestions for discussion. Use the official minutes to confirm any Board direction. W07–W11 use case-study proposed Roadmap measures. Ask staff which measures DCG uses and where it reports results. A missing number for a proposed measure leaves the case-study question open.
+
 [Supporting evidence · DCG trends from spring 2023 to spring 2025](iowa-three-year-trends.md).
 
 [Finance evidence · What changed across three years of DCG audits](finance-audit-trends.md).
