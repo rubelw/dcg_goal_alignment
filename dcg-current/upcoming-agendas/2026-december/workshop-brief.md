@@ -49,6 +49,22 @@ These are proposed priorities for discussion under the approved goals. June 2027
 
 **State report · Proposed student support question.** Iowa lists three DCG special education findings as **In Progress** and three school-meal rows as **Closed**. Ask the superintendent and Student Services what corrective steps are due and what public evidence will show they are working. Keep this check separate from the proposed student support measure. [DCG findings and staff evidence requests](../../../analysis/research/dcg-december-2026-proposed-workshop-packet.md#iowa-corrective-action-report--dcg-findings) · [Saved Iowa report, PDF p. 11](../../../sources/education-policy/iowa-noncompliance-corrective-actions-2025-26.pdf#page=11).
 
+### Three proposed special education questions · SU-01
+
+If the posted agenda includes this discussion, ask the superintendent and Student Services whether Iowa has issued a newer status. Then ask about each finding.
+
+1. **Prior written notice.** What did Iowa find was missing from notices to families? What has changed, and how will staff check that notices are complete?
+2. **Putting individualized education programs (IEPs) into practice.** How do staff check that students receive the services in their plans? Who fixes missed services, and how do staff verify the fix?
+3. **How IEPs are designed.** How do teams use each student’s needs and starting numbers to set measurable goals? How do staff check progress and adjust support?
+
+For each finding, ask for the required corrective step, any verified state deadline, and what public evidence shows has been done. Use process checks or group results and keep individual student records private.
+
+**Sample secretary’s read-back if the Board requests an update**
+
+> “Under SU-01, the superintendent and Student Services would bring a public summary for the proposed January 25, 2027 review. For each of the three findings, show the required step, any verified state deadline, what staff have completed, and what still needs to be checked. Record staff-reported completion and any state-confirmed closure separately.”
+
+If the discussion is deferred, carry forward all three questions with January 25 still **proposed**. Record any Board direction from the minutes. Leave later status, completion, and closure unverified until public records support them. Keep this compliance check separate from the proposed W08 measures.
+
 **November approval.** Item l records unanimous approval of the three 2026–27 superintendent goals. Later Board approval of the November 23 minutes themselves remains unverified.
 
 **Discussion or action.** Use discussion to ask for evidence, a reporting format, and proposed return dates. If the Board wants to change an approved goal or adopt a new target, record the proposal for properly posted action. When the agenda posts, mark each matching item as discussion or action using its posted wording. After the meeting, use the minutes to verify any motion and vote. [Saved November minutes, PDF p. 5](../../../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/minutes_and_transcripts/DCG-2026-11-23-Simbli-minutes.pdf#page=5) · [Official Simbli minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620&T=1) · [Facilitator agenda](facilitator-agenda.md).
