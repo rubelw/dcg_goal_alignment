@@ -125,6 +125,16 @@ If finance is on the posted agenda, ask the superintendent for a one-page Busine
 
 > “Under W04, the Business Office reports through the superintendent on the FY26 shortfall, what enrollment and budget options mean for student services, the spending reconciliation and final state figure if available, and evidence that the audit fixes are working. The return is January 25 if ready, otherwise February 22, both proposed. I’ll record what came back, what is still due, and the next check date. W04 stays open while evidence is missing.”
 
+### Iowa crosswalk discussion and read-back
+
+**Proposed discussion if the posted agenda covers goals.** Ask the superintendent: “Which DCG results can we compare with Iowa’s plan this year? Where do we still need a local measure or starting number? What can staff bring in January?” Use the [five-priority crosswalk](#how-the-iowa-and-dcg-goals-fit) to connect each request to an approved goal.
+
+**Sample secretary’s read-back**
+
+> “For the **proposed January 25 review**, staff would report through the superintendent. Teaching and Learning and the Data lead would bring comparable reading and math results, who was counted, and a proposed June checkpoint. Teaching and Learning and Counseling would say what DCG tracks for science, civics, and paths after high school. Student Services would show who gets help on time and what progress staff can verify. Human Resources would bring staff goal and feedback counts and any verified coverage gaps. Operations would show project dates, costs, and effects on classes. The Business Office would show how budget options affect course access and student support. W04 remains proposed for **January 25 if ready, otherwise February 22**.”
+
+**What stays open.** Carry forward any missing comparable results, group counts, readiness measures, staffing evidence, approved project figures, or finance and service evidence. Record what came back, who brings the rest, and the proposed next check. If the item is deferred, carry forward the questions as proposed. Record Board direction from the minutes. [W02](../../open-follow-ups.md#w02) · [W03](../../open-follow-ups.md#w03) · [W04](../../open-follow-ups.md#w04) · [W08](../../open-follow-ups.md#w08) · [W09](../../open-follow-ups.md#w09) · [W11](../../open-follow-ups.md#w11)
+
 ### Owners and evidence for either read-back
 
 **January 25, 2027, proposed, for W01–W03 and W05–W11.** Staff prepare those items by January 22, proposed. Staff reports go through the superintendent.
