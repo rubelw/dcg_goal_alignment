@@ -1,5 +1,7 @@
 # DCG December 2026 · Proposed Board workshop packet
 
+**Independent case-study checklist.** The roles, tasks, and dates are suggestions for discussion. Use the official minutes to confirm any Board direction. W07–W11 use case-study proposed Roadmap measures. Ask staff which measures DCG uses and where it reports results. A missing number for a proposed measure leaves the case-study question open.
+
 [District goals and reporting gaps](../../dcg-current/district-goals.md) shows how the May 2029 targets and Roadmap connect to SU-01 through SU-03.
 
 **Independent proposal · Prepared December 4, 2026.** The district lists December 14 as a tentative meeting date. This packet proposes a 60-minute workshop or posted discussion. Its timing, script, assignments, and follow-up dates are suggestions. The November approval and the fall report figures come from public records. The Board secretary should confirm the posted agenda and meeting dates. [DCG meeting calendar](https://dcgschools.com/school-board/) · [Packet evidence audit](2026-27-dcg-plan-record-check.md#board-evidence-for-the-three-approved-superintendent-goals)

@@ -1,5 +1,7 @@
 # December 14 workshop · One-page Board checklist
 
+**Independent case-study checklist.** The roles, tasks, and dates are suggestions for discussion. Use the official minutes to confirm any Board direction. W07–W11 use case-study proposed Roadmap measures. Ask staff which measures DCG uses and where it reports results. A missing number for a proposed measure leaves the case-study question open.
+
 **Board goals check.** Confirm the four May 2029 targets, ask for one yearly checkpoint for each, and separate learning results from staff or school activities. Ask which Roadmap directions still need measures. [Board goal comparison](board-goal-review.md).
 
 **Check the district goals first.** Use the [four May 2029 targets and five Roadmap directions](../../district-goals.md). Ask the superintendent and secretary for any revised plan or Board action under [W01](../../open-follow-ups.md#w01). Under [W02](../../open-follow-ups.md#w02), ask for starting counts, yearly checks, and matching results. Both items remain open.

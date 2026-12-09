@@ -1,5 +1,7 @@
 # December 14 workshop · Proposed facilitator agenda
 
+**Independent case-study checklist.** The roles, tasks, and dates are suggestions for discussion. Use the official minutes to confirm any Board direction. W07–W11 use case-study proposed Roadmap measures. Ask staff which measures DCG uses and where it reports results. A missing number for a proposed measure leaves the case-study question open.
+
 **Independent discussion draft.** Use this 60-minute plan if goal review appears on the posted agenda. Check the time and items against the official packet when it is available. Use the [one-page workshop guide](workshop-guide.md) during the discussion. Start with the [district goals](../../district-goals.md), then check the three [November-approved superintendent goals](../../goals-and-progress.md).
 
 **Leave with three records.** Agree on what to show in future public reports. Read back who brings the missing evidence and when. List any proposal that needs a later Board decision.

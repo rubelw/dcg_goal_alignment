@@ -1,5 +1,7 @@
 # December 14 workshop · Questions to ask or resolve
 
+**Independent case-study checklist.** The roles, tasks, and dates are suggestions for discussion. Use the official minutes to confirm any Board direction. W07–W11 use case-study proposed Roadmap measures. Ask staff which measures DCG uses and where it reports results. A missing number for a proposed measure leaves the case-study question open.
+
 **Ask what the Board should see.** Which results belong in the annual scorecard? Which show that students benefited, which show that staff completed the work, and which show that a budget or project limit is at risk? [Board goal comparison](board-goal-review.md).
 
 **Ask first.** Which [May 2029 district targets](../../district-goals.md#four-may-2029-targets) still apply? Where is any change recorded? For each target, who counts, what was the starting number, and what result should we see this year? Ask which Roadmap directions still need their own measures. Use [W01](../../open-follow-ups.md#w01) for the record and [W02](../../open-follow-ups.md#w02) for results.
