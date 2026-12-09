@@ -72,9 +72,9 @@ which portal, catalog, goal, and workshop references were checked.
 
 ## Quick replay using records already saved
 
-[Open the filled November 23 record check](upcoming-agendas/2026-november/2026-11-23-record-check.md) to see how the packet, saved minutes, and proposed handoff fit together.
+[Open the filled November 23 record check](agenda-history/2026-november/2026-11-23-record-check.md) to see how the packet, saved minutes, and proposed handoff fit together.
 
-[Open the public register rehearsal](upcoming-agendas/2026-november/public-register-rehearsal.md) to see where the decision, staff evidence, and open follow-ups go.
+[Open the public register rehearsal](agenda-history/2026-november/public-register-rehearsal.md) to see where the decision, staff evidence, and open follow-ups go.
 
 | Goal or follow-up ID | Proposed item, target or guide check | Actual record, date and page | Result and calculation | What changed or stays open | Owner, next date and evidence |
 | --- | --- | --- | --- | --- | --- |

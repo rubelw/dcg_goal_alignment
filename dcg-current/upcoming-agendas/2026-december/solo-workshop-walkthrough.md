@@ -92,8 +92,8 @@ Compared the read-back with the [scorecard](../../../analysis/research/dcg-decem
 
 1. Start the [fictional December objectives exercise](fictional-objectives.md) with the same approved parent goals. Record the example targets and dates in the practice record. Leave W01–W11 in the public read-back open while the December packet and minutes are missing.
 2. Follow the [fictional January–June 2027 reviews](fictional-objectives.md#january-through-june--practice-follow-through). In March, reading misses the interim check at 151 of 200 against 154. Principals protect earlier small-group practice. The May recheck reaches 154 of 200 and June reaches 157 of 200 against 156. Split the completed reading check from the open family survey and readiness evidence.
-3. Carry those results through the [practice scorecards and monthly checks](../2026-july/fictional-objectives-through-2036.md#june-scorecards-and-fall-staff-results). Keep each DEMO-DEC ID with its approved parent. Use the existing finance records for forecast results, Board decisions, and W-item closeout.
-4. Stop at the [November 24, 2036 handoff](../2026-july/fictional-objectives-through-2036.md#final-owner-handoff--november-24-2036). Reading missed by one, access and participation questions stay open, and the Business Office retains W79. The January 2037 review is a proposed assignment.
+3. Carry those results through the [practice scorecards and monthly checks](../../agenda-history/2026-july/fictional-objectives-through-2036.md#june-scorecards-and-fall-staff-results). Keep each DEMO-DEC ID with its approved parent. Use the existing finance records for forecast results, Board decisions, and W-item closeout.
+4. Stop at the [November 24, 2036 handoff](../../agenda-history/2026-july/fictional-objectives-through-2036.md#final-owner-handoff--november-24-2036). Reading missed by one, access and participation questions stay open, and the Business Office retains W79. The January 2037 review is a proposed assignment.
 
 ## Fact check of the checklist and questions
 

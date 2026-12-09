@@ -6,7 +6,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 AGENDA = ROOT / "dcg-current/upcoming-agendas"
 DECEMBER = AGENDA / "2026-december"
-JULY = AGENDA / "2026-july"
+JULY = AGENDA.parent / "agenda-history/2026-july"
 READING = ROOT / "analysis/guides/2027-28-start"
 
 

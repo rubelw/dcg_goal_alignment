@@ -12,7 +12,8 @@ from urllib.parse import quote, unquote
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs/dcg-map"
 CURRENT = Path("dcg-current")
-JULY = CURRENT / "upcoming-agendas/2026-july"
+AGENDA_HISTORY = CURRENT / "agenda-history"
+JULY = AGENDA_HISTORY / "2026-july"
 DEC = CURRENT / "upcoming-agendas/2026-december"
 GUIDES = Path("analysis/guides/2027-28-start")
 TRACKER = CURRENT / "open-follow-ups.md"

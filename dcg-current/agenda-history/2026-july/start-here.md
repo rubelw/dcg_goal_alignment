@@ -4,7 +4,7 @@
 
 **Independent practice example.** The figures, dialogue, and Board decisions are fictional. The completed example ends at the **November 24, 2036** review. A January 2037 handoff is shown so the next owner knows what to bring.
 
-[Start with the December 2026 solo rehearsal](../2026-december/solo-workshop-walkthrough.md#continue-the-solo-rehearsal-through-2036) to see how the missing public packet and the fictional practice evidence are handled.
+[Start with the December 2026 solo rehearsal](../../upcoming-agendas/2026-december/solo-workshop-walkthrough.md#continue-the-solo-rehearsal-through-2036) to see how the missing public packet and the fictional practice evidence are handled.
 
 ## Follow the example in order
 
