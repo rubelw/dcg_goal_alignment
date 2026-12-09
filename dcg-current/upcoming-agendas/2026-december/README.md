@@ -60,9 +60,16 @@ Use these if the posted agenda includes goal review. The dates below are propose
 
 **Three priority questions**
 
-1. **SU-01 · Roadmap.** Which May 2029 targets still apply, and what result should families expect to see by June 2027?
+1. **SU-01 · Roadmap.** Which May 2029 targets still apply, what is my school doing to help meet them, and what result will families see by the proposed June 2027 check?
 2. **SU-02 · High school project.** How do the current dates and costs compare with the approved plan, and could construction affect classes or access?
-3. **SU-03 · Finances.** What could the enrollment forecast mean for staffing, courses, and student support, and when will families see the options?
+3. **SU-03 · Finances.** Which school plans can the budget pay for? If money is tight, what changes could families see in classes, staffing, or student help?
+
+**How the plans and budget fit together**
+
+- Can you show one example from start to finish? Which Roadmap priority does my school’s plan support, who leads the work, and how will families see whether it helped students? [W01](../../open-follow-ups.md#w01) · [W02](../../open-follow-ups.md#w02) · **January 25, proposed.**
+- When will families see the costs and trade-offs before the spring budget vote? How can students, families, and staff share what they need before the district chooses among options? [W04](../../open-follow-ups.md#w04) · **January 25 if ready, otherwise February 22**, both proposed for the finance update. [Proposed February input and March cost review](2027-28-goal-calendar.md)
+
+[What the Board can ask staff to bring](workshop-brief.md#connect-the-roadmap-school-plans-and-budget)
 
 **Full question list**
 

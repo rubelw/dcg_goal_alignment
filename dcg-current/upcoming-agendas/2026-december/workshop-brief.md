@@ -22,6 +22,19 @@ The November 23 vote approved three goals. Ask staff to show what is on pace, wh
 
 [Three-year goal comparison](../../../analysis/research/dcg-december-2026-proposed-workshop-packet.md#three-years-of-superintendent-goals) · [23 milestone checks and source records](../../../analysis/research/dcg-december-2026-proposed-workshop-packet.md#202627-milestone-check) · [June 2026 improvement plan](../../../analysis/research/dcg-december-2026-proposed-workshop-packet.md#how-the-june-2026-improvement-plan-fits).
 
+### Connect the Roadmap, school plans, and budget
+
+If goal review is on the posted agenda, ask staff to walk through **one school example** in December. Start with a Board-approved district target and show which Roadmap area and superintendent goal it supports, what the school will do, what it costs, and when the Board will see a result. Then ask for the same short report for each confirmed priority. Leave any missing field open and name who will bring it back. [District goals and Roadmap](../../district-goals.md) · [Approved superintendent goals](../../goals-and-progress.md)
+
+| Ask staff to bring | Who brings it and when |
+| --- | --- |
+| **Plans and approval records.** Show the current district target, the matching superintendent goal, and the dated school plan and action. Show which version is in use and any matching Board decision. | Superintendent brings the plans. Secretary checks the approval record. **January 25, proposed.** [W01](../../open-follow-ups.md#w01) |
+| **Results people can check.** Show who was counted, the starting number, the latest comparable result, a proposed June 2027 checkpoint, and the next check date. Show student results separately from staff activities. | Teaching and Learning reports through the superintendent. **January 25, proposed.** [W02](../../open-follow-ups.md#w02) |
+| **Project costs and effects on classes.** Show approved high school project dates and budget beside actual dates and spending. Identify effects on classes and access and the next decision needed. | Operations reports through the superintendent. **January 25, proposed**, with the **February 22 W03 update also proposed**. [W11](../../open-follow-ups.md#w11) · [W03](../../open-follow-ups.md#w03) |
+| **Budget choices and effects on students.** Show which school actions current funds cover, what needs new money or staff time, what would shift, and how enrollment and each option could affect staffing, course access, and student support. | Business Office reports through the superintendent **January 25 if ready, otherwise February 22**, both proposed. Use the evidence and community input to shape **proposed March options** for the **proposed April budget review**. [W04](../../open-follow-ups.md#w04) · [Proposed goal calendar](2027-28-goal-calendar.md) |
+
+Ask the secretary to read back the evidence request, owner, and proposed return date. If the item is deferred, carry the questions to the proposed review. Record any Board decision from the minutes. [Community questions](README.md#questions-community-members-may-ask)
+
 ### Proposed priorities for discussion
 
 | Focus | Why it belongs in the review | What staff could bring next |
