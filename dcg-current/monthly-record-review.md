@@ -17,6 +17,17 @@ In Codex, use [`$dcg-simbli-sync`](../.agents/skills/dcg-simbli-sync/SKILL.md) t
 - [ ] Link any existing follow-up by ID. Verify its owner, proposed or confirmed date, and status against [Open follow-ups](open-follow-ups.md). Keep open requests open when the new record does not answer them. If it does answer a request, identify the row, exact evidence, and proposed update in the dated review.
 - [ ] Run the playbook checks. Open the new links and compare the summary with the motion. The automated link check verifies destinations. The reader verifies what the record says.
 
+## Proposal-to-practice journal
+
+Use this independent journal to compare what the case study suggested with what DCG did and what the evidence teaches us. Start with the [December school-plan and budget entry](upcoming-agendas/2026-december/2026-12-09-proposal-to-practice.md). Link each dated entry from the matching row in the [monthly log](2026-27-monthly-log.md).
+
+- **When we make a proposal**, record the date, wording or a faithful summary, source version, and why the idea could help.
+- **When a packet or minutes arrive**, add a dated update to the same entry. Cite the meeting and item or page. Label staff reports, discussion, and recorded Board action separately.
+- **When implementation evidence arrives**, link the dated plan, budget, report, or result that shows what staff did. Record a separate result if the source shows what happened for students. Leave unsupported fields unverified.
+- **When the case study changes**, add the new recommendation and why it changed. Keep earlier versions and findings visible. Compare how DCG’s approach serves the same purpose before calling a difference a gap. A missing result for a case-study measure leaves the comparison open.
+
+At each meeting update, check whether any journal entry needs new evidence or a note about a changed proposal. Link existing follow-up IDs for owners, dates, and status in [Open follow-ups](open-follow-ups.md).
+
 ## Intake checklist for a workshop or meeting
 
 - [ ] Write down the meeting date, meeting type, official agenda or packet link, and date you checked it.
@@ -59,7 +70,8 @@ and when. Keep proposed dates labeled and leave partial or unsupported items
 open. Save both passes in one YYYY-MM-DD-record-check.md in the matching month.
 Suggest changes there. Leave approved goals, live tracker statuses, and original
 source files intact. Complete the meeting update checklist above and include
-which portal, catalog, goal, and workshop references were checked.
+which portal, catalog, goal, and workshop references were checked. If records
+address a journal proposal, add a dated update to that entry.
 ```
 
 ## Copy one row for each item
