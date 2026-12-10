@@ -54,7 +54,9 @@ Operations reported planning how students and staff could move safely around the
 
 [District construction updates](https://dcgschools.com/construction-updates-at-dallas-center-grimes/)
 
-## Open records question · \$80,000 difference in older bond balances
+<a id="open-records-question--80000-difference-in-older-bond-balances"></a>
+
+## Two unresolved differences in older bond balances
 
 - **\$80,000 in FY25 and FY26.** Iowa reported \$80,000 more in older bond principal than DCG’s audit in both years. The March 2020 bond was scheduled to pay \$590,000 in principal in FY25. Iowa’s balance for the corresponding bond fell by \$510,000. The posted payment and the reason for the difference remain unverified.
 - **\$193,500 in FY21.** Iowa’s reported balance for the March 2020 bond was \$193,500 above the audit schedule. The balances matched again in FY22. The reason for the earlier gap remains unverified.
