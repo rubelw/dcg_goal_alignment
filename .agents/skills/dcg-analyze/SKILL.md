@@ -1,0 +1,29 @@
+---
+name: dcg-analyze
+description: Audit the independent DCG case study for goal alignment, process gaps, and evidence of district action. Use after a public-record sync or for a full review of goal setting, reporting, evaluation, and follow-through.
+---
+
+# Analyze DCG goals and follow-through
+
+Use the [monthly record review guide](../../../dcg-current/monthly-record-review.md). Start with saved public records. Use [the Simbli sync skill](../dcg-simbli-sync/SKILL.md) separately when records need to be collected. Put the finding and its source first. Identify AI-assisted analysis as independent case-study work.
+
+## Choose the scope
+
+- **Review new records** is the default. Record the check date, meeting ID or other stable source ID, documents in scope, and any missing records. Trace only the goals, earlier questions, recommendations, and follow-ups affected by the new evidence.
+- **Full audit** is for a school year, transition, or requested date range. Trace district direction and approved targets through superintendent goals, school plans, classroom actions, budgets and staff capacity, comparable results, Board feedback, and the public part of the evaluation process. Check community and advisory input, whether earlier questions got an answer, and what needs to carry forward. Compare dates, versions, measures, owners, and decision authority at each handoff. Mark gaps in the reviewed evidence explicitly.
+
+## Check the evidence before editing
+
+1. Find the current [district goals](../../../dcg-current/district-goals.md), [goal register](../../../dcg-current/README.md#public-goal-register), [tracker](../../../dcg-current/open-follow-ups.md), and [source catalog](../../../dcg-current/public-evidence.md). Use the goal version in effect for each period. Start with the existing record check, crosswalk, or journal entry for the same meeting or issue.
+2. Separate agenda proposals, staff reports, transcript discussion, recorded decisions, what staff carried out, and results. For a vote, cite the exact motion, meeting item or page, and applicable attachment. Keep a later vote to approve minutes separate. Preserve speaker verification labels. Use public evidence for evaluation and leave personnel feedback and ratings outside the case study.
+3. Compare like measures and periods. Record the starting number, definition, who counted, latest result, and next check if supported. When tests, measures, or versions changed, show the difference and leave unsupported comparisons open. Separate a policy requirement, a practice suggestion, and evidence missing from the records reviewed.
+4. Match each finding to an approved goal or existing follow-up when applicable. Record what changed or stayed open, what evidence would settle it, who brings it, and the next proposed or confirmed date. Cite later evidence that shows what the district did, even when it took a different approach that serves the same purpose. Credit approval, implementation, and results at the level the record supports.
+
+## Update the smallest set of documents
+
+- In a new-record review, update the same dated meeting review for agenda, packet, minutes, and later evidence. Keep earlier findings visible and use a stable key such as meeting ID and agenda item. In a full audit, reuse or create one dated crosswalk for the scoped comparison.
+- Update only affected summaries, workshop or handoff documents, the [case-study summary](https://rubelw.github.io/dcg_goal_alignment/dcg-case-study/), and [proposal-to-practice entries](../../../dcg-current/monthly-record-review.md#proposal-to-practice-journal). Link detailed evidence from the existing finding instead of repeating the full record. Add a dated history entry only when evidence changes a finding.
+- Preserve approved goal wording, original records, live tracker statuses, and proposed dates. If evidence supports a goal revision or follow-up closeout, propose it in the dated review and cite the exact record. A missing December packet or minutes leaves the related action pending.
+- Recheck each edited link and run `bash scripts/check_playbook.sh`. If the same evidence is reviewed again, it should produce the same finding and links without new rows, pages, or history entries. Report what changed and what remains unverified.
+
+Use the [November saved-record replay](references/november-replay.md) to test the agenda-to-minutes handoff without touching live records.

@@ -2,7 +2,7 @@
 
 Use this page when a new Dallas Center–Grimes (DCG) agenda, packet, goal document, or set of minutes comes out. This is an independent public-record review. Start with the public copy of each record.
 
-In Codex, use [`$dcg-simbli-sync`](../.agents/skills/dcg-simbli-sync/SKILL.md) to check saved files first, then look for new records and minutes that arrived after the last sync.
+In Codex, use [`$dcg-simbli-sync`](../.agents/skills/dcg-simbli-sync/SKILL.md) to check saved files first, then look for new records and minutes that arrived after the last sync. Then use [`$dcg-analyze`](../.agents/skills/dcg-analyze/SKILL.md) to check what the evidence changes, record remaining gaps, and update the affected guides and case-study summary. Request a full audit for a school-year or multi-year review.
 
 1. **Open this repository in Codex.** Attach the public files or point Codex to the saved copies under [Board meeting packets](../sources/dcg/board_meetings/public_packets/README.md). Bring the meeting date and official links if available. Keep original filenames and earlier versions.
 2. **Bring last month’s records.** Open the [proposed agendas](upcoming-agendas/README.md), [goals and progress](goals-and-progress.md), [review calendar](review-calendar.md), and [open follow-ups](open-follow-ups.md). Compare files for the same meeting and goal.
