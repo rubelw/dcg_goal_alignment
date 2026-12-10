@@ -2,6 +2,7 @@
 
 - [Official DCG meeting calendar](../sources/external/dcgschools.com/school-board-6e3dd130.txt) and [packet and minutes archive](https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031143)
 - [Saved public packet files and audit meeting index](../sources/README.md)
+- [Official Simbli agenda index and saved committee and bargaining records](../docs/board-portal/simbli-agendas.html)
 - [Saved Board meeting transcripts, recordings, and gaps](../sources/dcg/board_meetings/transcript-index.md)
 - [Historical district and superintendent goal votes, plans, and reports](district-goals.md#goal-history)
 - [Current policy copies and historical snapshots](../policies/README.md)
@@ -9,6 +10,10 @@
 - [December side-by-side check and combined checklist](../analysis/research/dcg-december-2026-proposed-workshop-packet.md#december-14-side-by-side-check)
 
 Use the packet to find the report and its date. Use the minutes to confirm an action or follow-up. Cite the meeting, agenda item, and attachment or page when adding evidence to the [monthly log](2026-27-monthly-log.md).
+
+## Committee and bargaining record check
+
+**December 10, 2026.** Checked the 25 committee meetings and eight bargaining sessions in the [Simbli agenda index](../docs/board-portal/simbli-agendas.html). Reused four saved agenda PDFs and captured the public Agenda tab for the other 29 entries. Two listings are marked cancelled. No Minutes tab was found for 25 entries. Seven published Minutes tabs displayed agenda outlines without recorded discussion or votes. The May 26, 2026 Teacher Quality Committee posted a minutes PDF that records discussion of the staff evaluation guide and Frontline forms. That discussion concerns staff evaluation. [May 26 official minutes attachment](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeetingMinuteDocument.aspx?S=36031143&aid=z2ZslshxG8LxHplusUp4jReT2rAA==) · [May 26 saved PDF](../sources/dcg/board_meetings/public_packets/2026-5-26/teacher_quality_meeting/minutes_and_transcripts/TQ%20Minutes%20May%2026%2C%202026.pdf)
 
 ## Source catalog
 

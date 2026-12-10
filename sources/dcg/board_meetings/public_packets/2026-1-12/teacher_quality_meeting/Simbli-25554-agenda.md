@@ -1,0 +1,13 @@
+# Teacher Quality Meeting (TQ)
+
+01/12/2026 · 03:45 PM
+
+Browser text capture of the public Agenda tab, checked December 10, 2026. [Official Simbli agenda](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=25554)
+
+## Agenda items
+
+- I. Welcome/Greeting
+- II. 2026-2027 School Calendar Updates
+- III. Stronge Instructional Framework and Certified Staff Evaluation
+- IV. Wrap-Up and Next Steps
+- V. Adjourn
