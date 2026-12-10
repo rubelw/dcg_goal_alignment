@@ -47,12 +47,12 @@ Save the dated text and check which students, schools, programs or funds it affe
 
 **Fictional example · Prepare options.** In this rehearsal, a state committee advances a funding proposal. The proposal, counts, amounts and Board discussion below are invented. This example supports [SU-03 · Plan for enrollment and long-term finances](goals-and-progress.md). The source for the exercise is the fictional committee proposal modeled below. Its two funding amounts are planning assumptions.
 
-**Business Office brings two cases.** Both use 3,400 funded students, a balanced $50 million starting budget, and $900,000 in added costs to keep current services. The cases change only the assumed new funding per student.
+**Business Office brings two cases.** Both use 3,400 funded students, a balanced \$50 million starting budget, and \$900,000 in added costs to keep current services. The cases change only the assumed new funding per student.
 
 | Practice budget case | Added funding | Year-end result if services stay the same | Service choices to review |
 | --- | --- | --- | --- |
-| A · $200 more per student | $680,000 | $220,000 short | Test whether delaying $120,000 in planned purchases and holding a $100,000 vacant position could close the gap. Show who would cover the work and any effects on course seats or student support. |
-| B · $300 more per student | $1,020,000 | $120,000 left | Keep current staffing, course seats, and student support in the draft. Show how much would remain for unexpected costs. |
+| A · \$200 more per student | \$680,000 | \$220,000 short | Test whether delaying \$120,000 in planned purchases and holding a \$100,000 vacant position could close the gap. Show who would cover the work and any effects on course seats or student support. |
+| B · \$300 more per student | \$1,020,000 | \$120,000 left | Keep current staffing, course seats, and student support in the draft. Show how much would remain for unexpected costs. |
 
 **Superintendent asks for direction.** At the proposed January 25 review if ready, or February 22 otherwise, ask whether to use Case A as the working plan and keep Case B ready if funding comes in higher. Ask staff to check the service effects before recommending any budget action. In live use, Business Office would verify the bill version, funding formula, local estimate and effective date against official records. See [W04 for the live review timing](open-follow-ups.md#w04).
 
