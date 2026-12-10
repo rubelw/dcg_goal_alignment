@@ -5,8 +5,6 @@ permalink: /dcg-case-study/
 last_modified: 2026-12-10
 ---
 
-# Dallas Center–Grimes goal-setting case study
-
 **Independent, AI-assisted analysis · December 10, 2026.** This playbook has no affiliation with Dallas Center–Grimes Community School District. The suggestions below come from the case study. Each district action needs a public source. A gap in this review means a needed record or result was not verified.
 
 [What the Board approved and who reports next](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/README.md#public-goal-register) · [Meeting agendas, packets, and minutes]({{ '/board-portal/' | relative_url }}) · [Explore the case-study map]({{ '/dcg-map/' | relative_url }})
@@ -15,7 +13,7 @@ last_modified: 2026-12-10
 
 The Board approved the Strategic Roadmap in July 2025 and all three 2026–27 superintendent goals on November 23, 2026. Staff reported work on school improvement, the high school project, and district finances. This analysis uses saved meeting records through November 23 and the December workshop preparation review. The official December 14 agenda and packet remain unverified in that review. [District goals and Roadmap](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/district-goals.md) · [November 23 vote]({{ '/board-portal/2026-11-23.html' | relative_url }}#superintendent-goal-vote) · [December workshop brief](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-december/workshop-brief.md)
 
-## Suggested improvements and what DCG has done
+## AI-suggested improvements and documented district actions
 
 | What could improve | What DCG has done | What to look for next |
 | --- | --- | --- |
