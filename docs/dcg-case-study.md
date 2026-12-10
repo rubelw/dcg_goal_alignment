@@ -28,12 +28,29 @@ The Board approved the Strategic Roadmap in July 2025 and all three 2026–27 su
 
 **Public records checked December 10, 2026.** This independent case-study update uses district records. The latest project report reviewed is from November 23.
 
-| What families can check | What the records show |
-| --- | --- |
-| **What the Board approved** | On November 23 the Board approved a superintendent goal to lead design, bidding, and the start of construction by the end of the 2026–27 school year, with monthly reports on milestones and spending. The reviewed records leave the project’s approved starting dates and budget unverified. The voter-approved **$88 million** bond covers work at several sites. [Board vote and minutes]({{ '/board-portal/2026-11-23.html' | relative_url }}#superintendent-goal-vote) · [Approved goal, page 2](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/2026-2027%20Superintendent%20Goal%20Areas%20-%20Dr.%20Scott%20Blum%20%282%29%20%281%29_632711l3gopba1re3sblvzndz4z2gl.pdf#page=2) · [District bond record](https://dcgschools.com/2025-dcg-csd-bond-referendum/) |
-| **Staff estimate** | In November, Operations aimed to have bid documents ready in January or February 2027. Bid release and construction start remain unverified in the records reviewed. [November Operations report, page 3](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Operations%20Board%20Report%20-%20Nov_632263l3gopba1re3sblvzndz4z2gl.pdf#page=3) |
-| **Work reported so far** | Operations reported meetings to refine the design and plan the order of construction. Staff were still refining cost figures with the project team. Actual construction progress and spending against the project budget remain unverified. [November Operations report, page 3](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Operations%20Board%20Report%20-%20Nov_632263l3gopba1re3sblvzndz4z2gl.pdf#page=3) |
-| **Effects on classes** | Operations reported planning how students and staff could move safely around the building during construction. Changes to class locations or schedules remain unverified in the records reviewed. [November Operations report, page 3](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Operations%20Board%20Report%20-%20Nov_632263l3gopba1re3sblvzndz4z2gl.pdf#page=3) |
+### What the Board approved
+
+On November 23 the Board approved a superintendent goal to lead design, bidding, and the start of construction by the end of the 2026–27 school year, with monthly reports on milestones and spending. The reviewed records leave the project’s approved starting dates and budget unverified. The voter-approved **$88 million** bond covers work at several sites.
+
+[Board vote and minutes]({{ '/board-portal/2026-11-23.html' | relative_url }}#superintendent-goal-vote) · [Approved goal, page 2](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/2026-2027%20Superintendent%20Goal%20Areas%20-%20Dr.%20Scott%20Blum%20%282%29%20%281%29_632711l3gopba1re3sblvzndz4z2gl.pdf#page=2) · [District bond record](https://dcgschools.com/2025-dcg-csd-bond-referendum/)
+
+### Staff estimate
+
+In November, Operations aimed to have bid documents ready in January or February 2027. Bid release and construction start remain unverified in the records reviewed.
+
+[November Operations report, page 3](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Operations%20Board%20Report%20-%20Nov_632263l3gopba1re3sblvzndz4z2gl.pdf#page=3)
+
+### Work reported so far
+
+Operations reported meetings to refine the design and plan the order of construction. Staff were still refining cost figures with the project team. Actual construction progress and spending against the project budget remain unverified.
+
+[November Operations report, page 3](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Operations%20Board%20Report%20-%20Nov_632263l3gopba1re3sblvzndz4z2gl.pdf#page=3)
+
+### Effects on classes
+
+Operations reported planning how students and staff could move safely around the building during construction. Changes to class locations or schedules remain unverified in the records reviewed.
+
+[November Operations report, page 3](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Operations%20Board%20Report%20-%20Nov_632263l3gopba1re3sblvzndz4z2gl.pdf#page=3)
 
 [District construction updates](https://dcgschools.com/construction-updates-at-dallas-center-grimes/)
 
