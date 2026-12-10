@@ -47,6 +47,76 @@ When checking Simbli, review both the Board Meeting and Sub Committee Meeting se
 - [ ] Keep original file names and versions. Save cleared public copies in the matching meeting folder, or point to the copies already saved. Keep sensitive files out of uploads and drafts.
 - [ ] Find the existing dated review, goal records, and follow-up rows. Use the same dated review when more files arrive.
 
+## Compare saved Simbli files before updating pages
+
+Use this local check when a packet or late minutes arrive. It reads the checkout first, then compares the files listed in your input. It prints a report for review. It makes no network requests or changes to the site, goal files, or tracker. Install Poppler so the command can read first-page text with `pdftotext`.
+
+If the official meeting ID is still unknown, check saved files by date and meeting type first. Keep the meeting pending if the local check does not establish the ID. For December 14, start with the [workshop brief](upcoming-agendas/2026-december/workshop-brief.md). Leave the official crosswalk fields blank until the public records support entries.
+
+**Try the saved example first.** From the repository root, run the [packet example](../scripts/simbli-review-example-packet.json) and then the [minutes-only example](../scripts/simbli-review-example-minutes.json). The first pass intentionally leaves the minutes out of scope even though a saved copy exists today.
+
+```sh
+review_dir=$(mktemp -d)
+python3 scripts/review_simbli_sync.py scripts/simbli-review-example-packet.json > "$review_dir/packet.json"
+python3 scripts/review_simbli_sync.py scripts/simbli-review-example-minutes.json --baseline "$review_dir/packet.json" > "$review_dir/minutes.json"
+python3 scripts/review_simbli_sync.py scripts/simbli-review-example-minutes.json --baseline "$review_dir/minutes.json" --format markdown
+```
+
+The last command should show unchanged minutes, the earlier agenda and goals marked not checked in that pass, and no page updates proposed.
+
+**November example · Publication review.** The first pass points to a proposed action on agenda page 8. The minutes on page 5, item l, record unanimous approval of the 2026–27 superintendent goals. The portal keeps the later approval of the minutes unverified. The dated review, goal register, and case summary already reflect the vote. No new public update or history entry is needed. [Dated record review and saved PDFs](agenda-history/2026-november/2026-11-23-record-check.md) · [Portal decision](../docs/board-portal/2026-11-23.html#superintendent-goal-vote) · [Goal register](README.md#public-goal-register) · [Case summary](https://rubelw.github.io/dcg_goal_alignment/dcg-case-study/).
+
+Save the input as `meeting-input.json` in a scratch folder next to the PDFs. Use paths relative to that file or absolute paths. The example uses the November 23 meeting. Set `missing` only when the record was checked and no copy was found. Use `blocked` when access failed. You can also supply the saved challenge response as `file`.
+
+```json
+{
+  "meeting": {"id": "33620", "date": "2026-11-23", "type": "regular"},
+  "records": {
+    "agenda": {
+      "url": "https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620",
+      "file": "agenda.pdf"
+    },
+    "attachment:goals": {
+      "url": "https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=632711&MID=33620",
+      "file": "goals.pdf"
+    },
+    "minutes": {
+      "url": "https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620&T=1",
+      "state": "missing"
+    }
+  }
+}
+```
+
+Run from the repository root. When the minutes arrive, replace their state with `"file": "minutes.pdf"` and run the second command. Keep the same meeting ID, date, and type. For a revised attachment, keep its logical key and record the new official URL.
+
+```sh
+python3 scripts/review_simbli_sync.py /tmp/meeting-input.json > /tmp/packet-review.json
+python3 scripts/review_simbli_sync.py /tmp/meeting-input.json --baseline /tmp/packet-review.json > /tmp/minutes-review.json
+```
+
+Use `--format markdown` with the same input and baseline to print a short report for the reviewer. Keep the JSON report for the next comparison. If the official link changes while the file bytes stay the same, the report keeps the prior URL and flags the source link for review.
+
+Use one record key per Simbli attachment ID within a meeting. The command flags a duplicate ID and ignores changes that only reorder the query parameters in a link.
+
+Keep the original attachment filename when possible. If it includes a Simbli attachment ID, the command checks that ID against the official link. For generic or renamed PDFs, check the title and contents against the official attachment before applying the report.
+
+If only the minutes arrive, you can give the command just that record and the earlier JSON report. The report marks earlier saved records you did not check again as **not checked** and keeps their fingerprints and source links. If a file named in the input cannot be opened, the report flags it for local review. That error leaves the public record’s availability unverified.
+
+Earlier gaps also carry forward. An attachment last marked blocked stays open when a later run checks only the minutes. The report shows **not checked** this time and keeps the last observed status and official link.
+
+Include an optional `"checked_on": "YYYY-MM-DD"` field at the top level of your input. Use the date you checked the files. Carried records keep their earlier check dates. When both reports have dates, the command rejects an input dated before its baseline.
+
+- **New, revised, unchanged.** These labels compare file hashes with the prior report. A new observation may already match a saved copy. Use `saved_matches` to reuse it. Keep earlier versions if the bytes change.
+- **Missing, blocked, needs review.** These findings keep the prior file fingerprint in the report. A blocked request leaves the public record’s availability unverified. A file that fails the first-page check needs a person to check it.
+- **Pages to review.** For new or revised files, the report points to the existing portal page, Simbli index, source catalog, and dated review. Check the goal register and case summary only if the evidence changes a finding. Use the analysis skill to verify the source content and any vote before proposing changes. A matching link and fingerprint alone cannot establish that the attachment was adopted.
+
+The page instructions depend on what arrived. A packet-only change calls for checking proposals and staff reports. New or revised minutes call for checking the exact motion, vote, and minutes page before updating a decision. A link change with identical file bytes calls for checking citations and keeping the existing findings.
+
+The saved November replay checks packet first, minutes later, repeat input, a revised fingerprint, a blocked response, and an agenda submitted in place of minutes. The minutes land under the same meeting ID. A repeat reports no pages to update, and a failed response keeps the prior record. This command supports local PDF review. Live collection and scheduling are separate.
+
+Use separate inputs and reports for meetings on the same day. The October 26 replay routed the regular meeting agenda to meeting 33184. It flagged that agenda for review when supplied for workshop 33630 and rejected the regular meeting report as a starting point for the workshop. If an agenda or minutes file shows a conflicting meeting ID, check the document and official link before accepting it.
+
 ## Copy into Codex
 
 ```text
