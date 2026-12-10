@@ -3,3 +3,8 @@ AGENTS.md
 PUBLIC-REVIEW.md
 /.idea/
 /sources/dcg/board_meetings/archive/
+
+# Private voice-analysis tools and working files
+/.local-voice-analysis/
+dcg-speaker-check/
+dcg-update-*-voice-paths.py
