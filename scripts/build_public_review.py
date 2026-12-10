@@ -1,6 +1,7 @@
 """Build a curated review bundle without copying the working source archive."""
 from pathlib import Path
 import argparse
+import json
 import re
 from urllib.parse import unquote
 
@@ -59,7 +60,20 @@ def build(out):
     tracker = [tracker_dir / "index.html", tracker_dir / "tracker.js"]
     assets = [ROOT / "reference/iowa-standards-for-school-leaders.pdf", ROOT / "sources/dcg/board_meetings/public_packets/2026-05-18/regular meeting/Regular Meeting agenda 20260518.pdf", *diagram_files, assistant, ROOT / "scripts/update_follow_up_views.py", *simulation_files, *curriculum_maps, *tracker]
     assets.extend(sorted((ROOT / "sources/iowa-law").glob("*.pdf")))
-    assets.append(simbli_skill / "scripts/local_records.py")
+    assets.extend([simbli_skill / "scripts/local_records.py", ROOT / "scripts/review_simbli_sync.py"])
+    november_packet = ROOT / "sources/dcg/board_meetings/public_packets/2026-11-23/regular meeting"
+    example_records = {
+        november_packet / "Regular Meeting - 11-23-2026 - Agenda.pdf",
+        november_packet / "2026-2027 Superintendent Goal Areas - Dr. Scott Blum (2) (1)_632711l3gopba1re3sblvzndz4z2gl.pdf",
+        november_packet / "minutes_and_transcripts/DCG-2026-11-23-Simbli-minutes.pdf",
+    }
+    for phase in ("packet", "minutes"):
+        example = ROOT / f"scripts/simbli-review-example-{phase}.json"
+        assets.append(example)
+        for record in json.loads(example.read_text())["records"].values():
+            if "file" in record and (example.parent / record["file"]).resolve() not in example_records:
+                raise ValueError(f"Unlisted public replay input in {example.name}")
+    assets.extend(sorted(example_records))
     assets.extend(sorted((ROOT / "sources/dcg/financial-audits").glob("fy*.pdf")))
 
     policy_sources = ROOT / "sources/education-policy"
