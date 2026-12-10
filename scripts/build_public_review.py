@@ -28,6 +28,8 @@ def build(out):
     docs = [p for p in docs if p.relative_to(ROOT).as_posix() not in OMIT]
     simbli_skill = ROOT / ".agents/skills/dcg-simbli-sync"
     docs.extend([simbli_skill / "SKILL.md", simbli_skill / "references/november-replay.md"])
+    analyze_skill = ROOT / ".agents/skills/dcg-analyze"
+    docs.extend([analyze_skill / "SKILL.md", analyze_skill / "references/november-replay.md"])
     diagram_files = sorted((ROOT / "analysis/guides/diagrams").glob("*.svg"))
     assistant = ROOT / "scripts/goal_assistant.py"
     media = ROOT / "analysis/examples/media"
