@@ -13,7 +13,7 @@ last_modified: 2026-12-10
 
 The Board approved the Strategic Roadmap in July 2025 and all three 2026–27 superintendent goals on November 23, 2026. Staff reported work on school improvement, the high school project, and district finances. This analysis uses saved meeting records through November 23 and the December workshop preparation review. The official December 14 agenda and packet remain unverified in that review. [District goals and Roadmap](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/district-goals.md) · [November 23 vote]({{ '/board-portal/2026-11-23.html' | relative_url }}#superintendent-goal-vote) · [December workshop brief](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-december/workshop-brief.md)
 
-## Suggested improvements and what DCG has done
+## AI-suggested improvements and documented district actions
 
 | What could improve | What DCG has done | What to look for next |
 | --- | --- | --- |
