@@ -4,7 +4,7 @@
 
 See the [Roadmap, Portrait of a Graduate, and advisory committee discussion index](roadmap-portrait-siac-question-index.md) for those topics, including staff reports and Board actions.
 
-The transcript counts come from the local transcript inventory used for this screening. The [DCG meeting list](../../../docs/board-portal/dcg-meetings.html) links to the corresponding meeting records. Counts refer to meeting entries and can include a recording shared by two meetings. A month with no indexed discussion can still have relevant discussion. Transcript and recording gaps remain open for review. Use the official minutes for motions and votes. Speaker names require agreement between audio and video unless the index explicitly labels the identification as user-confirmed.
+The transcript counts describe the files available for this question screening. See the [transcript catalog](transcript-index.md) for current copies and gaps. The [DCG meeting list](../../../docs/board-portal/dcg-meetings.html) links to the corresponding meeting records. Counts refer to meeting entries and can include a recording shared by two meetings. A month with no indexed discussion can still have relevant discussion. Transcript and recording gaps remain open for review. Use the official minutes for motions and votes. Speaker names require agreement between audio and video unless the index explicitly labels the identification as user-confirmed.
 
 | Month | Meetings in the transcript inventory | Entries with a transcript | Index or status |
 | --- | ---: | ---: | --- |
