@@ -1,0 +1,30 @@
+---
+title: Dallas Center–Grimes Goal-Setting Case Study
+description: See what Dallas Center–Grimes approved, what the public records verify, and which goal-setting improvements the independent case study suggests.
+permalink: /dcg-case-study/
+last_modified: 2026-12-10
+---
+
+# Dallas Center–Grimes goal-setting case study
+
+**Independent, AI-assisted analysis · December 10, 2026.** This playbook has no affiliation with Dallas Center–Grimes Community School District. The suggestions below come from the case study. Each district action needs a public source. A gap in this review means a needed record or result was not verified.
+
+[What the Board approved and who reports next](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/README.md#public-goal-register) · [Meeting agendas, packets, and minutes]({{ '/board-portal/' | relative_url }}) · [Explore the case-study map]({{ '/dcg-map/' | relative_url }})
+
+## What the records show now
+
+The Board approved the Strategic Roadmap in July 2025 and all three 2026–27 superintendent goals on November 23, 2026. Staff reported work on school improvement, the high school project, and district finances. This analysis uses saved meeting records through November 23 and the December workshop preparation review. The official December 14 agenda and packet remain unverified in that review. [District goals and Roadmap](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/district-goals.md) · [November 23 vote]({{ '/board-portal/2026-11-23.html' | relative_url }}#superintendent-goal-vote) · [December workshop brief](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-december/workshop-brief.md)
+
+## Suggested improvements and what DCG has done
+
+| What could improve | What DCG has done | What to look for next |
+| --- | --- | --- |
+| **Show how school plans support district goals.** Use one school example to show the approved target, action, staff time or cost, comparable result, and next check. | The Board adopted the Roadmap, and staff reported improvement and readiness work. The July packet includes a draft improvement plan. The September readiness attachment says FINAL. A matching plan approval and comparable school result remain unverified in the reviewed records. | Ask for the dated plan in use and what changed. Check the decision record, then look for the same measure at the starting point and later check. The school-plan and budget proposal is awaiting a verified district response. [W01 and W02 evidence](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-december/goal-setting-evaluation-crosswalk.md#question-to-decision-crosswalk) · [Proposal journal](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-december/2026-12-09-proposal-to-practice.md) |
+| **Agree how the Board will check the superintendent’s work.** Identify the agreed evaluation form and criteria, what public evidence goes with each goal, and when the Board gives feedback. | The June 2026 policy revision names the standards and goals that should inform written criteria. Human Resources presented a form and a Stronge crosswalk in November. The Board approved the superintendent goals. | Look for confirmation of the form and criteria in use, how evidence will be used, and public report dates. Keep individual feedback in the district’s evaluation process. [Policy 302.05](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/policy-302-05-superintendent-evaluation.md) · [W05 evidence](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md#w05) |
+| **Put the approved high school plan beside actual progress.** Give families one link with approved dates and budget, estimates, actual progress, and effects on classes. | The approved superintendent goal calls for project milestones and monthly updates. November Operations reported design and phasing and an estimated bid window. The approved starting dates and budget and a public report showing both alongside progress remain unverified. | Ask for the dated approval record and a public update link. Check the bid, construction start, spending, and how changes affect students. [W03 progress](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md#w03) · [W11 starting dates and budget](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md#w11) |
+| **Show what enrollment and budget choices could mean for students.** Give the Board the forecast, the policy thresholds that would trigger a decision, and effects on staff, courses, and student support. | The October enrollment report and November budget comparison give starting evidence. The FY26 audit documents a payable adjustment. The exact spending reconciliation and final state spending authority remain unverified. | Ask for the forecast assumptions, service effects, and line-by-line reconciliation. The proposed check is January 25 if ready, otherwise February 22. [W04 finance evidence](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md#w04) · [Audit comparison](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-december/finance-audit-trends.md) |
+
+## Review history
+
+- **December 10, 2026 · First AI-assisted summary.** Recorded prior district actions above as starting evidence. The records reviewed do not yet show a district response to the proposed December school-plan and budget exercise.
+- When new public records arrive, add a dated entry showing the suggestion, the district’s response, the action or work verified, and any result still due. A motion can show approval. A later plan, report, or result can show what changed in practice. Credit a district action when it addresses the issue even if it began before the case-study suggestion. [How this review is updated](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/monthly-record-review.md#refresh-the-case-study-summary)
