@@ -30,7 +30,7 @@ The Board approved the Strategic Roadmap in July 2025 and all three 2026–27 su
 
 ### What the Board approved
 
-On November 23 the Board approved a superintendent goal to lead design, bidding, and the start of construction by the end of the 2026–27 school year, with monthly reports on milestones and spending. The reviewed records leave the project’s approved starting dates and budget unverified. The voter-approved **$88 million** bond covers work at several sites.
+On November 23 the Board approved a superintendent goal to lead design, bidding, and the start of construction by the end of the 2026–27 school year, with monthly reports on milestones and spending. The reviewed records leave the project’s approved starting dates and budget unverified. The voter-approved **\$88 million** bond covers work at several sites.
 
 [Board vote and minutes]({{ '/board-portal/2026-11-23.html' | relative_url }}#superintendent-goal-vote) · [Approved goal, page 2](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/2026-2027%20Superintendent%20Goal%20Areas%20-%20Dr.%20Scott%20Blum%20%282%29%20%281%29_632711l3gopba1re3sblvzndz4z2gl.pdf#page=2) · [District bond record](https://dcgschools.com/2025-dcg-csd-bond-referendum/)
 
@@ -54,9 +54,9 @@ Operations reported planning how students and staff could move safely around the
 
 [District construction updates](https://dcgschools.com/construction-updates-at-dallas-center-grimes/)
 
-## Open records question · $80,000 difference in older bond balances
+## Open records question · \$80,000 difference in older bond balances
 
-Iowa’s debt register shows $80,000 more in bond principal than DCG’s audit totals in FY25 and FY26. The March 2020 bond schedule points to FY25 as the year to check. The actual payment and the reason for the difference remain unverified. The Business Office could compare the paying agent’s record with the district ledger and both public figures. A district response is unverified. [Evidence check and what would close it](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-december/2026-12-10-bond-balance-evidence-check.md) · [Bond sources and calculation](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/bond-oversight.md#where-the-80000-difference-remains).
+Iowa’s debt register shows \$80,000 more in bond principal than DCG’s audit totals in FY25 and FY26. The March 2020 bond schedule points to FY25 as the year to check. The actual payment and the reason for the difference remain unverified. The Business Office could compare the paying agent’s record with the district ledger and both public figures. A district response is unverified. [Evidence check and what would close it](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-december/2026-12-10-bond-balance-evidence-check.md) · [Bond sources and calculation](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/bond-oversight.md#where-the-80000-difference-remains).
 
 ## Review history
 

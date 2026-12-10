@@ -4,7 +4,7 @@
 
 | Field | What the records show |
 | --- | --- |
-| **Finding** | Iowa’s reported bond principal is $80,000 higher than the audited total in FY25 and FY26. The March 18, 2020 series is the strongest lead. Its schedule shows $590,000 due in FY25. The state register shows the balance fell by $510,000 that year. [Calculation and source records](../../bond-oversight.md#where-the-80000-difference-remains). |
+| **Finding** | Iowa’s reported bond principal is \$80,000 higher than the audited total in FY25 and FY26. The March 18, 2020 series is the strongest lead. Its schedule shows \$590,000 due in FY25. The state register shows the balance fell by \$510,000 that year. [Calculation and source records](../../bond-oversight.md#where-the-80000-difference-remains). |
 | **Question to bring** | What principal did the paying agent post for this series in FY25? How does that figure tie to the district ledger, the audited balance, and the state filing? |
 | **Who could answer** | The Business Office can check the paying-agent record and district ledger. If the tie-out points to an audit figure, ask whether the auditor reviewed the difference. This is an independent case-study request. |
 | **What remains open** | The actual FY25 payment, the reason for the difference, and which public record, if any, needs correction. |
