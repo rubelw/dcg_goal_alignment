@@ -1,0 +1,17 @@
+# October 26, 2026 · Superintendent goal questions
+
+The [regular meeting recording](https://www.youtube.com/watch?v=eKK2S5FX3ZE&t=5427s) introduces the proposed goals at about 1:30:27. The entries below summarize questions and requests in that discussion. For meeting actions, see the [October meeting and minutes](../../../../../../../docs/board-portal/2026-10-26.html) and the [November approval record](../../../../../../../docs/board-portal/2026-11-23.html).
+
+| Recording time | Question or request in plain words | Speaker |
+| --- | --- | --- |
+| [1:33:35](https://www.youtube.com/watch?v=eKK2S5FX3ZE&t=5615s) | Should the draft drop the wording about passing the bond, since it had already passed? | Shaylee Vander Velden (audio and video) |
+| [1:34:12](https://www.youtube.com/watch?v=eKK2S5FX3ZE&t=5652s) | Are community forums planned, and could they be held once or twice a year? | Meg Dickinson (user-confirmed) |
+| [1:35:51](https://www.youtube.com/watch?v=eKK2S5FX3ZE&t=5751s) | Could families ask the superintendent questions during parent-teacher conferences? | Monica Malmberg (user-confirmed) |
+| [1:38:51](https://www.youtube.com/watch?v=eKK2S5FX3ZE&t=5931s) | Could the district share its existing post-meeting recaps with parents? | Shaylee Vander Velden (audio and video) |
+| [1:41:10](https://www.youtube.com/watch?v=eKK2S5FX3ZE&t=6070s) | How will the Board measure the superintendent’s progress? Could it connect the Iowa Association of School Boards rubric with Stronge or add a goal-specific measure? | Nancy Curtis Baker (user-confirmed) |
+| [1:42:47](https://www.youtube.com/watch?v=eKK2S5FX3ZE&t=6167s) | What do other districts use to evaluate superintendents, and could DCG develop a tool tied more closely to its goals and results? | Ryan Carpenter (user-confirmed) |
+| [1:44:16](https://www.youtube.com/watch?v=eKK2S5FX3ZE&t=6256s) | Would a yes-or-no rubric give the superintendent useful feedback? Raised as a concern. | Meg Dickinson (user-confirmed) |
+
+## How the speakers were checked
+
+The recording’s captions helped locate the remarks. I compared the saved October audio with the [saved voice references](../../../../2026-11-board-meeting/goal-discussion-question-index.md#voice-references-for-other-meetings) and checked the meeting video. The saved voice references pointed to Meg Dickinson for the forum question. The wide room view did not independently confirm the speaker. The user identified Dickinson by the lead-in about good optics. For the recap question, the saved audio matched Vander Velden’s longer handbook remarks, and both recordings show the same speaker at the right-hand table as she speaks. See the [August 14, 2024 handbook question](https://www.youtube.com/watch?v=HWUD7A-a6lM&t=113s) and the [October 26 recap question](https://www.youtube.com/watch?v=eKK2S5FX3ZE&t=5931s). The opening of the bond wording question matched the saved recap and handbook audio. At the bond question, the video shows Vander Velden speaking from the same right-hand seat as in the recap clip. The user identified Ryan Carpenter by the line about surveying other school districts. The user also identified Dickinson in the yes-or-no rubric remark by the line about the rubric the Board has to use. The user identified Monica Malmberg by the line about a sit-down during parent-teacher conferences. The user identified Nancy Curtis Baker by the opening line about the teacher in her liking how the goals fit together.
