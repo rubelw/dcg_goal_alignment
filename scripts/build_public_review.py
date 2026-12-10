@@ -75,6 +75,14 @@ def build(out):
                 raise ValueError(f"Unlisted public replay input in {example.name}")
     assets.extend(sorted(example_records))
     assets.extend(sorted((ROOT / "sources/dcg/financial-audits").glob("fy*.pdf")))
+    bond_sources = ROOT / "sources/dcg/bonds/2025-referendum"
+    assets.extend(bond_sources / name for name in (
+        "iowa-fy2024-district-debt-record.html",
+        "iowa-fy2025-district-debt-record.html",
+        "iowa-fy2026-district-debt-record.html",
+        "series-2026-preliminary-official-statement.pdf",
+        "series-2026-preliminary-addendum-2026-05-01.pdf",
+    ))
 
     policy_sources = ROOT / "sources/education-policy"
     docs.extend(sorted(policy_sources.glob("*.md")))
