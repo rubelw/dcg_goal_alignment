@@ -77,9 +77,15 @@ def build(out):
     assets.extend(sorted((ROOT / "sources/dcg/financial-audits").glob("fy*.pdf")))
     bond_sources = ROOT / "sources/dcg/bonds/2025-referendum"
     assets.extend(bond_sources / name for name in (
+        "iowa-fy2020-district-debt-record.html",
+        "iowa-fy2021-district-debt-record.html",
+        "iowa-fy2022-district-debt-record.html",
+        "iowa-fy2023-district-debt-record.html",
         "iowa-fy2024-district-debt-record.html",
         "iowa-fy2025-district-debt-record.html",
         "iowa-fy2026-district-debt-record.html",
+        "series-2020-board-authorization-2020-03-05.pdf",
+        "series-2020-official-statement.pdf",
         "series-2026-preliminary-official-statement.pdf",
         "series-2026-preliminary-addendum-2026-05-01.pdf",
     ))

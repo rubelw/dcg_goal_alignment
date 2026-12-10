@@ -74,6 +74,14 @@ Copy the posted item number and wording. Use the agenda to identify discussion o
 
 [Iowa evidence brief](iowa-profile-evidence-brief.md) · [W02](../../open-follow-ups.md#w02).
 
+## Posted discussion · Sample W04 partial bond answer
+
+**Practice scenario using saved public figures.** The Business Office brings the FY26 audit and Iowa debt report. Those records verify \$58.3 million issued and a \$54.87 million capital projects fund balance at June 30, 2026. Staff have no newer fund ledger, no reconciliation of the \$80,000 and \$193,500 differences, and no paying-agent confirmation.
+
+> “For W04, I’ll record the June 30 figures and their sources. The Business Office reports through the superintendent and would bring the current fund balance and spending by site, a reconciliation by bond issue, and the state filings and payment records that support it. The proposed return is January 25 if ready, otherwise February 22. If January answers part of the request, I’ll record what came back and carry forward only the missing evidence. W04 stays open in this practice copy.”
+
+[December bond evidence and source links](workshop-brief.md#w04--bond-audit-summary) · [W04](../../open-follow-ups.md#w04).
+
 ## Deferred review · Tracker check
 
 Every row below uses **January 22 staff preparation and January 25 Board review, proposed**, except W04. Staff reports go through the superintendent.
@@ -83,7 +91,7 @@ Every row below uses **January 22 staff preparation and January 25 Board review,
 | W01 | Superintendent and secretary · Current improvement and readiness plans and matching Board action records. | January |
 | W02 | Teaching and Learning · Group results, who counted, unit-check coverage, and changes in teaching. | January |
 | W03 | Operations · Bid and construction schedule, spending against budget, and effects on classes. | January, then monthly |
-| W04 | Business Office · Funding estimate, forecast and service effects, final FY26 authority if published, and line-by-line spending reconciliation. | January 25 if ready, otherwise February 22, both proposed. Tracker lists February 19 as proposed staff preparation. |
+| W04 | Business Office · Funding estimate, forecast and service effects, final FY26 authority if published, line-by-line spending reconciliation, and [bond evidence](workshop-brief.md#w04--bond-audit-summary). | January 25 if ready, otherwise February 22, both proposed. Tracker lists February 19 as proposed staff preparation. |
 | W05 | Board president, superintendent, and secretary · Evaluation form, written criteria, feedback dates, and record of those dates. | January |
 | W06 | Teaching and Learning and Counseling · Policy and handbook comparison, fictional grade calculation, and wording to clarify. | January |
 | W07 | Teaching and Learning · Spring 2026 grade 3 reading counts, test, and scoring rule. | January |
