@@ -1,5 +1,11 @@
 # December 14 Board workshop · One-page brief
 
+**Start here for independent workshop preparation. The official agenda and packet are pending.** Use this brief to prepare questions. Fill in the official fields in the crosswalk only when the records post.
+
+- [Match the official agenda and packet to the three superintendent goals](read-back-rehearsal.md#agenda-to-brief-crosswalk--fill-in-when-the-official-packet-posts)
+- [Secretary’s read-back if goal review is posted for discussion](#if-goal-review-is-posted-for-discussion)
+- [Secretary’s read-back if goal review is deferred](#if-goal-review-is-deferred)
+
 **Independent case-study checklist.** The roles, tasks, and dates are suggestions for discussion. Use the official minutes to confirm any Board direction. W07–W11 use case-study proposed Roadmap measures. Ask staff which measures DCG uses and where it reports results. A missing number for a proposed measure leaves the case-study question open.
 
 [Supporting evidence · DCG trends from spring 2023 to spring 2025](iowa-three-year-trends.md).
@@ -117,11 +123,11 @@ If finance is on the posted agenda, ask the superintendent for a one-page Busine
 
 ## Secretary’s read-back · Choose the version that fits
 
-**If goal review is posted for discussion**
+### If goal review is posted for discussion
 
 > “Under W01, the superintendent brings the current plans and I check the Board record so we can confirm which May 2029 targets still apply. Under W02, Teaching and Learning reports through the superintendent on what is still due from June and brings starting numbers, comparable results, proposed June 2027 checkpoints, and next checks for the confirmed targets. I’ll record which results show whether each target is on pace and what the school-plan example shows. Any evaluation weights go under W05 for confirmation. January 22 for preparation and January 25 for Board review are both proposed. Operations brings the approved starting dates and budget under W11 and the progress report under W03 for January 25, with a February 22 monthly update under W03. I’ll record the November bid window as a staff estimate and ask where families can find the current project update and what any timing change means for classes. Both dates are proposed. I’ll record what came back and leave missing evidence open. For W04, the Business Office brings the forecast and finance evidence January 25 if ready, otherwise February 22, both proposed. I’ll record any proposed goal change for a later posted action.”
 
-**If goal review is deferred**
+### If goal review is deferred
 
 > “The goal review will carry forward. For the proposed January 25 review, I’ll carry forward the owners and evidence requests below. Under W01, the superintendent and I confirm which May 2029 targets still apply. Under W02, Teaching and Learning brings proposed June 2027 checkpoints for those targets, with the starting numbers, latest comparable results, and next checks. I’ll carry W03 project progress and W11 starting dates and budget to Operations for January 25, with the next W03 update February 22, both proposed. W04 goes to January 25 if the Business Office report is ready, otherwise February 22, both proposed. I’ll confirm the agenda and dates before recording any Board direction.”
 
