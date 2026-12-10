@@ -36,6 +36,10 @@ After each public meeting record review, check the [dated AI-assisted case summa
 2. Update the current summary only where the new evidence changes what readers should know. Add a dated history entry with the prior issue, the verified district action, what it addresses, and what still needs evidence. If nothing material changed, record the check in the monthly review.
 3. Update the summary’s checked date and page metadata when publishing a new review. Keep earlier journal entries and history visible. Leave the approved goals and live tracker as recorded.
 
+## Keep the official agenda index current
+
+When checking Simbli, review both the Board Meeting and Sub Committee Meeting selectors and the Upcoming list. Match by meeting ID so same-day sessions stay separate. Add or update the official link in the [portal’s Simbli agenda index](../docs/board-portal/simbli-agendas.html), including cancelled entries when Simbli labels them. Link an existing saved agenda when available. Confirm minutes before adding a minutes link or reporting a decision.
+
 ## Intake checklist for a workshop or meeting
 
 - [ ] Write down the meeting date, meeting type, official agenda or packet link, and date you checked it.
