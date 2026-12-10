@@ -1,5 +1,7 @@
 # December 2026 · Agenda questions
 
+**Start with the [December workshop brief](workshop-brief.md).** The official agenda and packet are pending.
+
 **Independent case-study checklist.** The roles, tasks, and dates are suggestions for discussion. Use the official minutes to confirm any Board direction. W07–W11 use case-study proposed Roadmap measures. Ask staff which measures DCG uses and where it reports results. A missing number for a proposed measure leaves the case-study question open.
 
 [December goal-setting audit and proposed discussion page](goal-setting-usability-audit.md).
