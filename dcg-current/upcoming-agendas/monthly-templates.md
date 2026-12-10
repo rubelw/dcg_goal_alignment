@@ -10,6 +10,8 @@ Reserve a spot each month for the **high school addition and renovation progress
 
 **For agenda planning, keep the report on each month through the anticipated project end and carry it forward until staff report closeout.** Ask Operations, through the superintendent, for planned and actual milestones, spending against the approved budget, schedule or cost changes, and effects on classes. Show the expected end date and its source when verified. If the date or a report is missing, record what is due and keep the next monthly check on the draft. Confirm placement from the posted agenda. Use a separate action item when the Board needs to make a decision.
 
+For bond-funded work, ask the Business Office to tie site spending and unpaid commitments to the capital fund. The [bond oversight guide](../bond-oversight.md#starting-numbers-for-monthly-spending-checks) gives the audited June 30 starting numbers and shows what evidence is still due.
+
 ## July
 
 | Agenda item | Goal, follow-up or calendar source | Type | Presenter and evidence | What to record next |

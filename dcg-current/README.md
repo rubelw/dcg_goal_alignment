@@ -26,6 +26,8 @@ The Board approved all three superintendent goals on November 23, 2026. See the 
 
 ### SU-02 · Advance the high school addition and renovation
 
+[Bond oversight and public source records](bond-oversight.md) · Follow the voter authorization, bond issues, project spending, and reporting evidence.
+
 | Question | Answer from the reviewed records |
 | --- | --- |
 | **What did the Board approve?** | Lead Phase I through design, bidding, and the start of construction by the end of the school year. Give the Board monthly updates on milestones, spending, and needed changes. [Approved wording, page 2](../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/2026-2027%20Superintendent%20Goal%20Areas%20-%20Dr.%20Scott%20Blum%20%282%29%20%281%29_632711l3gopba1re3sblvzndz4z2gl.pdf#page=2) · [November 23 approval vote](https://rubelw.github.io/dcg_goal_alignment/board-portal/2026-11-23.html#superintendent-goal-vote). |
