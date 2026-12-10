@@ -16,6 +16,8 @@ Set goals for the next few years. Pick what to check this year. Write down who w
 
 ## Follow DCG
 
+[Open the DCG case study and dated AI analysis](https://rubelw.github.io/dcg_goal_alignment/dcg-case-study/).
+
 [See current DCG goals and progress](dcg-current/README.md) to find what the Board approved and what comes next. [Find the original packets and minutes](sources/README.md) · [See proposed agendas](dcg-current/upcoming-agendas/README.md) · [Check open follow-ups](dcg-current/open-follow-ups.md).
 
 ## Start with AI or Codex

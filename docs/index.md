@@ -2,7 +2,7 @@
 title: K–12 School District Goal Alignment | School Board Playbook
 description: Set and track K–12 district goals with editable Board forms, optional AI prompts, and a Dallas Center–Grimes, Iowa, case study.
 permalink: /
-last_modified: 2026-12-08
+last_modified: 2026-12-10
 ---
 {% assign examples = 'https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/examples/goal-tracker/README.md' %}
 
@@ -53,6 +53,7 @@ last_modified: 2026-12-08
   <h2 id="follow-dcg">Dallas Center–Grimes goal-alignment case study</h2>
   <p>This case study is part of the K–12 School Board Goal-Setting Playbook, an independent project with no affiliation with Dallas Center–Grimes Community School District. Find the source files and templates in the <a href="https://github.com/rubelw/dcg_goal_alignment">DCG Goal Alignment GitHub repository</a>.</p>
   <p>See what the Dallas Center–Grimes Board approved, what staff reported, and what still needs evidence.</p>
+  <p><a href="{{ '/dcg-case-study/' | relative_url }}">Read the DCG case study and dated AI analysis</a>. See suggested improvements and which district actions the records verify.</p>
   <p><a href="{{ '/dcg-map/' | relative_url }}">Explore the DCG goal-alignment map</a>. Follow decisions, evidence, and who reports next.</p>
   <p><a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/README.md">Current goals and progress</a> · <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/public-evidence.md">Packets and minutes</a> · <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md">Open follow-ups</a></p>
 </section>

@@ -28,6 +28,14 @@ Use this independent journal to compare what the case study suggested with what 
 
 At each meeting update, check whether any journal entry needs new evidence or a note about a changed proposal. Link existing follow-up IDs for owners, dates, and status in [Open follow-ups](open-follow-ups.md).
 
+## Refresh the case-study summary
+
+After each public meeting record review, check the [dated AI-assisted case summary](https://rubelw.github.io/dcg_goal_alignment/dcg-case-study/) for new evidence. The monthly review and proposal-to-practice journal hold the detailed record.
+
+1. Match new evidence to an existing suggestion and its follow-up ID. Check whether the district discussed it, approved a response, carried out work, or reported a result. Link the date and meeting item or page. Record each step at the level the source supports.
+2. Update the current summary only where the new evidence changes what readers should know. Add a dated history entry with the prior issue, the verified district action, what it addresses, and what still needs evidence. If nothing material changed, record the check in the monthly review.
+3. Update the summary’s checked date and page metadata when publishing a new review. Keep earlier journal entries and history visible. Leave the approved goals and live tracker as recorded.
+
 ## Intake checklist for a workshop or meeting
 
 - [ ] Write down the meeting date, meeting type, official agenda or packet link, and date you checked it.
@@ -71,7 +79,9 @@ open. Save both passes in one YYYY-MM-DD-record-check.md in the matching month.
 Suggest changes there. Leave approved goals, live tracker statuses, and original
 source files intact. Complete the meeting update checklist above and include
 which portal, catalog, goal, and workshop references were checked. If records
-address a journal proposal, add a dated update to that entry.
+address a journal proposal, add a dated update to that entry. Check the
+case-study summary for verified changes and add a dated history entry
+when the evidence changes a finding.
 ```
 
 ## Copy one row for each item

@@ -1,5 +1,7 @@
 # Current DCG goals and progress
 
+[Read the DCG case study and dated AI analysis](https://rubelw.github.io/dcg_goal_alignment/dcg-case-study/) to see suggested improvements and documented district actions.
+
 [Start with the district goals](district-goals.md) to see the approved Roadmap, the four May 2029 targets, and the evidence still needed.
 
 [Add this month’s public Board records and check the goals](monthly-record-review.md) · [Proposed policy watch and goal review](legislative-watch.md).
