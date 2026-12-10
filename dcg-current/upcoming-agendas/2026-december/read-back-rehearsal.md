@@ -93,3 +93,15 @@ Every row below uses **January 22 staff preparation and January 25 Board review,
 | W11 | Operations · Approved design, bid, and construction start dates and budget, with source dates. | January |
 
 [Central tracker](../../open-follow-ups.md). The brief now spells out the unit-check request and the starting-number evidence. Its January 22 preparation line applies to W01–W03 and W05–W11. Approved goals and live statuses stay as recorded.
+
+## Three handoffs using saved records only
+
+**Solo practice · December 10, 2026.** Assume staff bring no new documents or results. The official December agenda remains pending. Use the [question-to-decision crosswalk](goal-setting-evaluation-crosswalk.md#question-to-decision-crosswalk) for the source records. If the topic is discussed, read back the saved evidence and what is still due. If it is deferred, carry forward the same requests without logging a new staff report or Board action.
+
+| Handoff | What the secretary can read back in the practice discussion | What staff should bring back |
+| --- | --- | --- |
+| [W05 · Evaluation](../../open-follow-ups.md#w05) | “The November minutes record that Human Resources presented an evaluation form and Stronge crosswalk. The vote approved the superintendent goals. The agreed form version, written criteria, and feedback dates still need confirmation.” | The Board president and superintendent confirm the agreed form and criteria, what result or milestone informs each goal review, and when feedback is due. The secretary records public report dates. Individual evaluation materials stay in the district’s process. |
+| [W01 · Plans](../../open-follow-ups.md#w01) and [W02 · Results](../../open-follow-ups.md#w02) | “The July minutes record plan reports. The September readiness attachment says FINAL. We still need to confirm which version is in use and whether the Board acted on it. The saved reports describe work underway. The comparable school result is still due.” | The superintendent brings the dated plan in use and what changed. The secretary checks for matching Board action. Teaching and Learning brings one school example with the starting number, latest comparable result, who counted, what staff changed, and the next check. |
+| [W03 · Progress](../../open-follow-ups.md#w03) and [W11 · Starting schedule and budget](../../open-follow-ups.md#w11) | “Operations reported a late-January or early-February bid estimate. We still need the approved starting schedule and budget, actual dates and spending, and the link families can use.” | Operations brings the dated approval record, the public update link if available, and the progress report showing approved, estimated, and actual dates, spending, and effects on classes. |
+
+Staff preparation is **January 22**, and Board review is **January 25**, both proposed. W03 has a proposed monthly update on **February 22**. [W04](../../open-follow-ups.md#w04) remains **January 25 if ready, otherwise February 22**, both proposed. All five practice follow-ups above stay open with the same owners in either read-back.
