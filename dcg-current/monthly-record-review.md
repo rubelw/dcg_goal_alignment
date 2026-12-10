@@ -28,6 +28,8 @@ Use this independent journal to compare what the case study suggested with what 
 
 At each meeting update, check whether any journal entry needs new evidence or a note about a changed proposal. Link existing follow-up IDs for owners, dates, and status in [Open follow-ups](open-follow-ups.md).
 
+When two public records give different figures, open a dated evidence check. Link the calculation, say what remains open, and name the record that would settle it. Keep any related tracker item’s original question and status. Add the district’s public response or correction to the same entry when it arrives. [Example · Older bond balance](upcoming-agendas/2026-december/2026-12-10-bond-balance-evidence-check.md).
+
 ## Refresh the case-study summary
 
 After each public meeting record review, check the [dated AI-assisted case summary](https://rubelw.github.io/dcg_goal_alignment/dcg-case-study/) for new evidence. The monthly review and proposal-to-practice journal hold the detailed record.

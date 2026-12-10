@@ -54,6 +54,10 @@ Operations reported planning how students and staff could move safely around the
 
 [District construction updates](https://dcgschools.com/construction-updates-at-dallas-center-grimes/)
 
+## Open records question · $80,000 difference in older bond balances
+
+Iowa’s debt register shows $80,000 more in bond principal than DCG’s audit totals in FY25 and FY26. The March 2020 bond schedule points to FY25 as the year to check. The actual payment and the reason for the difference remain unverified. The Business Office could compare the paying agent’s record with the district ledger and both public figures. A district response is unverified. [Evidence check and what would close it](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-december/2026-12-10-bond-balance-evidence-check.md) · [Bond sources and calculation](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/bond-oversight.md#where-the-80000-difference-remains).
+
 ## Review history
 
 - **December 10, 2026 · First AI-assisted summary.** Recorded prior district actions above as starting evidence. The records reviewed do not yet show a district response to the proposed December school-plan and budget exercise.
