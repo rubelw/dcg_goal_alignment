@@ -10,12 +10,12 @@ These are the actions supported by the matched records. A zero means no verified
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | May | 13 | 8 | 0 | 0 | 5 | 0 | May 18 consent item 9(b). |
 | June | — | — | — | — | — | — | June 22 consent item 7(b) approved. The personnel list was not located. |
-| July | 3 | 0 | 0 | 0 | 1 | 0 | July 1 consent item V(i). July 16 consent item 8(b) approved. The archive's July 20 list has 12 new contracts and four resignations, held apart until the exact list approved July 16 can be confirmed. |
+| July | 15 | 4 | 0 | 0 | 1 | 0 | July 1 consent item V(i) and July 16 consent item 8(b). The July 16 counts use the user-confirmed list dated July 20. |
 | August | 15 | 7 | 0 | 0 | 2 | 2 | August 12 consent item VI(i) and August 24 item 7(b). One new contract row lists a pending background check. |
 | September | 4 | 3 | 0 | 0 | 1 | 1 | September 28 consent item 8(b). |
 | October | 10 | 3 | 1 | 0 | 5 | 0 | October 26 consent item 7(b) and separate retirement item 12(q). Incentive votes were program approvals. |
 | November | 4 | 9 | 2 | 1 | 5 | 3 | November 23 consent item 10(b) and separate items 13(c), (d), (o), and (q). The combined resignation and retirement in 13(d) counts once as retirement. |
-| **Supported totals** | **49** | **30** | **3** | **1** | **19** | **6** | **108 actions or rows.** June and the July 16 list remain outside these totals. |
+| **Review totals** | **61** | **34** | **3** | **1** | **19** | **6** | **124 actions or rows.** June remains uncounted. July includes 16 rows from the user-confirmed list. |
 
 The October retirement was listed for January 2027. The two November retirements were listed for the close of 2026–27. The public November termination and separate resignation motions leave effective dates unverified. The July 16 secretary and treasurer oath records a governance appointment separately from the staffing list.
 
@@ -28,7 +28,7 @@ Saved personnel summaries are in the local archive under `sources/dcg/board_meet
 | May 18 | Personnel Summary – May 2026, attachment 571655 | [May 18 portal](../docs/board-portal/2026-05-18.html) |
 | June 22 | Itemized personnel summary missing from the saved packet and matching archive folder. | [June 22 portal](../docs/board-portal/2026-06-22.html) |
 | July 1 | Personnel Summary – July 1 2026, attachment 590839 | [July 1 portal](../docs/board-portal/2026-07-01.html) |
-| July 16 | Personnel Summary – July 20 2026, attachment 595018. Both the file and document say July 20. | [July 16 portal](../docs/board-portal/2026-07-16.html) |
+| July 16 | Personnel Summary – July 20 2026, attachment 595018. The user supplied this PDF for July 16. Its checksum matches the existing copy in that meeting folder. The PDF is dated July 20. The minutes verify consent approval but do not identify the exact attachment version. | [July 16 portal](../docs/board-portal/2026-07-16.html) |
 | August 12 | Personnel Summary – Aug 12 2026, attachment 602296 | [August 12 portal](../docs/board-portal/2026-08-12.html) |
 | August 24 | Personnel Summary – Aug 24 2026, attachment 605830 | [August 24 portal](../docs/board-portal/2026-08-24.html) |
 | September 28 | Personnel Summary – Sept 28 2026, attachment 615507 | [September 28 portal](../docs/board-portal/2026-09-28.html) |
