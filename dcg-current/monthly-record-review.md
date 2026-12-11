@@ -58,6 +58,20 @@ Use the [May–November budget and spending review](2026-05-to-11-budget-spendin
 
 Use the [May–November school-plan progress review](2026-05-to-11-school-plan-progress.md) to match each target to its starting number and latest comparable result. Record the plan version, measure, report date, and who counted. Keep implementation updates and partial results visible while leaving unsupported results open.
 
+## Refresh the three monthly evidence tables
+
+For every new or revised packet, check [enrollment](2026-05-to-11-enrollment-review.md), [budget and spending](2026-05-to-11-budget-spending-review.md), and [school-plan progress](2026-05-to-11-school-plan-progress.md). In the dated meeting review, record which rows changed and link each to its saved report, date and page. Reuse a matching row when minutes or a revised attachment arrives. If a source is missing, blocked, or measures something different, carry the gap forward. Keep staff reports separate from Board votes. Keep approved goals and the live tracker unchanged.
+
+### Saved November refresh test
+
+Replayed the November 23 packet (Simbli meeting 33620) in scratch copies of the three tables. Checked the figures against the saved PDFs and used the existing November rows as expected results. The first pass restored four rows. The second pass checked the minutes separately, and rerunning with both sources produced identical table bytes. The test used saved records only.
+
+| Table | Packet evidence and retained gap |
+| --- | --- |
+| Enrollment | November headcount **3,483** and estimated open enrollment **388.4 in, 240.5 out, net 147.9**. The certified figures and the unresolved October 1 reporting difference stay separate. See November staffing report PDF p. 1 and open-enrollment totals PDF p. 2 in the enrollment review. |
+| Budget and spending | November 20 comparison shows **\$21,246,470.84** spent against the **\$147,612,483** published amount, PDF p. 1. Minutes PDF p. 5 verifies the vote on October financial statements. That vote is separate from the November spending snapshot and from any budget amendment. |
+| School-plan progress | November Middle School and Oak View reports (PDF p. 1 each) support **98%** identifying a trusted adult and **83%** participating in an activity, respectively. Keep denominator and follow-up evidence gaps. The superintendent goals vote in minutes PDF p. 5 is separate from building-plan adoption. |
+
 ## Proposal-to-practice journal
 
 Use this independent journal to compare what the case study suggested with what DCG did and what the evidence teaches us. Start with the [December school-plan and budget entry](upcoming-agendas/2026-december/2026-12-09-proposal-to-practice.md). Link each dated entry from the matching row in the [monthly log](2026-27-monthly-log.md).
@@ -196,6 +210,8 @@ identify it and say what you could verify directly. Leave unsupported actions
 pending. Keep the earlier packet findings visible.
 For public personnel actions, use the workforce check above in both passes.
 Update the same actions and report aggregate counts, missing lists, and dates.
+Check all three monthly evidence tables in both passes. Update only matching
+rows supported by the source and carry unresolved gaps forward.
 
 Compare like measures using original counts or unrounded rates. Show who was
 eligible, who had a valid score, and what is missing when available. If the
