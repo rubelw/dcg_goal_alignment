@@ -46,6 +46,10 @@ November 23, 2026 regular meeting, Simbli ID 33620. The test covers the three se
 | Add minutes | Two approved retirements in items 13(c) and 13(d), both listed for the close of 2026–27. One approved resignation in item 13(q), with the effective date unverified in the public motion. Item 13(d) describes both resignation and retirement and counts once as retirement. Whether the departures took effect remains unverified. [Minutes, PDF p. 4](../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/minutes_and_transcripts/DCG-2026-11-23-Simbli-minutes.pdf#page=4) · [Minutes, PDF p. 6](../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/minutes_and_transcripts/DCG-2026-11-23-Simbli-minutes.pdf#page=6) |
 | Rerun with both records | Three matched actions, zero duplicates. Retention remains unverified because the starting and retained staff counts are missing. |
 
+## Check enrollment evidence
+
+Use the [May–November enrollment review](2026-05-to-11-enrollment-review.md) to compare monthly staffing headcounts, open-enrollment estimates, and certified figures. Record a forecast with its own date and assumptions. Flag changes in the count definition and leave missing months blank.
+
 ## Proposal-to-practice journal
 
 Use this independent journal to compare what the case study suggested with what DCG did and what the evidence teaches us. Start with the [December school-plan and budget entry](upcoming-agendas/2026-december/2026-12-09-proposal-to-practice.md). Link each dated entry from the matching row in the [monthly log](2026-27-monthly-log.md).
