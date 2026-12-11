@@ -28,7 +28,7 @@ Saved personnel summaries are in the local archive under `sources/dcg/board_meet
 | May 18 | Personnel Summary – May 2026, attachment 571655 | [May 18 portal](../docs/board-portal/2026-05-18.html) |
 | June 22 | Itemized personnel summary missing from the saved packet and matching archive folder. | [June 22 portal](../docs/board-portal/2026-06-22.html) |
 | July 1 | Personnel Summary – July 1 2026, attachment 590839 | [July 1 portal](../docs/board-portal/2026-07-01.html) |
-| July 16 | Personnel Summary – July 20 2026, attachment 595018. The user supplied this PDF for July 16. Its checksum matches the existing copy in that meeting folder. The PDF is dated July 20. The minutes verify consent approval but do not identify the exact attachment version. | [July 16 portal](../docs/board-portal/2026-07-16.html) |
+| July 16 | **Board meeting date: July 16, 2026. PDF date: July 20, 2026.** The supplied personnel summary (attachment 595018) matches the archive copy for the July 16 meeting. The July 16 minutes verify consent approval but do not identify the exact attachment version. | [July 16 portal](../docs/board-portal/2026-07-16.html) |
 | August 12 | Personnel Summary – Aug 12 2026, attachment 602296 | [August 12 portal](../docs/board-portal/2026-08-12.html) |
 | August 24 | Personnel Summary – Aug 24 2026, attachment 605830 | [August 24 portal](../docs/board-portal/2026-08-24.html) |
 | September 28 | Personnel Summary – Sept 28 2026, attachment 615507 | [September 28 portal](../docs/board-portal/2026-09-28.html) |
