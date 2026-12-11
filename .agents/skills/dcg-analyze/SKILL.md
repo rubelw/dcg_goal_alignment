@@ -31,6 +31,15 @@ In the same dated review, match agenda, packet, and minutes by meeting ID and it
 
 Publish aggregate counts with source pages and scope. Leave names and confidential details out of the summary. Leave retention unverified unless comparable starting and retained counts exist for the same group and dates. See the [saved workforce replay](../../../dcg-current/monthly-record-review.md#saved-packet-test--personnel-actions).
 
+## Refresh enrollment, budget, and school-plan tables
+
+After each new or revised packet or delayed set of minutes, use the [monthly guide](../../../dcg-current/monthly-record-review.md#refresh-the-three-monthly-evidence-tables) to check all three evidence series and update only the rows the records support.
+
+- **Enrollment.** Use meeting ID and count date, measure, and school year. Keep staffing headcounts, open-enrollment estimates, certified figures, and projections separate. Record count-date or definition conflicts and keep missing observations blank.
+- **Budget.** Use meeting ID, report date, fiscal year, and reporting basis. Separate adopted budgets and amendments from staff projections, monthly statements, and actuals. Cite the item and vote to verify adoption or amendment. Keep fund and districtwide figures separate.
+- **School plans.** Match school, plan version, target, measure, and reporting period. Keep the starting number and latest comparable result, and label partial evidence and changes in measures. A progress report or a superintendent goal vote does not establish adoption of a building plan.
+- **Update once.** Reuse the existing series and dated meeting review. Extend the current series or use its linked successor when needed. Revise the matching row with provenance, carry unresolved gaps forward, and retain earlier evidence if a report is corrected or superseded. Add a row only for a new observation or target as appropriate. A rerun with identical sources adds no rows or links. Keep approved goals and the live tracker unchanged.
+
 ## Update the smallest set of documents
 
 - In a new-record review, update the same dated meeting review for agenda, packet, minutes, and later evidence. Keep earlier findings visible and use a stable key such as meeting ID and agenda item. In a full audit, reuse or create one dated crosswalk for the scoped comparison.
