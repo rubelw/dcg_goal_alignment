@@ -50,6 +50,10 @@ November 23, 2026 regular meeting, Simbli ID 33620. The test covers the three se
 
 Use the [May–November enrollment review](2026-05-to-11-enrollment-review.md) to compare monthly staffing headcounts, open-enrollment estimates, and certified figures. Record a forecast with its own date and assumptions. Flag changes in the count definition and leave missing months blank.
 
+## Check budget and spending evidence
+
+Use the [May–November budget and spending review](2026-05-to-11-budget-spending-review.md) to link budget adoption and amendment votes to dated spending reports. Compare the same fiscal year, funds, and spending basis. Record missing reports and explain any mismatch between a file name and the date printed inside.
+
 ## Proposal-to-practice journal
 
 Use this independent journal to compare what the case study suggested with what DCG did and what the evidence teaches us. Start with the [December school-plan and budget entry](upcoming-agendas/2026-december/2026-12-09-proposal-to-practice.md). Link each dated entry from the matching row in the [monthly log](2026-27-monthly-log.md).
