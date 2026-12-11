@@ -31,6 +31,7 @@ def build(out):
     docs.extend([simbli_skill / "SKILL.md", simbli_skill / "references/november-replay.md"])
     analyze_skill = ROOT / ".agents/skills/dcg-analyze"
     docs.extend([analyze_skill / "SKILL.md", analyze_skill / "references/november-replay.md"])
+    docs.append(ROOT / ".agents/skills/dcg-board-questions/SKILL.md")
     diagram_files = sorted((ROOT / "analysis/guides/diagrams").glob("*.svg"))
     assistant = ROOT / "scripts/goal_assistant.py"
     media = ROOT / "analysis/examples/media"
@@ -60,7 +61,8 @@ def build(out):
     tracker = [tracker_dir / "index.html", tracker_dir / "tracker.js"]
     assets = [ROOT / "reference/iowa-standards-for-school-leaders.pdf", ROOT / "sources/dcg/board_meetings/public_packets/2026-05-18/regular meeting/Regular Meeting agenda 20260518.pdf", *diagram_files, assistant, ROOT / "scripts/update_follow_up_views.py", *simulation_files, *curriculum_maps, *tracker]
     assets.extend(sorted((ROOT / "sources/iowa-law").glob("*.pdf")))
-    assets.extend([simbli_skill / "scripts/local_records.py", ROOT / "scripts/review_simbli_sync.py"])
+    assets.extend([simbli_skill / "scripts/local_records.py", simbli_skill / "scripts/transcribe_local.py",
+                   ROOT / "scripts/review_simbli_sync.py"])
     november_packet = ROOT / "sources/dcg/board_meetings/public_packets/2026-11-23/regular meeting"
     example_records = {
         november_packet / "Regular Meeting - 11-23-2026 - Agenda.pdf",

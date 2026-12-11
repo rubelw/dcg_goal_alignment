@@ -9,6 +9,8 @@ last_modified: 2026-12-10
 
 [What the Board approved and who reports next](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/README.md#public-goal-register) · [Meeting agendas, packets, and minutes]({{ '/board-portal/' | relative_url }}) · [Explore the case-study map]({{ '/dcg-map/' | relative_url }})
 
+[Board questions and responses]({{ '/dcg-case-study/board-questions/' | relative_url }})
+
 [High school addition and renovation · Project update for families](#high-school-addition-and-renovation)
 
 ## What the records show now
