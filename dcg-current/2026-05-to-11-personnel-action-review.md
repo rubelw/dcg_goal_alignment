@@ -19,6 +19,10 @@ These are the actions supported by the matched records. A zero means no verified
 
 The October retirement was listed for January 2027. The two November retirements were listed for the close of 2026–27. The public November termination and separate resignation motions leave effective dates unverified. The July 16 secretary and treasurer oath records a governance appointment separately from the staffing list.
 
+## December 14 agenda · Proposed personnel actions
+
+Item 7(b) lists four new contracts, five resignations, and one change or transfer in the December personnel summary, attachment 638088. Items 7(f) and 11(m) separately list two driver supplemental pay agreements and one retirement. Check the December minutes before counting approvals. The 135 May–November actions and retention status stay as reported. [December 14 record check](agenda-history/2026-december/2026-12-14-record-check.md).
+
 ## Where to check the counts
 
 Saved personnel summaries are in the local archive under `sources/dcg/board_meetings/archive/DCG-SchoolBoard` in the listed meeting folders. The archive stays local. The portal links below lead to the saved minutes and official agenda views without republishing the individual personnel lists.

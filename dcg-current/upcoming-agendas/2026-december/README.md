@@ -1,6 +1,6 @@
 # December 2026 · Agenda questions
 
-**Start with the [December workshop brief](workshop-brief.md).** The official agenda and packet are pending.
+**Start with the [December workshop brief](workshop-brief.md).** The official regular-meeting agenda is posted. Supporting documents are available in the record check. December minutes are pending.
 
 **Independent case-study checklist.** The roles, tasks, and dates are suggestions for discussion. Use the official minutes to confirm any Board direction. W07–W11 use case-study proposed Roadmap measures. Ask staff which measures DCG uses and where it reports results. A missing number for a proposed measure leaves the case-study question open.
 
@@ -36,9 +36,9 @@ Confirm the date, meeting type, and item against the posted agenda.
 
 ## Audit findings and source links
 
-**December 8 Simbli check.** The official Upcoming tab showed no meetings. The December 14 agenda and packet remain pending. [Official Simbli listing](https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031143).
+**December 11 Simbli check.** The [official December 14 agenda](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=34087) lists a regular meeting at 5:30 p.m. See the [posted items and goal links](../../agenda-history/2026-december/2026-12-14-record-check.md). The record check cites the downloaded packet reports. December minutes are pending.
 
-The December 5 precheck did not locate the December 14 packet or minutes. Meeting evidence is still pending in this review. [December 5 precheck](../../../analysis/research/dcg-december-2026-proposed-workshop-packet.md#combined-checklist-for-both-scorecards)
+The December 5 precheck did not locate the December 14 packet or minutes. The December 11 record check supplies the agenda and packet evidence. December minutes are pending. [December 5 precheck](../../../analysis/research/dcg-december-2026-proposed-workshop-packet.md#combined-checklist-for-both-scorecards)
 
 | Open item | What the reviewed records show | Source |
 | --- | --- | --- |

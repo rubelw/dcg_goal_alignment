@@ -48,9 +48,9 @@ The Board approved all three superintendent goals on November 23, 2026. See the 
 
 Use [District goals](district-goals.md) and [Goals and progress](goals-and-progress.md) for the approved wording and decisions. For prior years, open the [2024–25 and 2025–26 goal history and votes](district-goals.md#goal-history). Use the [monthly log](2026-27-monthly-log.md) for reports and Board actions. Use [Open follow-ups](open-follow-ups.md) for assignments, dates, and proof that work is done. Find dated records in the [public source catalog](public-evidence.md#source-catalog).
 
-## Prepare for the proposed December 14 workshop
+## Prepare for the December 14 regular meeting
 
-The December 5 review did not find a public packet or minutes for December 14. Use these pages to prepare questions and see what still needs evidence.
+The [December 14 agenda is posted](../docs/board-portal/2026-12-14.html). Use the [dated record check](agenda-history/2026-december/2026-12-14-record-check.md) for the items linked to all three goals. The packet review includes a high school site-plan application, enrollment and finance figures, and a Portrait of a Graduate schedule. December minutes are pending.
 
 | What do you need? | Open this |
 | --- | --- |

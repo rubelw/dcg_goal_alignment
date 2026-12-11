@@ -1,4 +1,4 @@
-# DCG school-plan progress, May–November 2026
+# DCG school-plan progress, May–December 2026
 
 Independent case-study review dated December 11, 2026. This review uses the annual district and building goals in the July 16 draft and the three readiness targets in the September attachment. A dash means the reviewed packets lack a matching starting number or result. A reported interim check shows progress evidence at that date. A goal is judged against its stated time period and measure.
 
@@ -13,6 +13,7 @@ Independent case-study review dated December 11, 2026. This review uses the annu
 | September 28 | North Ridge reported fall screening results. The readiness attachment is labeled FINAL, and the meeting records a SchooLinks update. A separate adoption vote remains unverified. [September 28 readiness attachment, PDF p. 1](../sources/dcg/board_meetings/public_packets/2026-09-28/regular%20meeting/FINAL%2026-27%20DCG%20School%20Postsecondary%20Readiness%20Goals_615430l3gopba1re3sblvzndz4z2gl.pdf#page=1) · [September 28 meeting](../docs/board-portal/2026-09-28.html). |
 | October 26 | The workshop covered instructional work, teacher teams, and career pathways. The regular meeting covered work-based learning and credentials. [Workshop minutes, PDF p. 1 via portal](../docs/board-portal/2026-10-26-workshop.html) · [October 26 regular meeting](../docs/board-portal/2026-10-26.html). |
 | November 23 | Staff reported on assessments and school work. The Board approved the superintendent goals separately. [November 23 agenda, PDF p. 4](../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Regular%20Meeting%20-%2011-23-2026%20-%20Agenda.pdf#page=4) · [November 23 meeting](../docs/board-portal/2026-11-23.html). |
+| December 14 | The Portrait of a Graduate schedule and proposed at-risk handbook outline activities and program measures. The packet supplies no comparable new result for the school-plan targets. December minutes are pending. [Portrait schedule, PDF p. 1](../sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/FINAL%20DCG%20POG%20Schedule_638087l3gopba1re3sblvzndz4z2gl.pdf#page=1) · [At-Risk Handbook, pp. 5, 9](../sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/2026-2027%20DCG%20At%20Risk%20Handbook_637729l3gopba1re3sblvzndz4z2gl.pdf#page=5). |
 
 ## Annual goal and progress table
 
