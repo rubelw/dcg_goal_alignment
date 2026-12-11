@@ -49,6 +49,8 @@ Ask the secretary to read back the evidence request, owner, and proposed return 
 
 ### Proposed priorities for discussion
 
+The 2026 oversight review puts three needs first. Staff should bring comparable upper-grade learning results tied to the school plans, evidence that student support is reaching students and meeting required steps, and budget options that show which services could change as enrollment shifts. [2026 oversight review](../../2026-12-11-oversight-priorities-review.md).
+
 | Focus | Why it belongs in the review | What staff could bring next |
 | --- | --- | --- |
 | **Upper-grade math and English language arts · SU-01** | Grade 11 math fell from 80.08% in spring 2023 to 71.95% in spring 2025. Grade 11 English language arts fell 9.85 percentage points from 2024 to 2025. These rates describe different groups in the same grade. | Teaching and Learning and the Data lead bring grade and group results, who was counted, and skills that need more support. Use verified Iowa LEAD results as a separate starting point when available. Propose a June 2027 checkpoint and the next comparable check. [W02](../../open-follow-ups.md#w02) |
