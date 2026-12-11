@@ -36,6 +36,8 @@ Report aggregate counts by action and broad staff group when the records support
 
 ### Saved packet test · Personnel actions
 
+For the wider review, see [May–November 2026 public personnel actions](2026-05-to-11-personnel-action-review.md). It uses the local archive and adds the November consent list and separate termination vote to the three-action replay below.
+
 November 23, 2026 regular meeting, Simbli ID 33620. The test covers the three separately listed departure actions. The consent minutes show approval of the agreement, but the saved packet lacks the itemized personnel summary needed to count those actions. District-wide totals for the meeting are therefore incomplete. [Agenda, PDF p. 2](../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Regular%20Meeting%20-%2011-23-2026%20-%20Agenda.pdf#page=2) · [Minutes, PDF p. 2](../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/minutes_and_transcripts/DCG-2026-11-23-Simbli-minutes.pdf#page=2).
 
 | Pass | Result |
