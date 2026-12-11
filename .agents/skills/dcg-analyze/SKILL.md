@@ -25,6 +25,12 @@ Use the [monthly record review guide](../../../dcg-current/monthly-record-review
 - Check related policies, regulations, and forms for changed duties, deadlines, conflicting wording, references, and missing steps. Cite each difference or gap and the evidence needed to settle it. Mark comparisons incomplete when either version or a related record is missing.
 - Keep drafts proposed and distinguish the packet label from the recorded motion. Verify final adoption and the applicable version from the public decision record. Preserve adopted policy files and the live tracker during the analysis. See the [saved packet test](../../../dcg-current/monthly-record-review.md#saved-packet-test--employee-leave).
 
+## Review public personnel actions
+
+In the same dated review, match agenda, packet, and minutes by meeting ID and item. Within an item, match individual public actions against the exact list approved. Count each action once across copies, revisions and later minutes. Flag uncertain matches and missing lists. Separate hires, resignations, retirements, terminations, transfers, other contract changes and unclear actions. Count a resignation described as retirement once as retirement. Distinguish proposed, approved, deferred, and rescinded actions. Keep the vote date, effective date, and verification that the action took effect separate.
+
+Publish aggregate counts with source pages and scope. Leave names and confidential details out of the summary. Leave retention unverified unless comparable starting and retained counts exist for the same group and dates. See the [saved workforce replay](../../../dcg-current/monthly-record-review.md#saved-packet-test--personnel-actions).
+
 ## Update the smallest set of documents
 
 - In a new-record review, update the same dated meeting review for agenda, packet, minutes, and later evidence. Keep earlier findings visible and use a stable key such as meeting ID and agenda item. In a full audit, reuse or create one dated crosswalk for the scoped comparison.

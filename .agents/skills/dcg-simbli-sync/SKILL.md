@@ -19,6 +19,10 @@ Check the district’s [public Simbli listing](https://simbli.eboardsolutions.co
 
 Save cleared public copies in the existing dated folder under `sources/dcg/board_meetings/public_packets/`. Preserve original filenames. Reuse existing `committee_meeting` and `teacher_quality_meeting` folders. For new text captures, name the file `Simbli-MID-agenda.md` or `Simbli-MID-minutes.md`, with the official URL and check date. Distinguish an original minutes PDF, a Minutes tab that shows only an outline, and an absent or inaccessible Minutes tab. Preserve the official cancelled label. File new minutes in `minutes_and_transcripts/` for the meeting they record, even if released later. Link matching copies already saved elsewhere. Record official URLs, checked dates, saved paths, attachment IDs where available, and which files were reused. Keep sensitive records out of the public case study.
 
+## Find public personnel actions
+
+Check the agenda, consent items, public personnel summary and other attachments, and minutes for hires, departures, and contract changes. Check individual public motions outside consent too. Record meeting ID, item, source version, page and link in the same dated review. Flag missing lists and keep public proposals pending until the minutes arrive. Match later minutes and revised lists to the same item and action, and preserve older versions as evidence. Keep confidential personnel details out of shared records. Send the matched records to the [workforce review](../../../dcg-current/monthly-record-review.md#check-public-personnel-actions) for aggregate counts.
+
 ## Check transcripts for regular and special Board meetings
 
 Check the [transcript catalog](../../../sources/dcg/board_meetings/transcript-index.md), saved meeting folder, and local archive before opening YouTube. Reuse a matching saved transcript or caption file, and keep distinct parts when one meeting spans multiple videos.
