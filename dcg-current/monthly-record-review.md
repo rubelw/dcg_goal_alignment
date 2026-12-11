@@ -54,6 +54,10 @@ Use the [May–November enrollment review](2026-05-to-11-enrollment-review.md) t
 
 Use the [May–November budget and spending review](2026-05-to-11-budget-spending-review.md) to link budget adoption and amendment votes to dated spending reports. Compare the same fiscal year, funds, and spending basis. Record missing reports and explain any mismatch between a file name and the date printed inside.
 
+## Check school-plan progress
+
+Use the [May–November school-plan progress review](2026-05-to-11-school-plan-progress.md) to match each target to its starting number and latest comparable result. Record the plan version, measure, report date, and who counted. Keep implementation updates and partial results visible while leaving unsupported results open.
+
 ## Proposal-to-practice journal
 
 Use this independent journal to compare what the case study suggested with what DCG did and what the evidence teaches us. Start with the [December school-plan and budget entry](upcoming-agendas/2026-december/2026-12-09-proposal-to-practice.md). Link each dated entry from the matching row in the [monthly log](2026-27-monthly-log.md).
