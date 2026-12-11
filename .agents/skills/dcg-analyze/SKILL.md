@@ -19,6 +19,12 @@ Use the [monthly record review guide](../../../dcg-current/monthly-record-review
 3. Compare like measures and periods. Record the starting number, definition, who counted, latest result, and next check if supported. When tests, measures, or versions changed, show the difference and leave unsupported comparisons open. Separate a policy requirement, a practice suggestion, and evidence missing from the records reviewed.
 4. Match each finding to an approved goal or existing follow-up when applicable. Record what changed or stayed open, what evidence would settle it, who brings it, and the next proposed or confirmed date. Cite later evidence that shows what the district did, even when it took a different approach that serves the same purpose. Credit approval, implementation, and results at the level the record supports.
 
+## Review first-reading policy changes
+
+- Trigger this check when a new or revised agenda or packet lists a first reading, including a saved first-reading draft carried into a later packet. Check each listed policy, regulation, and exhibit. In the same dated review, cite the meeting item, draft version and page, and adopted version in effect at the meeting. Compare later adopted wording separately.
+- Check related policies, regulations, and forms for changed duties, deadlines, conflicting wording, references, and missing steps. Cite each difference or gap and the evidence needed to settle it. Mark comparisons incomplete when either version or a related record is missing.
+- Keep drafts proposed and distinguish the packet label from the recorded motion. Verify final adoption and the applicable version from the public decision record. Preserve adopted policy files and the live tracker during the analysis. See the [saved packet test](../../../dcg-current/monthly-record-review.md#saved-packet-test--employee-leave).
+
 ## Update the smallest set of documents
 
 - In a new-record review, update the same dated meeting review for agenda, packet, minutes, and later evidence. Keep earlier findings visible and use a stable key such as meeting ID and agenda item. In a full audit, reuse or create one dated crosswalk for the scoped comparison.

@@ -17,6 +17,17 @@ In Codex, use [`$dcg-simbli-sync`](../.agents/skills/dcg-simbli-sync/SKILL.md) t
 - [ ] Link any existing follow-up by ID. Verify its owner, proposed or confirmed date, and status against [Open follow-ups](open-follow-ups.md). Keep open requests open when the new record does not answer them. If it does answer a request, identify the row, exact evidence, and proposed update in the dated review.
 - [ ] Run the playbook checks. Open the new links and compare the summary with the motion. The automated link check verifies destinations. The reader verifies what the record says.
 
+## Check policy first readings
+
+When a packet has a first reading, check each listed policy, rule, or form. Record the meeting item, policy number, draft page, and adopted revision in effect at the meeting. Compare any later adopted version separately. Check related policies, rules, and forms for duties, deadlines, conflicting wording, references, and missing steps. Cite each finding and name the record needed to settle any gap. Keep the draft proposed unless the minutes verify final adoption. If the draft or adopted text is missing, mark the comparison incomplete.
+
+### Saved packet test · Employee leave
+
+The May 18, 2026 packet preserves a copy of Policy 409.02 labeled **Draft – 1st Reading**. The agenda puts 409.02 under **second reading**, and the minutes record approval of that reading. The attachment label and recorded action describe different stages. The vote verifies the second-reading action. It does not establish that the marked-up first-reading copy is the final text. [Draft, PDF p. 1](../sources/dcg/board_meetings/public_packets/2026-05-18/regular%20meeting/DownloadPolicyPDF%20%2821%29.pdf#page=1) · [Agenda, PDF p. 9](../sources/dcg/board_meetings/public_packets/2026-05-18/regular%20meeting/20260518%20-%20Regular%20Meeting%20agenda.pdf#page=9) · [Minutes, PDF p. 6](../sources/dcg/board_meetings/public_packets/2026-06-22/regular%20meeting/attachment%20%281%29.pdf#page=6).
+
+- **What changed.** The adopted copy dated August 12, 2026 lists physical recovery leave for teachers injured by a student’s violent disruption at work. That provision is absent from the archived adopted copy dated June 1, 2021 and was not located in the saved first-reading draft. The available copies leave open when that wording first entered the proposal. [Earlier adopted wording](../policies/snapshot/policy-409-02-employee-leaves-of-absence-a4adeeadc7.md) · [Current adopted wording](../policies/verified/manual-2026-12-04/409-02.md).
+- **What staff should check.** Policy 403.02 covers reporting an injury at work. Regulation 409.03-R(1) and Exhibit 409.03-E(2) cover family and medical leave. The reviewed records leave open how an employee requests physical recovery leave and how staff route that request when more than one rule may apply. Ask Human Resources for the current handbook steps, the request form or system, and the exact text approved at the later reading. [Injury policy](../policies/verified/manual-2026-12-04/403-02.md) · [Leave regulation](../policies/verified/manual-2026-12-04/409-03-r-1.md) · [Leave request form](../policies/verified/manual-2026-12-04/409-03-e-2.md).
+
 ## Proposal-to-practice journal
 
 Use this independent journal to compare what the case study suggested with what DCG did and what the evidence teaches us. Start with the [December school-plan and budget entry](upcoming-agendas/2026-december/2026-12-09-proposal-to-practice.md). Link each dated entry from the matching row in the [monthly log](2026-27-monthly-log.md).
@@ -48,6 +59,14 @@ When checking Simbli, review both the Board Meeting and Sub Committee Meeting se
 - [ ] List the public files you have and what is still missing. Check the meeting date on each file. A packet may include minutes from an earlier meeting.
 - [ ] Keep original file names and versions. Save cleared public copies in the matching meeting folder, or point to the copies already saved. Keep sensitive files out of uploads and drafts.
 - [ ] Find the existing dated review, goal records, and follow-up rows. Use the same dated review when more files arrive.
+
+## When Simbli needs a person to open it
+
+1. Open the public meeting in Simbli. Save the missing public file from the agenda or minutes tab. Give Codex the file, official link, meeting ID, and date you checked it. If you still cannot open it, record the access problem and keep using the last verified copy.
+2. Check the date and record type inside the file. An agenda cannot confirm a vote. Compare the file with the saved copy by SHA-256. Reuse an exact match. Keep both versions if a verified revision changes the record.
+3. If the evidence changes, review the update to the same meeting page, dated review, goal links, and case summary before publishing. If the files match and nothing material changed, report the check without publishing a new version.
+
+**November 23, 2026 practice check.** A scratch handoff used copies of the saved agenda and minutes for Simbli meeting 33620. Both copies matched the originals by SHA-256. The agenda listed the proposed action on page 8. The minutes recorded unanimous approval on page 5, item l. The agenda did not qualify as evidence of the vote. The case summary already reflected the decision, so the handoff called for no new public version. This tested intake from saved files. Live retrieval remains unverified. [November record review](agenda-history/2026-november/2026-11-23-record-check.md).
 
 ## Compare saved Simbli files before updating pages
 
@@ -137,6 +156,8 @@ Pass 1 — agenda and packet: Record posted wording and label each item
 discussion, proposed action, or unclear. Separate staff findings from proposals.
 Leave Board action pending if the decision record is missing.
 Add later packet attachments to this same review.
+For first readings, use the policy checks above. Record missing drafts,
+adopted versions, related forms, and unresolved findings in this review.
 
 Pass 2 — decision record: Open the same dated review. Add a dated update.
 Match the motion, vote, and attachment to the agenda item. Say what the Board
