@@ -32,7 +32,7 @@ Seven exchanges from item 13(l). The minutes record unanimous approval of the go
 
 ### Are the bus behavior forms handled internally?
 
-**Shaylee Vander Velden (automatic voice match)** · [Question at 19:15](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=1155s)
+**Meg Dickinson (user-confirmed)** · [Question at 19:15](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=1155s)
 
 **AI response summary.** Yes. A completed form is emailed internally for follow-up. [Response at 19:22](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=1162s)
 
@@ -40,7 +40,7 @@ Seven exchanges from item 13(l). The minutes record unanimous approval of the go
 
 ### Have the behavior forms reduced behavior problems?
 
-**Shaylee Vander Velden (automatic voice match)** · [Question at 19:34](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=1174s)
+**Meg Dickinson (user-confirmed)** · [Question at 19:34](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=1174s)
 
 **AI response summary.** Not yet. [Response at 19:40](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=1180s)
 
@@ -288,7 +288,7 @@ Seven exchanges from item 13(l). The minutes record unanimous approval of the go
 
 ### Does the strategic plan call for rubrics and evaluations for all administrators by 2027–28?
 
-**Nancy Curtis Baker (automatic voice match)** · [Question at 1:14:44](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=4484s)
+**Nancy Curtis Baker (user-confirmed)** · [Question at 1:14:44](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=4484s)
 
 **AI response summary.** The initial reply said administrators already have evaluations. [Response at 1:14:53](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=4493s)
 
@@ -296,7 +296,7 @@ Seven exchanges from item 13(l). The minutes record unanimous approval of the go
 
 ### Was that evaluation timeline part of the strategic plan?
 
-**Nancy Curtis Baker (automatic voice match)** · [Question at 1:14:56](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=4496s)
+**Nancy Curtis Baker (user-confirmed)** · [Question at 1:14:56](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=4496s)
 
 **AI response summary.** The reply described an understanding of 2026–27 for educators and other staff and 2027–28 for administrators, followed by a clarification that it applied to everybody. [Response at 1:15:04](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=4504s)
 
@@ -328,7 +328,7 @@ Seven exchanges from item 13(l). The minutes record unanimous approval of the go
 
 ### If the goals are modified in December, will the board approve the modified goals?
 
-**Meg Dickinson (automatic voice match)** · [Question at 1:23:16](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=4996s)
+**Meg Dickinson (user-confirmed)** · [Question at 1:23:16](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=4996s)
 
 **AI response summary.** The reply agreed. [Response at 1:23:26](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=5006s)
 
@@ -336,7 +336,7 @@ Seven exchanges from item 13(l). The minutes record unanimous approval of the go
 
 ### Is the proposed school business official salary at the high end, and why offer that amount to someone new to the district?
 
-**Shaylee Vander Velden (automatic voice match)** · [Question at 2:06:02](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=7562s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 2:06:02](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=7562s)
 
 **AI response summary.** The reply said the candidate appeared underpaid in her current role and that the district considers the position critical and intends to pay for experienced talent. [Response at 2:06:25](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=7585s)
 
@@ -344,7 +344,7 @@ Seven exchanges from item 13(l). The minutes record unanimous approval of the go
 
 ### Will the January start date allow training time with the current official?
 
-**Meg Dickinson (automatic voice match)** · [Question at 2:06:54](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=7614s)
+**Meg Dickinson (user-confirmed)** · [Question at 2:06:54](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=7614s)
 
 **AI response summary.** The districts planned to work out a transition that lets the incoming official begin at DCG while helping her current district, with timing to be discussed after Thanksgiving. The amount of training time was not specified. [Response at 2:07:06](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=7626s)
 
@@ -396,7 +396,7 @@ These questions cover school programs, district spending, enrollment, and superi
 
 ### What happens to the old scoreboard?
 
-**Speaker unverified** · [Question at 36:49](https://www.youtube.com/watch?v=eKK2S5FX3ZE&t=2209s)
+**Julie Quandt (user-confirmed)** · [Question at 36:49](https://www.youtube.com/watch?v=eKK2S5FX3ZE&t=2209s)
 
 **AI response summary.** Removal is part of the contractor’s work. Staff said the district does not have to sell the scoreboard. [Response at 36:56](https://www.youtube.com/watch?v=eKK2S5FX3ZE&t=2216s)
 
@@ -848,7 +848,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Could the board handle the operations building bid issue at the already scheduled meeting?
 
-**Speaker unverified** · [Question at 22:06](https://www.youtube.com/watch?v=d15TSXjK4Zc&t=1326s)
+**Meg Dickinson (user-confirmed)** · [Question at 22:06](https://www.youtube.com/watch?v=d15TSXjK4Zc&t=1326s)
 
 **AI response summary.** The proposed schedule required a separate meeting to reject the bids and a later public hearing after the required notice period. [Response at 22:11](https://www.youtube.com/watch?v=d15TSXjK4Zc&t=1331s)
 
@@ -856,7 +856,7 @@ See the meeting record above for the hearing proceedings.
 
 ### How long must notice of the public hearing be posted?
 
-**Speaker unverified** · [Question at 25:15](https://www.youtube.com/watch?v=d15TSXjK4Zc&t=1515s)
+**Meg Dickinson (user-confirmed)** · [Question at 25:15](https://www.youtube.com/watch?v=d15TSXjK4Zc&t=1515s)
 
 **AI response summary.** The reply said 13 calendar days from publication, subject to the publication schedule. [Response at 25:20](https://www.youtube.com/watch?v=d15TSXjK4Zc&t=1520s)
 
@@ -880,7 +880,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Does the employee political activity policy prohibit a staff member and student from participating in political events together outside school?
 
-**Speaker unverified** · [Question at 45:34](https://www.youtube.com/watch?v=d15TSXjK4Zc&t=2734s)
+**Meg Dickinson (user-confirmed)** · [Question at 45:34](https://www.youtube.com/watch?v=d15TSXjK4Zc&t=2734s)
 
 **AI response summary.** The response said they may participate in political activity outside school, while staff should remain professional and avoid crossing lines in the school setting. [Response at 46:58](https://www.youtube.com/watch?v=d15TSXjK4Zc&t=2818s)
 
@@ -896,7 +896,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Is another meeting needed between September 9 and September 28?
 
-**Speaker unverified** · [Question at 52:59](https://www.youtube.com/watch?v=d15TSXjK4Zc&t=3179s)
+**Meg Dickinson (user-confirmed)** · [Question at 52:59](https://www.youtube.com/watch?v=d15TSXjK4Zc&t=3179s)
 
 **AI response summary.** Yes. Another meeting was anticipated during the week of September 14, with the date still to be determined. [Response at 53:13](https://www.youtube.com/watch?v=d15TSXjK4Zc&t=3193s)
 
@@ -905,14 +905,6 @@ See the meeting record above for the hearing proceedings.
 ## August 12, 2026 {#august-12-2026}
 
 [Meeting record]({{ '/board-portal/2026-08-12.html' | relative_url }})
-
-### Are there any updates?
-
-**Speaker unverified** · [Question at 2:10](https://www.youtube.com/watch?v=UzwBzLoag40&t=130s)
-
-**AI response summary.** There were no updates; staff thanked the board for holding the special meeting. [Response at 2:13](https://www.youtube.com/watch?v=UzwBzLoag40&t=133s)
-
-<span class="board-question-topic">Topic · Staffing and personnel</span>
 
 ### Is the September 9 public hearing part of a scheduled board meeting or a city council meeting, and where will it be held?
 
@@ -924,7 +916,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Does the Board need to convene for the scoreboard easement hearing?
 
-**Speaker unverified** · [Question at 4:45](https://www.youtube.com/watch?v=UzwBzLoag40&t=285s)
+**Meg Dickinson (user-confirmed)** · [Question at 4:45](https://www.youtube.com/watch?v=UzwBzLoag40&t=285s)
 
 **AI response summary.** The reply treated the hearing as a district meeting and said staff expected a quorum. The date also depended on when the utility needed the easement. [Response at 4:58](https://www.youtube.com/watch?v=UzwBzLoag40&t=298s)
 
@@ -932,7 +924,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Could the Board hold the easement hearing at its August 24 meeting?
 
-**Speaker unverified** · [Question at 5:24](https://www.youtube.com/watch?v=UzwBzLoag40&t=324s)
+**Meg Dickinson (user-confirmed)** · [Question at 5:24](https://www.youtube.com/watch?v=UzwBzLoag40&t=324s)
 
 **AI response summary.** Staff said the district had just received the utility paperwork. They linked the proposed hearing date to public notice lead time and the scoreboard project schedule. [Response at 5:43](https://www.youtube.com/watch?v=UzwBzLoag40&t=343s)
 
@@ -940,7 +932,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Did an on-site inspection reveal changes needed from the fire alarm design plans?
 
-**Speaker unverified** · [Question at 6:57](https://www.youtube.com/watch?v=UzwBzLoag40&t=417s)
+**Meg Dickinson (user-confirmed)** · [Question at 6:57](https://www.youtube.com/watch?v=UzwBzLoag40&t=417s)
 
 **AI response summary.** The contractor found concerns about wiring speed and wall boxes that would not fit the ordered devices. The plan changed to add ceiling wiring and move some devices to the ceiling at both buildings. [Response at 7:03](https://www.youtube.com/watch?v=UzwBzLoag40&t=423s)
 
@@ -956,7 +948,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Does the fee also cover the additional rooms used?
 
-**Speaker unverified** · [Question at 9:29](https://www.youtube.com/watch?v=UzwBzLoag40&t=569s)
+**Meg Dickinson (user-confirmed)** · [Question at 9:29](https://www.youtube.com/watch?v=UzwBzLoag40&t=569s)
 
 **AI response summary.** Yes. It includes the Mustang room, choir room and a classroom, as well as the auditorium. [Response at 9:33](https://www.youtube.com/watch?v=UzwBzLoag40&t=573s)
 
@@ -965,14 +957,6 @@ See the meeting record above for the hearing proceedings.
 ## July 16, 2026 {#july-16-2026}
 
 [Meeting record]({{ '/board-portal/2026-07-16.html' | relative_url }})
-
-### Were the previous meeting minutes for June 22 rather than June 26?
-
-**Speaker unverified** · [Question at 2:23](https://www.youtube.com/watch?v=HbT1QJNZYz8&t=143s)
-
-**AI response summary.** Yes; the date was corrected. [Response at 2:25](https://www.youtube.com/watch?v=HbT1QJNZYz8&t=145s)
-
-<span class="board-question-topic">Topic · Board policy and governance</span>
 
 ### Does the volunteer handbook use an outdated mission statement and district model?
 
@@ -1008,7 +992,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Can a secondary student removed from a teacher's class attend a different class afterward?
 
-**Speaker unverified** · [Question at 12:51](https://www.youtube.com/watch?v=HbT1QJNZYz8&t=771s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 12:51](https://www.youtube.com/watch?v=HbT1QJNZYz8&t=771s)
 
 **AI response summary.** Yes. The student may attend a later class, but may not return to the same teacher that day. [Response at 12:55](https://www.youtube.com/watch?v=HbT1QJNZYz8&t=775s)
 
@@ -1016,7 +1000,7 @@ See the meeting record above for the hearing proceedings.
 
 ### If a student cannot return to the teacher, will they spend that class period under an administrator's supervision?
 
-**Speaker unverified** · [Question at 14:59](https://www.youtube.com/watch?v=HbT1QJNZYz8&t=899s)
+**Monica Malmberg (user-confirmed)** · [Question at 14:59](https://www.youtube.com/watch?v=HbT1QJNZYz8&t=899s)
 
 **AI response summary.** Yes, the student will be under an administrator's supervision in some capacity. [Response at 15:05](https://www.youtube.com/watch?v=HbT1QJNZYz8&t=905s)
 
@@ -1040,7 +1024,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Can the additional information requested by the board about the conference invitation be reviewed before the motion?
 
-**Speaker unverified** · [Question at 24:01](https://www.youtube.com/watch?v=HbT1QJNZYz8&t=1441s)
+**Ryan Carpenter (user-confirmed)** · [Question at 24:01](https://www.youtube.com/watch?v=HbT1QJNZYz8&t=1441s)
 
 **AI response summary.** Yes. The survey results were presented. [Response at 24:13](https://www.youtube.com/watch?v=HbT1QJNZYz8&t=1453s)
 
@@ -1084,7 +1068,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Which budget will pay for the video board software?
 
-**Speaker unverified** · [Question at 5:05](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=305s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 5:05](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=305s)
 
 **AI response summary.** The reply is cut off before the budget is identified. [Response at 5:08](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=308s)
 
@@ -1140,7 +1124,7 @@ See the meeting record above for the hearing proceedings.
 
 ### How does a school’s overall enrollment affect individual sports?
 
-**Speaker unverified** · [Question at 17:12](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=1032s)
+**Meg Dickinson (user-confirmed)** · [Question at 17:12](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=1032s)
 
 **AI response summary.** The response says larger schools have more athletes to choose from and greater depth; another speaker notes that participation rates also matter. [Response at 17:26](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=1046s)
 
@@ -1148,7 +1132,7 @@ See the meeting record above for the hearing proceedings.
 
 ### What are the schools’ participation rates, and would accounting for them narrow the difference in athlete numbers?
 
-**Speaker unverified** · [Question at 17:53](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=1073s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 17:53](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=1073s)
 
 **AI response summary.** No participation rates or comparison are provided. The immediate response notes that many district students currently play multiple sports. [Response at 18:08](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=1088s)
 
@@ -1196,7 +1180,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Does the transportation cost figure include Oskaloosa, Pella, and Pella Christian even though they are leaving?
 
-**Speaker unverified** · [Question at 35:44](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=2144s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 35:44](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=2144s)
 
 **AI response summary.** The response begins with yes, and the speaker later agrees those schools can be removed from the comparison. [Response at 35:54](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=2154s)
 
@@ -1204,7 +1188,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Would the two-year transition period apply equally to DCG and the departing schools?
 
-**Speaker unverified** · [Question at 35:55](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=2155s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 35:55](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=2155s)
 
 **AI response summary.** Yes. [Response at 36:00](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=2160s)
 
@@ -1212,7 +1196,7 @@ See the meeting record above for the hearing proceedings.
 
 ### The departing schools will no longer be in the conference after that period, correct?
 
-**Speaker unverified** · [Question at 36:00](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=2160s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 36:00](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=2160s)
 
 **AI response summary.** Yes; the speaker agrees they can be removed from the transportation comparison. [Response at 36:01](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=2161s)
 
@@ -1220,7 +1204,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Would moving to the CIML damage relationships with Little Hawkeye schools and make them unwilling to schedule nonconference games?
 
-**Speaker unverified** · [Question at 37:03](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=2223s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 37:03](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=2223s)
 
 **AI response summary.** The speaker does not expect so, citing positive responses to other departing schools. [Response at 37:12](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=2232s)
 
@@ -1252,7 +1236,7 @@ See the meeting record above for the hearing proceedings.
 
 ### What is an RPI?
 
-**Speaker unverified** · [Question at 43:28](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=2608s)
+**Nancy Curtis Baker (user-confirmed)** · [Question at 43:28](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=2608s)
 
 **AI response summary.** The speaker cannot recall what the initials stand for, but describes a ranking based on a team's competition, win-loss record, and opponents' competition. [Response at 43:30](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=2610s)
 
@@ -1364,7 +1348,7 @@ See the meeting record above for the hearing proceedings.
 
 ### How should the survey identify students who would be affected by the move, perhaps using current grade level?
 
-**Speaker unverified** · [Question at 1:10:12](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=4212s)
+**Meg Dickinson (user-confirmed)** · [Question at 1:10:12](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=4212s)
 
 **AI response summary.** A speaker says that may be difficult to ask; the exchange continues without a settled question. [Response at 1:10:23](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=4223s)
 
@@ -1380,7 +1364,7 @@ See the meeting record above for the hearing proceedings.
 
 ### How will the board proceed if only a few parents respond to the survey?
 
-**Speaker unverified** · [Question at 1:13:04](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=4384s)
+**Monica Malmberg (user-confirmed)** · [Question at 1:13:04](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=4384s)
 
 **AI response summary.** The board will have to decide whether to reconsider the staff recommendation, consider a different recommendation, or take no action and remain in the current conference. Each member will have to judge how representative the responses are. [Response at 1:13:20](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=4400s)
 
@@ -1396,7 +1380,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Is voting by proxy allowed?
 
-**Speaker unverified** · [Question at 1:14:51](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=4491s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 1:14:51](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=4491s)
 
 **AI response summary.** No; members must be present. [Response at 1:14:53](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=4493s)
 
@@ -1444,7 +1428,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Can the survey ask students for their grade?
 
-**Speaker unverified** · [Question at 1:21:58](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=4918s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 1:21:58](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=4918s)
 
 **AI response summary.** The reply agreed to include that question so the results could be read by grade. [Response at 1:21:59](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=4919s)
 
@@ -1468,7 +1452,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Please include ninth-, tenth-, and eighth-grade coaches in the survey because they are affected.
 
-**Speaker unverified** · [Question at 1:23:41](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=5021s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 1:23:41](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=5021s)
 
 **AI response summary.** The request was acknowledged, but the list still needs to be worked out. Previously, information went to varsity head coaches and fine arts directors to share with their programs. [Response at 1:23:55](https://www.youtube.com/watch?v=BTSQUzhKjbA&t=5035s)
 
@@ -1488,7 +1472,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Will a meeting be scheduled specifically for the CIML vote, and will it wait until after the coaches' meeting?
 
-**Speaker unverified** · [Question at 11:10](https://www.youtube.com/watch?v=XPwDCsq9evk&t=670s)
+**Monica Malmberg (user-confirmed)** · [Question at 11:10](https://www.youtube.com/watch?v=XPwDCsq9evk&t=670s)
 
 **AI response summary.** The aim is to meet as soon as all seven board members can attend, potentially as early as the following week. The response does not address the coaches' meeting directly. [Response at 11:19](https://www.youtube.com/watch?v=XPwDCsq9evk&t=679s)
 
@@ -1512,7 +1496,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Can the district’s ESA trend be compared with other metro districts?
 
-**Speaker unverified** · [Question at 38:14](https://www.youtube.com/watch?v=XPwDCsq9evk&t=2294s)
+**Ryan Carpenter (user-confirmed)** · [Question at 38:14](https://www.youtube.com/watch?v=XPwDCsq9evk&t=2294s)
 
 **AI response summary.** The information can be gathered from state data, including private school enrollment, to compare districts and schools. [Response at 38:17](https://www.youtube.com/watch?v=XPwDCsq9evk&t=2297s)
 
@@ -1600,7 +1584,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Would seventh grade have a different schedule from eighth grade?
 
-**Speaker unverified** · [Question at 2:03:28](https://www.youtube.com/watch?v=XPwDCsq9evk&t=7408s)
+**Ryan Carpenter (user-confirmed)** · [Question at 2:03:28](https://www.youtube.com/watch?v=XPwDCsq9evk&t=7408s)
 
 **AI response summary.** Yes; the schedules already differ. [Response at 2:03:31](https://www.youtube.com/watch?v=XPwDCsq9evk&t=7411s)
 
@@ -1624,7 +1608,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Will the board discuss the conference decision again at its next meeting when absent members can attend?
 
-**Speaker unverified** · [Question at 2:05:47](https://www.youtube.com/watch?v=XPwDCsq9evk&t=7547s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 2:05:47](https://www.youtube.com/watch?v=XPwDCsq9evk&t=7547s)
 
 **AI response summary.** Further discussion was expected, with a motion and staff available for questions, though the speaker did not expect a full repeat of the presentation. [Response at 2:05:49](https://www.youtube.com/watch?v=XPwDCsq9evk&t=7549s)
 
@@ -1632,7 +1616,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Will the presentation material be sent to all board members?
 
-**Speaker unverified** · [Question at 2:06:31](https://www.youtube.com/watch?v=XPwDCsq9evk&t=7591s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 2:06:31](https://www.youtube.com/watch?v=XPwDCsq9evk&t=7591s)
 
 **AI response summary.** Yes; the presenter agreed to send it. [Response at 2:06:33](https://www.youtube.com/watch?v=XPwDCsq9evk&t=7593s)
 
@@ -1648,7 +1632,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Will the program move to a different area, or stay in the same area without a new door?
 
-**Speaker unverified** · [Question at 2:21:19](https://www.youtube.com/watch?v=XPwDCsq9evk&t=8479s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 2:21:19](https://www.youtube.com/watch?v=XPwDCsq9evk&t=8479s)
 
 **AI response summary.** It will stay in the same area without a new door; the hallway provides access between the classrooms. [Response at 2:21:24](https://www.youtube.com/watch?v=XPwDCsq9evk&t=8484s)
 
@@ -1672,7 +1656,7 @@ See the meeting record above for the hearing proceedings.
 
 ### How would DCG enforce the rules for people recording at athletic events?
 
-**Speaker unverified** · [Question at 3:13:22](https://www.youtube.com/watch?v=XPwDCsq9evk&t=11602s)
+**Meg Dickinson (user-confirmed)** · [Question at 3:13:22](https://www.youtube.com/watch?v=XPwDCsq9evk&t=11602s)
 
 **AI response summary.** Staff described checking people in and issuing vests that identify where they can work. The discussion said safety rules limit access to team areas and that credentials could be withdrawn if someone refused to follow the rules. [Response at 3:13:25](https://www.youtube.com/watch?v=XPwDCsq9evk&t=11605s)
 
@@ -1680,7 +1664,7 @@ See the meeting record above for the hearing proceedings.
 
 ### What recourse is available if someone refuses to comply or raises a First Amendment objection?
 
-**Speaker unverified** · [Question at 3:13:54](https://www.youtube.com/watch?v=XPwDCsq9evk&t=11634s)
+**Meg Dickinson (user-confirmed)** · [Question at 3:13:54](https://www.youtube.com/watch?v=XPwDCsq9evk&t=11634s)
 
 **AI response summary.** The response cited safety and access rules and said credentials could be revoked if the person does not comply. [Response at 3:14:11](https://www.youtube.com/watch?v=XPwDCsq9evk&t=11651s)
 
@@ -1696,7 +1680,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Would local photographers who are parents also need to follow the process?
 
-**Speaker unverified** · [Question at 3:15:11](https://www.youtube.com/watch?v=XPwDCsq9evk&t=11711s)
+**Monica Malmberg (user-confirmed)** · [Question at 3:15:11](https://www.youtube.com/watch?v=XPwDCsq9evk&t=11711s)
 
 **AI response summary.** Yes. They would sign in and receive a vest; staff said there would be signup sheets and communication. [Response at 3:15:19](https://www.youtube.com/watch?v=XPwDCsq9evk&t=11719s)
 
@@ -1712,7 +1696,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Are the facility fee increases intended to anticipate the referenced move and related increases?
 
-**Speaker unverified** · [Question at 3:19:43](https://www.youtube.com/watch?v=XPwDCsq9evk&t=11983s)
+**Meg Dickinson (user-confirmed)** · [Question at 3:19:43](https://www.youtube.com/watch?v=XPwDCsq9evk&t=11983s)
 
 **AI response summary.** The response said generally no; the prior discussion concerned admission increases. The revised fees consolidate user groups, adjust charges for some in-house activities, and reflect custodial and event-supervisor costs. [Response at 3:19:55](https://www.youtube.com/watch?v=XPwDCsq9evk&t=11995s)
 
@@ -1740,7 +1724,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### When will families see a multi-year high school construction schedule?
 
-**Speaker unverified** · [Question at 28:56](https://www.youtube.com/watch?v=VKs80uwmMt0&t=1736s)
+**Ryan Carpenter (user-confirmed)** · [Question at 28:56](https://www.youtube.com/watch?v=VKs80uwmMt0&t=1736s)
 
 **AI response summary.** Staff described refining the schematic design first, then working out construction phases. The discussion gave an estimate for design clarity and left the full schedule open. [Discussion at 29:19](https://www.youtube.com/watch?v=VKs80uwmMt0&t=1759s)
 
@@ -1756,7 +1740,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Did staff share inflation and metro pay comparisons?
 
-**Speaker unverified** · [Question at 46:00](https://www.youtube.com/watch?v=VKs80uwmMt0&t=2760s)
+**Ryan Carpenter (user-confirmed)** · [Question at 46:00](https://www.youtube.com/watch?v=VKs80uwmMt0&t=2760s)
 
 **AI response summary.** The reply cited a metro comparison in which DCG’s reported 3.48% increase was second to Norwalk’s 3.50%. The speaker described this as a comparison for that year. [Discussion at 46:27](https://www.youtube.com/watch?v=VKs80uwmMt0&t=2787s)
 
@@ -1796,7 +1780,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Can district communications be made more straightforward and concise?
 
-**Speaker unverified** · [Question at 59:39](https://www.youtube.com/watch?v=VKs80uwmMt0&t=3579s)
+**Meg Dickinson (user-confirmed)** · [Question at 59:39](https://www.youtube.com/watch?v=VKs80uwmMt0&t=3579s)
 
 **AI response summary.** The feedback was acknowledged; no specific action was given. [Response at 1:00:22](https://www.youtube.com/watch?v=VKs80uwmMt0&t=3622s)
 
@@ -1836,7 +1820,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is the position paid for from the activities budget?
 
-**Speaker unverified** · [Question at 1:16:08](https://www.youtube.com/watch?v=VKs80uwmMt0&t=4568s)
+**Nick Fiala (user-confirmed)** · [Question at 1:16:08](https://www.youtube.com/watch?v=VKs80uwmMt0&t=4568s)
 
 **AI response summary.** It is a general fund staffing expense; the activities budget has little staffing funding. [Response at 1:16:12](https://www.youtube.com/watch?v=VKs80uwmMt0&t=4572s)
 
@@ -1844,7 +1828,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What salary has been set for the position?
 
-**Speaker unverified** · [Question at 1:17:37](https://www.youtube.com/watch?v=VKs80uwmMt0&t=4657s)
+**Meg Dickinson (user-confirmed)** · [Question at 1:17:37](https://www.youtube.com/watch?v=VKs80uwmMt0&t=4657s)
 
 **AI response summary.** The planned posting range is $50,000 to $55,000, with benefits; placement may depend on the candidate. [Response at 1:17:39](https://www.youtube.com/watch?v=VKs80uwmMt0&t=4659s)
 
@@ -1878,14 +1862,6 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 [Meeting record]({{ '/board-portal/2026-05-18.html' | relative_url }})
 
-### Are there any agenda updates?
-
-**Speaker unverified** · [Question at 0:54](https://www.youtube.com/watch?v=3HXHI48vtI0&t=54s)
-
-**AI response summary.** Three updates: remove the Corteva item pending corrected facts and figures, postpone the RSP presentation until June, and correct a resignation listing from teacher to counselor. [Response at 0:59](https://www.youtube.com/watch?v=3HXHI48vtI0&t=59s)
-
-<span class="board-question-topic">Topic · Board policy and governance</span>
-
 ### What is the estimated total increase in officials' pay?
 
 **Meg Dickinson (automatic voice match)** · [Question at 56:56](https://www.youtube.com/watch?v=3HXHI48vtI0&t=3416s)
@@ -1896,7 +1872,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Can the estimate also include the potential effect on gate receipts?
 
-**Speaker unverified** · [Question at 57:17](https://www.youtube.com/watch?v=3HXHI48vtI0&t=3437s)
+**Ryan Carpenter (user-confirmed)** · [Question at 57:17](https://www.youtube.com/watch?v=3HXHI48vtI0&t=3437s)
 
 **AI response summary.** The presenter said gate receipts were coming up. She later expressed confidence that projected gate receipts would offset the increased officials' pay, potentially with a surplus, but gave no specific estimate. [Response at 57:24](https://www.youtube.com/watch?v=3HXHI48vtI0&t=3444s)
 
@@ -1912,7 +1888,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Do only current conference members vote, or do incoming members vote too?
 
-**Speaker unverified** · [Question at 1:23:54](https://www.youtube.com/watch?v=3HXHI48vtI0&t=5034s)
+**Ryan Carpenter (user-confirmed)** · [Question at 1:23:54](https://www.youtube.com/watch?v=3HXHI48vtI0&t=5034s)
 
 **AI response summary.** Both existing and incoming members were allowed to vote on the previous departures. [Response at 1:24:03](https://www.youtube.com/watch?v=3HXHI48vtI0&t=5043s)
 
@@ -1920,7 +1896,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Which schools vote on DCG leaving the Little Hawkeye Conference?
 
-**Speaker unverified** · [Question at 1:24:47](https://www.youtube.com/watch?v=3HXHI48vtI0&t=5087s)
+**Ryan Carpenter (user-confirmed)** · [Question at 1:24:47](https://www.youtube.com/watch?v=3HXHI48vtI0&t=5087s)
 
 **AI response summary.** The reply said all schools in the conference get a vote. A vote that falls short of unanimous approval would send the issue to the conference realignment committee. [Response at 1:24:50](https://www.youtube.com/watch?v=3HXHI48vtI0&t=5090s)
 
@@ -1928,7 +1904,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Could the realignment committee have the final say and require DCG to stay in the Little Hawkeye Conference indefinitely?
 
-**Speaker unverified** · [Question at 1:25:38](https://www.youtube.com/watch?v=3HXHI48vtI0&t=5138s)
+**Monica Malmberg (user-confirmed)** · [Question at 1:25:38](https://www.youtube.com/watch?v=3HXHI48vtI0&t=5138s)
 
 **AI response summary.** Yes. [Response at 1:25:47](https://www.youtube.com/watch?v=3HXHI48vtI0&t=5147s)
 
@@ -1936,7 +1912,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Has a situation like this previously come before the committee?
 
-**Speaker unverified** · [Question at 1:25:47](https://www.youtube.com/watch?v=3HXHI48vtI0&t=5147s)
+**Ryan Carpenter (user-confirmed)** · [Question at 1:25:47](https://www.youtube.com/watch?v=3HXHI48vtI0&t=5147s)
 
 **AI response summary.** The presenter agreed that they did not think so. [Response at 1:25:52](https://www.youtube.com/watch?v=3HXHI48vtI0&t=5152s)
 
@@ -1944,7 +1920,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Are committee members connected to either conference excused from the decision?
 
-**Speaker unverified** · [Question at 1:26:42](https://www.youtube.com/watch?v=3HXHI48vtI0&t=5202s)
+**Scott Blum (user-confirmed)** · [Question at 1:26:42](https://www.youtube.com/watch?v=3HXHI48vtI0&t=5202s)
 
 **AI response summary.** Yes. Members connected to the conferences will be excused and cannot vote. [Response at 1:26:48](https://www.youtube.com/watch?v=3HXHI48vtI0&t=5208s)
 
@@ -1952,7 +1928,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Have staff discussed how to communicate with and engage families before a possible June vote on changing conferences?
 
-**Speaker unverified** · [Question at 1:27:01](https://www.youtube.com/watch?v=3HXHI48vtI0&t=5221s)
+**Ryan Carpenter (user-confirmed)** · [Question at 1:27:01](https://www.youtube.com/watch?v=3HXHI48vtI0&t=5221s)
 
 **AI response summary.** Staff said they could prepare information and begin more community conversations. They had kept discussions limited out of respect for the board and other schools. [Response at 1:27:44](https://www.youtube.com/watch?v=3HXHI48vtI0&t=5264s)
 
@@ -1992,7 +1968,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is the Dallas Center Elementary third-grade class-size exception for the large class previously allowed to move through the grades?
 
-**Speaker unverified** · [Question at 1:55:30](https://www.youtube.com/watch?v=3HXHI48vtI0&t=6930s)
+**Meg Dickinson (user-confirmed)** · [Question at 1:55:30](https://www.youtube.com/watch?v=3HXHI48vtI0&t=6930s)
 
 **AI response summary.** Yes. [Response at 1:55:41](https://www.youtube.com/watch?v=3HXHI48vtI0&t=6941s)
 
@@ -2030,22 +2006,6 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 [Meeting record]({{ '/board-portal/2026-04-27.html' | relative_url }})
 
-### Is any action needed to reconvene the meeting?
-
-**Speaker unverified** · [Question at 0:11](https://www.youtube.com/watch?v=47Z43XTmUE8&t=11s)
-
-**AI response summary.** No reply is captured in the excerpt. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-04-47/regular%20meeting/minutes_and_transcripts/DCG-2026-04-27-YouTube-47Z43XTmUE8.en.vtt)
-
-<span class="board-question-topic">Topic · Board policy and governance</span>
-
-### Are there any changes to the agenda?
-
-**Speaker unverified** · [Question at 0:53](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=53s)
-
-**AI response summary.** One duplicate scoreboard professional services item will be removed; the item containing the actual agreement will remain. [Response at 0:53](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=53s)
-
-<span class="board-question-topic">Topic · Board policy and governance</span>
-
 ### Does the Coca-Cola exclusivity agreement apply to booster concessions?
 
 **Shaylee Vander Velden (automatic voice match)** · [Question at 3:15](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=195s)
@@ -2080,7 +2040,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is the additional section the new transitional kindergarten section?
 
-**Speaker unverified** · [Question at 5:45](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=345s)
+**Nancy Curtis Baker (user-confirmed)** · [Question at 5:45](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=345s)
 
 **AI response summary.** The response initially distinguished the new TK section from another grade-level increase, then corrected the grade-level changes: third grade is up and second grade is down. [Response at 5:49](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=349s)
 
@@ -2096,7 +2056,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What prompted the IT job description updates, how do the roles fit, and do they add costs?
 
-**Speaker unverified** · [Question at 8:27](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=507s)
+**Meg Dickinson (user-confirmed)** · [Question at 8:27](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=507s)
 
 **AI response summary.** The descriptions are being updated to reflect expanded software, safety and security responsibilities and market comparisons. Two employees will receive pay increases; the district does not currently expect to add staff. [Response at 8:41](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=521s)
 
@@ -2120,7 +2080,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Does the REMY coverage reset on July 1?
 
-**Speaker unverified** · [Question at 46:32](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=2792s)
+**Nick Fiala (user-confirmed)** · [Question at 46:32](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=2792s)
 
 **AI response summary.** Yes. [Response at 46:39](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=2799s)
 
@@ -2144,7 +2104,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Reach out to new homeowners to encourage them to enroll their children in DCG.
 
-**Speaker unverified** · [Question at 58:00](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=3480s)
+**Nick Fiala (user-confirmed)** · [Question at 58:00](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=3480s)
 
 **AI response summary.** The response said the group had discussed outreach to new developments, working with realtors and promoting the district and school options. [Response at 58:24](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=3504s)
 
@@ -2184,7 +2144,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Does the roughly 50% who were not opted in include people who did not respond, rather than only those who declined?
 
-**Speaker unverified** · [Question at 1:28:34](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=5314s)
+**Scott Blum (user-confirmed)** · [Question at 1:28:34](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=5314s)
 
 **AI response summary.** Yes. Students are treated as not opted in until someone selects yes, so the remainder includes nonresponses. [Response at 1:28:41](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=5321s)
 
@@ -2216,7 +2176,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Would rescinding the policy let a teacher host a student teacher every year?
 
-**Speaker unverified** · [Question at 1:42:23](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=6143s)
+**Nancy Curtis Baker (user-confirmed)** · [Question at 1:42:23](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=6143s)
 
 **AI response summary.** Staff said it could allow more frequent placements, such as in band and choir where fewer teachers are available. Teachers would still be able to decline. [Response at 1:42:32](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=6152s)
 
@@ -2232,7 +2192,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Does the district typically buy builder's risk insurance itself or through the general contractor?
 
-**Speaker unverified** · [Question at 1:51:24](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=6684s)
+**Ryan Carpenter (user-confirmed)** · [Question at 1:51:24](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=6684s)
 
 **AI response summary.** The district buys it directly to avoid the contractor's markup and reduce the cost. [Response at 1:51:29](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=6689s)
 
@@ -2240,7 +2200,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What is the Internet Safety Plan, and why is there a public hearing?
 
-**Speaker unverified** · [Question at 1:52:12](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=6732s)
+**Ryan Carpenter (user-confirmed)** · [Question at 1:52:12](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=6732s)
 
 **AI response summary.** The hearing is described as a requirement connected to E-rate discounts and the Children's Internet Protection Act, allowing public feedback. The plan was described as deliberately general; the response did not explain its detailed contents or establish how often hearings are required. [Response at 1:52:21](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=6741s)
 
@@ -2248,7 +2208,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Must the two public hearing times be staggered?
 
-**Speaker unverified** · [Question at 1:53:57](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=6837s)
+**Meg Dickinson (user-confirmed)** · [Question at 1:53:57](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=6837s)
 
 **AI response summary.** Yes. The heading incorrectly listed both at 5:30; the notes listed the second at 5:35, and the motion was amended accordingly. [Response at 1:54:12](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=6852s)
 
@@ -2256,7 +2216,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is there anything to add about the wraparound preschool daycare agreement?
 
-**Speaker unverified** · [Question at 1:56:24](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=6984s)
+**Ryan Carpenter (user-confirmed)** · [Question at 1:56:24](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=6984s)
 
 **AI response summary.** The proposed private program would serve district preschool families at Heritage, with a maximum of 24 children in each session. The provider would pay $950 per month; room approval and several operating details remained to be worked out. Staff hoped the program would support families and potentially enrollment. [Response at 1:56:29](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=6989s)
 
@@ -2288,7 +2248,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Will wraparound care be presented as an option to every incoming preschooler?
 
-**Speaker unverified** · [Question at 2:07:18](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=7638s)
+**Julie Quandt (user-confirmed)** · [Question at 2:07:18](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=7638s)
 
 **AI response summary.** Yes. [Response at 2:07:26](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=7646s)
 
@@ -2364,7 +2324,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is the district prepared for late registrations at South Prairie, including moving teachers back or placing students at another elementary school?
 
-**Speaker unverified** · [Question at 1:04:46](https://www.youtube.com/watch?v=00t063yLmUE&t=3886s)
+**Monica Malmberg (user-confirmed)** · [Question at 1:04:46](https://www.youtube.com/watch?v=00t063yLmUE&t=3886s)
 
 **AI response summary.** Yes. The response could be a mix: a small number of additional students might attend another elementary school, while a larger increase could warrant another section. [Response at 1:04:59](https://www.youtube.com/watch?v=00t063yLmUE&t=3899s)
 
@@ -2372,7 +2332,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Will the corrections to the teacher election list be recorded in the minutes?
 
-**Speaker unverified** · [Question at 1:18:16](https://www.youtube.com/watch?v=00t063yLmUE&t=4696s)
+**Ryan Carpenter (user-confirmed)** · [Question at 1:18:16](https://www.youtube.com/watch?v=00t063yLmUE&t=4696s)
 
 **AI response summary.** Yes. [Response at 1:18:18](https://www.youtube.com/watch?v=00t063yLmUE&t=4698s)
 
@@ -2480,7 +2440,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What is inert ballast, and why is it important?
 
-**Speaker unverified** · [Question at 31:24](https://www.youtube.com/watch?v=0-3CfKDRM7Y&t=1884s)
+**Meg Dickinson (user-confirmed)** · [Question at 31:24](https://www.youtube.com/watch?v=0-3CfKDRM7Y&t=1884s)
 
 **AI response summary.** The reply explained that ballast weighs down turf and that playground turf typically uses a non-rubber material that does not off-gas and helps reduce heat and odor. [Response at 31:28](https://www.youtube.com/watch?v=0-3CfKDRM7Y&t=1888s)
 
@@ -2498,7 +2458,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Does an early graduate reduce the district’s funding proportionately, or does the district receive full-year funding?
 
-**Speaker unverified** · [Question at 30:17](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=1817s)
+**Ryan Carpenter (user-confirmed)** · [Question at 30:17](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=1817s)
 
 **AI response summary.** The reply refers to the October 1 count, indicating that funding is based on that count rather than the graduation date. [Response at 30:42](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=1842s)
 
@@ -2546,7 +2506,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Is the brain health room like a sensory or calming room, and is it intended for general education or special education students?
 
-**Speaker unverified** · [Question at 58:44](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=3524s)
+**Nancy Curtis Baker (user-confirmed)** · [Question at 58:44](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=3524s)
 
 **AI response summary.** It serves those purposes and students, with more of a staffed learning environment for students who may need an alternative setting for longer periods. [Response at 58:55](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=3535s)
 
@@ -2554,7 +2514,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Would students use the room to take assessments outside their normal classroom?
 
-**Speaker unverified** · [Question at 1:00:04](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=3604s)
+**Monica Malmberg (user-confirmed)** · [Question at 1:00:04](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=3604s)
 
 **AI response summary.** The reply suggests it is intended for longer stays and promises a more detailed description of daily use; the assessment question is not directly resolved. [Response at 1:00:09](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=3609s)
 
@@ -2570,7 +2530,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Does Graduation Alliance have a fixed number of seats?
 
-**Speaker unverified** · [Question at 1:04:17](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=3857s)
+**Monica Malmberg (user-confirmed)** · [Question at 1:04:17](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=3857s)
 
 **AI response summary.** No. Students can be added individually, and charges are assessed monthly based on student progress. [Response at 1:04:25](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=3865s)
 
@@ -2578,7 +2538,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Would Graduation Alliance replace Edmentum?
 
-**Speaker unverified** · [Question at 1:05:21](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=3921s)
+**Monica Malmberg (user-confirmed)** · [Question at 1:05:21](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=3921s)
 
 **AI response summary.** Probably not. Edmentum would remain useful for individual courses, while Graduation Alliance would better support a fuller online-school program. [Response at 1:05:26](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=3926s)
 
@@ -2594,7 +2554,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Would the Graduation Alliance cost increase if state funding per student increases?
 
-**Speaker unverified** · [Question at 1:06:16](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=3976s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 1:06:16](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=3976s)
 
 **AI response summary.** Yes. The cost is calculated from the district cost per pupil and days in session, with an 85% ceiling cited in the agreement. [Response at 1:06:23](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=3983s)
 
@@ -2602,7 +2562,7 @@ See the meeting record above for the hearing proceedings.
 
 ### What grade levels could start in the Graduation Alliance program?
 
-**Speaker unverified** · [Question at 1:07:11](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=4031s)
+**Julie Quandt (user-confirmed)** · [Question at 1:07:11](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=4031s)
 
 **AI response summary.** Its specialty is high school. The responder believed it might be usable at other levels, but the lower grade limit was not confirmed. [Response at 1:07:17](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=4037s)
 
@@ -2618,7 +2578,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Will the data analyst help administrators with reporting, including assessment data, and relieve some of their workload?
 
-**Speaker unverified** · [Question at 1:13:19](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=4399s)
+**Nancy Curtis Baker (user-confirmed)** · [Question at 1:13:19](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=4399s)
 
 **AI response summary.** The responder expects the analyst to partner with directors and principals and take over some responsibilities, though the division of work remains a vision. [Response at 1:14:05](https://www.youtube.com/watch?v=Oz4OcpzXmMU&t=4445s)
 
@@ -2694,7 +2654,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Please have the continuing education director reach out about community connections and work opportunities for students with disabilities.
 
-**Speaker unverified** · [Question at 47:07](https://www.youtube.com/watch?v=YDx65yb0O7I&t=2827s)
+**Nancy Curtis Baker (user-confirmed)** · [Question at 47:07](https://www.youtube.com/watch?v=YDx65yb0O7I&t=2827s)
 
 **AI response summary.** Staff welcomed the suggestion and said they need to connect with business partners and identify suitable placements. [Response at 47:14](https://www.youtube.com/watch?v=YDx65yb0O7I&t=2834s)
 
@@ -2710,7 +2670,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Would the long-term academic goal need to be reworded?
 
-**Speaker unverified** · [Question at 1:15:54](https://www.youtube.com/watch?v=YDx65yb0O7I&t=4554s)
+**Ryan Carpenter (user-confirmed)** · [Question at 1:15:54](https://www.youtube.com/watch?v=YDx65yb0O7I&t=4554s)
 
 **AI response summary.** Yes. Proficiency is no longer a valid term, so the goal will need to be rewritten. [Response at 1:15:57](https://www.youtube.com/watch?v=YDx65yb0O7I&t=4557s)
 
@@ -2742,7 +2702,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Will an associate support the transitional kindergarten class of up to 19 students?
 
-**Speaker unverified** · [Question at 1:45:36](https://www.youtube.com/watch?v=YDx65yb0O7I&t=6336s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 1:45:36](https://www.youtube.com/watch?v=YDx65yb0O7I&t=6336s)
 
 **AI response summary.** There is currently no associate. Student needs could warrant one, but an associate is not planned solely because the class reaches 19. [Response at 1:45:39](https://www.youtube.com/watch?v=YDx65yb0O7I&t=6339s)
 
@@ -2774,7 +2734,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Have students been allowed to attend the school in Dallas Center?
 
-**Speaker unverified** · [Question at 1:58:14](https://www.youtube.com/watch?v=YDx65yb0O7I&t=7094s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 1:58:14](https://www.youtube.com/watch?v=YDx65yb0O7I&t=7094s)
 
 **AI response summary.** Yes. [Response at 1:58:18](https://www.youtube.com/watch?v=YDx65yb0O7I&t=7098s)
 
@@ -2782,7 +2742,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Are those placements handled case by case when families request them?
 
-**Speaker unverified** · [Question at 1:58:21](https://www.youtube.com/watch?v=YDx65yb0O7I&t=7101s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 1:58:21](https://www.youtube.com/watch?v=YDx65yb0O7I&t=7101s)
 
 **AI response summary.** The reply did not directly establish a policy. The speaker described prospective families' inquiries and said a request to attend a Grimes elementary school would be difficult to refuse. [Response at 1:58:27](https://www.youtube.com/watch?v=YDx65yb0O7I&t=7107s)
 
@@ -2790,7 +2750,7 @@ See the meeting record above for the hearing proceedings.
 
 ### What would changing the current elementary boundaries involve?
 
-**Speaker unverified** · [Question at 2:00:40](https://www.youtube.com/watch?v=YDx65yb0O7I&t=7240s)
+**Julie Quandt (user-confirmed)** · [Question at 2:00:40](https://www.youtube.com/watch?v=YDx65yb0O7I&t=7240s)
 
 **AI response summary.** The district has typically used its demographer to examine enrollment projections, school capacity and how long revised boundaries might remain suitable. A broader discussion of building use and student integration was also suggested. [Response at 2:00:47](https://www.youtube.com/watch?v=YDx65yb0O7I&t=7247s)
 
@@ -2806,7 +2766,7 @@ See the meeting record above for the hearing proceedings.
 
 ### What would it cost to bring in help with enrollment boundaries?
 
-**Speaker unverified** · [Question at 2:04:37](https://www.youtube.com/watch?v=YDx65yb0O7I&t=7477s)
+**Meg Dickinson (user-confirmed)** · [Question at 2:04:37](https://www.youtube.com/watch?v=YDx65yb0O7I&t=7477s)
 
 **AI response summary.** No price was available in the exchange. The reply said it would take a proposal to establish a cost. [Response at 2:04:41](https://www.youtube.com/watch?v=YDx65yb0O7I&t=7481s)
 
@@ -2846,7 +2806,7 @@ See the meeting record above for the hearing proceedings.
 
 ### When is Day on the Hill?
 
-**Speaker unverified** · [Question at 2:23:13](https://www.youtube.com/watch?v=YDx65yb0O7I&t=8593s)
+**Meg Dickinson (user-confirmed)** · [Question at 2:23:13](https://www.youtube.com/watch?v=YDx65yb0O7I&t=8593s)
 
 **AI response summary.** It was that day. [Response at 2:23:16](https://www.youtube.com/watch?v=YDx65yb0O7I&t=8596s)
 
@@ -2890,7 +2850,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Why do the elementary playground site survey prices differ? Is it because of the locations or differences in the land?
 
-**Speaker unverified** · [Question at 1:09:16](https://www.youtube.com/watch?v=b2wglE0gq7I&t=4156s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 1:09:16](https://www.youtube.com/watch?v=b2wglE0gq7I&t=4156s)
 
 **AI response summary.** The reply suggested that sites require different work, citing a possible utility complication at Northridge, but did not give a definitive explanation for each price. [Response at 1:09:22](https://www.youtube.com/watch?v=b2wglE0gq7I&t=4162s)
 
@@ -2902,7 +2862,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Was the interest rate obtained in the bond sale good, high, or low?
 
-**Speaker unverified** · [Question at 8:21](https://www.youtube.com/watch?v=O_b7NBfkYIE&t=501s)
+**Scott Blum (user-confirmed)** · [Question at 8:21](https://www.youtube.com/watch?v=O_b7NBfkYIE&t=501s)
 
 **AI response summary.** The rate was low compared with recent 20-year bond rates. The district's strong credit rating may have contributed to the number of bids received. [Response at 8:36](https://www.youtube.com/watch?v=O_b7NBfkYIE&t=516s)
 
@@ -2922,7 +2882,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Roughly how many Oak View and high school students come from Dallas Center?
 
-**Speaker unverified** · [Question at 28:41](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=1721s)
+**Meg Dickinson (user-confirmed)** · [Question at 28:41](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=1721s)
 
 **AI response summary.** About 50 attend Oak View and another 50 attend the high school. [Response at 28:54](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=1734s)
 
@@ -2930,7 +2890,7 @@ See the meeting record above for the hearing proceedings.
 
 ### If the policy stayed the same and three routes were eliminated, what effect would that have on transportation for those Dallas Center students?
 
-**Speaker unverified** · [Question at 28:54](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=1734s)
+**Meg Dickinson (user-confirmed)** · [Question at 28:54](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=1734s)
 
 **AI response summary.** The question was clarified: the eliminated routes would serve Grimes, and Dallas Center students would remain eligible for free transportation to both schools. [Response at 29:20](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=1760s)
 
@@ -2970,7 +2930,7 @@ See the meeting record above for the hearing proceedings.
 
 ### What is the next level of transportation technology being considered?
 
-**Speaker unverified** · [Question at 34:01](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=2041s)
+**Monica Malmberg (user-confirmed)** · [Question at 34:01](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=2041s)
 
 **AI response summary.** A possible future recommendation is a tablet on each bus for student check-in and check-out, driver identification, GPS, and parent access to bus locations. [Response at 34:01](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=2041s)
 
@@ -3002,7 +2962,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Did recent legislation direct vocational rehabilitation and transition services to prioritize this work?
 
-**Speaker unverified** · [Question at 56:44](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=3404s)
+**Nancy Curtis Baker (user-confirmed)** · [Question at 56:44](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=3404s)
 
 **AI response summary.** The reply affirmed this and said the district had met with its vocational rehabilitation representative and signed off on a process, but did not explain the legislation in detail. [Response at 56:51](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=3411s)
 
@@ -3018,7 +2978,7 @@ See the meeting record above for the hearing proceedings.
 
 ### How much will the TIF review by Piper Jaffray cost?
 
-**Speaker unverified** · [Question at 1:05:59](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=3959s)
+**Meg Dickinson (user-confirmed)** · [Question at 1:05:59](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=3959s)
 
 **AI response summary.** A quote had been requested but had not yet been received. [Response at 1:06:06](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=3966s)
 
@@ -3074,7 +3034,7 @@ See the meeting record above for the hearing proceedings.
 
 ### What additional information should the board know about the bond sale resolution?
 
-**Speaker unverified** · [Question at 1:36:44](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=5804s)
+**Ryan Carpenter (user-confirmed)** · [Question at 1:36:44](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=5804s)
 
 **AI response summary.** The offering concerns up to $15 million in bonds. The district plans to sell the authorized bonds in stages to meet applicable timing requirements. [Response at 1:36:44](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=5804s)
 
@@ -3090,7 +3050,7 @@ See the meeting record above for the hearing proceedings.
 
 ### How does the board or district thank retiring employees for their service?
 
-**Speaker unverified** · [Question at 1:44:43](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=6283s)
+**Julie Quandt (user-confirmed)** · [Question at 1:44:43](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=6283s)
 
 **AI response summary.** Celebrations are generally arranged at the building level; the district may also host events for district-level staff. [Response at 1:45:03](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=6303s)
 
@@ -3114,7 +3074,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Will the December 17 board meeting be preceded by a 5 p.m. work session?
 
-**Speaker unverified** · [Question at 1:51:28](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=6688s)
+**Nancy Curtis Baker (user-confirmed)** · [Question at 1:51:28](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=6688s)
 
 **AI response summary.** Yes, although a 4:45 p.m. start was subsequently discussed as a possibility; the board would be notified. [Response at 1:51:28](https://www.youtube.com/watch?v=LkcfPtxSWJc&t=6688s)
 
@@ -3134,7 +3094,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### What would the mini payloader be used for?
 
-**Speaker unverified** · [Question at 11:26](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=686s)
+**Meg Dickinson (user-confirmed)** · [Question at 11:26](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=686s)
 
 **AI response summary.** It could move materials such as playground wood chips, lift and reach farther, support snow removal, and operate on turf. Staff said it could replace the skid loader and tractor. [Response at 11:26](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=686s)
 
@@ -3150,7 +3110,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### What snow removal could the district take on with its equipment?
 
-**Speaker unverified** · [Question at 13:58](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=838s)
+**Meg Dickinson (user-confirmed)** · [Question at 13:58](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=838s)
 
 **AI response summary.** Staff proposed taking over the transportation area if new equipment is acquired. The existing Gator and a proposed hire could also help clear snow during the school day. [Response at 14:17](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=857s)
 
@@ -3158,7 +3118,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### How were the snow bids compared when some vendors listed their entire fleets?
 
-**Speaker unverified** · [Question at 15:14](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=914s)
+**Scott Blum (user-confirmed)** · [Question at 15:14](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=914s)
 
 **AI response summary.** Staff compared and added the charges per piece of equipment rather than treating each vendor's entire fleet as the amount that would be used. They plan to seek clearer details in the next bid. [Response at 15:33](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=933s)
 
@@ -3166,7 +3126,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### Is the plan to prepare the site and pour concrete in the fall, then install the batting cages in the spring?
 
-**Speaker unverified** · [Question at 21:32](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=1292s)
+**Ryan Carpenter (user-confirmed)** · [Question at 21:32](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=1292s)
 
 **AI response summary.** The goal is to pour concrete in the fall so the cages can be ready for spring ball. Staff said readiness could be delayed if the concrete is not poured before winter. [Response at 21:38](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=1298s)
 
@@ -3238,7 +3198,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### Could the district add a technology coach to help teachers use new classroom technology?
 
-**Speaker unverified** · [Question at 1:05:10](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=3910s)
+**Nancy Curtis Baker (user-confirmed)** · [Question at 1:05:10](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=3910s)
 
 **AI response summary.** Staff said the need had been discussed but no decision had been made. They would review the relevant budget and consider models such as a districtwide role or stipends for teachers at individual sites. [Response at 1:05:35](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=3935s)
 
@@ -3262,7 +3222,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### How might federal funding changes and the government shutdown affect funding for the limited English proficiency program?
 
-**Speaker unverified** · [Question at 1:35:02](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=5702s)
+**Nancy Curtis Baker (user-confirmed)** · [Question at 1:35:02](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=5702s)
 
 **AI response summary.** The request concerns the prior year, for which funding was available. The district had not received a direct Title III subgrant for two or three years, and staff had received no information indicating the current year's eligible deficit would not be fully funded. [Response at 1:35:22](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=5722s)
 
@@ -3270,7 +3230,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### How many people took early retirement last year?
 
-**Speaker unverified** · [Question at 1:55:34](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=6934s)
+**Meg Dickinson (user-confirmed)** · [Question at 1:55:34](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=6934s)
 
 **AI response summary.** The response estimated four or five. [Response at 1:55:34](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=6934s)
 
@@ -3278,7 +3238,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### Was the number eligible roughly the same last year?
 
-**Speaker unverified** · [Question at 1:55:47](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=6947s)
+**Meg Dickinson (user-confirmed)** · [Question at 1:55:47](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=6947s)
 
 **AI response summary.** The response was uncertain but estimated there were about five more eligible last year. [Response at 1:55:47](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=6947s)
 
@@ -3286,7 +3246,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### Do the snow removal bids include salt?
 
-**Speaker unverified** · [Question at 1:58:07](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=7087s)
+**Nick Fiala (user-confirmed)** · [Question at 1:58:07](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=7087s)
 
 **AI response summary.** The initial response was uncertain. A later response said the district handles all salting in-house and it is not part of the bid. [Response at 1:58:20](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=7100s)
 
@@ -3302,7 +3262,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### Is the loader a general fund expenditure?
 
-**Speaker unverified** · [Question at 2:00:47](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=7247s)
+**Meg Dickinson (user-confirmed)** · [Question at 2:00:47](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=7247s)
 
 **AI response summary.** No; the equipment would be paid for from PPEL. [Response at 2:00:47](https://www.youtube.com/watch?v=Ntbk4_3ln9Q&t=7247s)
 
@@ -3362,7 +3322,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### Is the facility being demolished the only restroom and concession building at the fields?
 
-**Speaker unverified** · [Question at 47:49](https://www.youtube.com/watch?v=RkRuwErnE5Y&t=2869s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 47:49](https://www.youtube.com/watch?v=RkRuwErnE5Y&t=2869s)
 
 **AI response summary.** The discussion clarified that another bathroom remains near the current fields. [Response at 47:56](https://www.youtube.com/watch?v=RkRuwErnE5Y&t=2876s)
 
@@ -3402,7 +3362,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### Communicate why the categories are being removed and that complaints will still be addressed.
 
-**Speaker unverified** · [Question at 51:28](https://www.youtube.com/watch?v=RkRuwErnE5Y&t=3088s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 51:28](https://www.youtube.com/watch?v=RkRuwErnE5Y&t=3088s)
 
 **AI response summary.** Staff agreed that communication could be done and said it was important. [Response at 51:39](https://www.youtube.com/watch?v=RkRuwErnE5Y&t=3099s)
 
@@ -3418,7 +3378,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### How much does a school bus usually sell for on GovDeals?
 
-**Speaker unverified** · [Question at 56:58](https://www.youtube.com/watch?v=RkRuwErnE5Y&t=3418s)
+**Meg Dickinson (user-confirmed)** · [Question at 56:58](https://www.youtube.com/watch?v=RkRuwErnE5Y&t=3418s)
 
 **AI response summary.** The responder did not know. A $100 starting bid was later mentioned, but no usual sale price was provided. [Response at 57:06](https://www.youtube.com/watch?v=RkRuwErnE5Y&t=3426s)
 
@@ -3438,7 +3398,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### Is the no-cost arrangement decided year by year?
 
-**Speaker unverified** · [Question at 4:50](https://www.youtube.com/watch?v=LM-ezBSL0no&t=290s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 4:50](https://www.youtube.com/watch?v=LM-ezBSL0no&t=290s)
 
 **AI response summary.** Yes. Funding comes from the groups Classroom Clinic works with; future funding is not confirmed. [Response at 4:50](https://www.youtube.com/watch?v=LM-ezBSL0no&t=290s)
 
@@ -3518,7 +3478,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### Will information about the community ParentSquare group be sent out again for interested community members?
 
-**Speaker unverified** · [Question at 52:33](https://www.youtube.com/watch?v=LM-ezBSL0no&t=3153s)
+**Nancy Curtis Baker (user-confirmed)** · [Question at 52:33](https://www.youtube.com/watch?v=LM-ezBSL0no&t=3153s)
 
 **AI response summary.** The response was partly unclear. Interested people can be added by sending their names and email addresses to the district or can submit their contact information through the website. [Response at 53:35](https://www.youtube.com/watch?v=LM-ezBSL0no&t=3215s)
 
@@ -3570,7 +3530,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### Please make sure parents, students and teachers understand the Oak View late-work policy and its effect on grades.
 
-**Speaker unverified** · [Question at 12:34](https://www.youtube.com/watch?v=7dFw0yqVg7w&t=754s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 12:34](https://www.youtube.com/watch?v=7dFw0yqVg7w&t=754s)
 
 **AI response summary.** The request was acknowledged; no specific communication plan was given. [Response at 12:55](https://www.youtube.com/watch?v=7dFw0yqVg7w&t=775s)
 
@@ -3586,7 +3546,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### Can families provide their own lock?
 
-**Speaker unverified** · [Question at 13:49](https://www.youtube.com/watch?v=7dFw0yqVg7w&t=829s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 13:49](https://www.youtube.com/watch?v=7dFw0yqVg7w&t=829s)
 
 **AI response summary.** Yes. The discussion noted that a lock needs to be accessible with a master key. [Response at 13:58](https://www.youtube.com/watch?v=7dFw0yqVg7w&t=838s)
 
@@ -3638,7 +3598,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### Are more affordable housing developments, including homes below $350,000 for first-time buyers, coming?
 
-**Speaker unverified** · [Question at 34:01](https://www.youtube.com/watch?v=uYXJBfuPysE&t=2041s)
+**Meg Dickinson (user-confirmed)** · [Question at 34:01](https://www.youtube.com/watch?v=uYXJBfuPysE&t=2041s)
 
 **AI response summary.** The presenter described existing workforce housing and a mix of housing types, but did not identify a planned single-family development below $350,000. The presenter said single-family affordability is challenging. [Response at 34:13](https://www.youtube.com/watch?v=uYXJBfuPysE&t=2053s)
 
@@ -3670,7 +3630,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### What do the brown areas on the development map represent?
 
-**Speaker unverified** · [Question at 39:29](https://www.youtube.com/watch?v=uYXJBfuPysE&t=2369s)
+**Meg Dickinson (user-confirmed)** · [Question at 39:29](https://www.youtube.com/watch?v=uYXJBfuPysE&t=2369s)
 
 **AI response summary.** The darker brown represents medium-density townhomes and the lighter brown multifamily housing; other colors represent different single-family lot sizes. [Response at 39:29](https://www.youtube.com/watch?v=uYXJBfuPysE&t=2369s)
 
@@ -3702,7 +3662,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### Would playground construction also address existing drainage and water collection issues at schools such as Northridge and South Prairie?
 
-**Speaker unverified** · [Question at 1:16:54](https://www.youtube.com/watch?v=uYXJBfuPysE&t=4614s)
+**Nancy Curtis Baker (user-confirmed)** · [Question at 1:16:54](https://www.youtube.com/watch?v=uYXJBfuPysE&t=4614s)
 
 **AI response summary.** The presenter said planned parking and paving at Northridge would address some drainage issues. The reply did not specifically resolve the question for South Prairie. [Response at 1:17:18](https://www.youtube.com/watch?v=uYXJBfuPysE&t=4638s)
 
@@ -3726,7 +3686,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### Will the stadium seating be expanded or replaced?
 
-**Speaker unverified** · [Question at 1:19:11](https://www.youtube.com/watch?v=uYXJBfuPysE&t=4751s)
+**Nick Fiala (user-confirmed)** · [Question at 1:19:11](https://www.youtube.com/watch?v=uYXJBfuPysE&t=4751s)
 
 **AI response summary.** The proposal calls for new home and visitor bleachers and a new press box. A team room and locker room are shown in an earlier phase. [Response at 1:19:18](https://www.youtube.com/watch?v=uYXJBfuPysE&t=4758s)
 
@@ -3742,7 +3702,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### Must the high school exterior water infiltration be addressed, and what happens if it is not?
 
-**Speaker unverified** · [Question at 1:20:41](https://www.youtube.com/watch?v=uYXJBfuPysE&t=4841s)
+**Nancy Curtis Baker (user-confirmed)** · [Question at 1:20:41](https://www.youtube.com/watch?v=uYXJBfuPysE&t=4841s)
 
 **AI response summary.** Yes. The presenter said the facade could eventually fall off if the issue is not corrected. [Response at 1:21:07](https://www.youtube.com/watch?v=uYXJBfuPysE&t=4867s)
 
@@ -3766,7 +3726,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### Is overall enrollment still down by 43 students?
 
-**Speaker unverified** · [Question at 1:40:10](https://www.youtube.com/watch?v=uYXJBfuPysE&t=6010s)
+**Nancy Curtis Baker (user-confirmed)** · [Question at 1:40:10](https://www.youtube.com/watch?v=uYXJBfuPysE&t=6010s)
 
 **AI response summary.** Yes. [Response at 1:40:18](https://www.youtube.com/watch?v=uYXJBfuPysE&t=6018s)
 
@@ -3798,7 +3758,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### Is there additional information on the legislative action priorities?
 
-**Speaker unverified** · [Question at 1:56:45](https://www.youtube.com/watch?v=uYXJBfuPysE&t=7005s)
+**Ryan Carpenter (user-confirmed)** · [Question at 1:56:45](https://www.youtube.com/watch?v=uYXJBfuPysE&t=7005s)
 
 **AI response summary.** The priorities data had not yet been fully compiled, so the item was deferred to the next meeting. [Response at 1:56:45](https://www.youtube.com/watch?v=uYXJBfuPysE&t=7005s)
 
@@ -3834,7 +3794,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### Was the last bond issued over two or three years?
 
-**Speaker unverified** · [Question at 24:50](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=1490s)
+**Ryan Carpenter (user-confirmed)** · [Question at 24:50](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=1490s)
 
 **AI response summary.** Initially recalled as two sales, then corrected to three, including a small final issuance. [Response at 24:58](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=1498s)
 
@@ -3858,7 +3818,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### Were service contracts purchased for the new printers, creating overlapping coverage?
 
-**Speaker unverified** · [Question at 41:58](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=2518s)
+**Nick Fiala (user-confirmed)** · [Question at 41:58](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=2518s)
 
 **AI response summary.** The equipment was purchased outright without service contracts in anticipation of the insurance. [Response at 42:12](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=2532s)
 
@@ -3898,7 +3858,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### What does a heat pump replacement cost?
 
-**Speaker unverified** · [Question at 45:14](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=2714s)
+**Nick Fiala (user-confirmed)** · [Question at 45:14](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=2714s)
 
 **AI response summary.** A contractor replacement was estimated to average about $23,000, depending on size and configuration. [Response at 45:14](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=2714s)
 
@@ -3930,7 +3890,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### How much is the Baker contract that would end?
 
-**Speaker unverified** · [Question at 48:50](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=2930s)
+**Nick Fiala (user-confirmed)** · [Question at 48:50](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=2930s)
 
 **AI response summary.** It was recalled as approximately $63,000 annually. [Response at 48:50](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=2930s)
 
@@ -3938,7 +3898,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### How will the district determine whether it achieved the teacher engagement goal?
 
-**Speaker unverified** · [Question at 55:03](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=3303s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 55:03](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=3303s)
 
 **AI response summary.** The presenter described completing professional development on schedule and giving teachers opportunities to apply the learning. [Response at 55:24](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=3324s)
 
@@ -3946,7 +3906,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### Will the district track which teachers or staff participated?
 
-**Speaker unverified** · [Question at 56:28](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=3388s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 56:28](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=3388s)
 
 **AI response summary.** Professional development agendas and minutes provide evidence. Some buildings take attendance, but there is no districtwide attendance requirement. [Response at 56:34](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=3394s)
 
@@ -4018,7 +3978,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### What did the district's attorney say about the agreement?
 
-**Speaker unverified** · [Question at 1:23:19](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=4999s)
+**Monica Malmberg (user-confirmed)** · [Question at 1:23:19](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=4999s)
 
 **AI response summary.** Staff said both sides' attorneys reviewed the language, though the district's attorney did not have the fee schedule. [Response at 1:23:25](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=5005s)
 
@@ -4058,7 +4018,7 @@ This entry is Board feedback on the goal draft. [Meeting record]({{ '/board-port
 
 ### Are facility fees expected to change when the next schedule is set?
 
-**Speaker unverified** · [Question at 1:28:48](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=5328s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 1:28:48](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=5328s)
 
 **AI response summary.** Staff had not confirmed this. They saw no current reason to change the rates but had not yet consulted the relevant administrator. [Response at 1:28:48](https://www.youtube.com/watch?v=LVyPtqQ8YGE&t=5328s)
 
@@ -4118,7 +4078,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Would the principals' return to data-based decision-making involve those tools?
 
-**Speaker unverified** · [Question at 10:59](https://www.youtube.com/watch?v=uYpJJT9aBUA&t=659s)
+**Brandon McNace (user-confirmed)** · [Question at 10:59](https://www.youtube.com/watch?v=uYpJJT9aBUA&t=659s)
 
 **AI response summary.** Yes. Staff described using assessment data and developing an early warning system, though they said the district needs capacity to configure and use the tools effectively. [Response at 11:04](https://www.youtube.com/watch?v=uYpJJT9aBUA&t=664s)
 
@@ -4126,7 +4086,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Are unfounded bullying reports referred back to principals to address the underlying issue?
 
-**Speaker unverified** · [Question at 33:46](https://www.youtube.com/watch?v=uYpJJT9aBUA&t=2026s)
+**Monica Malmberg (user-confirmed)** · [Question at 33:46](https://www.youtube.com/watch?v=uYpJJT9aBUA&t=2026s)
 
 **AI response summary.** Yes, they remain subject to monitoring. Depending on the circumstances, responses can include safety plans, schedule changes, check-ins, or instructions to stop the behavior. [Response at 34:05](https://www.youtube.com/watch?v=uYpJJT9aBUA&t=2045s)
 
@@ -4134,7 +4094,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Do the two cases listed under the district relate to buses?
 
-**Speaker unverified** · [Question at 35:22](https://www.youtube.com/watch?v=uYpJJT9aBUA&t=2122s)
+**Meg Dickinson (user-confirmed)** · [Question at 35:22](https://www.youtube.com/watch?v=uYpJJT9aBUA&t=2122s)
 
 **AI response summary.** At least one involved transportation, and the responder believed both did, but was not certain. [Response at 35:29](https://www.youtube.com/watch?v=uYpJJT9aBUA&t=2129s)
 
@@ -4182,7 +4142,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Has this year’s staff survey been compared with last year’s?
 
-**Speaker unverified** · [Question at 1:06:02](https://www.youtube.com/watch?v=uYpJJT9aBUA&t=3962s)
+**Monica Malmberg (user-confirmed)** · [Question at 1:06:02](https://www.youtube.com/watch?v=uYpJJT9aBUA&t=3962s)
 
 **AI response summary.** The reply said the comparison had not been done. The survey platform changed, but some similar questions might support a comparison. [Discussion at 1:06:07](https://www.youtube.com/watch?v=uYpJJT9aBUA&t=3967s)
 
@@ -4198,7 +4158,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Could staff leave open-ended survey comments?
 
-**Speaker unverified** · [Question at 1:06:38](https://www.youtube.com/watch?v=uYpJJT9aBUA&t=3998s)
+**Monica Malmberg (user-confirmed)** · [Question at 1:06:38](https://www.youtube.com/watch?v=uYpJJT9aBUA&t=3998s)
 
 **AI response summary.** Yes. The reply said some department-specific questions were replaced with open-ended comment boxes. [Discussion at 1:06:40](https://www.youtube.com/watch?v=uYpJJT9aBUA&t=4000s)
 
@@ -4214,7 +4174,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Why is policy 5082 being rescinded?
 
-**Speaker unverified** · [Question at 1:11:30](https://www.youtube.com/watch?v=uYpJJT9aBUA&t=4290s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 1:11:30](https://www.youtube.com/watch?v=uYpJJT9aBUA&t=4290s)
 
 **AI response summary.** Its restrictions on Wednesday evening and Sunday activities have sometimes conflicted with scheduling needs. Staff said they intend to maintain current practices while allowing flexibility when needed. [Response at 1:11:36](https://www.youtube.com/watch?v=uYpJJT9aBUA&t=4296s)
 
@@ -4222,7 +4182,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Will the printer and copier machines be purchased outright or leased?
 
-**Speaker unverified** · [Question at 1:15:47](https://www.youtube.com/watch?v=uYpJJT9aBUA&t=4547s)
+**Nick Fiala (user-confirmed)** · [Question at 1:15:47](https://www.youtube.com/watch?v=uYpJJT9aBUA&t=4547s)
 
 **AI response summary.** The reply appears to refer to a two- or three-year term, but the transcript does not clearly state whether the machines will be leased or purchased. [Response at 1:15:52](https://www.youtube.com/watch?v=uYpJJT9aBUA&t=4552s)
 
@@ -4234,7 +4194,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Where are the other two developments? Are they at the same intersection?
 
-**Speaker unverified** · [Question at 8:34](https://www.youtube.com/watch?v=KJNV31m1WZw&t=514s)
+**Nick Fiala (user-confirmed)** · [Question at 8:34](https://www.youtube.com/watch?v=KJNV31m1WZw&t=514s)
 
 **AI response summary.** They are in different quadrants of the same area. [Response at 8:40](https://www.youtube.com/watch?v=KJNV31m1WZw&t=520s)
 
@@ -4242,7 +4202,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Which development is likely to start first?
 
-**Speaker unverified** · [Question at 9:05](https://www.youtube.com/watch?v=KJNV31m1WZw&t=545s)
+**Brandon McNace (user-confirmed)** · [Question at 9:05](https://www.youtube.com/watch?v=KJNV31m1WZw&t=545s)
 
 **AI response summary.** The timing is up to the developers. Two developments have infrastructure incentives to begin, and the first to start may spur the others. [Response at 9:12](https://www.youtube.com/watch?v=KJNV31m1WZw&t=552s)
 
@@ -4250,7 +4210,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Could the three developments together double the number of homes in Dallas Center?
 
-**Speaker unverified** · [Question at 10:24](https://www.youtube.com/watch?v=KJNV31m1WZw&t=624s)
+**Scott Blum (user-confirmed)** · [Question at 10:24](https://www.youtube.com/watch?v=KJNV31m1WZw&t=624s)
 
 **AI response summary.** Together they account for more than 600 homes, enough to double the city's housing. [Response at 10:40](https://www.youtube.com/watch?v=KJNV31m1WZw&t=640s)
 
@@ -4274,7 +4234,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Which populations outside the forecast accounted for the decline?
 
-**Speaker unverified** · [Question at 40:49](https://www.youtube.com/watch?v=KJNV31m1WZw&t=2449s)
+**Ryan Carpenter (user-confirmed)** · [Question at 40:49](https://www.youtube.com/watch?v=KJNV31m1WZw&t=2449s)
 
 **AI response summary.** The reply suggested preschool and other populations outside the forecast. [Response at 40:55](https://www.youtube.com/watch?v=KJNV31m1WZw&t=2455s)
 
@@ -4282,7 +4242,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Was the forecast for 300 additional students over five years?
 
-**Speaker unverified** · [Question at 41:11](https://www.youtube.com/watch?v=KJNV31m1WZw&t=2471s)
+**Nick Fiala (user-confirmed)** · [Question at 41:11](https://www.youtube.com/watch?v=KJNV31m1WZw&t=2471s)
 
 **AI response summary.** Yes. [Response at 41:11](https://www.youtube.com/watch?v=KJNV31m1WZw&t=2471s)
 
@@ -4322,7 +4282,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Can prior development projections be compared with what was actually built?
 
-**Speaker unverified** · [Question at 47:08](https://www.youtube.com/watch?v=KJNV31m1WZw&t=2828s)
+**Brandon McNace (user-confirmed)** · [Question at 47:08](https://www.youtube.com/watch?v=KJNV31m1WZw&t=2828s)
 
 **AI response summary.** The information was not in the presentation, but the presenter offered to find the earlier projections and compare them with actual development. [Response at 47:38](https://www.youtube.com/watch?v=KJNV31m1WZw&t=2858s)
 
@@ -4338,7 +4298,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is the natural gas pool contract for one year?
 
-**Speaker unverified** · [Question at 1:59:23](https://www.youtube.com/watch?v=KJNV31m1WZw&t=7163s)
+**Ryan Carpenter (user-confirmed)** · [Question at 1:59:23](https://www.youtube.com/watch?v=KJNV31m1WZw&t=7163s)
 
 **AI response summary.** Yes. The board would decide whether to renew it each year. [Response at 1:59:29](https://www.youtube.com/watch?v=KJNV31m1WZw&t=7169s)
 
@@ -4346,7 +4306,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### At renewal, can the district compare the pool cost with what it otherwise would have spent?
 
-**Speaker unverified** · [Question at 2:00:01](https://www.youtube.com/watch?v=KJNV31m1WZw&t=7201s)
+**Ryan Carpenter (user-confirmed)** · [Question at 2:00:01](https://www.youtube.com/watch?v=KJNV31m1WZw&t=7201s)
 
 **AI response summary.** An exact comparison would be difficult because gas rates fluctuate and the corresponding bills would not be available. Past spending and usage can be compared. [Response at 2:00:07](https://www.youtube.com/watch?v=KJNV31m1WZw&t=7207s)
 
@@ -4378,7 +4338,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is the proposed principal salary consistent with the current principal's pay?
 
-**Speaker unverified** · [Question at 2:06:12](https://www.youtube.com/watch?v=KJNV31m1WZw&t=7572s)
+**Meg Dickinson (user-confirmed)** · [Question at 2:06:12](https://www.youtube.com/watch?v=KJNV31m1WZw&t=7572s)
 
 **AI response summary.** It is $7,000 more than current pay and approximately $3,000 more than the current principal's projected pay for the next school year. [Response at 2:06:19](https://www.youtube.com/watch?v=KJNV31m1WZw&t=7579s)
 
@@ -4386,7 +4346,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Can the board have more background on the school bus use agreement?
 
-**Speaker unverified** · [Question at 2:07:59](https://www.youtube.com/watch?v=KJNV31m1WZw&t=7679s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 2:07:59](https://www.youtube.com/watch?v=KJNV31m1WZw&t=7679s)
 
 **AI response summary.** A student moved into the district but attends a program in Winterset. North Polk will continue the student's transportation, and DCG will pay for it. [Response at 2:07:59](https://www.youtube.com/watch?v=KJNV31m1WZw&t=7679s)
 
@@ -4394,7 +4354,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Will the transportation arrangement change next year?
 
-**Speaker unverified** · [Question at 2:08:27](https://www.youtube.com/watch?v=KJNV31m1WZw&t=7707s)
+**Meg Dickinson (user-confirmed)** · [Question at 2:08:27](https://www.youtube.com/watch?v=KJNV31m1WZw&t=7707s)
 
 **AI response summary.** It may change, but the response is uncertain. [Response at 2:08:34](https://www.youtube.com/watch?v=KJNV31m1WZw&t=7714s)
 
@@ -4402,7 +4362,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Does the agreement cover only the remainder of this school year?
 
-**Speaker unverified** · [Question at 2:08:34](https://www.youtube.com/watch?v=KJNV31m1WZw&t=7714s)
+**Meg Dickinson (user-confirmed)** · [Question at 2:08:34](https://www.youtube.com/watch?v=KJNV31m1WZw&t=7714s)
 
 **AI response summary.** It covers the current school year; the speaker says they will check whether it also covers next year. [Response at 2:08:40](https://www.youtube.com/watch?v=KJNV31m1WZw&t=7720s)
 
@@ -4410,7 +4370,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is this the same student whose special education enrollment the board approved previously?
 
-**Speaker unverified** · [Question at 2:09:05](https://www.youtube.com/watch?v=KJNV31m1WZw&t=7745s)
+**Nancy Curtis Baker (user-confirmed)** · [Question at 2:09:05](https://www.youtube.com/watch?v=KJNV31m1WZw&t=7745s)
 
 **AI response summary.** Yes. [Response at 2:09:18](https://www.youtube.com/watch?v=KJNV31m1WZw&t=7758s)
 
@@ -4510,7 +4470,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### When was the elementary school roof last replaced?
 
-**Speaker unverified** · [Question at 1:11:57](https://www.youtube.com/watch?v=6QUikcm_Qjw&t=4317s)
+**Monica Malmberg (user-confirmed)** · [Question at 1:11:57](https://www.youtube.com/watch?v=6QUikcm_Qjw&t=4317s)
 
 **AI response summary.** The building was built in 1999; the roof has had repairs and updates but no full replacement. [Response at 1:12:05](https://www.youtube.com/watch?v=6QUikcm_Qjw&t=4325s)
 
@@ -4518,7 +4478,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### How long is the replacement roof expected to last?
 
-**Speaker unverified** · [Question at 1:12:12](https://www.youtube.com/watch?v=6QUikcm_Qjw&t=4332s)
+**Nancy Curtis Baker (user-confirmed)** · [Question at 1:12:12](https://www.youtube.com/watch?v=6QUikcm_Qjw&t=4332s)
 
 **AI response summary.** The district generally forecasts 20 years before a condition check, though weather and maintenance affect its life. [Response at 1:12:30](https://www.youtube.com/watch?v=6QUikcm_Qjw&t=4350s)
 
@@ -4534,7 +4494,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is the Spanish teacher in the committed fund balance the teacher being brought from Spain in the consent agenda?
 
-**Speaker unverified** · [Question at 1:15:56](https://www.youtube.com/watch?v=6QUikcm_Qjw&t=4556s)
+**Nancy Curtis Baker (user-confirmed)** · [Question at 1:15:56](https://www.youtube.com/watch?v=6QUikcm_Qjw&t=4556s)
 
 **AI response summary.** Yes. [Response at 1:16:14](https://www.youtube.com/watch?v=6QUikcm_Qjw&t=4574s)
 
@@ -4626,7 +4586,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What does that bring Dallas Center kindergarten enrollment to?
 
-**Speaker unverified** · [Question at 43:32](https://www.youtube.com/watch?v=wviAxtQ0Yx4&t=2612s)
+**Meg Dickinson (user-confirmed)** · [Question at 43:32](https://www.youtube.com/watch?v=wviAxtQ0Yx4&t=2612s)
 
 **AI response summary.** It brings enrollment to 26. [Response at 43:33](https://www.youtube.com/watch?v=wviAxtQ0Yx4&t=2613s)
 
@@ -4698,7 +4658,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is the QR code already on the district website?
 
-**Speaker unverified** · [Question at 1:31:16](https://www.youtube.com/watch?v=wviAxtQ0Yx4&t=5476s)
+**Monica Malmberg (user-confirmed)** · [Question at 1:31:16](https://www.youtube.com/watch?v=wviAxtQ0Yx4&t=5476s)
 
 **AI response summary.** The website has a direct sign-up link rather than the QR code. The QR code can also be shared in the Mustang Monthly. [Response at 1:31:18](https://www.youtube.com/watch?v=wviAxtQ0Yx4&t=5478s)
 
@@ -4746,7 +4706,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Would other board members be interested in discussing an earlier agenda release?
 
-**Speaker unverified** · [Question at 1:36:57](https://www.youtube.com/watch?v=wviAxtQ0Yx4&t=5817s)
+**Nancy Curtis Baker (user-confirmed)** · [Question at 1:36:57](https://www.youtube.com/watch?v=wviAxtQ0Yx4&t=5817s)
 
 **AI response summary.** A board member was open to discussing it and said the board should understand what staff would need to produce a vetted board packet a day earlier. [Response at 1:37:02](https://www.youtube.com/watch?v=wviAxtQ0Yx4&t=5822s)
 
@@ -4754,7 +4714,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### About how many families have opted into the student conditions-for-learning survey?
 
-**Speaker unverified** · [Question at 1:43:34](https://www.youtube.com/watch?v=wviAxtQ0Yx4&t=6214s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 1:43:34](https://www.youtube.com/watch?v=wviAxtQ0Yx4&t=6214s)
 
 **AI response summary.** A districtwide total was not available. One school was reported to have reached about 70%, while some others were estimated at 40–50%; opt-in continued through April. [Response at 1:43:40](https://www.youtube.com/watch?v=wviAxtQ0Yx4&t=6220s)
 
@@ -4882,7 +4842,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Are special board meetings streamed?
 
-**Speaker unverified** · [Question at 2:31:44](https://www.youtube.com/watch?v=wviAxtQ0Yx4&t=9104s)
+**Meg Dickinson (user-confirmed)** · [Question at 2:31:44](https://www.youtube.com/watch?v=wviAxtQ0Yx4&t=9104s)
 
 **AI response summary.** The reply indicated the meeting could be streamed and attended, though the speaker planned to check the rules. [Response at 2:31:50](https://www.youtube.com/watch?v=wviAxtQ0Yx4&t=9110s)
 
@@ -4914,7 +4874,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is the Garland agreement paid as a lump sum or over time?
 
-**Speaker unverified** · [Question at 2:35:37](https://www.youtube.com/watch?v=wviAxtQ0Yx4&t=9337s)
+**Meg Dickinson (user-confirmed)** · [Question at 2:35:37](https://www.youtube.com/watch?v=wviAxtQ0Yx4&t=9337s)
 
 **AI response summary.** Payments are made at intervals as work is approved. [Response at 2:35:43](https://www.youtube.com/watch?v=wviAxtQ0Yx4&t=9343s)
 
@@ -4950,7 +4910,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Have any Dallas Center students already open enrolled to ADM?
 
-**Speaker unverified** · [Question at 9:06](https://www.youtube.com/watch?v=fmpf-FkyUYc&t=546s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 9:06](https://www.youtube.com/watch?v=fmpf-FkyUYc&t=546s)
 
 **AI response summary.** The reply did not confirm the reported three students; it shifted to projected enrollment declines and broader enrollment trends. [Response at 9:49](https://www.youtube.com/watch?v=fmpf-FkyUYc&t=589s)
 
@@ -4982,7 +4942,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Are all four elementary schools represented on the advisory committee?
 
-**Speaker unverified** · [Question at 15:09](https://www.youtube.com/watch?v=fmpf-FkyUYc&t=909s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 15:09](https://www.youtube.com/watch?v=fmpf-FkyUYc&t=909s)
 
 **AI response summary.** Yes. The reply said the preschool, four elementary schools, and three other schools have parent representation. [Response at 15:15](https://www.youtube.com/watch?v=fmpf-FkyUYc&t=915s)
 
@@ -5046,7 +5006,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Approximately how many people are on the advisory committee?
 
-**Speaker unverified** · [Question at 29:13](https://www.youtube.com/watch?v=fmpf-FkyUYc&t=1753s)
+**Meg Dickinson (user-confirmed)** · [Question at 29:13](https://www.youtube.com/watch?v=fmpf-FkyUYc&t=1753s)
 
 **AI response summary.** The estimate was 60 to 70 listed members, though attendance varies. [Response at 29:19](https://www.youtube.com/watch?v=fmpf-FkyUYc&t=1759s)
 
@@ -5086,7 +5046,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is the enrollment projection contract still active?
 
-**Speaker unverified** · [Question at 42:16](https://www.youtube.com/watch?v=fmpf-FkyUYc&t=2536s)
+**Ryan Carpenter (user-confirmed)** · [Question at 42:16](https://www.youtube.com/watch?v=fmpf-FkyUYc&t=2536s)
 
 **AI response summary.** The reply indicates the company had been there in July and could return, but does not clearly confirm the contract's status. [Response at 42:24](https://www.youtube.com/watch?v=fmpf-FkyUYc&t=2544s)
 
@@ -5094,7 +5054,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Has the district discussed the inaccurate enrollment projections with the company?
 
-**Speaker unverified** · [Question at 43:13](https://www.youtube.com/watch?v=fmpf-FkyUYc&t=2593s)
+**Monica Malmberg (user-confirmed)** · [Question at 43:13](https://www.youtube.com/watch?v=fmpf-FkyUYc&t=2593s)
 
 **AI response summary.** Yes. Updated projections were expected by the end of the month or in early to mid-April. [Response at 43:27](https://www.youtube.com/watch?v=fmpf-FkyUYc&t=2607s)
 
@@ -5126,7 +5086,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Does anyone object to the proposed two-co-chair wording?
 
-**Speaker unverified** · [Question at 51:58](https://www.youtube.com/watch?v=fmpf-FkyUYc&t=3118s)
+**Monica Malmberg (user-confirmed)** · [Question at 51:58](https://www.youtube.com/watch?v=fmpf-FkyUYc&t=3118s)
 
 **AI response summary.** One member preferred a single chair because co-chairs might be cumbersome, while others discussed the benefits; the group ultimately accepted the co-chair provision. [Response at 52:05](https://www.youtube.com/watch?v=fmpf-FkyUYc&t=3125s)
 
@@ -5166,7 +5126,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Will the committee have a name?
 
-**Speaker unverified** · [Question at 56:41](https://www.youtube.com/watch?v=fmpf-FkyUYc&t=3401s)
+**Meg Dickinson (user-confirmed)** · [Question at 56:41](https://www.youtube.com/watch?v=fmpf-FkyUYc&t=3401s)
 
 **AI response summary.** The committee will name itself. [Response at 56:41](https://www.youtube.com/watch?v=fmpf-FkyUYc&t=3401s)
 
@@ -5226,7 +5186,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What changes are being considered to make professional development more effective for classified staff?
 
-**Speaker unverified** · Question timestamp unavailable
+**Ryan Carpenter (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** Plans include involving classified staff in planning, exploring more choice of content, and considering different schedules or course formats. These options are still being studied. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5274,7 +5234,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Was the Senate's proposed 2% state supplemental aid below inflation, and was the House recommendation 2.25%?
 
-**Speaker unverified** · Question timestamp unavailable
+**Nancy Curtis Baker (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** The figures and characterization were affirmed. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5306,7 +5266,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Can voters request a ballot for the levy and revenue purpose statement election, or must they vote in person?
 
-**Speaker unverified** · Question timestamp unavailable
+**Nancy Curtis Baker (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** The response was uncertain: the speaker believed voting had to be in person and absentee ballots were unavailable. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5322,7 +5282,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Why is the new middle school principal's salary $123,000 when the interim principal earns $100,000?
 
-**Speaker unverified** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** The interim salary reflects retirement considerations and a roughly ten-month contract, while the new position has a twelve-month contract. The new salary was also placed between elementary principal and director-level salaries. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5330,7 +5290,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Were rebates considered for both Northridge lighting bids, including the bid that did not show one?
 
-**Speaker unverified** · Question timestamp unavailable
+**Shaylee Vander Velden (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** Both bids included a rebate; one simply did not show it on the invoice. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5370,7 +5330,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Without a board-approved committee, would community members have only five minutes to present?
 
-**Speaker unverified** · Question timestamp unavailable
+**Brandon McNace (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** The response said that was the speaker's understanding unless the group got onto the agenda. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5402,7 +5362,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Would the board approve the committee's makeup separately, or would this motion approve it?
 
-**Speaker unverified** · Question timestamp unavailable
+**Brandon McNace (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** A resolution defining the committee would need to be developed and voted on, either at the meeting or at another board meeting. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5418,7 +5378,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Can the motion be tabled and brought back with a resolution for review?
 
-**Speaker unverified** · Question timestamp unavailable
+**Monica Malmberg (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** The response described several procedural options, including letting the motion fail and taking up the resolution later. The active motion still needed action. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5426,7 +5386,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Should the proposer rewrite the resolution, or should the board work on it together?
 
-**Speaker unverified** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** The proposer could prepare a starting draft, and the board should collaborate on its contents. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5454,7 +5414,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### How does payment work for students attending Iowa Connections?
 
-**Speaker unverified** · Question timestamp unavailable
+**Shaylee Vander Velden (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** Those students are treated as open-enrolled out, like students attending another district; their funding is sent on. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5478,7 +5438,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Will organizations using different uniform suppliers each pay the fee?
 
-**Speaker unverified** · Question timestamp unavailable
+**Shaylee Vander Velden (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** Yes. Contracts and their renewal dates will be tracked, and current groups have been notified of the change. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5510,7 +5470,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is last year's ESSA plan still in progress, or has the district moved on to new work?
 
-**Speaker unverified** · Question timestamp unavailable
+**Ryan Carpenter (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** Staff described the work as a reset: prior goals and resource data remain relevant and will inform the current work alongside additional data. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5518,7 +5478,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Will the MTSS consultant's report be ready by February 11, or does work begin then?
 
-**Speaker unverified** · Question timestamp unavailable
+**Nancy Curtis Baker (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** February 11 is the first meeting of an administrative and teacher group to begin the district process; the consultant had already evaluated practices and provided feedback. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5542,7 +5502,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### The audit document appears truncated; can the complete document be provided?
 
-**Speaker unverified** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** Staff said the complete document would be emailed. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5558,7 +5518,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### When might an earlier school start be approved, and why might it apply for only one year?
 
-**Speaker unverified** · Question timestamp unavailable
+**Ryan Carpenter (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** The timing was uncertain. A legislator expected a proposal and thought a one-year change might address that year's fair calendar; the outcome was uncertain. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5566,7 +5526,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is the board voting on the calendar as written, with possible changes considered at a later meeting?
 
-**Speaker unverified** · Question timestamp unavailable
+**Nick Fiala (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** Yes. The vote was on the calendar as presented, with changes potentially returning later. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5598,7 +5558,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What will the HVAC study examine?
 
-**Speaker unverified** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** The administration building's system has had persistent problems. The work would examine its original design and operation and could include calibration, fixes and enhancements. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5606,7 +5566,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Are commercial HVAC coils normally cleaned twice a year?
 
-**Speaker unverified** · Question timestamp unavailable
+**Nick Fiala (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** It depends on the system. The subsequent explanation was that these internal heat-pump coils do not carry the same outdoor dirt load, so annual cleaning should suffice. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5622,7 +5582,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Why are Heritage and North Ridge crossed out, and are they covered by another maintenance contract?
 
-**Speaker unverified** · Question timestamp unavailable
+**Shaylee Vander Velden (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** The initial response was uncertain. Staff later said those buildings had an existing preventive maintenance contract with another company. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5638,7 +5598,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Why not combine the buildings under one contract for a possible discount?
 
-**Speaker unverified** · Question timestamp unavailable
+**Shaylee Vander Velden (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** Staff said an existing contract needed to be maintained and the new agreement covers the other buildings; the excluded buildings might be brought under it later. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5646,7 +5606,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Should questions be asked before or after the motion is seconded?
 
-**Speaker unverified** · Question timestamp unavailable
+**Nancy Curtis Baker (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** The motion must be seconded before discussion. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5686,7 +5646,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### How many elementary books have been challenged?
 
-**Speaker unverified** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** No direct answer is given. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5710,7 +5670,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Does routing information through the facilitator make members’ individual expertise irrelevant?
 
-**Speaker unverified** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** Members bring and share their existing knowledge; requested research is distributed to the whole committee. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5726,7 +5686,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Why was the previous committee disbanded?
 
-**Speaker unverified** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** The initial response referred ambiguously to impropriety; the explanation was expanded in the following exchange. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5758,7 +5718,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Are challenges typically limited to one book?
 
-**Speaker unverified** · Question timestamp unavailable
+**Shaylee Vander Velden (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** The response said challenges had typically involved one book historically; these two similar materials were grouped for timing. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5774,7 +5734,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Was the challenger’s child offered an alternative text and assignment?
 
-**Speaker unverified** · Question timestamp unavailable
+**Nancy Curtis Baker (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** Yes. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5782,7 +5742,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Did the parent choose the alternative selection?
 
-**Speaker unverified** · Question timestamp unavailable
+**Nancy Curtis Baker (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** Yes. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5798,7 +5758,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Can any community member challenge material, or only a parent?
 
-**Speaker unverified** · Question timestamp unavailable
+**Brandon McNace (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** The policy was described as allowing a parent or guardian of a district student to challenge. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5822,7 +5782,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What happens if the board does not approve the committee?
 
-**Speaker unverified** · Question timestamp unavailable
+**Nick Fiala (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** The immediate response explained that the committee was being approved for the school year and must be approved annually; a later response clarified that it cannot act until approved. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5830,7 +5790,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Could the board discuss and develop a clearer process for how members are selected for district committees?
 
-**Speaker unverified** · Question timestamp unavailable
+**Nancy Curtis Baker (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** The response described several existing selection methods and offered to help compile information on how committees are chosen and approved. It did not commit to a work session or a new policy. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5886,7 +5846,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Does state law differ from board policy by giving the superintendent authority to appoint the committee?
 
-**Speaker unverified** · Question timestamp unavailable
+**Nick Fiala (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** The response said no and indicated that the approval approach came from a recommended policy draft. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5894,7 +5854,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Please send the full fiscal audit.
 
-**Speaker unverified** · Question timestamp unavailable
+**Ryan Carpenter (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** The request was accepted. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5914,7 +5874,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Could the work sessions be discussed under board member reports?
 
-**Speaker unverified** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** The agenda was amended to include work sessions in the superintendent’s update. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -5930,7 +5890,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Would technology projects be funded through PPEL or a separate bond?
 
-**Speaker unverified** · Question timestamp unavailable
+**Nancy Curtis Baker (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** Technology and security are being considered in discussions about a possible future bond; PPEL also supports technology. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -5938,7 +5898,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Would that bond be separate from the two measures being discussed for the ballot?
 
-**Speaker unverified** · Question timestamp unavailable
+**Nancy Curtis Baker (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** The ballot measures are renewals of the revenue purpose statement and the voted PPEL, not bonds. A future bond was discussed separately. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -5954,7 +5914,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Do the companies buying the devices refurbish and resell them?
 
-**Speaker unverified** · Question timestamp unavailable
+**Ryan Carpenter (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** Yes. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -5986,7 +5946,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Are students responsible for requesting classroom accommodations, or are staff responsible for providing them?
 
-**Speaker unverified** · Question timestamp unavailable
+**Greg Corenza (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** Students are not responsible for advocating for accommodations, although they may provide input. Staff communication and awareness of accommodations may be reviewed. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -6010,7 +5970,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Please send the proposed work session dates and topics by the end of the week so board members can respond.
 
-**Speaker unverified** · Question timestamp unavailable
+**Monica Malmberg (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** The superintendent agreed to send them. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -6050,7 +6010,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Would many parents be interested if the presentation focuses on legal parameters for district AI use and student privacy?
 
-**Speaker unverified** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
 
 **AI response summary.** The response agreed that the scope appeared focused on legal issues, but did not establish likely parent interest. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -6086,7 +6046,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Will the PE changes affect staffing or add a course?
 
-**Speaker unverified** · [Question at 9:31](https://www.youtube.com/watch?v=mswbqht0BkQ&t=571s)
+**Scott Blum (user-confirmed)** · [Question at 9:31](https://www.youtube.com/watch?v=mswbqht0BkQ&t=571s)
 
 **AI response summary.** No staffing impact or additional course is expected; existing offerings are being reorganized. [Response at 9:40](https://www.youtube.com/watch?v=mswbqht0BkQ&t=580s)
 
@@ -6094,7 +6054,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Will the PE changes start in 2025?
 
-**Speaker unverified** · [Question at 10:00](https://www.youtube.com/watch?v=mswbqht0BkQ&t=600s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 10:00](https://www.youtube.com/watch?v=mswbqht0BkQ&t=600s)
 
 **AI response summary.** Yes. Students will register under the revised descriptions, with courses starting in the 2025–26 school year. [Response at 10:03](https://www.youtube.com/watch?v=mswbqht0BkQ&t=603s)
 
@@ -6158,7 +6118,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Does a growth score of 41 mean that 41% performed better than the previous year's average?
 
-**Speaker unverified** · [Question at 54:33](https://www.youtube.com/watch?v=mswbqht0BkQ&t=3273s)
+**Brandon McNace (user-confirmed)** · [Question at 54:33](https://www.youtube.com/watch?v=mswbqht0BkQ&t=3273s)
 
 **AI response summary.** The reply began to confirm the interpretation but was interrupted; the later explanation described a median student growth percentile compared with peers. [Response at 54:53](https://www.youtube.com/watch?v=mswbqht0BkQ&t=3293s)
 
@@ -6166,7 +6126,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Does a growth percentile below 50 mean growth is declining?
 
-**Speaker unverified** · [Question at 54:59](https://www.youtube.com/watch?v=mswbqht0BkQ&t=3299s)
+**Brandon McNace (user-confirmed)** · [Question at 54:59](https://www.youtube.com/watch?v=mswbqht0BkQ&t=3299s)
 
 **AI response summary.** The response explained that the percentile compares growth with peers and that students at different achievement levels can still make growth. It did not directly establish that a score below 50 means a decline. [Response at 55:02](https://www.youtube.com/watch?v=mswbqht0BkQ&t=3302s)
 
@@ -6190,7 +6150,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### How is the postsecondary readiness index calculated?
 
-**Speaker unverified** · [Question at 1:02:42](https://www.youtube.com/watch?v=mswbqht0BkQ&t=3762s)
+**Brandon McNace (user-confirmed)** · [Question at 1:02:42](https://www.youtube.com/watch?v=mswbqht0BkQ&t=3762s)
 
 **AI response summary.** The response identified college credit, work-based learning, and industry-recognized credentials as measures. It explained the college credit weighting but did not give a complete calculation for all measures. [Response at 1:02:49](https://www.youtube.com/watch?v=mswbqht0BkQ&t=3769s)
 
@@ -6198,7 +6158,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Hold a board workshop on the performance results and how the board can help address them.
 
-**Speaker unverified** · [Question at 1:05:09](https://www.youtube.com/watch?v=mswbqht0BkQ&t=3909s)
+**Meg Dickinson (user-confirmed)** · [Question at 1:05:09](https://www.youtube.com/watch?v=mswbqht0BkQ&t=3909s)
 
 **AI response summary.** The presenter supported a workshop and described using individual school report cards for a deeper review. A board member then asked for it to be scheduled. [Response at 1:06:31](https://www.youtube.com/watch?v=mswbqht0BkQ&t=3991s)
 
@@ -6206,7 +6166,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Schedule the workshop.
 
-**Speaker unverified** · [Question at 1:08:10](https://www.youtube.com/watch?v=mswbqht0BkQ&t=4090s)
+**Meg Dickinson (user-confirmed)** · [Question at 1:08:10](https://www.youtube.com/watch?v=mswbqht0BkQ&t=4090s)
 
 **AI response summary.** The request received an affirmative response; no date was given. [Response at 1:08:12](https://www.youtube.com/watch?v=mswbqht0BkQ&t=4092s)
 
@@ -6214,7 +6174,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What happens if voters reject the revenue purpose statement and levy renewal?
 
-**Speaker unverified** · [Question at 1:23:56](https://www.youtube.com/watch?v=mswbqht0BkQ&t=5036s)
+**Meg Dickinson (user-confirmed)** · [Question at 1:23:56](https://www.youtube.com/watch?v=mswbqht0BkQ&t=5036s)
 
 **AI response summary.** The district would likely bring them back to voters at another election before the current authority expires. [Response at 1:24:01](https://www.youtube.com/watch?v=mswbqht0BkQ&t=5041s)
 
@@ -6222,7 +6182,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What are the rules for scheduling board work sessions?
 
-**Speaker unverified** · [Question at 1:41:17](https://www.youtube.com/watch?v=mswbqht0BkQ&t=6077s)
+**Meg Dickinson (user-confirmed)** · [Question at 1:41:17](https://www.youtube.com/watch?v=mswbqht0BkQ&t=6077s)
 
 **AI response summary.** The board traditionally schedules three a year, generally covering the budget, facilities and strategic plan. More sessions could be scheduled; the reply described practice rather than specific rules. [Response at 1:41:21](https://www.youtube.com/watch?v=mswbqht0BkQ&t=6081s)
 
@@ -6246,7 +6206,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Could a poll or email be sent to help the board organize the work sessions?
 
-**Speaker unverified** · [Question at 1:44:32](https://www.youtube.com/watch?v=mswbqht0BkQ&t=6272s)
+**Ryan Carpenter (user-confirmed)** · [Question at 1:44:32](https://www.youtube.com/watch?v=mswbqht0BkQ&t=6272s)
 
 **AI response summary.** The discussion continued about topics for work sessions; no explicit response to sending a poll or email was recorded. [Response at 1:44:42](https://www.youtube.com/watch?v=mswbqht0BkQ&t=6282s)
 
@@ -6260,14 +6220,6 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 <span class="board-question-topic">Topic · Student support and safety</span>
 
-### Could the spelling of the member’s name on the policy review listing be corrected?
-
-**Speaker unverified** · [Question at 1:47:14](https://www.youtube.com/watch?v=mswbqht0BkQ&t=6434s)
-
-**AI response summary.** The correction was acknowledged for inclusion among the changes. [Response at 1:47:18](https://www.youtube.com/watch?v=mswbqht0BkQ&t=6438s)
-
-<span class="board-question-topic">Topic · Board policy and governance</span>
-
 ### Will the member currently listed as an IASB delegate continue in that role?
 
 **Ryan Carpenter (automatic voice match)** · [Question at 1:48:22](https://www.youtube.com/watch?v=mswbqht0BkQ&t=6502s)
@@ -6278,7 +6230,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Does the change order increase the project cost by $2,700?
 
-**Speaker unverified** · [Question at 1:52:16](https://www.youtube.com/watch?v=mswbqht0BkQ&t=6736s)
+**Meg Dickinson (user-confirmed)** · [Question at 1:52:16](https://www.youtube.com/watch?v=mswbqht0BkQ&t=6736s)
 
 **AI response summary.** The questioner acknowledged an apparent confirmation, but the reply is not separately transcribed. [Response at 1:52:19](https://www.youtube.com/watch?v=mswbqht0BkQ&t=6739s)
 
@@ -6286,7 +6238,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What was changed to require the additional work?
 
-**Speaker unverified** · [Question at 1:52:22](https://www.youtube.com/watch?v=mswbqht0BkQ&t=6742s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 1:52:22](https://www.youtube.com/watch?v=mswbqht0BkQ&t=6742s)
 
 **AI response summary.** The reply tentatively linked part of the cost to widening an accessible door’s swing. It also identified added wood blocking, demolition above the door and a hardware change; the reason for the hardware change was an estimate. [Response at 1:52:26](https://www.youtube.com/watch?v=mswbqht0BkQ&t=6746s)
 
@@ -6382,7 +6334,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Which grades account for more of the students leaving?
 
-**Speaker unverified** · [Question at 51:15](https://www.youtube.com/watch?v=9g4Az8Y28jg&t=3075s)
+**Nick Fiala (user-confirmed)** · [Question at 51:15](https://www.youtube.com/watch?v=9g4Az8Y28jg&t=3075s)
 
 **AI response summary.** The reply described departures as somewhat more common at high school age and said updated official figures could be brought back. [Discussion at 51:19](https://www.youtube.com/watch?v=9g4Az8Y28jg&t=3079s)
 
@@ -6406,7 +6358,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Could a more flexible online or hybrid option help students complete requirements while working and remain enrolled in the district?
 
-**Speaker unverified** · [Question at 54:21](https://www.youtube.com/watch?v=9g4Az8Y28jg&t=3261s)
+**Brandon McNace (user-confirmed)** · [Question at 54:21](https://www.youtube.com/watch?v=9g4Az8Y28jg&t=3261s)
 
 **AI response summary.** Online schools offer self-paced work. The district's alternative education program also offers a different pace and in-person instruction, and staff suggested exploring hybrid options. [Response at 55:02](https://www.youtube.com/watch?v=9g4Az8Y28jg&t=3302s)
 
@@ -6462,7 +6414,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Is the incentive intended to encourage retirements and allow the district to hire lower-cost replacements?
 
-**Speaker unverified** · [Question at 1:13:06](https://www.youtube.com/watch?v=9g4Az8Y28jg&t=4386s)
+**Meg Dickinson (user-confirmed)** · [Question at 1:13:06](https://www.youtube.com/watch?v=9g4Az8Y28jg&t=4386s)
 
 **AI response summary.** Yes. The later explanation said savings depend on replacement hiring and that the district would still seek qualified candidates. [Response at 1:13:21](https://www.youtube.com/watch?v=9g4Az8Y28jg&t=4401s)
 
@@ -6578,7 +6530,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Will the surveys avoid collecting personally identifying information?
 
-**Speaker unverified** · [Question at 43:10](https://www.youtube.com/watch?v=K2ENXCEl_BY&t=2590s)
+**Nancy Curtis Baker (user-confirmed)** · [Question at 43:10](https://www.youtube.com/watch?v=K2ENXCEl_BY&t=2590s)
 
 **AI response summary.** The initial understanding was that names were not requested, although grade level could be identified. Staff said they would confirm. [Response at 43:12](https://www.youtube.com/watch?v=K2ENXCEl_BY&t=2592s)
 
@@ -6618,7 +6570,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Approximately how much would the special election cost?
 
-**Speaker unverified** · [Question at 57:36](https://www.youtube.com/watch?v=K2ENXCEl_BY&t=3456s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 57:36](https://www.youtube.com/watch?v=K2ENXCEl_BY&t=3456s)
 
 **AI response summary.** The cost would be researched and provided later. [Response at 57:41](https://www.youtube.com/watch?v=K2ENXCEl_BY&t=3461s)
 
@@ -6626,7 +6578,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Can the policy typo be noted in the motion while still passing it?
 
-**Speaker unverified** · [Question at 58:38](https://www.youtube.com/watch?v=K2ENXCEl_BY&t=3518s)
+**Ryan Carpenter (user-confirmed)** · [Question at 58:38](https://www.youtube.com/watch?v=K2ENXCEl_BY&t=3518s)
 
 **AI response summary.** No substantive reply is audible in the excerpt. [Response at 58:45](https://www.youtube.com/watch?v=K2ENXCEl_BY&t=3525s)
 
@@ -6742,7 +6694,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### How does the number of students leaving for private school compare with other districts?
 
-**Speaker unverified** · [Question at 32:45](https://www.youtube.com/watch?v=BZGUZiEfrKI&t=1965s)
+**Nick Fiala (user-confirmed)** · [Question at 32:45](https://www.youtube.com/watch?v=BZGUZiEfrKI&t=1965s)
 
 **AI response summary.** The comparison was not available. The superintendent planned to ask other superintendents. [Response at 32:53](https://www.youtube.com/watch?v=BZGUZiEfrKI&t=1973s)
 
@@ -6758,7 +6710,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### How many IASB legislative priorities should the board select?
 
-**Speaker unverified** · [Question at 36:04](https://www.youtube.com/watch?v=BZGUZiEfrKI&t=2164s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 36:04](https://www.youtube.com/watch?v=BZGUZiEfrKI&t=2164s)
 
 **AI response summary.** The discussion noted that the form said four and that several priorities had tied votes. The response was that submitting the five identified priorities should be acceptable, with a follow-up if IASB objected. [Response at 36:18](https://www.youtube.com/watch?v=BZGUZiEfrKI&t=2178s)
 
@@ -6774,7 +6726,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### What does serving as an IASB delegate entail?
 
-**Speaker unverified** · [Question at 39:59](https://www.youtube.com/watch?v=BZGUZiEfrKI&t=2399s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 39:59](https://www.youtube.com/watch?v=BZGUZiEfrKI&t=2399s)
 
 **AI response summary.** Delegates can attend legislative days, meet, listen and participate in discussions, and may do additional planning. They also attend an all-day delegate assembly before the IASB convention to consider school districts’ legislative priorities. [Response at 40:00](https://www.youtube.com/watch?v=BZGUZiEfrKI&t=2400s)
 
@@ -6798,7 +6750,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Is there a cost for DCI Group, and where is it listed?
 
-**Speaker unverified** · [Question at 46:55](https://www.youtube.com/watch?v=BZGUZiEfrKI&t=2815s)
+**Nick Fiala (user-confirmed)** · [Question at 46:55](https://www.youtube.com/watch?v=BZGUZiEfrKI&t=2815s)
 
 **AI response summary.** The cost is listed at the bottom of page 46. The reply says there are charges for the architect RFP process and master planning but does not state the amounts. [Response at 46:59](https://www.youtube.com/watch?v=BZGUZiEfrKI&t=2819s)
 
@@ -6807,14 +6759,6 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 ## August 14, 2024 {#august-14-2024}
 
 [Meeting record]({{ '/board-portal/2024-08-14-special.html' | relative_url }})
-
-### Are there any changes to the agenda?
-
-**Speaker unverified** · [Question at 0:38](https://www.youtube.com/watch?v=HWUD7A-a6lM&t=38s)
-
-**AI response summary.** A handbook correction was identified: leaving school for illness without first seeing the nurse should result in an unexcused absence. [Response at 0:39](https://www.youtube.com/watch?v=HWUD7A-a6lM&t=39s)
-
-<span class="board-question-topic">Topic · Board policy and governance</span>
 
 ### How should board members submit minor handbook corrections?
 
@@ -6838,7 +6782,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Is there any additional information about the resignation?
 
-**Speaker unverified** · [Question at 0:57](https://www.youtube.com/watch?v=LwL7Ylt1X7M&t=57s)
+**Ryan Carpenter (user-confirmed)** · [Question at 0:57](https://www.youtube.com/watch?v=LwL7Ylt1X7M&t=57s)
 
 **AI response summary.** The employee is ready for a new challenge. The administration requested approval of the resignation and said it would have a plan to support the middle school. [Response at 1:00](https://www.youtube.com/watch?v=LwL7Ylt1X7M&t=60s)
 
@@ -6850,7 +6794,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Will Bound activity registration be available this summer for the coming school year?
 
-**Speaker unverified** · [Question at 27:10](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=1630s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 27:10](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=1630s)
 
 **AI response summary.** Yes. The planned launch is July 8, alongside the new website; information is to be sent to families of incoming seventh through twelfth graders. [Response at 27:15](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=1635s)
 
@@ -6874,7 +6818,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Is it true that most CIML schools do not have seventh-grade sports?
 
-**Speaker unverified** · [Question at 31:25](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=1885s)
+**Ryan Carpenter (user-confirmed)** · [Question at 31:25](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=1885s)
 
 **AI response summary.** Yes. DCG still has a full complement of seventh-grade sports. [Response at 31:34](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=1894s)
 
@@ -6890,7 +6834,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Are the seven unfounded bullying reports still addressed so the underlying issues do not become founded incidents later?
 
-**Speaker unverified** · [Question at 35:55](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=2155s)
+**Monica Malmberg (user-confirmed)** · [Question at 35:55](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=2155s)
 
 **AI response summary.** Yes. Even when an incident does not meet the legal definition, staff may address conflict or assign consequences. The district also plans to improve documentation and monitoring. [Response at 36:13](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=2173s)
 
@@ -6930,7 +6874,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### How would the proposed behavior analyst divide time between foundational tier-one work and tier-two and tier-three support?
 
-**Speaker unverified** · [Question at 1:02:27](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=3747s)
+**Ryan Carpenter (user-confirmed)** · [Question at 1:02:27](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=3747s)
 
 **AI response summary.** The expectation was to focus initially on responding to more immediate tier-two and tier-three needs, then help develop consistent tier-one practices, professional development and staff training as time allows. [Response at 1:03:09](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=3789s)
 
@@ -6938,7 +6882,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Would the new Title IX policy take effect on August 1?
 
-**Speaker unverified** · [Question at 1:19:29](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=4769s)
+**Nick Fiala (user-confirmed)** · [Question at 1:19:29](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=4769s)
 
 **AI response summary.** Yes, assuming the second reading is approved and nothing prevents the rule from taking effect. The policy provides for reverting to the current language if the new rule is blocked. [Response at 1:19:42](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=4782s)
 
@@ -6946,7 +6890,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### What has changed in the policy on access to educational programs and activities?
 
-**Speaker unverified** · [Question at 1:21:03](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=4863s)
+**Brandon McNace (user-confirmed)** · [Question at 1:21:03](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=4863s)
 
 **AI response summary.** The response said complaints were already addressed, but sexual orientation, gender identity, and pregnant students would now fall under Title IX and its investigation process. It added that the district would work to support a pregnant student who wanted to participate in a sport. [Response at 1:21:22](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=4882s)
 
@@ -6954,7 +6898,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Does the policy address participation on teams of a different sex?
 
-**Speaker unverified** · [Question at 1:22:14](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=4934s)
+**Brandon McNace (user-confirmed)** · [Question at 1:22:14](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=4934s)
 
 **AI response summary.** The response said the policy did not currently change Iowa law on team participation. It said harassment complaints involving sexual orientation on a team would instead follow Title IX investigation procedures. [Response at 1:22:22](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=4942s)
 
@@ -7002,7 +6946,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### What compensation is planned for the behavior analyst position?
 
-**Speaker unverified** · [Question at 1:30:39](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=5439s)
+**Meg Dickinson (user-confirmed)** · [Question at 1:30:39](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=5439s)
 
 **AI response summary.** The position is planned as a teacher position with extended days and a stipend. Pay will depend on experience and qualifications, and a specific salary is expected to come before the board later. [Response at 1:30:46](https://www.youtube.com/watch?v=KyKsSFrrLYM&t=5446s)
 
@@ -7014,7 +6958,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Were activity ticket prices unchanged?
 
-**Speaker unverified** · [Question at 1:17](https://www.youtube.com/watch?v=7URJv06kMX0&t=77s)
+**Ryan Carpenter (user-confirmed)** · [Question at 1:17](https://www.youtube.com/watch?v=7URJv06kMX0&t=77s)
 
 **AI response summary.** Yes. [Response at 1:19](https://www.youtube.com/watch?v=7URJv06kMX0&t=79s)
 
@@ -7050,7 +6994,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Does the 2021 rise in live births suggest a larger impact on enrollment, or is it simply a high year?
 
-**Speaker unverified** · [Question at 42:45](https://www.youtube.com/watch?v=ojmBG2qSErA&t=2565s)
+**Ryan Carpenter (user-confirmed)** · [Question at 42:45](https://www.youtube.com/watch?v=ojmBG2qSErA&t=2565s)
 
 **AI response summary.** The response emphasized that births and enrollment are influenced by development, housing affordability, and the families attracted to new homes. It did not directly characterize 2021 as a one-year anomaly or a larger trend. [Response at 43:23](https://www.youtube.com/watch?v=ojmBG2qSErA&t=2603s)
 
@@ -7058,7 +7002,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### How might the 2024–25 open enrollment rules affect enrollment into and out of the district, based on experience under the earlier and more recent rules?
 
-**Speaker unverified** · [Question at 44:44](https://www.youtube.com/watch?v=ojmBG2qSErA&t=2684s)
+**Ryan Carpenter (user-confirmed)** · [Question at 44:44](https://www.youtube.com/watch?v=ojmBG2qSErA&t=2684s)
 
 **AI response summary.** The response focused on how student opportunities and the district's community feel influence family choices. It did not estimate the rules' impact or compare outcomes under the two models. [Response at 45:37](https://www.youtube.com/watch?v=ojmBG2qSErA&t=2737s)
 
@@ -7074,7 +7018,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### What is the self-maintained fiber item in the technology budget?
 
-**Speaker unverified** · [Question at 1:01:26](https://www.youtube.com/watch?v=ojmBG2qSErA&t=3686s)
+**Brandon McNace (user-confirmed)** · [Question at 1:01:26](https://www.youtube.com/watch?v=ojmBG2qSErA&t=3686s)
 
 **AI response summary.** It would involve installing district-owned fiber instead of leasing it. The distance to Dallas Center makes it expensive; it was described as a possible future project, with the existing contract running for three more years. [Response at 1:01:28](https://www.youtube.com/watch?v=ojmBG2qSErA&t=3688s)
 
@@ -7090,7 +7034,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Could staff offer parent education about online safety, including home monitoring tools, bullying, and stranger danger?
 
-**Speaker unverified** · [Question at 1:11:52](https://www.youtube.com/watch?v=ojmBG2qSErA&t=4312s)
+**Monica Malmberg (user-confirmed)** · [Question at 1:11:52](https://www.youtube.com/watch?v=ojmBG2qSErA&t=4312s)
 
 **AI response summary.** The suggestion was received positively; no specific plan was stated. [Response at 1:12:36](https://www.youtube.com/watch?v=ojmBG2qSErA&t=4356s)
 
@@ -7106,7 +7050,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### What AEA procurement services has the district used, and how?
 
-**Speaker unverified** · [Question at 1:12:55](https://www.youtube.com/watch?v=ojmBG2qSErA&t=4375s)
+**Ryan Carpenter (user-confirmed)** · [Question at 1:12:55](https://www.youtube.com/watch?v=ojmBG2qSErA&t=4375s)
 
 **AI response summary.** The district uses AEA purchasing for several contracts, including Seesaw, and uses services and databases supported by the AEA. AEA technology consultants also helped negotiate the statewide GoGuardian contract. [Response at 1:13:03](https://www.youtube.com/watch?v=ojmBG2qSErA&t=4383s)
 
@@ -7114,7 +7058,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Once the effects of the AEA legislation are clearer, could staff report the outcome to the board?
 
-**Speaker unverified** · [Question at 1:14:06](https://www.youtube.com/watch?v=ojmBG2qSErA&t=4446s)
+**Ryan Carpenter (user-confirmed)** · [Question at 1:14:06](https://www.youtube.com/watch?v=ojmBG2qSErA&t=4446s)
 
 **AI response summary.** Staff agreed to provide updates on services used and potential costs after an upcoming AEA meeting; details were still estimates. [Response at 1:14:11](https://www.youtube.com/watch?v=ojmBG2qSErA&t=4451s)
 
@@ -7130,7 +7074,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Which reading curriculum was selected?
 
-**Speaker unverified** · [Question at 1:33:27](https://www.youtube.com/watch?v=ojmBG2qSErA&t=5607s)
+**Nancy Curtis Baker (user-confirmed)** · [Question at 1:33:27](https://www.youtube.com/watch?v=ojmBG2qSErA&t=5607s)
 
 **AI response summary.** MyView was selected for K–5, with K–2 implementation planned for the following year; sixth grade will use My Perspectives. UFLI was also selected for K–2 phonics. [Response at 1:33:29](https://www.youtube.com/watch?v=ojmBG2qSErA&t=5609s)
 
@@ -7154,7 +7098,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### What enrollment would Dallas Center Elementary need to restore a second kindergarten section if more students enroll over the summer?
 
-**Speaker unverified** · [Question at 1:59:10](https://www.youtube.com/watch?v=ojmBG2qSErA&t=7150s)
+**Meg Dickinson (user-confirmed)** · [Question at 1:59:10](https://www.youtube.com/watch?v=ojmBG2qSErA&t=7150s)
 
 **AI response summary.** An estimated 17 or 18 students per section might make for a fair comparison with other schools; the response did not establish a firm threshold. [Response at 1:59:42](https://www.youtube.com/watch?v=ojmBG2qSErA&t=7182s)
 
@@ -7170,7 +7114,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Could the district consider transporting younger Grimes siblings to Dallas Center alongside older siblings?
 
-**Speaker unverified** · [Question at 2:01:54](https://www.youtube.com/watch?v=ojmBG2qSErA&t=7314s)
+**Meg Dickinson (user-confirmed)** · [Question at 2:01:54](https://www.youtube.com/watch?v=ojmBG2qSErA&t=7314s)
 
 **AI response summary.** The idea could be considered, but a concern is staffing sections based on parents' potentially changing annual choices. [Response at 2:01:59](https://www.youtube.com/watch?v=ojmBG2qSErA&t=7319s)
 
@@ -7186,7 +7130,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Was optional kindergarten turning away students because it was full?
 
-**Speaker unverified** · [Question at 2:05:35](https://www.youtube.com/watch?v=ojmBG2qSErA&t=7535s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 2:05:35](https://www.youtube.com/watch?v=ojmBG2qSErA&t=7535s)
 
 **AI response summary.** Staff described a cap of 19 per group and recalled a recent count of 28 total. They said there was room at that point and offered to double-check the current count. [Response at 2:05:45](https://www.youtube.com/watch?v=ojmBG2qSErA&t=7545s)
 
@@ -7194,7 +7138,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Could a full-day optional kindergarten program mean more growth?
 
-**Speaker unverified** · [Question at 2:06:32](https://www.youtube.com/watch?v=ojmBG2qSErA&t=7592s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 2:06:32](https://www.youtube.com/watch?v=ojmBG2qSErA&t=7592s)
 
 **AI response summary.** Staff have discussed the possibility and considered Northridge a location with room to grow; no decision was reported. [Response at 2:06:37](https://www.youtube.com/watch?v=ojmBG2qSErA&t=7597s)
 
@@ -7210,7 +7154,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### What board action or policy or resolution language is needed for the Dallas Center kindergarten section to operate above the class-size guideline?
 
-**Speaker unverified** · [Question at 2:09:56](https://www.youtube.com/watch?v=ojmBG2qSErA&t=7796s)
+**Ryan Carpenter (user-confirmed)** · [Question at 2:09:56](https://www.youtube.com/watch?v=ojmBG2qSErA&t=7796s)
 
 **AI response summary.** Specific language permitting this section to exceed 23 students would be brought to the board, potentially on May 28 or in June. [Response at 2:10:21](https://www.youtube.com/watch?v=ojmBG2qSErA&t=7821s)
 
@@ -7234,7 +7178,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Would it be better to table the class-size guidelines and bring them back with the exception?
 
-**Speaker unverified** · [Question at 2:13:11](https://www.youtube.com/watch?v=ojmBG2qSErA&t=7991s)
+**Ryan Carpenter (user-confirmed)** · [Question at 2:13:11](https://www.youtube.com/watch?v=ojmBG2qSErA&t=7991s)
 
 **AI response summary.** The suggestion was accepted, with discussion to occur when the item came up in new business. [Response at 2:13:31](https://www.youtube.com/watch?v=ojmBG2qSErA&t=8011s)
 
@@ -7266,7 +7210,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Why do the athletic pass documents show price changes when the summary says there is no change?
 
-**Speaker unverified** · [Question at 2:22:38](https://www.youtube.com/watch?v=ojmBG2qSErA&t=8558s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 2:22:38](https://www.youtube.com/watch?v=ojmBG2qSErA&t=8558s)
 
 **AI response summary.** The discrepancy was acknowledged, but the answer was not known. The item was tabled for May 28. [Response at 2:22:53](https://www.youtube.com/watch?v=ojmBG2qSErA&t=8573s)
 
@@ -7274,7 +7218,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Is there additional information about the website directory scope change?
 
-**Speaker unverified** · [Question at 2:26:04](https://www.youtube.com/watch?v=ojmBG2qSErA&t=8764s)
+**Ryan Carpenter (user-confirmed)** · [Question at 2:26:04](https://www.youtube.com/watch?v=ojmBG2qSErA&t=8764s)
 
 **AI response summary.** The change would link the activities website directory to the main website so staff can update it in one place; it also changes the budgeted amount. [Response at 2:26:08](https://www.youtube.com/watch?v=ojmBG2qSErA&t=8768s)
 
@@ -7290,7 +7234,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Where will funding for the second school resource officer come from?
 
-**Speaker unverified** · [Question at 2:31:35](https://www.youtube.com/watch?v=ojmBG2qSErA&t=9095s)
+**Shaylee Vander Velden (user-confirmed)** · [Question at 2:31:35](https://www.youtube.com/watch?v=ojmBG2qSErA&t=9095s)
 
 **AI response summary.** Most SRO costs are planned for the dropout prevention and at-risk program, with some charged to the general fund; some state funding is also expected for one position. [Response at 2:31:41](https://www.youtube.com/watch?v=ojmBG2qSErA&t=9101s)
 
@@ -7330,7 +7274,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Reissue the documents with the correction so the board and public have an accurate record.
 
-**Speaker unverified** · [Question at 2:41:19](https://www.youtube.com/watch?v=ojmBG2qSErA&t=9679s)
+**Ryan Carpenter (user-confirmed)** · [Question at 2:41:19](https://www.youtube.com/watch?v=ojmBG2qSErA&t=9679s)
 
 **AI response summary.** Agreed; the documents will be reissued. [Response at 2:41:25](https://www.youtube.com/watch?v=ojmBG2qSErA&t=9685s)
 
@@ -7350,7 +7294,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### What is pay-to-ride?
 
-**Speaker unverified** · [Question at 9:30](https://www.youtube.com/watch?v=CmDIOqp-YnA&t=570s)
+**Nick Fiala (user-confirmed)** · [Question at 9:30](https://www.youtube.com/watch?v=CmDIOqp-YnA&t=570s)
 
 **AI response summary.** It refers to elementary bus routes available for a fee to students living within one to two miles of their school. [Response at 9:32](https://www.youtube.com/watch?v=CmDIOqp-YnA&t=572s)
 
@@ -7438,7 +7382,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Could the district partner with the city of Grimes on school resource officers through its county sheriff arrangement?
 
-**Speaker unverified** · [Question at 1:12:41](https://www.youtube.com/watch?v=CmDIOqp-YnA&t=4361s)
+**Nick Fiala (user-confirmed)** · [Question at 1:12:41](https://www.youtube.com/watch?v=CmDIOqp-YnA&t=4361s)
 
 **AI response summary.** The response was uncertain whether a shared school and city arrangement would be possible. [Response at 1:12:53](https://www.youtube.com/watch?v=CmDIOqp-YnA&t=4373s)
 
@@ -7462,7 +7406,7 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ### Who reviews cameras randomly, why and when, and who is paid to do it?
 
-**Speaker unverified** · [Question at 1:28:52](https://www.youtube.com/watch?v=CmDIOqp-YnA&t=5332s)
+**Meg Dickinson (user-confirmed)** · [Question at 1:28:52](https://www.youtube.com/watch?v=CmDIOqp-YnA&t=5332s)
 
 **AI response summary.** Staff may check cameras during times such as passing periods or lunch, including in response to recent incidents. The reply did not identify a dedicated person paid to review them. [Response at 1:28:59](https://www.youtube.com/watch?v=CmDIOqp-YnA&t=5339s)
 
@@ -7475,14 +7419,6 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 **AI response summary.** Yes. The policy provides flexibility to review recordings proactively when needed. [Response at 1:29:30](https://www.youtube.com/watch?v=CmDIOqp-YnA&t=5370s)
 
 <span class="board-question-topic">Topic · Board policy and governance</span>
-
-### What grade is the open-enrollment applicant in?
-
-**Speaker unverified** · [Question at 1:31:25](https://www.youtube.com/watch?v=CmDIOqp-YnA&t=5485s)
-
-**AI response summary.** The student is in elementary school, but the respondent could not recall the grade. The stated lack of space concerned special education staffing. [Response at 1:31:30](https://www.youtube.com/watch?v=CmDIOqp-YnA&t=5490s)
-
-<span class="board-question-topic">Topic · Enrollment and school boundaries</span>
 
 ### Is there additional information about the food service management contract?
 
@@ -7522,14 +7458,14 @@ The transcript catalog lists **54 meeting entries with 55 saved transcript or ca
 | [2026-09-09 · special]({{ '/board-portal/2026-09-09.html' | relative_url }}) | [0 questions](#september-9-2026) |  |
 | [2026-08-27 · special]({{ '/board-portal/2026-08-27.html' | relative_url }}) | No substantive Board question found in the saved transcript. |  |
 | [2026-08-24 · regular]({{ '/board-portal/2026-08-24.html' | relative_url }}) | [8 questions](#august-24-2026) |  |
-| [2026-08-12 · special]({{ '/board-portal/2026-08-12.html' | relative_url }}) | [7 questions](#august-12-2026) |  |
-| [2026-07-16 · regular]({{ '/board-portal/2026-07-16.html' | relative_url }}) | [13 questions](#july-16-2026) |  |
+| [2026-08-12 · special]({{ '/board-portal/2026-08-12.html' | relative_url }}) | [6 questions](#august-12-2026) |  |
+| [2026-07-16 · regular]({{ '/board-portal/2026-07-16.html' | relative_url }}) | [12 questions](#july-16-2026) |  |
 | [2026-07-01 · special]({{ '/board-portal/2026-07-01.html' | relative_url }}) | [51 questions](#july-1-2026) |  |
 | [2026-06-22 · regular]({{ '/board-portal/2026-06-22.html' | relative_url }}) | [30 questions](#june-22-2026) |  |
 | [2026-06-04 · special]({{ '/board-portal/2026-06-04.html' | relative_url }}) | [18 questions](#june-4-2026) |  |
-| [2026-05-18 · regular]({{ '/board-portal/2026-05-18.html' | relative_url }}) | [15 questions](#may-18-2026) |  |
+| [2026-05-18 · regular]({{ '/board-portal/2026-05-18.html' | relative_url }}) | [14 questions](#may-18-2026) |  |
 | [2026-05-06 · special]({{ '/board-portal/2026-05-06-special.html' | relative_url }}) | [3 questions](#may-6-2026) |  |
-| [2026-04-27 · regular]({{ '/board-portal/2026-04-27.html' | relative_url }}) | [36 questions](#april-27-2026) |  |
+| [2026-04-27 · regular]({{ '/board-portal/2026-04-27.html' | relative_url }}) | [34 questions](#april-27-2026) |  |
 | [2026-03-30 · special]({{ '/board-portal/2026-03-30-special.html' | relative_url }}) | No substantive Board question found in the saved transcript. | Shares a recording with the other meeting on this date. |
 | [2026-03-30 · regular]({{ '/board-portal/2026-03-30.html' | relative_url }}) | [11 questions](#march-30-2026) | Shares a recording with the other meeting on this date. |
 | [2026-03-23 · special]({{ '/board-portal/2026-03-23-special.html' | relative_url }}) | [9 questions](#march-23-2026) |  |
@@ -7557,16 +7493,16 @@ The transcript catalog lists **54 meeting entries with 55 saved transcript or ca
 | [2025-02-24 · regular]({{ '/board-portal/2025-02-24.html' | relative_url }}) | [31 questions](#february-24-2025) | Saved text has no timestamps. |
 | [2025-01-27 · regular]({{ '/board-portal/2025-01-27.html' | relative_url }}) | [58 questions](#january-27-2025) | Saved text has no timestamps. |
 | [2024-12-16 · regular]({{ '/board-portal/2024-12-16.html' | relative_url }}) | [21 questions](#december-16-2024) | Saved text has no timestamps. |
-| [2024-11-25 · regular]({{ '/board-portal/2024-11-25.html' | relative_url }}) | [28 questions](#november-25-2024) |  |
+| [2024-11-25 · regular]({{ '/board-portal/2024-11-25.html' | relative_url }}) | [27 questions](#november-25-2024) |  |
 | [2024-11-12 · special]({{ '/board-portal/2024-11-12-special.html' | relative_url }}) | [3 questions](#november-12-2024) |  |
 | [2024-10-28 · regular]({{ '/board-portal/2024-10-28.html' | relative_url }}) | [24 questions](#october-28-2024) |  |
 | [2024-09-30 · regular]({{ '/board-portal/2024-09-30.html' | relative_url }}) | [23 questions](#september-30-2024) |  |
 | [2024-08-26 · regular]({{ '/board-portal/2024-08-26.html' | relative_url }}) | [11 questions](#august-26-2024) |  |
-| [2024-08-14 · special]({{ '/board-portal/2024-08-14-special.html' | relative_url }}) | [3 questions](#august-14-2024) |  |
+| [2024-08-14 · special]({{ '/board-portal/2024-08-14-special.html' | relative_url }}) | [2 questions](#august-14-2024) |  |
 | [2024-06-28 · special]({{ '/board-portal/2024-06-28-special.html' | relative_url }}) | [1 question](#june-28-2024) |  |
 | [2024-06-24 · regular]({{ '/board-portal/2024-06-24.html' | relative_url }}) | [20 questions](#june-24-2024) |  |
 | [2024-05-28 · special]({{ '/board-portal/2024-05-28-special.html' | relative_url }}) | [4 questions](#may-28-2024) |  |
 | [2024-05-20 · regular]({{ '/board-portal/2024-05-20.html' | relative_url }}) | [36 questions](#may-20-2024) |  |
-| [2024-04-22 · regular]({{ '/board-portal/2024-04-22.html' | relative_url }}) | [21 questions](#april-22-2024) |  |
+| [2024-04-22 · regular]({{ '/board-portal/2024-04-22.html' | relative_url }}) | [20 questions](#april-22-2024) |  |
 
 [Transcript catalog and recording gaps](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/transcript-index.md) · [Earlier superintendent-goal question screening](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/monthly-goal-question-coverage.md) · [Roadmap, Portrait of a Graduate, and advisory committee index](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/roadmap-portrait-siac-question-index.md)
