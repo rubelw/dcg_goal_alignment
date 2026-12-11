@@ -28,6 +28,22 @@ The May 18, 2026 packet preserves a copy of Policy 409.02 labeled **Draft – 1s
 - **What changed.** The adopted copy dated August 12, 2026 lists physical recovery leave for teachers injured by a student’s violent disruption at work. That provision is absent from the archived adopted copy dated June 1, 2021 and was not located in the saved first-reading draft. The available copies leave open when that wording first entered the proposal. [Earlier adopted wording](../policies/snapshot/policy-409-02-employee-leaves-of-absence-a4adeeadc7.md) · [Current adopted wording](../policies/verified/manual-2026-12-04/409-02.md).
 - **What staff should check.** Policy 403.02 covers reporting an injury at work. Regulation 409.03-R(1) and Exhibit 409.03-E(2) cover family and medical leave. The reviewed records leave open how an employee requests physical recovery leave and how staff route that request when more than one rule may apply. Ask Human Resources for the current handbook steps, the request form or system, and the exact text approved at the later reading. [Injury policy](../policies/verified/manual-2026-12-04/403-02.md) · [Leave regulation](../policies/verified/manual-2026-12-04/409-03-r-1.md) · [Leave request form](../policies/verified/manual-2026-12-04/409-03-e-2.md).
 
+## Check public personnel actions
+
+Use one dated review for public hires, resignations, retirements, terminations, transfers, and other contract changes. Check both the consent list and separate motions. Match by meeting ID and item, then match each listed action across packet versions and minutes so it counts once. Keep the vote date and effective date separate. Record whether the action was proposed, approved, deferred, or rescinded and whether it took effect. Flag missing lists and uncertain matches.
+
+Report aggregate counts by action and broad staff group when the records support it. Keep names and confidential details out of the summary. For retention, divide the count of starting employees still employed at the end by the starting count for the same group and dates. Keep internal transfers in district retention. New hires after the start are outside that starting group. Leave retention unverified when either count is missing.
+
+### Saved packet test · Personnel actions
+
+November 23, 2026 regular meeting, Simbli ID 33620. The test covers the three separately listed departure actions. The consent minutes show approval of the agreement, but the saved packet lacks the itemized personnel summary needed to count those actions. District-wide totals for the meeting are therefore incomplete. [Agenda, PDF p. 2](../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Regular%20Meeting%20-%2011-23-2026%20-%20Agenda.pdf#page=2) · [Minutes, PDF p. 2](../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/minutes_and_transcripts/DCG-2026-11-23-Simbli-minutes.pdf#page=2).
+
+| Pass | Result |
+| --- | --- |
+| Packet only | Two proposed retirements and one proposed resignation. All three pending. [Agenda, PDF pp. 8–9](../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Regular%20Meeting%20-%2011-23-2026%20-%20Agenda.pdf#page=8) |
+| Add minutes | Two approved retirements in items 13(c) and 13(d), both listed for the close of 2026–27. One approved resignation in item 13(q), with the effective date unverified in the public motion. Item 13(d) describes both resignation and retirement and counts once as retirement. Whether the departures took effect remains unverified. [Minutes, PDF p. 4](../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/minutes_and_transcripts/DCG-2026-11-23-Simbli-minutes.pdf#page=4) · [Minutes, PDF p. 6](../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/minutes_and_transcripts/DCG-2026-11-23-Simbli-minutes.pdf#page=6) |
+| Rerun with both records | Three matched actions, zero duplicates. Retention remains unverified because the starting and retained staff counts are missing. |
+
 ## Proposal-to-practice journal
 
 Use this independent journal to compare what the case study suggested with what DCG did and what the evidence teaches us. Start with the [December school-plan and budget entry](upcoming-agendas/2026-december/2026-12-09-proposal-to-practice.md). Link each dated entry from the matching row in the [monthly log](2026-27-monthly-log.md).
@@ -164,6 +180,8 @@ Match the motion, vote, and attachment to the agenda item. Say what the Board
 approved, changed, deferred, or asked for. If using an earlier minutes review,
 identify it and say what you could verify directly. Leave unsupported actions
 pending. Keep the earlier packet findings visible.
+For public personnel actions, use the workforce check above in both passes.
+Update the same actions and report aggregate counts, missing lists, and dates.
 
 Compare like measures using original counts or unrounded rates. Show who was
 eligible, who had a valid score, and what is missing when available. If the
