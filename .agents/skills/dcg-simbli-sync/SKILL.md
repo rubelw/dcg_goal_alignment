@@ -31,7 +31,17 @@ Check the agenda, consent items, public personnel summary and other attachments,
 
 Check the [transcript catalog](../../../sources/dcg/board_meetings/transcript-index.md), saved meeting folder, and local archive before opening YouTube. Reuse a matching saved transcript or caption file, and keep distinct parts when one meeting spans multiple videos.
 
-For a new regular or special Board meeting or a known transcript gap, check the district’s [official YouTube livestreams](https://www.youtube.com/@DCGMustangs/streams) and [uploads](https://www.youtube.com/@DCGMustangs/videos). Match the recording to the Simbli meeting date, year, and session. Check opening and closing remarks when same-day meetings are possible. Save available public captions in the existing meeting folder’s `minutes_and_transcripts/` directory. Record the video ID, caption source, and any partial coverage. Update the existing catalog row with the saved link. Keep speaker labels and their evidence intact. If no matching captions are available, leave the gap labeled. Generate a machine transcript from matching media available locally if the user requests it.
+For a new regular or special Board meeting or a known transcript gap, check the district’s [official YouTube livestreams](https://www.youtube.com/@DCGMustangs/streams) and [uploads](https://www.youtube.com/@DCGMustangs/videos). Match the recording to the Simbli meeting date, year, and session. Check opening and closing remarks when same-day meetings are possible. Save available public captions in the existing meeting folder’s `minutes_and_transcripts/` directory. Record the video ID, caption source, and any partial coverage. Update the existing catalog row with the saved link. Keep speaker labels and their evidence intact. If matching captions are missing or cannot be retrieved, use a verified local recording during a full sync. Check the video ID and meeting session before processing. Keep media, models, and voice references outside Git. If no matching recording or local transcription tools are available, leave the gap labeled and report the blocker. A review-only run reports the proposed action.
+
+Use the [local transcription helper](scripts/transcribe_local.py) with installed FFmpeg and whisper.cpp. Provide a local recording and speech model. Save only the labeled `*.machine.en.vtt` in the meeting’s `minutes_and_transcripts/` folder. The helper expects a verified source ID and protects existing output.
+
+```bash
+python3 .agents/skills/dcg-simbli-sync/scripts/transcribe_local.py \
+  --media "/path/to/local-recording" --model "/path/to/whisper-model.bin" \
+  --video-id VIDEO_ID --output "path/to/DCG-MEETING-YouTube-VIDEO_ID.machine.en.vtt"
+```
+
+Check the output against the opening and closing of the recording and note partial or shared-session coverage. Update the same catalog row with the source and generated transcript link. Use the [Board questions skill](../dcg-board-questions/SKILL.md) to review the discussion and update the community list.
 
 Use captions to locate discussion and staff reports. Verify decisions against the official minutes. Keep bargaining transcripts marked not expected where already documented, and look for recordings of other meeting types only when the evidence points to one.
 

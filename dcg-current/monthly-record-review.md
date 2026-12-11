@@ -9,6 +9,12 @@ In Codex, use [`$dcg-simbli-sync`](../.agents/skills/dcg-simbli-sync/SKILL.md) t
 3. **Run the prompt below.** Review the draft comparison. A posted agenda shows what was planned. An attachment shows what was presented or proposed. Use the minutes or another official decision record to confirm action.
 4. **Save one comparison in the matching month folder.** Use the name `YYYY-MM-DD-record-check.md` with the meeting date. Link to the comparison from that month’s index. If minutes come later, add a dated update and keep the earlier finding visible. Keep sensitive files out of shared uploads and public drafts.
 
+## Review Board questions and responses
+
+Use the [Simbli sync skill](../.agents/skills/dcg-simbli-sync/SKILL.md#check-transcripts-for-regular-and-special-board-meetings) to reuse saved captions or generate a labeled transcript from matching local media when captions are missing. Use [Board questions](../.agents/skills/dcg-board-questions/SKILL.md) to pair questions with AI-summarized responses and document who asked each question. Update the [community questions and responses page](https://rubelw.github.io/dcg_goal_alignment/dcg-case-study/board-questions/) as meetings are reviewed.
+
+**Local fallback rehearsal.** On December 11, 2026, a scratch run withheld captions and transcribed the saved September 17, 2026 special meeting recording (YouTube ID `K7Cy_RWE_Y8`). The generated WebVTT had 68 timestamped cues, a machine-transcript label, and the recording source. A repeat attempt protected the existing output. The saved catalog copy stayed in place. The October 26 question and response sample on the community page uses the saved captions and existing speaker checks.
+
 ## Before you finish the meeting update
 
 - [ ] Open the matching [Board portal meeting page](https://rubelw.github.io/dcg_goal_alignment/board-portal/) and the dated record review. Check the date **inside** every new PDF. A later packet can contain earlier minutes. Save a cleared copy with the meeting it records.
