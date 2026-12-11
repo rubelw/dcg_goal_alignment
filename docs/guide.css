@@ -85,3 +85,28 @@ nav { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; }
   .skip, .site-header nav { display: none; }
   .hero { padding-block: 1rem; }
 }
+
+.board-question-filters:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.75rem;
+  margin-block: 1.25rem 0.5rem;
+}
+
+.board-question-filters label {
+  display: block;
+  font-weight: 600;
+}
+
+.board-question-filters select,
+.board-question-filters button {
+  max-width: 100%;
+  padding: 0.4rem;
+  font: inherit;
+}
+
+.board-question-topic {
+  font-size: 0.9em;
+  font-weight: 600;
+}
