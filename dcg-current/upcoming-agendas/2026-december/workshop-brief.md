@@ -1,6 +1,6 @@
 # December 14 Board workshop · One-page brief
 
-**Start here for independent workshop preparation. The official agenda and packet are pending.** Use this brief to prepare questions. Fill in the official fields in the crosswalk only when the records post.
+**Independent preparation for the December 14 regular meeting.** The official agenda is posted. Use the [December 14 record check](../../agenda-history/2026-december/2026-12-14-record-check.md) to see what is listed and which evidence is still due.
 
 - [Match the official agenda and packet to the three superintendent goals](read-back-rehearsal.md#agenda-to-brief-crosswalk--fill-in-when-the-official-packet-posts)
 - [Secretary’s read-back if goal review is posted for discussion](#if-goal-review-is-posted-for-discussion)
@@ -14,13 +14,17 @@
 
 [Board goals and best-practice comparison](board-goal-review.md). Start by confirming the four May 2029 targets and asking what would show each is on pace. [Scorecard for the four targets and proposed evidence requests](../../../analysis/research/dcg-december-2026-proposed-workshop-packet.md#four-board-approved-may-2029-targets).
 
-**Independent preparation brief · December 7, 2026.** DCG lists December 14 as tentative. The official Simbli listing was inaccessible during this check, and a December 14 agenda or packet could not be verified from the public sources reviewed. All questions below are proposed. Discussion and action classifications are pending the posted agenda. [District meeting calendar](https://dcgschools.com/school-board/) · [Official agenda and minutes listing](https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031143).
+**December 11 agenda check.** The [official agenda](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=34087) lists relevant consent, staff report, and new business items, with no separate superintendent goal review. Use the questions below where they fit the posted business. Keep return dates proposed and verify Board action from the minutes.
 
 [Proposed 2027–28 goal calendar](2027-28-goal-calendar.md) · Who brings evidence, what the Board considers, and what carries forward.
 
 [October and November transcript evidence](transcript-evidence-note.md) · What the discussion adds, including [questions we’ve asked before](transcript-evidence-note.md#questions-weve-asked-before).
 
 [Goal-setting and evaluation crosswalk](goal-setting-evaluation-crosswalk.md) · Three years of questions, responses, votes, and evidence still due.
+
+### What the December packet adds
+
+The Portrait of a Graduate schedule lists a February 22 Board work session. The proposed at-risk handbook supplies targets and a program budget. The linked funding-plan attachment is labeled 2025–26, so verify the current version and funding amount. The high school application shows a site-plan step. December staffing enrollment is **3,474**, down **9** from November, and the December 8 budget comparison reports **\$23.25 million** in spending and other uses. These reports leave Board action and the effects on student services pending. [December packet review and page citations](../../agenda-history/2026-december/2026-12-14-record-check.md#packet-evidence-checked).
 
 ### What carried forward and what staff should bring
 

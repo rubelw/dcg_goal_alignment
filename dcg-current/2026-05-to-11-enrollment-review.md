@@ -1,4 +1,4 @@
-# DCG enrollment and open enrollment, May–November 2026
+# DCG enrollment and open enrollment, May–December 2026
 
 Independent case-study review dated December 11, 2026. The tables use saved Dallas Center–Grimes (DCG) regular meeting packets. Use the Board packet date to find the report. Use the date printed in the report for a comparison when available.
 
@@ -15,8 +15,9 @@ The staffing report counts **students in seats** from transitional kindergarten 
 | September 28 | 3,487 ([staffing report, PDF p. 1](../sources/dcg/board_meetings/public_packets/2026-09-28/regular%20meeting/Monthly%20Enrollment%20Numbers%20-%20Sep%202026_615359l3gopba1re3sblvzndz4z2gl.pdf#page=1)) | 2026–27 | 394.4 | 256.8 | 137.6 | Both reports say September 2026. [open-enrollment totals, PDF p. 2](../sources/dcg/board_meetings/public_packets/2026-09-28/regular%20meeting/OE%20By%20District%20-%20Sept%202026_614860l3gopba1re3sblvzndz4z2gl.pdf#page=2). |
 | October 26 | — | 2026–27 | 392.4 | 238.5 | 153.9 | No comparable TK–12 staffing headcount located. The October packet has a separate certified count. [open-enrollment totals, PDF p. 2](../sources/dcg/board_meetings/public_packets/2026-10-26/regular%20meeting/OE%20By%20District%2026-27%20-%20Oct%202026_623710l3gopba1re3sblvzndz4z2gl.pdf#page=2). |
 | November 23 | 3,483 ([staffing report, PDF p. 1](../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Monthly%20Enrollment%20Numbers%20-%20Nov%202026_631727l3gopba1re3sblvzndz4z2gl.pdf#page=1)) | 2026–27 | 388.4 | 240.5 | 147.9 | November staffing headcount as of November 16. The open-enrollment report is labeled November 2026. [open-enrollment totals, PDF p. 2](../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/OE%20By%20District%2026-27%20-%20Nov%202026_632434l3gopba1re3sblvzndz4z2gl.pdf#page=2). |
+| December 14 | 3,474 ([staffing report, PDF p. 1](../sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Monthly%20Enrollment%20Numbers%20-%20Dec%202026_637552l3gopba1re3sblvzndz4z2gl.pdf#page=1)) | 2026–27 | 386.4 | 246.5 | 139.9 | December staffing headcount fell by nine. The 2026–27 open-enrollment net estimate fell by 8.0. [open-enrollment totals, PDF p. 2](../sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/OE%20By%20District%2026-27%20-%20Dec%202026_637983l3gopba1re3sblvzndz4z2gl.pdf#page=2) |
 
-May and June open enrollment cover 2025–26. July through November cover 2026–27. Compare within each school year. The July and August staffing date issues and the missing October staffing report leave gaps in a continuous headcount comparison.
+May and June open enrollment cover 2025–26. July through December cover 2026–27. Compare within each school year. The July and August staffing date issues and the missing October staffing report leave gaps in a continuous headcount comparison.
 
 ## Certified count and later check
 
