@@ -250,6 +250,27 @@
     "Director of Student Services": ["director-of-student-services.pdf#page=1", "The description gives program responsibilities and some frequencies. A posted duration or available weekly budget is still needed."],
   };
 
+  // A regular-week scenario from the Teacher agreement and handbook.
+  // Calendar exceptions and individual schedules are still unverified.
+  const scheduleScenarios = new Map([
+    ["Teacher", {available: 38, scheduled: 38}],
+  ]);
+
+  function renderScheduleStatus(role, hours) {
+    const scenario = scheduleScenarios.get(role);
+    const status = get("recurring-schedule-status");
+    const pending = ["available", "scheduled"].filter(name => hours[name] == null
+      && !hours[`${name}Edited`]);
+    status.textContent = scenario && pending.length
+      ? `Prefilled for planning only: ${pending.map(name => `${scenario[name]} ${name === "available" ? "available" : "scheduled"} hours`).join(" and ")}. Five regular days × (8 hours less 24 minutes of duty-free lunch). Replace or confirm each value for the selected week before it counts.`
+      : "The capacity chart uses only hours entered or confirmed for this role and week.";
+    for (const [name, input] of [["available", availableInput], ["scheduled", scheduledInput]]) {
+      const button = get(`recurring-confirm-${name}`);
+      button.hidden = !scenario || !pending.includes(name);
+      input.setAttribute("aria-describedby", "recurring-schedule-status");
+    }
+  }
+
   function renderRole() {
     const role = roleInput.value;
     const hours = planning.get(weekKey(role)) ?? {};
@@ -262,8 +283,10 @@
       link.textContent = "Saved job description";
       context.append(" ", link);
     }
-    scheduledInput.value = hours.scheduled ?? "";
-    availableInput.value = hours.available ?? "";
+    const scenario = scheduleScenarios.get(role);
+    scheduledInput.value = hours.scheduled ?? (hours.scheduledEdited ? "" : scenario?.scheduled ?? "");
+    availableInput.value = hours.available ?? (hours.availableEdited ? "" : scenario?.available ?? "");
+    renderScheduleStatus(role, hours);
     completeInput.checked = hours.complete ?? false;
     const entries = [];
     for (const [id, duty] of dutiesByRole.get(role)) {
@@ -376,15 +399,21 @@
   });
   roleInput.addEventListener("change", renderRole);
   showSamples.addEventListener("change", renderChart);
-  for (const control of [scheduledInput, availableInput, completeInput]) {
-    control.addEventListener("input", () => {
-      if (!weekInput.value) return;
-      planning.set(weekKey(roleInput.value), {
-        scheduled: valueOf(scheduledInput), available: valueOf(availableInput), complete: completeInput.checked,
-      });
-      renderChart();
-    });
+  function recordScheduleField(name, value) {
+    const role = roleInput.value;
+    const key = weekKey(role);
+    const hours = planning.get(key) ?? {};
+    hours[name] = value;
+    if (name !== "complete") hours[`${name}Edited`] = true;
+    planning.set(key, hours);
+    renderScheduleStatus(role, hours);
+    renderChart();
   }
+  for (const [name, input] of [["available", availableInput], ["scheduled", scheduledInput]]) {
+    input.addEventListener("input", () => recordScheduleField(name, valueOf(input)));
+    get(`recurring-confirm-${name}`).addEventListener("click", () => recordScheduleField(name, valueOf(input)));
+  }
+  completeInput.addEventListener("input", () => recordScheduleField("complete", completeInput.checked));
   get("recurring-workload-controls").hidden = false;
   renderRole();
   renderChart();
