@@ -95,5 +95,780 @@
         "sha256": "e2af8c1d96d1d0dbde6dc3478ef4e331d5f6d8895c8f220c2c1adb37cb6213af"
       }
     ]
+  },
+  {
+    "id": "bullying-report",
+    "title": "Report bullying or harassment",
+    "category": "Student safety and discipline",
+    "roles": [
+      "Student or family",
+      "Teacher",
+      "Middle school principal",
+      "Superintendent"
+    ],
+    "reviewed": "2026-12-12",
+    "steps": [
+      {
+        "role": "Student, family, or staff",
+        "text": "Report what happened to a responsible staff member. Share dates, locations, and witnesses if known."
+      },
+      {
+        "role": "District",
+        "text": "When a report says a student may have been bullied or harassed, notify their parent or guardian within 24 business hours as the regulation directs."
+      },
+      {
+        "role": "Investigator and administrator",
+        "text": "Investigate promptly, document the findings, and decide what support, safety steps, or discipline is appropriate."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Policy 104",
+        "path": "policies/verified/manual-2026-12-04/104.md",
+        "sha256": "38a1a8f1e0e57df414ecea543b3e2443969523134a92eacaecc87ee1af8be608"
+      },
+      {
+        "label": "Regulation 104-R(1)",
+        "path": "policies/verified/manual-2026-12-04/104-r-1.md",
+        "sha256": "6ca451f5fa4c0192c43dfc379de5ae48f7d790075a7feb2408b6166744401b70"
+      },
+      {
+        "label": "2026–27 student handbook",
+        "path": "sources/dcg/board_meetings/public_packets/2026-08-12/special meeting/Final DCG Student Handbook 2026-27_600998l3gopba1re3sblvzndz4z2gl.pdf",
+        "sha256": "858bae581ba4215fcc9db68459c1b18dab33e8f555a346af56de2174f5782a31"
+      }
+    ]
+  },
+  {
+    "id": "suspension-expulsion",
+    "title": "Handle suspension or expulsion",
+    "category": "Student safety and discipline",
+    "roles": [
+      "Middle school principal",
+      "Superintendent",
+      "School Board"
+    ],
+    "reviewed": "2026-12-12",
+    "steps": [
+      {
+        "role": "Principal",
+        "text": "Investigate, tell the student what is alleged, and give them a chance to respond before an out-of-school suspension."
+      },
+      {
+        "role": "Principal",
+        "text": "For an out-of-school suspension, mail notice to the parents and superintendent by the end of the following school day. Document efforts to reach the parents personally."
+      },
+      {
+        "role": "Superintendent and Board",
+        "text": "The superintendent may recommend expulsion. The Board handles removal longer than 10 consecutive school days and follows the notice, defense, and written findings process. Apply disability safeguards where required."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Regulation 503.01-R(1)-R(1)",
+        "path": "policies/verified/manual-2026-12-04/503-01-r-1-r-1.md",
+        "sha256": "837b8e5c604fa6beb9d0b437036bcf221ea71c358f3c73ed02297b0f6318b22b"
+      },
+      {
+        "label": "Policy 503.02",
+        "path": "policies/verified/manual-2026-12-04/503-02.md",
+        "sha256": "ea2d4ec6af9d57586779491e232a96d605a08ad6a28e6240d14d57180e393725"
+      },
+      {
+        "label": "2026–27 student handbook",
+        "path": "sources/dcg/board_meetings/public_packets/2026-08-12/special meeting/Final DCG Student Handbook 2026-27_600998l3gopba1re3sblvzndz4z2gl.pdf",
+        "sha256": "858bae581ba4215fcc9db68459c1b18dab33e8f555a346af56de2174f5782a31"
+      }
+    ]
+  },
+  {
+    "id": "attendance",
+    "title": "Review chronic absences and truancy",
+    "category": "Attendance and enrollment",
+    "roles": [
+      "Student or family",
+      "Teacher",
+      "Middle school principal",
+      "Superintendent"
+    ],
+    "reviewed": "2026-12-12",
+    "steps": [
+      {
+        "role": "School and family",
+        "text": "Check the attendance record and whether an exception applies. Some exceptions involve a disability plan, legitimate medical reasons, or other circumstances listed in the policy."
+      },
+      {
+        "role": "School",
+        "text": "Use the quarter or term hours. The saved policy describes chronic absence as over 10 percent and truancy as at least 20 percent for a child of compulsory attendance age."
+      },
+      {
+        "role": "School, student, and family",
+        "text": "At 15 percent in the grading period, check the conditions for a school engagement meeting. If it applies, meet to identify barriers and sign an absence prevention plan."
+      },
+      {
+        "role": "School official",
+        "text": "When a plan is in place, check in at least weekly for the rest of the school year and follow the regulation if the meeting or plan requirements are missed."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Policy 501.09",
+        "path": "policies/verified/manual-2026-12-04/501-09.md",
+        "sha256": "dd9f4f7807c80b491ed1dd1f7f97b17c09d60ea45f41b3a2473d70188520e5e8"
+      },
+      {
+        "label": "Regulation 501.09-R(1)",
+        "path": "policies/verified/manual-2026-12-04/501-09-r-1.md",
+        "sha256": "c642bc604efc7cbbe5e90b3c9c9982d8f7000e7bbaddf73f54737d2468d4eec0"
+      },
+      {
+        "label": "2026–27 student handbook",
+        "path": "sources/dcg/board_meetings/public_packets/2026-08-12/special meeting/Final DCG Student Handbook 2026-27_600998l3gopba1re3sblvzndz4z2gl.pdf",
+        "sha256": "858bae581ba4215fcc9db68459c1b18dab33e8f555a346af56de2174f5782a31"
+      }
+    ]
+  },
+  {
+    "id": "student-records",
+    "title": "Request or correct a student record",
+    "category": "Student records",
+    "roles": [
+      "Student or family",
+      "District records staff",
+      "Superintendent",
+      "School Board"
+    ],
+    "reviewed": "2026-12-12",
+    "steps": [
+      {
+        "role": "Parent or eligible student",
+        "text": "Ask to see the education record. If a record is inaccurate, misleading, or violates privacy, ask the district to amend it."
+      },
+      {
+        "role": "District records staff",
+        "text": "Provide access within 45 calendar days. Review amendment requests and explain the hearing option if the district declines to amend the record."
+      },
+      {
+        "role": "Hearing officer",
+        "text": "Hear the evidence and issue a decision. The regulation describes separate appeal routes and deadlines."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Policy 506.01",
+        "path": "policies/verified/manual-2026-12-04/506-01.md",
+        "sha256": "a059cd9b875e0e90f4a7ee0c713dc11fac30f28469ca0035c8e5f7fc226fb8c1"
+      },
+      {
+        "label": "Regulation 506.01-R(1)",
+        "path": "policies/verified/manual-2026-12-04/506-01-r-1.md",
+        "sha256": "3cbcca402d70d271622885ba85ccd5c778f197de0f1616a2442aa64cc2a80f3e"
+      }
+    ]
+  },
+  {
+    "id": "equity-complaint",
+    "title": "File an equal opportunity grievance",
+    "category": "Equity and student support",
+    "roles": [
+      "Student or family",
+      "Employee",
+      "Middle school principal",
+      "Equity coordinator",
+      "Superintendent"
+    ],
+    "reviewed": "2026-12-12",
+    "steps": [
+      {
+        "role": "Complainant",
+        "text": "Use the district grievance procedure. Informal discussion with a principal or supervisor is optional. Confirm the current intake contact before filing."
+      },
+      {
+        "role": "Equity coordinator",
+        "text": "Begin or assign the investigation within 15 working days. Complete the report within 60 working days and notify the parties within five working days of the written report."
+      },
+      {
+        "role": "Either party",
+        "text": "Send a written appeal to the superintendent within 10 working days of receiving the decision if seeking review."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Policy 102",
+        "path": "policies/verified/manual-2026-12-04/102.md",
+        "sha256": "6180caf877449ba9e86990fbcbfaa28a8df861df522f5e2b83dfb02a30246241"
+      },
+      {
+        "label": "Regulation 102-R(1)",
+        "path": "policies/verified/manual-2026-12-04/102-r-1.md",
+        "sha256": "9e3c4c5a89b80ced40138122a34df628ad7d12a62ac9dea75dd5098fe9a2b6dd"
+      },
+      {
+        "label": "2026–27 student handbook",
+        "path": "sources/dcg/board_meetings/public_packets/2026-08-12/special meeting/Final DCG Student Handbook 2026-27_600998l3gopba1re3sblvzndz4z2gl.pdf",
+        "sha256": "858bae581ba4215fcc9db68459c1b18dab33e8f555a346af56de2174f5782a31"
+      }
+    ]
+  },
+  {
+    "id": "immunization",
+    "title": "Submit immunization documents",
+    "category": "Student health",
+    "roles": [
+      "Student or family",
+      "School health staff"
+    ],
+    "reviewed": "2026-12-12",
+    "steps": [
+      {
+        "role": "Parent or guardian",
+        "text": "Provide the required immunization record and applicable screening documents at enrollment."
+      },
+      {
+        "role": "Parent or guardian",
+        "text": "If claiming an exemption recognized by law, provide the Iowa certificate listed in the policy."
+      },
+      {
+        "role": "School health staff",
+        "text": "Check the documents and tell the family which requirements still need to be met."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Policy 507.01",
+        "path": "policies/verified/manual-2026-12-04/507-01.md",
+        "sha256": "3cea5c06937c5b9f4b8f9d03bbba07741bb845be20bf9b759ae26534d73f7133"
+      },
+      {
+        "label": "2026–27 student handbook",
+        "path": "sources/dcg/board_meetings/public_packets/2026-08-12/special meeting/Final DCG Student Handbook 2026-27_600998l3gopba1re3sblvzndz4z2gl.pdf",
+        "sha256": "858bae581ba4215fcc9db68459c1b18dab33e8f555a346af56de2174f5782a31"
+      }
+    ]
+  },
+  {
+    "id": "emergency-plans",
+    "title": "Prepare for a school emergency",
+    "category": "Emergency planning",
+    "roles": [
+      "Teacher",
+      "Middle school principal",
+      "Superintendent"
+    ],
+    "reviewed": "2026-12-12",
+    "steps": [
+      {
+        "role": "Superintendent",
+        "text": "Develop administrative regulations and the district emergency plan."
+      },
+      {
+        "role": "Classroom and office staff",
+        "text": "Maintain a plan to assist people who need help reaching safety. Teach students what to do."
+      },
+      {
+        "role": "District",
+        "text": "Identify how families can communicate with students during an emergency."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Policy 804.02",
+        "path": "policies/verified/manual-2026-12-04/804-02.md",
+        "sha256": "1ff4f298f6c5e744c0711f6cbad14780a6a98e01286738ae387b2901f71079c6"
+      }
+    ]
+  },
+  {
+    "id": "bus-conduct",
+    "title": "Respond to misconduct on a school bus",
+    "category": "Transportation",
+    "roles": [
+      "Bus driver",
+      "Transportation director",
+      "Middle school principal",
+      "Superintendent"
+    ],
+    "reviewed": "2026-12-12",
+    "steps": [
+      {
+        "role": "Bus driver",
+        "text": "Maintain order, use reasonable measures, and report misconduct as the policy directs."
+      },
+      {
+        "role": "Building principal and transportation director",
+        "text": "Review the report together. The principal may suspend bus privileges or use other appropriate discipline."
+      },
+      {
+        "role": "Superintendent and principal",
+        "text": "Develop the rules used for student conduct and discipline on district transportation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Policy 711.02",
+        "path": "policies/verified/manual-2026-12-04/711-02.md",
+        "sha256": "2cbefbdb182534496fda2693f3a7f1731401480fa4acfe893e8a075767763975"
+      },
+      {
+        "label": "2026–27 student handbook",
+        "path": "sources/dcg/board_meetings/public_packets/2026-08-12/special meeting/Final DCG Student Handbook 2026-27_600998l3gopba1re3sblvzndz4z2gl.pdf",
+        "sha256": "858bae581ba4215fcc9db68459c1b18dab33e8f555a346af56de2174f5782a31"
+      }
+    ]
+  },
+  {
+    "id": "student-activities",
+    "title": "Approve activities and travel",
+    "category": "Athletics and activities",
+    "roles": [
+      "Student or family",
+      "Activities director",
+      "Superintendent",
+      "School Board"
+    ],
+    "reviewed": "2026-12-12",
+    "steps": [
+      {
+        "role": "Superintendent",
+        "text": "Approve student activity events within the authority stated in the policy."
+      },
+      {
+        "role": "Board",
+        "text": "Act on events involving unusual travel and expense."
+      },
+      {
+        "role": "Student, family, and coach",
+        "text": "If a student wants to compete in a non-school event during the school season, sign the required waiver and file it before the event."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Policy 504.06",
+        "path": "policies/verified/manual-2026-12-04/504-06.md",
+        "sha256": "9609c1a89043739a10a04ffdc833b2cec690ff0cb4163f7f7145bc330a18d523"
+      }
+    ]
+  },
+  {
+    "id": "public-comment",
+    "title": "Speak during public comment",
+    "category": "Board governance",
+    "roles": [
+      "Community member",
+      "Board secretary",
+      "Board president",
+      "School Board"
+    ],
+    "reviewed": "2026-12-12",
+    "steps": [
+      {
+        "role": "Community member",
+        "text": "Notify the Board secretary before the regular meeting if you want to speak."
+      },
+      {
+        "role": "Board president",
+        "text": "Recognize speakers during public comment. Check the meeting agenda for applicable time limits."
+      },
+      {
+        "role": "Board",
+        "text": "Receive comments during the allotted time. The policy includes a separate petition route for putting a proposal on an agenda."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Policy 213",
+        "path": "policies/verified/manual-2026-12-04/213.md",
+        "sha256": "3d3ac7294f53e86034125c1799c819f7dcaf29d64713c00f8fc83c2c5ac2e780"
+      }
+    ]
+  },
+  {
+    "id": "closed-session",
+    "title": "Record a proposed closed session",
+    "category": "Board governance",
+    "roles": [
+      "Board secretary",
+      "Board president",
+      "School Board"
+    ],
+    "reviewed": "2026-12-12",
+    "steps": [
+      {
+        "role": "Board and secretary",
+        "text": "Identify a lawful basis, list the item with the Iowa Code citation on the agenda, and record the motion and required public roll-call vote."
+      },
+      {
+        "role": "Board and secretary",
+        "text": "Keep the detailed minutes and recording required for the closed session."
+      },
+      {
+        "role": "School Board",
+        "text": "Take any final action in open session and record it in the public minutes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Policy 212",
+        "path": "policies/verified/manual-2026-12-04/212.md",
+        "sha256": "8ccaf5194b863b0f9027126d7b4f95f27c102f0c69af7f656a34688d34edde65"
+      }
+    ]
+  },
+  {
+    "id": "purchasing",
+    "title": "Route a district purchase for approval",
+    "category": "Finance and purchasing",
+    "roles": [
+      "Business Office",
+      "Superintendent",
+      "School Board"
+    ],
+    "reviewed": "2026-12-12",
+    "steps": [
+      {
+        "role": "Business Office and superintendent",
+        "text": "Identify what is being purchased, the governing rules, the amount, and whether bids or Board approval are required."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Approve purchases within delegated authority. Route purchases requiring Board action to the Board."
+      },
+      {
+        "role": "District",
+        "text": "For bids, compare responsible bidders and document the selection. Check separate requirements for public improvement contracts."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Policy 705.01",
+        "path": "policies/verified/manual-2026-12-04/705-01.md",
+        "sha256": "df58037d1f5c6032ecf59ca7053f54b8d098f26610f6b9a86828c452e871aac0"
+      }
+    ]
+  },
+  {
+    "id": "digital-instruction",
+    "title": "Review digital instruction limits",
+    "category": "Teaching and learning",
+    "roles": [
+      "Teacher",
+      "Elementary school principal",
+      "School Board"
+    ],
+    "reviewed": "2026-12-12",
+    "steps": [
+      {
+        "role": "Teacher and principal",
+        "text": "Check the time included in the policy’s digital instruction limit for grades K–5. Apply the listed exceptions, including qualifying assistive technology and use required by an IEP or Section 504 plan."
+      },
+      {
+        "role": "School Board",
+        "text": "Complete the technology adoption checklist before adopting or renewing a one-to-one digital device program."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Policy 605.04",
+        "path": "policies/verified/manual-2026-12-04/605-04.md",
+        "sha256": "6df9d78ebd6f36fc0942ecf1dbf9f9bcef262c810306d1472b1eb49ff1aab498"
+      }
+    ]
+  },
+  {
+    "id": "bus-crash-response",
+    "title": "Respond to a school bus crash",
+    "category": "Transportation",
+    "roles": [
+      "Bus driver",
+      "Dispatcher",
+      "Transportation director",
+      "Superintendent"
+    ],
+    "reviewed": "2026-12-12",
+    "edition": "August 2026 edition · Board approval recorded August 12",
+    "steps": [
+      {
+        "role": "Bus driver",
+        "text": "Assess injuries, call 911 and dispatch or the school, and give first aid as needed."
+      },
+      {
+        "role": "Transportation director",
+        "text": "Notify the superintendent. Coordinate family notification as soon as possible."
+      },
+      {
+        "role": "District staff",
+        "text": "Gather witness statements and document family contacts and follow-up. Leave determinations of fault to law enforcement and insurance professionals."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Handbook edition review and page references",
+        "path": "dcg-current/2026-12-12-handbook-workflow-review.md",
+        "sha256": "45d31a1c64b224f0c435c18195e325d270080f030fdedab3c31a985775d3bc23",
+        "anchor": "transportation"
+      },
+      {
+        "label": "August 12 minutes",
+        "path": "sources/dcg/board_meetings/public_packets/2026-09-28/regular meeting/attachment (8).pdf",
+        "sha256": "346b2fced1a27ed136262a42cd746d4090fedfa7f2993ca10462ca410bd41894",
+        "anchor": "page=4"
+      }
+    ]
+  },
+  {
+    "id": "professional-leave",
+    "title": "Request classified employee professional leave",
+    "category": "Employees and volunteers",
+    "roles": [
+      "Employee",
+      "Building principal",
+      "Superintendent"
+    ],
+    "reviewed": "2026-12-12",
+    "edition": "Saved handbook date disputed · Steps grounded in adopted Policy 414",
+    "steps": [
+      {
+        "role": "Classified employee",
+        "text": "Apply to the superintendent seven days before a meeting or conference directly related to your assignment."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Decide whether to grant leave. Consider staffing needs and whether the absence would disrupt district work."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Handbook edition review and page references",
+        "path": "dcg-current/2026-12-12-handbook-workflow-review.md",
+        "sha256": "45d31a1c64b224f0c435c18195e325d270080f030fdedab3c31a985775d3bc23",
+        "anchor": "employee"
+      },
+      {
+        "label": "July 16 minutes",
+        "path": "sources/dcg/board_meetings/public_packets/2026-08-24/regular meeting/attachment (2).pdf",
+        "sha256": "aafdcdc2d4958e8c6c4032c40affb3cb8a0f8f775d24becdff852dd884df80e2",
+        "anchor": "page=2"
+      },
+      {
+        "label": "Policy 414",
+        "path": "policies/verified/manual-2026-12-04/414.md",
+        "sha256": "76a018920f3f93d6c723e047ff5f5ab6bcaf5bacf4bae619ba982239d568368f"
+      }
+    ]
+  },
+  {
+    "id": "substitute-assignment",
+    "title": "Accept or cancel a substitute assignment",
+    "category": "Employees and volunteers",
+    "roles": [
+      "Substitute",
+      "Building principal",
+      "Substitute coordinator"
+    ],
+    "reviewed": "2026-12-12",
+    "edition": "Saved 2026–27 instructions · Exact approved attachment unverified",
+    "steps": [
+      {
+        "role": "Building principal",
+        "text": "Arrange a qualified substitute when an employee is absent."
+      },
+      {
+        "role": "Substitute",
+        "text": "Use the district’s Absence Management system to find and accept assignments and check any posted lesson plans."
+      },
+      {
+        "role": "Substitute",
+        "text": "The saved handbook allows online cancellation until 12 hours before the assignment. If the system cannot cancel it, notify the school. For urgent cancellations, also email the substitute coordinator and administrative assistant."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Handbook edition review and page references",
+        "path": "dcg-current/2026-12-12-handbook-workflow-review.md",
+        "sha256": "45d31a1c64b224f0c435c18195e325d270080f030fdedab3c31a985775d3bc23",
+        "anchor": "substitute"
+      },
+      {
+        "label": "July 16 minutes",
+        "path": "sources/dcg/board_meetings/public_packets/2026-08-24/regular meeting/attachment (2).pdf",
+        "sha256": "aafdcdc2d4958e8c6c4032c40affb3cb8a0f8f775d24becdff852dd884df80e2",
+        "anchor": "page=2"
+      },
+      {
+        "label": "Policy 410.01",
+        "path": "policies/verified/manual-2026-12-04/410-01.md",
+        "sha256": "2e16b948841235539e7d699d25e002b1b8cecb1cb6502e06f3ecef118c47e3b5"
+      }
+    ]
+  },
+  {
+    "id": "volunteer-clearance",
+    "title": "Get cleared and check in as a school volunteer",
+    "category": "Employees and volunteers",
+    "roles": [
+      "Volunteer",
+      "School office staff",
+      "Building principal",
+      "Superintendent"
+    ],
+    "reviewed": "2026-12-12",
+    "edition": "Background check confirmed by policy · Final revised handbook copy unverified",
+    "steps": [
+      {
+        "role": "Volunteer and administration office",
+        "text": "Complete the background check before volunteering with students."
+      },
+      {
+        "role": "School office staff",
+        "text": "The saved handbook directs staff to wait for clearance, record the volunteer and issue a badge at check-in."
+      },
+      {
+        "role": "School staff and volunteer",
+        "text": "Work under staff supervision, refer discipline concerns to the teacher, and sign out and return the badge at the end of the visit."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Handbook edition review and page references",
+        "path": "dcg-current/2026-12-12-handbook-workflow-review.md",
+        "sha256": "45d31a1c64b224f0c435c18195e325d270080f030fdedab3c31a985775d3bc23",
+        "anchor": "volunteer"
+      },
+      {
+        "label": "July 16 minutes",
+        "path": "sources/dcg/board_meetings/public_packets/2026-08-24/regular meeting/attachment (2).pdf",
+        "sha256": "aafdcdc2d4958e8c6c4032c40affb3cb8a0f8f775d24becdff852dd884df80e2",
+        "anchor": "page=2"
+      },
+      {
+        "label": "Policy 903.02",
+        "path": "policies/verified/manual-2026-12-04/903-02.md",
+        "sha256": "c52b80a6ad7ce5f960d3c3e09c22ebdc2034543aae6deacb6e4a477ac07cfb94"
+      }
+    ]
+  },
+  {
+    "id": "activities-registration",
+    "title": "Register for athletics or fine arts",
+    "category": "Athletics and activities",
+    "roles": [
+      "Student or family",
+      "Activities director"
+    ],
+    "reviewed": "2026-12-12",
+    "edition": "2026–27 edition · Board approval recorded June 22",
+    "steps": [
+      {
+        "role": "Student and family",
+        "text": "Register online before taking part. Fine arts registration provides emergency contact information."
+      },
+      {
+        "role": "Student and family",
+        "text": "For athletics, file the physical, concussion and consent-to-treat forms and emergency contact information. Update the emergency health information each school year."
+      },
+      {
+        "role": "Activities office",
+        "text": "Check the required forms and registration before participation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Handbook edition review and page references",
+        "path": "dcg-current/2026-12-12-handbook-workflow-review.md",
+        "sha256": "45d31a1c64b224f0c435c18195e325d270080f030fdedab3c31a985775d3bc23",
+        "anchor": "activities"
+      },
+      {
+        "label": "June 22 minutes",
+        "path": "sources/dcg/board_meetings/public_packets/2026-07-16/regular meeting/attachment (1).pdf",
+        "sha256": "2c393a27f293ab65b7abee15f8e815ab80e4fa991814fd8cd798517f87749366",
+        "anchor": "page=9"
+      }
+    ]
+  },
+  {
+    "id": "activities-eligibility-appeal",
+    "title": "Appeal an activities eligibility decision",
+    "category": "Athletics and activities",
+    "roles": [
+      "Student or family",
+      "Building principal",
+      "Superintendent",
+      "School Board"
+    ],
+    "reviewed": "2026-12-12",
+    "edition": "2026–27 edition · Board approval recorded June 22",
+    "steps": [
+      {
+        "role": "Administrator",
+        "text": "When a student is ineligible for more than one contest, explain why and for how long in a conference and send written notice."
+      },
+      {
+        "role": "Student or family",
+        "text": "Submit a written appeal to the principal within seven business days of the ineligibility decision."
+      },
+      {
+        "role": "Review panel and principal",
+        "text": "The panel hears the appeal and recommends a result. The principal decides and mails the decision."
+      },
+      {
+        "role": "Student and Board",
+        "text": "A further written appeal goes to the superintendent and Board within three business days of receipt. The Board hears it and issues a written decision."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Handbook edition review and page references",
+        "path": "dcg-current/2026-12-12-handbook-workflow-review.md",
+        "sha256": "45d31a1c64b224f0c435c18195e325d270080f030fdedab3c31a985775d3bc23",
+        "anchor": "activities"
+      },
+      {
+        "label": "June 22 minutes",
+        "path": "sources/dcg/board_meetings/public_packets/2026-07-16/regular meeting/attachment (1).pdf",
+        "sha256": "2c393a27f293ab65b7abee15f8e815ab80e4fa991814fd8cd798517f87749366",
+        "anchor": "page=9"
+      }
+    ]
+  },
+  {
+    "id": "alternative-learning-placement",
+    "title": "Review placement in alternative learning",
+    "category": "Teaching and learning",
+    "roles": [
+      "Student or family",
+      "Alternative Education Team",
+      "High school principal"
+    ],
+    "reviewed": "2026-12-12",
+    "edition": "2026–27 edition · Board approval recorded August 12",
+    "steps": [
+      {
+        "role": "Alternative Education Team",
+        "text": "Review the student’s credits, attendance and other circumstances against the handbook criteria."
+      },
+      {
+        "role": "Alternative Education Team",
+        "text": "Decide on placement together. A course scheduling conflict by itself does not qualify a student."
+      },
+      {
+        "role": "Program staff",
+        "text": "Monitor attendance. The handbook expects at least 80 percent attendance to stay eligible and allows staff to review placement if that expectation is missed."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Handbook edition review and page references",
+        "path": "dcg-current/2026-12-12-handbook-workflow-review.md",
+        "sha256": "45d31a1c64b224f0c435c18195e325d270080f030fdedab3c31a985775d3bc23",
+        "anchor": "alternative-learning"
+      },
+      {
+        "label": "August 12 minutes",
+        "path": "sources/dcg/board_meetings/public_packets/2026-09-28/regular meeting/attachment (8).pdf",
+        "sha256": "346b2fced1a27ed136262a42cd746d4090fedfa7f2993ca10462ca410bd41894",
+        "anchor": "page=4"
+      }
+    ]
   }
 ]
