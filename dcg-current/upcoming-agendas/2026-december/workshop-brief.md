@@ -2,6 +2,7 @@
 
 **Independent preparation for the December 14 regular meeting.** The official agenda is posted. Use the [December 14 record check](../../agenda-history/2026-december/2026-12-14-record-check.md) to see what is listed and which evidence is still due.
 
+- [One-page Board discussion sheet](board-discussion-sheet.md) · What the records show, what staff could bring, and what the secretary would record.
 - [Match the official agenda and packet to the three superintendent goals](read-back-rehearsal.md#agenda-to-brief-crosswalk--fill-in-when-the-official-packet-posts)
 - [Secretary’s read-back if goal review is posted for discussion](#if-goal-review-is-posted-for-discussion)
 - [Secretary’s read-back if goal review is deferred](#if-goal-review-is-deferred)
