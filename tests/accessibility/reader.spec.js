@@ -69,3 +69,57 @@ test('Board portal home opens the DCG meeting list and links to practice separat
   await expect(page).toHaveURL(/fictional-practice[.]html$/);
   await expect(page.getByText('Independent fictional practice')).toBeVisible();
 });
+
+test('weekly planning examples stay opt-in for every role', async ({ page }) => {
+  test.setTimeout(60_000);
+  test.skip(!process.env.PLAYBOOK_SITE_DIR, 'Requires a rendered Pages build');
+  await page.route('/dcg_goal_alignment/**', route => {
+    const url = new URL(route.request().url());
+    url.pathname = url.pathname.replace(/^\/dcg_goal_alignment/, '');
+    return route.continue({ url: url.href });
+  });
+  await page.goto('/dcg-case-study/workflows/workload-map/');
+  const panel = page.locator('#recurring-workload');
+  await panel.getByRole('link', { name: 'Role details' }).click();
+  await expect(page).toHaveURL(/#recurring-role-heading$/);
+  const role = panel.getByLabel('Role', { exact: true });
+  const available = panel.getByLabel('Available hours this week');
+  const scheduled = panel.getByLabel('Work already in the schedule, in hours');
+  const load = panel.getByRole('button', { name: /Load .*planning example/ });
+  const confirmAvailable = panel.getByRole('button', { name: 'Confirm available hours for this week' });
+  const confirmScheduled = panel.getByRole('button', { name: 'Confirm scheduled work hours for this week' });
+  const options = role.locator('option');
+  await expect(options).toHaveCount(75);
+  for (const name of await options.allTextContents()) {
+    await role.selectOption(name);
+    await expect(available).toHaveValue('');
+    await expect(scheduled).toHaveValue('');
+    await expect(load).toBeVisible();
+    await expect(confirmAvailable).toBeHidden();
+    await expect(confirmScheduled).toBeHidden();
+  }
+
+  await role.selectOption('Student or family');
+  const row = panel.getByRole('list', { name: 'Selected-week hours by role' })
+    .getByRole('listitem')
+    .filter({ has: page.getByRole('button', { name: 'Student or family', exact: true }) });
+  await load.press('Enter');
+  await expect(available).toBeFocused();
+  await expect(available).toHaveValue('0.25');
+  await expect(scheduled).toHaveValue('0.25');
+  await expect(row).toContainText('Work hours unverified · available time unverified');
+  await confirmScheduled.click();
+  await expect(row).toContainText('0.25 known hours · available time unverified');
+  await confirmAvailable.click();
+  await expect(row).toContainText('0.25 known hours · 0.25 available hours');
+
+  const week = panel.getByLabel('Week starting');
+  const originalWeek = await week.inputValue();
+  await week.fill(originalWeek === '2026-12-07' ? '2026-12-14' : '2026-12-07');
+  await expect(available).toHaveValue('');
+  await expect(scheduled).toHaveValue('');
+  await expect(load).toBeVisible();
+  await week.fill(originalWeek);
+  await expect(available).toHaveValue('0.25');
+  await expect(scheduled).toHaveValue('0.25');
+});
