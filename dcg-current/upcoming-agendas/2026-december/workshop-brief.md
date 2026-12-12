@@ -64,7 +64,7 @@ The 2026 oversight review puts three needs first. Staff should bring comparable 
 
 These are proposed priorities for discussion under the approved goals. June 2027 checkpoints remain proposed. The May 2026 matched-cohort result remains unverified. [Three-year evidence](iowa-three-year-trends.md).
 
-**State report · Proposed student support question.** Iowa lists three DCG special education findings as **In Progress** and three school-meal rows as **Closed**. Ask the superintendent and Student Services what corrective steps are due and what public evidence will show they are working. Keep this check separate from the proposed student support measure. [DCG findings and staff evidence requests](../../../analysis/research/dcg-december-2026-proposed-workshop-packet.md#iowa-corrective-action-report--dcg-findings) · [Saved Iowa report, PDF p. 11](../../../sources/education-policy/iowa-noncompliance-corrective-actions-2025-26.pdf#page=11).
+**State report · Proposed student support question.** Iowa’s December 10, 2026 report lists three DCG special education findings as **In Progress** and three school-meal rows as **Closed**. Ask the superintendent and Student Services what corrective steps are due and what public evidence will show they are working. Keep this check separate from the proposed student support measure. [DCG findings and staff evidence requests](../../../analysis/research/dcg-december-2026-proposed-workshop-packet.md#iowa-corrective-action-report--dcg-findings) · [Saved Iowa report, PDF p. 11](../../../sources/education-policy/iowa-noncompliance-corrective-actions-2025-26.pdf#page=11).
 
 ### Three proposed special education questions · SU-01
 

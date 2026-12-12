@@ -68,6 +68,8 @@ Use this check for public pages, tracker summaries, charts, graphics, and social
 
 ## Before publishing a case-study page or campaign post
 
+Run `python3 scripts/check_publication_claims.py --fix` after refreshing the Board Questions page or December evidence. Review the diff before sharing. The playbook checks flag known wording that still needs this cleanup. The script removes automatic-only speaker names from the public page and fixes the known Iowa report and bond wording. Keep matching reports private. A person still verifies new claims, checks files for private details, and confirms speaker names from the recording or official record.
+
 Keep a short review record for the exact page, caption, image, or attachment. Record the version or link, date, reviewer, sources checked, and decision. Hold the material if a required check is unresolved.
 
 - [ ] **Sources and status.** Open the records behind material claims. Record the date, page or timestamp, and what the source supports. Separate proposed wording, recorded votes, and results. Explain the limits of missing evidence.
