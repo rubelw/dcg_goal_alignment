@@ -5,7 +5,7 @@
     "category": "Student safety and discipline",
     "roles": [
       "Teacher",
-      "Middle school principal",
+      "Building principal",
       "Superintendent",
       "School Board"
     ],
@@ -103,7 +103,7 @@
     "roles": [
       "Student or family",
       "Teacher",
-      "Middle school principal",
+      "Building principal",
       "Superintendent"
     ],
     "reviewed": "2026-12-12",
@@ -144,7 +144,7 @@
     "title": "Handle suspension or expulsion",
     "category": "Student safety and discipline",
     "roles": [
-      "Middle school principal",
+      "Building principal",
       "Superintendent",
       "School Board"
     ],
@@ -188,7 +188,7 @@
     "roles": [
       "Student or family",
       "Teacher",
-      "Middle school principal",
+      "Building principal",
       "Superintendent"
     ],
     "reviewed": "2026-12-12",
@@ -273,7 +273,7 @@
     "roles": [
       "Student or family",
       "Employee",
-      "Middle school principal",
+      "Building principal",
       "Equity coordinator",
       "Superintendent"
     ],
@@ -352,7 +352,7 @@
     "category": "Emergency planning",
     "roles": [
       "Teacher",
-      "Middle school principal",
+      "Building principal",
       "Superintendent"
     ],
     "reviewed": "2026-12-12",
@@ -385,7 +385,7 @@
     "roles": [
       "Bus driver",
       "Transportation director",
-      "Middle school principal",
+      "Building principal",
       "Superintendent"
     ],
     "reviewed": "2026-12-12",
