@@ -21,6 +21,8 @@ Use the [monthly record review guide](../../../dcg-current/monthly-record-review
 
 ## Review first-reading policy changes
 
+Check new or revised policies and handbooks against `docs/_data/dcg_workflows.json`, including replacements with new filenames. Run `python3 scripts/check_dcg_workflows.py` to identify changed or missing saved sources. Compare adopted versions and confirm the authority, steps, deadlines, and exceptions before editing the workflow. Keep proposed wording in the dated review. After checking an adopted revision, update the workflow, source paths and SHA-256 values, and review date in the data file. Verify that the case-study link and both filters work. If the evidence is incomplete, record the gap and keep the last verified procedure.
+
 - Trigger this check when a new or revised agenda or packet lists a first reading, including a saved first-reading draft carried into a later packet. Check each listed policy, regulation, and exhibit. In the same dated review, cite the meeting item, draft version and page, and adopted version in effect at the meeting. Compare later adopted wording separately.
 - Check related policies, regulations, and forms for changed duties, deadlines, conflicting wording, references, and missing steps. Cite each difference or gap and the evidence needed to settle it. Mark comparisons incomplete when either version or a related record is missing.
 - Keep drafts proposed and distinguish the packet label from the recorded motion. Verify final adoption and the applicable version from the public decision record. Preserve adopted policy files and the live tracker during the analysis. See the [saved packet test](../../../dcg-current/monthly-record-review.md#saved-packet-test--employee-leave).

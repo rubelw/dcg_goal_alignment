@@ -1,0 +1,99 @@
+[
+  {
+    "id": "student-threat-response",
+    "title": "Respond to a reported student threat",
+    "category": "Student safety and discipline",
+    "roles": [
+      "Teacher",
+      "Middle school principal",
+      "Superintendent",
+      "School Board"
+    ],
+    "reviewed": "2026-12-12",
+    "steps": [
+      {
+        "role": "Teacher",
+        "text": "Report a covered threat to the principal or lead administrator within 24 hours of the incident."
+      },
+      {
+        "role": "Principal or lead administrator",
+        "text": "Start an investigation when a credible report comes in. Notify the parents or guardians of the student who made the reported threat and the students it was directed against within 24 hours of receiving the teacher’s report."
+      },
+      {
+        "role": "Principal or lead administrator",
+        "text": "Complete the investigation promptly. If a threat occurred, assess its severity and choose the appropriate safety and discipline response. Contact law enforcement when appropriate."
+      },
+      {
+        "role": "Principal",
+        "text": "If using out-of-school suspension, give the student notice and a chance to respond. Follow the written notice rules. A principal may suspend for up to 10 school days. Apply disability safeguards where required."
+      },
+      {
+        "role": "Superintendent and Board",
+        "text": "If expulsion is recommended, the superintendent brings it to the Board. Only the Board may expel or remove a student from the school environment for more than 10 consecutive school days. Follow the hearing and written findings process."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Policy 503.08",
+        "path": "policies/verified/manual-2026-12-04/503-08.md",
+        "sha256": "be8868960cbb1d794ad5ad1433a06420ee254c88ef625156763a4d91def51baf"
+      },
+      {
+        "label": "Regulation 503.08-R(1)",
+        "path": "policies/verified/manual-2026-12-04/503-08-r-1.md",
+        "sha256": "eb0fbff790584c601d9772ca129a1b35a2b59dc108879a4c573455c8f22b6809"
+      },
+      {
+        "label": "Suspension regulation",
+        "path": "policies/verified/manual-2026-12-04/503-01-r-1-r-1.md",
+        "sha256": "837b8e5c604fa6beb9d0b437036bcf221ea71c358f3c73ed02297b0f6318b22b"
+      },
+      {
+        "label": "Policy 503.02",
+        "path": "policies/verified/manual-2026-12-04/503-02.md",
+        "sha256": "ea2d4ec6af9d57586779491e232a96d605a08ad6a28e6240d14d57180e393725"
+      },
+      {
+        "label": "2026–27 student handbook",
+        "path": "sources/dcg/board_meetings/public_packets/2026-08-12/special meeting/Final DCG Student Handbook 2026-27_600998l3gopba1re3sblvzndz4z2gl.pdf",
+        "sha256": "858bae581ba4215fcc9db68459c1b18dab33e8f555a346af56de2174f5782a31"
+      }
+    ]
+  },
+  {
+    "id": "superintendent-evaluation",
+    "title": "Review the superintendent’s work",
+    "category": "Board governance",
+    "roles": [
+      "Superintendent",
+      "School Board",
+      "Board president"
+    ],
+    "reviewed": "2026-12-12",
+    "steps": [
+      {
+        "role": "Board and superintendent",
+        "text": "Agree on written criteria and the time for the annual review. Use the applicable standards, district goals, and professional development goals."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Complete a self-evaluation before discussing the Board’s evaluation."
+      },
+      {
+        "role": "School Board",
+        "text": "Compile Board member feedback into a Board-wide evaluation and discuss it with the superintendent."
+      },
+      {
+        "role": "Board president",
+        "text": "Prepare the written summary and place it in the superintendent’s personnel file for the next review cycle."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Policy 302.05",
+        "path": "policies/verified/policy-302-05-superintendent-evaluation.md",
+        "sha256": "e2af8c1d96d1d0dbde6dc3478ef4e331d5f6d8895c8f220c2c1adb37cb6213af"
+      }
+    ]
+  }
+]
