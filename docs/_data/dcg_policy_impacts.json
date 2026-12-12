@@ -1411,14 +1411,14 @@
     {
       "id": "winter-athletics-verify-eligibility",
       "department": "Activities",
-      "owner": "Activities Director",
+      "owner": "Activities director",
       "task": "Confirm the adopted eligibility rule, effective season, and applicable association requirements.",
       "when": "Before advising families or opening affected registration.",
       "evidence": "Final wording, decision citation and eligibility guidance.",
       "review": "winter-athletics",
       "policy": "Eighth-grade winter sports eligibility",
       "roles": [
-        "Activities Director"
+        "Activities director"
       ],
       "cost": {
         "hours": [
@@ -1434,14 +1434,14 @@
     {
       "id": "winter-athletics-brief-coaches",
       "department": "Activities",
-      "owner": "Activities Director",
+      "owner": "Activities director",
       "task": "Brief coaches and school offices, then update the handbook and registration instructions.",
       "when": "Before the first affected registration or event.",
       "evidence": "Dated guidance and record of roles briefed.",
       "review": "winter-athletics",
       "policy": "Eighth-grade winter sports eligibility",
       "roles": [
-        "Activities Director"
+        "Activities director"
       ],
       "cost": {
         "hours": [
@@ -1457,14 +1457,14 @@
     {
       "id": "winter-athletics-check-registration",
       "department": "Activities",
-      "owner": "Activities Director",
+      "owner": "Activities director",
       "task": "Check the first dual-level registrations for consistent application.",
       "when": "After the first registration group.",
       "evidence": "Aggregate check with any guidance corrections.",
       "review": "winter-athletics",
       "policy": "Eighth-grade winter sports eligibility",
       "roles": [
-        "Activities Director"
+        "Activities director"
       ],
       "cost": {
         "hours": [
@@ -1641,14 +1641,14 @@
     {
       "id": "substitute-rules-align-instructions",
       "department": "Human Resources",
-      "owner": "Substitute Coordinator",
+      "owner": "Substitute coordinator",
       "task": "Compare the adopted policy with the operative substitute handbook, qualification checks and assignment instructions.",
       "when": "Before advising substitutes under the new policy.",
       "evidence": "Dated comparison and revised instructions.",
       "review": "substitute-rules",
       "policy": "Substitute assignments and pay",
       "roles": [
-        "Substitute Coordinator"
+        "Substitute coordinator"
       ],
       "cost": {
         "hours": [
@@ -7747,6 +7747,7 @@
         "winter-athletics"
       ],
       "cost_basis": "003a9df2ce629b2bc07d1f30d773b798afe481a9afc6e1d9c1e37662f7d4830c",
+      "same_work_as": "winter-athletics-verify-eligibility",
       "roles": [
         "Activities director"
       ],
@@ -8687,7 +8688,6 @@
     }
   ],
   "roles": [
-    "Activities Director",
     "Activities director",
     "Activities office",
     "Administrator",
@@ -8749,7 +8749,7 @@
     "School staff",
     "Student or family",
     "Substitute",
-    "Substitute Coordinator",
+    "Substitute coordinator",
     "Superintendent",
     "Superintendent’s office",
     "Supervisor",

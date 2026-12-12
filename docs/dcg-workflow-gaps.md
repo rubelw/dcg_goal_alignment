@@ -36,7 +36,7 @@ Start with **priority 1** for safety, rights, or access. **Priority 2** covers d
 {{ item.next }}
 
 {% assign task = register.gap_tasks | where: 'id', item.id | first %}
-**Proposed owner.** {{ task.owner | escape }}. {% if task.cost %}The evidence check is estimated at {{ task.cost.hours[0] }}–{{ task.cost.hours[1] }} staff hours, or ${{ task.cost.dollars[0] }}–${{ task.cost.dollars[1] }} at the example rate of ${{ register.illustrative_hourly_rate }}/hour. {% else %}Staff time and cost need review. {% endif %}[Task and estimate assumptions]({{ '/dcg-case-study/workflows/policy-impacts/tasks/' | relative_url }}#gap-{{ item.id }})
+**Proposed owner.** {{ task.owner | escape }}. {% if task.same_work_as %}Count the hours under the linked rollout task. {% elsif task.cost %}The evidence check is estimated at {{ task.cost.hours[0] }}–{{ task.cost.hours[1] }} staff hours, or ${{ task.cost.dollars[0] }}–${{ task.cost.dollars[1] }} at the example rate of ${{ register.illustrative_hourly_rate }}/hour. {% else %}Staff time and cost need review. {% endif %}[Task and estimate assumptions]({{ '/dcg-case-study/workflows/policy-impacts/tasks/' | relative_url }}#gap-{{ item.id }})
 
 {% if item.workflow != "" %}[Related workflow]({{ '/dcg-case-study/workflows/' | relative_url }}#{{ item.workflow }}){% endif %}
 

@@ -51,10 +51,40 @@ STEP_ROLES = {
     "District": ["District staff"],
     "School district staff": ["District staff"],
 }
+PREFERRED_ROLE_LABELS = {
+    "activities director": "Activities director",
+    "substitute coordinator": "Substitute coordinator",
+}
+
+
+def role_key(role):
+    return " ".join(role.split()).casefold()
 
 
 def task_roles(role):
     return STEP_ROLES.get(role, [role])
+
+
+def standardize_register_roles(entries):
+    """Keep a single filter label per role, including new capitalization variants."""
+    labels = PREFERRED_ROLE_LABELS.copy()
+    action_roles = {}
+    for entry in entries:
+        for role in entry["roles"]:
+            labels.setdefault(role_key(role), " ".join(role.split()))
+        action = entry.get("task", entry.get("next"))
+        if action:
+            key = re.sub(r"[^\w]+", " ", action.casefold()).strip()
+            owners = {role_key(role) for role in entry["roles"]}
+            seen = action_roles.setdefault(key, set())
+            if seen & owners:
+                raise ValueError(f"Duplicate register action for the same role: {action}")
+            seen.update(owners)
+    for entry in entries:
+        entry["roles"] = list(dict.fromkeys(labels[role_key(role)] for role in entry["roles"]))
+        for field in ("owner", "role"):
+            if field in entry:
+                entry[field] = labels.get(role_key(entry[field]), entry[field])
 
 
 def build_duties():
@@ -268,7 +298,16 @@ def build():
         for draft in drafts.values()
         if draft.get("review") not in reviewed_rollouts
     ]
-    roles = sorted({role for task in [*tasks, *duties, *gaps, *draft_reviews] for role in task["roles"]})
+    entries = [*tasks, *duties, *gaps, *draft_reviews]
+    standardize_register_roles(entries)
+    rollout_by_id = {task["id"]: task for task in tasks}
+    for gap in gaps:
+        shared_id = gap.get("same_work_as")
+        if shared_id:
+            shared = rollout_by_id.get(shared_id)
+            if not shared or shared["review"] not in gap["related_rollouts"] or shared["roles"] != gap["roles"]:
+                raise ValueError(f"Shared gap task needs a matching rollout task and owner: {gap['id']}")
+    roles = sorted({role for task in entries for role in task["roles"]}, key=str.casefold)
     return dict(reviews=reviews, drafts=list(drafts.values()), tasks=tasks, duties=duties,
                 gap_tasks=gaps, draft_reviews=draft_reviews, roles=roles,
                 illustrative_hourly_rate=ILLUSTRATIVE_HOURLY_RATE)

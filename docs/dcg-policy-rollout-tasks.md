@@ -113,12 +113,16 @@ These are proposed evidence checks. The staff time examples use ${{ register.ill
 
 {% for task in register.gap_tasks %}
 <article id="gap-{{ task.id | escape }}" data-task-roles="{{ task.roles | jsonify | escape }}"
+  {% unless task.same_work_as %}
   data-workload-label="{{ task.title | escape }}" data-workload-proposed
-  {% if task.cost %}data-team-hours="{{ task.cost.hours[0] }}–{{ task.cost.hours[1] }}"{% endif %}>
+  {% if task.cost %}data-team-hours="{{ task.cost.hours[0] }}–{{ task.cost.hours[1] }}"{% endif %}
+  {% endunless %}>
   <h3>{{ task.title | escape }}</h3>
   <p><strong>Priority {{ task.priority }} · Proposed owner</strong> {{ task.owner | escape }} · {{ task.status | escape }}</p>
   <p>{{ task.next | escape }}</p>
-  {% if task.cost %}
+  {% if task.same_work_as %}
+  <p>Count this work once using the <a href="#{{ task.same_work_as | escape }}">shared rollout task</a>.</p>
+  {% elsif task.cost %}
   <p><strong>Estimated staff time.</strong> {{ task.cost.hours[0] }}–{{ task.cost.hours[1] }} hours (${{ task.cost.dollars[0] }}–${{ task.cost.dollars[1] }} in the planning example). {{ task.cost.assumption | escape }}</p>
   {% else %}
   <p><strong>Cost review open.</strong> Confirm the owner and update the estimate before relying on it.</p>
