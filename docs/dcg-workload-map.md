@@ -56,17 +56,18 @@ The starting values allow 30 minutes per assigned rollout or gap task to review 
     <label>Week starting <input id="recurring-week" type="date"></label>
     <p><label><input type="checkbox" id="recurring-show-samples" checked> Show mapped-work reference bars where hours are missing</label></p>
     <p id="recurring-summary" role="status"></p>
-    <p>Bars share a scale in hours. Blue shows scheduled work, purple shows timed duties outside it, and the dark line marks entered available hours. Gray shows the annual mapped-work sample divided by 40 for reference. Gray bars are not scheduled work for the selected week and do not count toward capacity.</p>
+    <p>Bars share a scale in hours. Blue shows scheduled work, purple shows timed duties outside it, and the dark line marks entered available hours. Gray shows either mapped-work reference hours or estimated extra hours awaiting confirmation. Gray hours stay out of the capacity calculation.</p>
     <div id="recurring-axis" class="weekly-sample-axis" aria-hidden="true"></div>
     <ul id="recurring-chart" role="list" aria-label="Selected-week hours by role"></ul>
     <h3 id="recurring-role-heading">Role details</h3>
     <label for="recurring-role">Role</label> <select id="recurring-role"></select>
+    <p id="recurring-schedule-evidence"></p>
     <div class="dcg-load-inputs">
       <label>Available hours this week <input id="recurring-available" type="number" min="0" step="any"></label>
       <label>Work already in the schedule, in hours <input id="recurring-scheduled" type="number" min="0" step="any"></label>
     </div>
     <p><label><input id="recurring-complete" type="checkbox"> I have accounted for major duties this week</label></p>
-    <p>Set a start date for a repeating rule. Each scheduled weekday starts with Monday through Friday. Use the actual school or work calendar to correct the count for breaks or days off. Enter the actual occurrence count if there is a holiday, a changed due date, or an event. Use zero only when you know the duty does not apply this week.</p>
+    <p>Set a start date for a repeating rule. Each scheduled weekday starts with Monday through Friday. Use the actual school or work calendar to correct the count for breaks or days off. Enter the actual occurrence count if there is a holiday, a changed due date, or an event. Use zero only when you know the duty does not apply this week. Duration defaults are planning estimates. Confirm the occurrence, time, and overlap before entering a figure for the capacity check.</p>
     <ul id="recurring-duties"></ul>
   </div>
 </section>
@@ -114,7 +115,7 @@ The starting values allow 30 minutes per assigned rollout or gap task to review 
 <script id="workload-map-examples" type="application/json">{{ site.data.dcg_workload_examples | jsonify }}</script>
 <script id="workload-map-model" type="application/json">{{ site.data.dcg_workload_model | jsonify }}</script>
 <script id="workload-map-register" type="application/json">{"roles":{{ site.data.dcg_policy_impacts.roles | jsonify }},"duties":{{ site.data.dcg_policy_impacts.duties | jsonify }},"tasks":{{ site.data.dcg_policy_impacts.tasks | jsonify }},"gaps":{{ site.data.dcg_policy_impacts.gap_tasks | jsonify }}}</script>
-{% assign workload_revision = site.github.build_revision | default: 'recurring-reference-v13' %}
+{% assign workload_revision = site.github.build_revision | default: 'recurring-evidence-v14' %}
 <script src="{{ '/dcg-workload-map.js' | relative_url }}?v={{ workload_revision }}" defer></script>
 
 <script id="workload-recurring-data" type="application/json">{{ site.data.dcg_recurring_duties | jsonify }}</script>
