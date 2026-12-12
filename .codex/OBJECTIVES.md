@@ -43,3 +43,9 @@ Check that each consequential claim has a dated source and a clear limit. Verify
 | **Public reuse and maintenance** | Both README paths reach their source records and forms. Links and the public build pass. | Use [checks and handoffs](HANDOFF.md#verify-before-sharing) whenever navigation or source paths change. |
 
 [Long-term Socratic assistant objective](../analysis/guides/socratic-goal-planning-objective.md) · [Work index](INDEX.md)
+
+## Long-term objective · Keep policy workflows current
+
+Help families and staff see who acts, when, and what happens next. Maintain the [public workflows](https://rubelw.github.io/dcg_goal_alignment/dcg-case-study/workflows/) by category and job role. Start with student threat response and superintendent evaluation. Cite the adopted policies and relevant handbook editions, and show when each workflow was reviewed.
+
+On each sync and analysis run, check policy and handbook changes against the workflow sources. Review affected steps, roles, deadlines, and exceptions before publishing a revision. Show draft changes separately from adopted procedures. Use the workflow source check to catch changed or missing saved files. Test the category and role filters and source links before publishing.

@@ -11,6 +11,8 @@ last_modified: 2026-12-10
 
 [Board questions and responses]({{ '/dcg-case-study/board-questions/' | relative_url }})
 
+[Policy workflows by category and role]({{ '/dcg-case-study/workflows/' | relative_url }})
+
 [High school addition and renovation · Project update for families](#high-school-addition-and-renovation)
 
 ## What the records show now
