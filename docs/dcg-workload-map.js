@@ -83,11 +83,11 @@
   const generalDefault = modeledDuties("Employee");
   const rows = register.roles.map(role => {
     const example = examples[role];
-    const budget = model.budgets.find(group => group.roles.includes(role));
+    const hasGeneralDuties = model.general_duty_roles.includes(role);
     const modeled = modeledDuties(role);
     const detailedHours = startingHours(role, example);
     const defaultHours = detailedHours ?? modeled.hours;
-    const available = example?.capacity ?? budget?.hours;
+    const exampleCapacity = detailedHours === null ? null : example.capacity;
     const item = document.createElement("li");
     const title = document.createElement("h3");
     title.textContent = role;
@@ -107,11 +107,11 @@
     toggle.textContent = "Edit hours";
     const controls = document.createElement("div");
     controls.className = "dcg-load-inputs";
-    const capacity = input("Available hours per year", available);
+    const capacity = input("Hours available for the selected duties per year");
     const position = input("Position-specific hours per year", defaultHours);
-    const employee = input("General employee hours per year", budget?.employee ? generalDefault.hours : null);
+    const employee = input("General employee hours per year", hasGeneralDuties ? generalDefault.hours : null);
     if (role === "Employee") position.label.hidden = true;
-    if (!budget?.employee) employee.label.hidden = true;
+    if (!hasGeneralDuties) employee.label.hidden = true;
     controls.append(capacity.label, position.label, employee.label);
     details.append(toggle, controls);
     if (example && detailedHours !== null) {
@@ -135,7 +135,7 @@
     }
     item.append(title, result, track, details);
     list.append(item);
-    return {role, item, result, bar, capacity, position, employee, budget, modeled, detailedHours};
+    return {role, item, result, bar, capacity, position, employee, hasGeneralDuties, modeled, detailedHours, exampleCapacity};
   });
 
   function update() {
@@ -143,15 +143,18 @@
     let spare = 0;
     let pending = 0;
     for (const row of rows) {
+      const usesPosition = specific.checked && row.role !== "Employee";
+      const usesGeneral = row.hasGeneralDuties && (general.checked || (specific.checked && row.role === "Employee"));
       const groups = [];
-      if (specific.checked && row.role !== "Employee") groups.push(read(row.position));
-      if (row.budget?.employee && (general.checked || (specific.checked && row.role === "Employee"))) {
+      if (usesPosition) groups.push(read(row.position));
+      if (usesGeneral) {
         groups.push(read(row.employee));
       }
-      const capacity = read(row.capacity);
+      const sampleCapacity = usesPosition && !usesGeneral ? row.exampleCapacity : null;
+      row.capacity.field.placeholder = sampleCapacity ?? "";
+      const capacity = row.capacity.field.value === "" ? sampleCapacity : read(row.capacity);
       const known = groups.filter(hours => hours !== null);
       const hours = known.reduce((sum, value) => sum + value, 0);
-      const usesPosition = specific.checked && row.role !== "Employee";
       const partialModel = usesPosition && row.modeled.partial && row.detailedHours === null;
       const complete = groups.length > 0 && known.length === groups.length && !partialModel;
       const measured = capacity !== null && known.length > 0;
@@ -168,7 +171,9 @@
       else if (below) label = `${numbers.format(capacity - hours)} hours of possible spare capacity`;
       else if (measured && complete) label = "At capacity";
       else if (!complete) label = "More estimates needed";
+      if (known.length && capacity === null) label = `${numbers.format(hours)} estimated hours · Available time unverified`;
       if (measured) label += ` · ${numbers.format(hours)} of ${numbers.format(capacity)} annual hours`;
+      if (measured && row.capacity.field.value === "") label += " · Sample time budget";
       if (known.length && !complete) label += " · Partial estimate";
       if (usesPosition && row.modeled.kind === "proposed") label += " · Includes proposed work";
       row.result.textContent = label;
@@ -179,7 +184,13 @@
     summary.textContent = `${over} over capacity · ${spare} with possible spare capacity · ${pending} awaiting a complete comparison`;
   }
 
-  map.addEventListener("input", update);
+  map.addEventListener("input", event => {
+    if (event.target === specific || event.target === general) {
+      // A capacity entered for one duty selection does not carry over to another.
+      for (const row of rows) row.capacity.field.value = "";
+    }
+    update();
+  });
   map.querySelector("#map-reset").addEventListener("click", () => {
     specific.checked = specific.defaultChecked;
     general.checked = general.defaultChecked;
