@@ -63,6 +63,8 @@ Roles for rollout work and gap checks are proposed. Verified adoption makes roll
 
 ## Documented duties
 
+[Plan recurring duties and compare weekly capacity]({{ '/dcg-case-study/workflows/workload-map/' | relative_url }}#recurring-workload).
+
 [Browse duties in all 55 DCG job descriptions](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/job-descriptions/2026-12-12/duties-crosswalk.md). The crosswalk lists job duties, related procedures, and checks for overlap or unclear authority. Its time notes include the Mentor Teacher minimum for a two-semester assignment.
 
 <details data-task-group>
