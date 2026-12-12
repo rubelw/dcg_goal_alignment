@@ -2,7 +2,6 @@
   const map = document.querySelector("#dcg-workload-map");
   const specific = document.querySelector("#map-specific");
   const general = document.querySelector("#map-general");
-  const showOpen = document.querySelector("#map-show-open");
   const summary = document.querySelector("#map-summary");
   const list = document.querySelector("#map-roles");
   const examples = JSON.parse(document.querySelector("#workload-map-examples").textContent);
@@ -43,14 +42,19 @@
     const example = examples[role];
     const defaultHours = startingHours(role, example);
     const item = document.createElement("li");
-    const title = document.createElement("h2");
+    const title = document.createElement("h3");
     title.textContent = role;
     const result = document.createElement("p");
+    result.className = "dcg-load-result";
     const track = document.createElement("div");
-    track.className = "dcg-load-track";
+    track.className = "dcg-load-chart";
     track.setAttribute("aria-hidden", "true");
-    const bar = document.createElement("div");
-    track.append(bar);
+    track.innerHTML = `<svg width="100%" height="26" viewBox="0 0 200 26" preserveAspectRatio="none">
+      <rect width="200" height="26" rx="2" fill="#e2e8ef"></rect>
+      <rect width="0" height="26" fill="#4d6075"></rect>
+      <path d="M100 0V26" stroke="#172438" stroke-width="2" vector-effect="non-scaling-stroke"></path>
+    </svg>`;
+    const bar = track.querySelector("rect:nth-child(2)");
     const details = document.createElement("details");
     const toggle = document.createElement("summary");
     toggle.textContent = "Edit hours";
@@ -69,7 +73,7 @@
     }
     item.append(title, result, track, details);
     list.append(item);
-    return {role, item, result, track, bar, capacity, position, employee, example};
+    return {role, item, result, bar, capacity, position, employee};
   });
 
   function update() {
@@ -89,13 +93,9 @@
       const below = measured && complete && hours < capacity;
       const state = above ? "over" : below ? "spare" : measured && complete ? "at" : "open";
       row.item.dataset.state = state;
-      row.item.hidden = !row.example && !showOpen.checked
-        && [row.capacity, row.position, row.employee].every(value => value.field.value === "");
-      row.track.hidden = !measured;
-      if (measured) {
-        const percent = capacity === 0 ? (hours > 0 ? 200 : 0) : hours / capacity * 100;
-        row.bar.style.width = `${Math.min(percent, 200) / 2}%`;
-      }
+      const percent = !measured ? 0 : capacity === 0 ? (hours > 0 ? 200 : 0) : hours / capacity * 100;
+      row.bar.setAttribute("width", Math.min(percent, 200));
+      row.bar.setAttribute("fill", above ? "#a52b22" : below ? "#165b8d" : "#4d6075");
       let label = "Estimate needed";
       if (!groups.length) label = "No applicable duty group selected";
       else if (above) label = `Over capacity by ${numbers.format(hours - capacity)} hours`;
@@ -109,7 +109,7 @@
       if (below) spare += 1;
       if (state === "open") pending += 1;
     }
-    summary.textContent = `${over} over capacity · ${spare} with possible spare capacity · ${pending} awaiting a comparison`;
+    summary.textContent = `${over} over capacity · ${spare} with possible spare capacity · ${pending} awaiting a complete comparison`;
   }
 
   map.addEventListener("input", update);

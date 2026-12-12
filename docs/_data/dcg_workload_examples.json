@@ -83,5 +83,80 @@
         "text": "Clarify who approves alternate supervision for a facility rental"
       }
     }
+  },
+  "Board president": {
+    "capacity": 40,
+    "capacity_note": "Example time budget for the listed duties: 1 hour a week for 40 weeks.",
+    "duties": {
+      "superintendent-evaluation": {
+        "role": "Board president",
+        "text": "Prepare the written summary and place it in the superintendent’s personnel file for the next review cycle.",
+        "count": 1,
+        "hours": 3,
+        "note": "One year-end written summary."
+      },
+      "public-comment": {
+        "role": "Board president",
+        "text": "Recognize speakers during public comment. Check the meeting agenda for applicable time limits.",
+        "count": 12,
+        "hours": 0.25,
+        "note": "15 minutes at each of 12 regular meetings."
+      },
+      "board-motion": {
+        "role": "Board president",
+        "text": "If there is no second, the president may declare the motion dead. The president rules on motions and may vote like any other Board member.",
+        "count": 12,
+        "hours": 0.5,
+        "note": "30 minutes per regular meeting for motion and order work."
+      },
+      "board-meeting-types": {
+        "role": "Board president",
+        "text": "Use the special meeting process for a distinct issue. Limit the special meeting to its stated purpose and check the separate emergency notice provision when applicable.",
+        "count": 4,
+        "hours": 1,
+        "note": "Four special meetings with one hour of preparation each."
+      },
+      "board-agenda-and-consent": {
+        "role": "Board president",
+        "text": "Build the agenda with the superintendent. Use the regular order-of-business exhibit and consult the Board secretary when grouping items for consent.",
+        "count": 12,
+        "hours": 2,
+        "note": "Two hours per regular agenda for preparation and coordination."
+      },
+      "board-hearing": {
+        "role": "Board president",
+        "text": "Explain the hearing topic and rules and recognize speakers who register to address the issue.",
+        "count": 2,
+        "hours": 1.5,
+        "note": "Two hearings at 90 minutes each."
+      },
+      "public-petition-for-board-agenda": {
+        "role": "Board president",
+        "text": "Use the sign-up sheet and apply the same time limit to speakers on the proposal. The Board decides whether to discuss or act on comments.",
+        "count": 2,
+        "hours": 0.5,
+        "note": "Two petition follow-ups at 30 minutes each."
+      }
+    }
+  },
+  "Transportation director": {
+    "capacity": 30,
+    "capacity_note": "Example time budget for the listed follow-ups: 45 minutes a week for 40 weeks.",
+    "duties": {
+      "bus-conduct": {
+        "role": "Building principal and transportation director",
+        "text": "Review the report together. The principal may suspend bus privileges or use other appropriate discipline.",
+        "count": 20,
+        "hours": 1,
+        "note": "Twenty escalated conduct reviews at one hour each."
+      },
+      "bus-crash-response": {
+        "role": "Transportation director",
+        "text": "Notify the superintendent. Coordinate family notification as soon as possible.",
+        "count": 1,
+        "hours": 2,
+        "note": "One incident-response planning allowance at two hours."
+      }
+    }
   }
 }
