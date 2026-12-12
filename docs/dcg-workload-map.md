@@ -39,7 +39,7 @@ permalink: /dcg-case-study/workflows/workload-map/
     </svg>
     <p>The vertical line marks 100% of available hours.</p>
   {% endif %}
-  <p>Other roles need hour estimates. If the interactive chart does not load, use the task register to review their duties.</p>
+  <p>The interactive chart shows the other roles’ estimated task hours. Use the task register to review their duties if the chart does not load.</p>
 </section>
 
 <div id="dcg-workload-map" hidden>
@@ -49,7 +49,8 @@ permalink: /dcg-case-study/workflows/workload-map/
     <label><input type="checkbox" id="map-general"> General employee duties</label>
   </fieldset>
   <p>The vertical line represents <strong>100% of available hours</strong>. Red marks work over the line. Blue marks possible spare hours. If a group has no estimate, the map leaves the result open unless the known hours already exceed capacity.</p>
-  <p>Open <strong>Edit hours</strong> to see each role’s assumptions and replace the sample numbers. An empty track means there is no number for the selected duties.</p>
+  <p>A 40-hour week over 52 weeks gives 2,080 scheduled hours before leave and other work. Enter only the annual hours available for the duties you selected. The chart clears entered time budgets when you change the duty selection.</p>
+  <p>Open <strong>Edit hours</strong> to see each role’s assumptions. If available time is unknown, the chart still shows estimated task hours and leaves the capacity bar empty.</p>
   <button type="button" id="map-reset">Reset to sample hours</button>
   <p id="map-summary" role="status"></p>
   <div class="dcg-load-scale" aria-hidden="true"><span>0%</span><span>100% · Available hours</span><span>200%</span></div>
@@ -58,12 +59,12 @@ permalink: /dcg-case-study/workflows/workload-map/
 
 ### How the starting hours were estimated
 
-Three roles use task-by-task examples from the register. Other roles use sample counts and time per duty by topic. A sample time budget shows how much time might be set aside for the listed work. These budgets are for comparison and do not measure anyone’s actual workload or capacity.
+Three roles use task-by-task examples from the register. Other roles use sample counts and time per duty by topic. The three detailed examples include sample time budgets for their listed position duties. Those budgets apply only when those duties are shown on their own. The other roles start without a time budget because the register does not establish how much time they have.
 
 For roles with only proposed rollout or gap work, the chart shows a one-time planning scenario. It uses one-quarter of the midpoint of each saved team estimate as a sample role share. These are proposed tasks, with no confirmed staff assignments. Where general employee duties apply, the chart can add their separate sample hours.
 
 <script id="workload-map-examples" type="application/json">{{ site.data.dcg_workload_examples | jsonify }}</script>
 <script id="workload-map-model" type="application/json">{{ site.data.dcg_workload_model | jsonify }}</script>
 <script id="workload-map-register" type="application/json">{"roles":{{ site.data.dcg_policy_impacts.roles | jsonify }},"duties":{{ site.data.dcg_policy_impacts.duties | jsonify }},"tasks":{{ site.data.dcg_policy_impacts.tasks | jsonify }},"gaps":{{ site.data.dcg_policy_impacts.gap_tasks | jsonify }}}</script>
-{% assign workload_revision = site.github.build_revision | default: 'role-defaults-v2' %}
+{% assign workload_revision = site.github.build_revision | default: 'capacity-scope-v3' %}
 <script src="{{ '/dcg-workload-map.js' | relative_url }}?v={{ workload_revision }}" defer></script>
