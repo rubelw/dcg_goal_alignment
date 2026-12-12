@@ -205,6 +205,8 @@ const weeklyWorkloadSamples = (() => {
   const sampleWeeks = document.querySelector("#weekly-sample-weeks");
   const sampleSummary = document.querySelector("#weekly-sample-summary");
   const sampleList = document.querySelector("#weekly-sample-roles");
+  const sampleAxis = document.querySelector("#weekly-sample-axis");
+  const sampleHeading = document.querySelector("#weekly-sample-heading");
   let usingSample = false;
   const {roles} = JSON.parse(document.querySelector("#workload-map-register").textContent);
   const records = new Map(roles.map(role => [role, new Map()]));
@@ -246,14 +248,46 @@ const weeklyWorkloadSamples = (() => {
   }
 
   function renderSamples() {
+    sampleHeading.textContent = fields.week.value
+      ? `Sample hours for the week of ${fields.week.value}` : "Sample weekly hours";
     function label(role) {
       const sample = sampleFor(role);
       if (!sample) return "Enter a number of planning weeks.";
       return `${numbers.format(sample.regular + sample.extra)} sample hours per week · ${numbers.format(sample.regular)} mapped duty hours + ${numbers.format(sample.extra)} task-review hours`;
     }
     sampleSummary.textContent = label(fields.role.value);
-    sampleList.replaceChildren(...(sampleFor(fields.role.value)
-      ? roles.map(role => item(`${role} · ${label(role)}`)) : []));
+    const samples = roles.flatMap(role => {
+      const sample = sampleFor(role);
+      return sample ? [{role, ...sample}] : [];
+    });
+    const maximum = Math.max(0, ...samples.map(({regular, extra}) => regular + extra));
+    const step = maximum <= 3 ? 0.5 : maximum <= 12 ? 2 : 10;
+    const limit = Math.max(step, Math.ceil(maximum / step) * step);
+    sampleAxis.replaceChildren();
+    if (samples.length) {
+      for (const value of [0, limit / 2, limit]) {
+        const tick = document.createElement("span");
+        tick.textContent = `${numbers.format(value)} h`;
+        sampleAxis.append(tick);
+      }
+    }
+    sampleList.replaceChildren(...samples.map(({role, regular, extra}) => {
+      const entry = document.createElement("li");
+      const name = document.createElement("strong");
+      name.textContent = role;
+      const total = document.createElement("p");
+      total.textContent = label(role);
+      const track = document.createElement("div");
+      track.className = "weekly-sample-track";
+      track.setAttribute("aria-hidden", "true");
+      const mappedBar = document.createElement("span");
+      const reviewBar = document.createElement("span");
+      mappedBar.style.width = `${regular / limit * 100}%`;
+      reviewBar.style.width = `${extra / limit * 100}%`;
+      track.append(mappedBar, reviewBar);
+      entry.append(name, track, total);
+      return entry;
+    }));
   }
 
   function render() {
@@ -333,6 +367,13 @@ const weeklyWorkloadSamples = (() => {
     records.get(fields.role.value).delete(fields.week.value);
     loadWeek();
   });
+  const centralDate = new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/Chicago", year: "numeric", month: "numeric", day: "numeric",
+  }).formatToParts();
+  const calendar = Object.fromEntries(centralDate.map(({type, value}) => [type, Number(value)]));
+  const monday = new Date(Date.UTC(calendar.year, calendar.month - 1, calendar.day));
+  monday.setUTCDate(monday.getUTCDate() - (monday.getUTCDay() + 6) % 7);
+  fields.week.value = monday.toISOString().slice(0, 10);
   form.hidden = false;
   document.querySelector("#weekly-workload-samples").hidden = false;
   loadWeek();
