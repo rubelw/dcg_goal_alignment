@@ -7,14 +7,26 @@ last_modified: 2026-12-11
 
 This independent case study summarizes public Dallas Center–Grimes Board discussion. Each timestamp opens the recording. Speaker labels show how the name was checked. Use the minutes to verify Board decisions. [Back to the DCG case study]({{ '/dcg-case-study/' | relative_url }}) · [Board meeting records]({{ '/board-portal/' | relative_url }})
 
-[Find a meeting in the review index](#review-coverage)
+[See questions by topic and person](#question-topics) · [Find a meeting in the review index](#review-coverage)
 
-<form id="board-question-filters" class="board-question-filters" aria-label="Filter Board questions" hidden>
-  <div><label for="board-question-meeting">Meeting</label><select id="board-question-meeting" name="meeting"><option value="">All meetings</option></select></div>
-  <div><label for="board-question-person">Person who asked</label><select id="board-question-person" name="person"><option value="">All people</option></select></div>
-  <div><label for="board-question-topic">Topic</label><select id="board-question-topic" name="topic"><option value="">All topics</option></select></div>
-  <button type="reset">Clear filters</button>
-</form>
+
+<section aria-labelledby="question-topics">
+  <h2 id="question-topics">Questions by topic and person</h2>
+  <p>See which topics came up most in the questions reviewed. Choose a person or meeting to change the chart. The topic filter narrows the question list below.</p>
+  <form id="board-question-filters" class="board-question-filters" aria-label="Filter Board questions" hidden>
+    <div><label for="board-question-meeting">Meeting</label><select id="board-question-meeting" name="meeting"><option value="">All meetings</option></select></div>
+    <div><label for="board-question-person">Person who asked</label><select id="board-question-person" name="person"><option value="">All people</option></select></div>
+    <div><label for="board-question-topic">Topic</label><select id="board-question-topic" name="topic"><option value="">All topics</option></select></div>
+    <button type="reset">Clear filters</button>
+  </form>
+  <div id="board-question-chart" hidden>
+    <p id="board-question-chart-summary" role="status"></p>
+    <ol id="board-question-chart-topics" class="board-question-chart-topics" role="list" aria-label="Topics ranked by number of questions"></ol>
+    <p>The chart counts questions in this index. It includes tentative speaker labels and counts questions with no verified speaker in the overall view.</p>
+  </div>
+  <noscript><p>The topic chart and filters need JavaScript. You can still read the questions and their topic labels below.</p></noscript>
+</section>
+
 <p id="board-question-results" role="status"></p>
 <script src="{{ '/board-question-filters.js' | relative_url }}" defer></script>
 
