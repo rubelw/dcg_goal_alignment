@@ -51,16 +51,27 @@ The starting values allow 30 minutes per assigned rollout or gap task to review 
   <p>Use this view for any role in the register. Enter the hours available for the same person, position or team whose duties you count. Use their schedule for that week, with leave and time off accounted for. Count regular work, outside events and additional tasks once.</p>
   <p>Check typical and peak weeks. A repeated shortfall, work outside the schedule or work deferred can help identify where coverage needs a closer look. Use role-level figures and keep personal details out. Entries stay on this page until it reloads.</p>
   <noscript><p>Enable JavaScript to enter and compare weekly workloads.</p></noscript>
+  <div id="weekly-workload-samples" hidden>
+    <h3>Sample weekly hours</h3>
+    <label>Weeks to spread the annual sample across <input id="weekly-sample-weeks" type="number" min="1" max="53" step="1" value="40" required></label>
+    <p>The default spreads the mapped annual sample over 40 weeks for comparison. It does not schedule events or measure a full workweek. New weekly entries start with these duty and task-review hours. Available hours need a schedule for that role.</p>
+    <details>
+      <summary>See sample hours for all roles</summary>
+      <ul id="weekly-sample-roles"></ul>
+    </details>
+  </div>
   <form id="weekly-workload-form" hidden>
     <div class="dcg-load-inputs">
       <label>Role or group <select name="role" required></select></label>
       <label>Week starting <input name="week" type="date" required></label>
       <label>Available hours <input name="available" type="number" min="0" step="any"></label>
-      <label>Regular duty hours <input name="regular" type="number" min="0" step="any"></label>
+      <label>Regular or mapped duty hours <input name="regular" type="number" min="0" step="any"></label>
       <label>Event and additional duty hours <input name="extra" type="number" min="0" step="any"></label>
       <label>Hours worked outside the schedule <input name="outside" type="number" min="0" step="any"></label>
       <label>Work deferred <input name="deferred" type="text" maxlength="160"></label>
     </div>
+    <p id="weekly-sample-summary" role="status"></p>
+    <button type="button" id="weekly-use-sample">Use sample duty hours</button>
     <p>Enter zero when there are no hours in a duty group. Leave the field blank when hours are unknown. Outside hours describe work already done. They do not add to the required hours.</p>
     <button type="submit">Save or update week</button>
     <button type="button" id="weekly-workload-remove">Remove selected week</button>
@@ -75,5 +86,5 @@ The starting values allow 30 minutes per assigned rollout or gap task to review 
 <script id="workload-map-examples" type="application/json">{{ site.data.dcg_workload_examples | jsonify }}</script>
 <script id="workload-map-model" type="application/json">{{ site.data.dcg_workload_model | jsonify }}</script>
 <script id="workload-map-register" type="application/json">{"roles":{{ site.data.dcg_policy_impacts.roles | jsonify }},"duties":{{ site.data.dcg_policy_impacts.duties | jsonify }},"tasks":{{ site.data.dcg_policy_impacts.tasks | jsonify }},"gaps":{{ site.data.dcg_policy_impacts.gap_tasks | jsonify }}}</script>
-{% assign workload_revision = site.github.build_revision | default: 'capacity-summary-v9' %}
+{% assign workload_revision = site.github.build_revision | default: 'weekly-sample-v10' %}
 <script src="{{ '/dcg-workload-map.js' | relative_url }}?v={{ workload_revision }}" defer></script>

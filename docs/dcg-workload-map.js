@@ -1,4 +1,4 @@
-(() => {
+const weeklyWorkloadSamples = (() => {
   const map = document.querySelector("#dcg-workload-map");
   const specific = document.querySelector("#map-specific");
   const general = document.querySelector("#map-general");
@@ -108,7 +108,7 @@
     }
     item.append(title, result, track, details);
     list.append(item);
-    return {role, item, result, bar, capacity, position, employee, hasGeneralDuties, duties, proposed, example};
+    return {role, item, result, bar, capacity, position, employee, hasGeneralDuties, duties, proposed, example, dutyHours, additionalHours};
   });
 
   const editedBudgets = new Set();
@@ -189,6 +189,10 @@
   update();
   map.hidden = false;
   document.querySelector("#workload-map-preview").hidden = true;
+  return new Map(rows.map(row => [row.role, {
+    mapped: row.role === "Employee" ? Number(row.employee.field.defaultValue) - row.additionalHours : row.dutyHours,
+    extra: row.additionalHours,
+  }]));
 })();
 
 (() => {
@@ -198,6 +202,10 @@
   const overview = document.querySelector("#weekly-workload-overview");
   const summary = document.querySelector("#weekly-workload-summary");
   const remove = document.querySelector("#weekly-workload-remove");
+  const sampleWeeks = document.querySelector("#weekly-sample-weeks");
+  const sampleSummary = document.querySelector("#weekly-sample-summary");
+  const sampleList = document.querySelector("#weekly-sample-roles");
+  let usingSample = false;
   const {roles} = JSON.parse(document.querySelector("#workload-map-register").textContent);
   const records = new Map(roles.map(role => [role, new Map()]));
   const numbers = new Intl.NumberFormat(undefined, {maximumFractionDigits: 2});
@@ -230,6 +238,24 @@
     return `${values.length} weeks entered · ${values.filter(value => value > 0).length} over available hours · ${values.filter(value => value === null).length} need inputs`;
   }
 
+  function sampleFor(role) {
+    if (!sampleWeeks.validity.valid || !sampleWeeks.value) return null;
+    const sample = weeklyWorkloadSamples.get(role);
+    const perWeek = value => Number((value / sampleWeeks.valueAsNumber).toFixed(4));
+    return {regular: perWeek(sample.mapped), extra: perWeek(sample.extra)};
+  }
+
+  function renderSamples() {
+    function label(role) {
+      const sample = sampleFor(role);
+      if (!sample) return "Enter a number of planning weeks.";
+      return `${numbers.format(sample.regular + sample.extra)} sample hours per week · ${numbers.format(sample.regular)} mapped duty hours + ${numbers.format(sample.extra)} task-review hours`;
+    }
+    sampleSummary.textContent = label(fields.role.value);
+    sampleList.replaceChildren(...(sampleFor(fields.role.value)
+      ? roles.map(role => item(`${role} · ${label(role)}`)) : []));
+  }
+
   function render() {
     const roleWeeks = records.get(fields.role.value);
     daysToList(roleWeeks);
@@ -248,6 +274,7 @@
           : `${week} · ${numbers.format(record.regular + record.extra)} of ${numbers.format(record.available)} hours · ${gap > 0
             ? `${numbers.format(gap)} hours over`
             : gap < 0 ? `${numbers.format(-gap)} hours available` : "At scheduled hours"}`);
+        if (record.sample) entry.append(" · Based on sample inputs");
         if (gap !== null) {
           const track = document.createElement("div");
           track.className = "dcg-load-chart";
@@ -270,15 +297,26 @@
   }
 
   function loadWeek() {
-    const record = records.get(fields.role.value).get(fields.week.value);
+    const saved = records.get(fields.role.value).get(fields.week.value);
+    const record = saved ?? sampleFor(fields.role.value);
+    usingSample = saved ? saved.sample : record !== null;
     for (const name of inputNames) {
       fields.namedItem(name).value = record?.[name] ?? "";
     }
+    renderSamples();
     render();
   }
 
   fields.role.addEventListener("change", loadWeek);
   fields.week.addEventListener("change", loadWeek);
+  sampleWeeks.addEventListener("input", renderSamples);
+  document.querySelector("#weekly-use-sample").addEventListener("click", () => {
+    const sample = sampleFor(fields.role.value);
+    if (!sample) return;
+    fields.regular.value = sample.regular;
+    fields.extra.value = sample.extra;
+    usingSample = true;
+  });
   form.addEventListener("submit", event => {
     event.preventDefault();
     records.get(fields.role.value).set(fields.week.value, {
@@ -287,6 +325,7 @@
       extra: hours("extra"),
       outside: hours("outside"),
       deferred: fields.deferred.value.trim(),
+      sample: usingSample,
     });
     render();
   });
@@ -295,5 +334,6 @@
     loadWeek();
   });
   form.hidden = false;
-  render();
+  document.querySelector("#weekly-workload-samples").hidden = false;
+  loadWeek();
 })();
