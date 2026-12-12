@@ -27,8 +27,14 @@ permalink: /dcg-case-study/workflows/policy-impacts/tasks/
     <h3>{{ task.task | escape }}</h3>
     <p><strong>{{ task.status | escape }}</strong> · Proposed owner: {{ task.owner | escape }}</p>
     <p><strong>When.</strong> {{ task.when | escape }}</p>
+    {% if task.cost %}
+    <p><strong>Estimated staff time.</strong> {{ task.cost.hours[0] }}–{{ task.cost.hours[1] }} hours in the planning example. {{ task.cost.assumption | escape }}</p>
+    {% else %}
+    <p><strong>Estimated staff time.</strong> Needs review.</p>
+    {% endif %}
     <p><strong>Evidence to close.</strong> {{ task.evidence | escape }}</p>
     <p><a href="{{ '/dcg-case-study/workflows/policy-impacts/' | relative_url }}#{{ task.review | escape }}">{{ task.policy | escape }}</a>
+      · <a href="{{ '/dcg-case-study/workflows/policy-impacts/' | relative_url }}#{{ task.review | escape }}-cost">Cost review</a>
       {% if task.decision %} · <a href="{{ source_base }}{{ task.decision | uri_escape }}">Board decision record</a>{% endif %}
       {% if task.effective_date_label %} · {{ task.effective_date_label | escape }}{% endif %}
       {% if task.completion and task.status == 'Complete · public evidence linked' %} · <a href="{{ source_base }}{{ task.completion | uri_escape }}">Completion evidence</a>{% endif %}

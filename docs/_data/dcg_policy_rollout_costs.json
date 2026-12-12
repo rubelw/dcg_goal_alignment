@@ -1,0 +1,205 @@
+{
+  "equity-intake": {
+    "basis": "2113b7f1c7aefa073bd478e0febc0d0771693bf6e2ecb390b45522a72e567f63",
+    "direct": "Ask for translation, accessibility review, and replacement print costs. Check whether the work fits current vendor contracts.",
+    "recurring": "Ask whether the new intake route changes annual training or complaint handling time.",
+    "tasks": {
+      "confirm-version": {
+        "hours": [
+          2,
+          4
+        ],
+        "assumption": "One reviewer spends 2–4 hours checking the vote and final versions."
+      },
+      "train-intake": {
+        "hours": [
+          3,
+          8
+        ],
+        "assumption": "Allow 1–2 hours to prepare, plus six to twelve participants for about 20–30 minutes each."
+      },
+      "replace-notices": {
+        "hours": [
+          4,
+          10
+        ],
+        "assumption": "One editor and one reviewer spend 2–5 hours each updating and checking the materials."
+      },
+      "test-routing": {
+        "hours": [
+          1,
+          2
+        ],
+        "assumption": "Two staff spend 30–60 minutes each testing one referral."
+      }
+    }
+  },
+  "winter-athletics": {
+    "basis": "e8bf4fac799a644c3687e8200e185799da468ae56bb819899daf371d2fdd3c25",
+    "direct": "Check for added equipment, transportation, supervision, or event fees. These depend on how many students participate.",
+    "recurring": "Ask whether each season requires additional coaching, eligibility checks, or travel.",
+    "tasks": {
+      "verify-eligibility": {
+        "hours": [
+          1,
+          3
+        ],
+        "assumption": "One reviewer spends 1–3 hours checking the final rule and sport requirements."
+      },
+      "brief-coaches": {
+        "hours": [
+          3,
+          8
+        ],
+        "assumption": "Allow 2–4 hours for materials plus four to eight staff for 15–30 minutes each."
+      },
+      "check-registration": {
+        "hours": [
+          1,
+          3
+        ],
+        "assumption": "One staff member spends 1–3 hours checking the first registrations."
+      }
+    }
+  },
+  "classroom-removal": {
+    "basis": "cc54fa780192f7095ed6eff1939f31336e03b52607c16619c8923aaf2a5ec420",
+    "direct": "Ask whether the rollout needs paid coverage, new form or software work, or outside training.",
+    "recurring": "Ask for the expected number of reports and time per report, including any added classroom coverage or student support.",
+    "tasks": {
+      "check-safeguards": {
+        "hours": [
+          3,
+          6
+        ],
+        "assumption": "One reviewer spends 3–6 hours comparing the procedure, form, and safeguards."
+      },
+      "train-staff": {
+        "hours": [
+          18,
+          74
+        ],
+        "assumption": "Allow 3–14 preparation and delivery hours plus a sample group of 30–60 staff at 30–60 minutes each. A districtwide rollout could require more."
+      },
+      "check-evaluation": {
+        "hours": [
+          2,
+          5
+        ],
+        "assumption": "One reviewer spends 2–5 hours comparing existing evaluation criteria and approval steps."
+      },
+      "review-rollout": {
+        "hours": [
+          2,
+          6
+        ],
+        "assumption": "Two reviewers spend 1–3 hours each checking a first sample."
+      }
+    }
+  },
+  "procurement-thresholds": {
+    "basis": "623df28fa0d85055198f257c9bc6e3c5b944ec597ce54521684da4eeb271bdf7",
+    "direct": "Ask whether changes to purchasing software, forms, or vendor instructions carry a cost.",
+    "recurring": "Measure changes in time needed for quotes, bids, and approvals before estimating recurring costs or savings.",
+    "tasks": {
+      "confirm-thresholds": {
+        "hours": [
+          2,
+          4
+        ],
+        "assumption": "One reviewer spends 2–4 hours checking the thresholds and transition."
+      },
+      "update-buying": {
+        "hours": [
+          4,
+          10
+        ],
+        "assumption": "Allow 3–6 hours for materials plus four to eight staff for 15–30 minutes each."
+      },
+      "check-purchases": {
+        "hours": [
+          2,
+          4
+        ],
+        "assumption": "One reviewer spends 2–4 hours checking a small set of purchases."
+      }
+    }
+  },
+  "substitute-rules": {
+    "basis": "da11cb009f0af6902826d308ebb166c63cbcbd87ba38a8d2a895907d73680b31",
+    "direct": "Ask for any payroll-system changes. Price changes to substitute pay separately from setup time.",
+    "recurring": "Ask how many assignments qualify and what pay difference applies to each.",
+    "tasks": {
+      "align-instructions": {
+        "hours": [
+          2,
+          5
+        ],
+        "assumption": "One reviewer spends 2–5 hours checking assignment rules and instructions."
+      },
+      "train-payroll": {
+        "hours": [
+          3,
+          7
+        ],
+        "assumption": "Allow 2–4 hours to verify pay and prepare materials plus four to six staff for 15–30 minutes each."
+      },
+      "check-first-pay": {
+        "hours": [
+          1,
+          3
+        ],
+        "assumption": "One reviewer spends 1–3 hours verifying the first assignment."
+      }
+    }
+  },
+  "employee-leave": {
+    "basis": "f762874755e00818410c73904d86abc8a0b7888e4b15b9072bcdfb7858293d1a",
+    "direct": "Ask about payroll configuration, conversion of leave balances, and any additional cash payments.",
+    "recurring": "Ask for affected workforce counts, likely leave use, and coverage or benefit costs.",
+    "tasks": {
+      "confirm-benefits": {
+        "hours": [
+          3,
+          6
+        ],
+        "assumption": "One reviewer spends 3–6 hours checking employee groups, agreements, and balances."
+      },
+      "update-leave": {
+        "hours": [
+          4,
+          10
+        ],
+        "assumption": "Allow 3–6 hours for materials plus four to eight staff for 15–30 minutes each."
+      },
+      "sample-balances": {
+        "hours": [
+          2,
+          6
+        ],
+        "assumption": "Two reviewers spend 1–3 hours each checking a sample of balances."
+      }
+    }
+  },
+  "closed-session": {
+    "basis": "585a4d6a5841ae79c4efb02d800ec96285bb53f99304d419d118b5c8373d6931",
+    "direct": "Ask whether template review needs outside legal support or changes to recording or storage.",
+    "recurring": "Ask whether future meetings will require extra staff time, training, or storage.",
+    "tasks": {
+      "check-templates": {
+        "hours": [
+          2,
+          5
+        ],
+        "assumption": "One reviewer spends 2–5 hours comparing the templates with the saved rules."
+      },
+      "brief-board": {
+        "hours": [
+          2,
+          4
+        ],
+        "assumption": "Allow 1–2 hours to prepare and review a record plus two to four participants for 30 minutes each."
+      }
+    }
+  }
+}

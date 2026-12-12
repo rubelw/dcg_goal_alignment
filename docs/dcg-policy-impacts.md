@@ -16,6 +16,8 @@ permalink: /dcg-case-study/workflows/policy-impacts/
 
 Training dates are candidates from the district calendar. Staff availability and professional development minutes remain unverified. [Calendar sources and feasibility check]({{ source_base }}dcg-current/2026-12-12-policy-rollout-calendar.md)
 
+Staff hours count the time of everyone involved, including people who attend training. Labor examples show the value of that time. Added spending, such as paid coverage or a vendor bill, needs its own estimate. A new draft starts with cost review open. A changed draft or rollout plan puts the previous estimate back into review.
+
 ## Changes to review before use
 
 {% for review in impact.reviews %}
@@ -46,6 +48,35 @@ Training dates are candidates from the district calendar. Staff availability and
     <dt>Implementation and first check</dt><dd>{{ review.implementation | escape }}</dd>
     <dt>Individual evaluations</dt><dd>{{ review.evaluation | escape }}</dd>
   </dl>
+  <h4 id="{{ review.id | escape }}-cost">Estimated staff time and cost</h4>
+  <p><strong>{{ review.cost.status | escape }}.</strong>
+    {% if review.cost.staff_hours %}
+    {{ review.cost.staff_hours[0] }}–{{ review.cost.staff_hours[1] }} one-time staff hours for the tasks listed above.
+    At an example rate of ${{ review.cost.hourly_rate }} per staff hour, that time is worth ${{ review.cost.labor_dollars[0] }}–${{ review.cost.labor_dollars[1] }}.
+    The rate is a case-study assumption. District rates, staff counts, and added spending still need confirmation.
+    {% elsif review.cost.status == 'Cost estimate needs recheck' %}
+    Recheck staff time and costs against the latest draft and rollout steps.
+    {% else %}
+    Staff hours and costs still need an estimate.
+    {% endif %}
+  </p>
+  {% if review.cost.staff_hours %}
+  <dl>
+    {% assign cost_types = 'direct,recurring' | split: ',' %}
+    {% for kind in cost_types %}
+    <dt>{% if kind == 'direct' %}One-time added spending{% else %}Ongoing costs or savings{% endif %}</dt>
+    <dd>
+      {% assign amount = review.cost.amounts[kind] %}
+      {% if amount %}
+      Documented estimate per {{ amount.period | escape }} in US dollars, from {{ amount.dollars[0] }} to {{ amount.dollars[1] }}. Negative figures represent savings.
+      {% else %}Amount unverified.{% endif %}
+      {{ review.cost[kind] | escape }}
+      {% if amount %}<a href="{{ source_base }}{{ amount.source | uri_escape }}">Cost source</a>{% endif %}
+    </dd>
+    {% endfor %}
+  </dl>
+  <p>See the hour assumptions in each linked task. Compare shared training and rollout work before adding figures across proposals.</p>
+  {% endif %}
   <p>
     {{ review.outcome_label | escape }}
     {% if review.effective_date_label %} · {{ review.effective_date_label | escape }}{% endif %}
@@ -60,7 +91,7 @@ Training dates are candidates from the district calendar. Staff availability and
 {{ impact.drafts.size }} draft attachments from saved packet indexes. An open impact review means the case study still needs to compare the draft with the related records.
 
 <table>
-  <thead><tr><th scope="col">Meeting and item</th><th scope="col">Draft</th><th scope="col">Agenda stage</th><th scope="col">Impact review</th></tr></thead>
+  <thead><tr><th scope="col">Meeting and item</th><th scope="col">Draft</th><th scope="col">Agenda stage</th><th scope="col">Impact review</th><th scope="col">Cost review</th></tr></thead>
   <tbody>
   {% for draft in impact.drafts %}
     <tr>
@@ -68,6 +99,7 @@ Training dates are candidates from the district calendar. Staff availability and
       <td>{% if draft.pdf != '' %}<a href="{{ source_base }}{{ draft.pdf | uri_escape }}">{{ draft.title | escape }}</a>{% else %}{{ draft.title | escape }} · saved draft missing{% endif %}</td>
       <td>{{ draft.stage | escape }}</td>
       <td>{% if draft.review %}<a href="#{{ draft.review | escape }}">{% if draft.review_stale %}Impact review needs recheck{% else %}See impact review{% endif %}</a>{% else %}Impact review open{% endif %}</td>
+      <td>{% if draft.review %}{% assign reviewed = impact.reviews | where: 'id', draft.review | first %}<a href="#{{ draft.review | escape }}-cost">{{ reviewed.cost.status | escape }}</a>{% else %}Cost review open{% endif %}</td>
     </tr>
   {% endfor %}
   </tbody>
