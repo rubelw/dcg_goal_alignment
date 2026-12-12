@@ -44,10 +44,12 @@ Roles for rollout work and gap checks are proposed. Verified adoption makes roll
 <details id="dcg-workload" hidden>
   <summary>Check annual workload for the selected role</summary>
   <p>Select a role above. School-specific principal roles also include Building principal duties. Add general employee duties where they apply. Enter the hours available for this work after other duties, leave, and existing commitments. For shared tasks, enter only this role’s share. Enter 0 occurrences for a task that will not apply this year.</p>
-  <p>Enter staff hours per occurrence where the source gives no effort estimate. A deadline tells when work is due, while an effort estimate tells how long it takes.</p>
+  <p>Where a planning example is available, the calculator fills in editable values and shows a result as soon as you select the role. These values are case-study assumptions. Replace them with your own counts, staff time, and available hours. Fill in any rows left blank.</p>
   <label for="dcg-workload-capacity">Available staff hours per year</label>
   <input id="dcg-workload-capacity" type="number" min="0" step="any">
+  <p id="dcg-workload-example" hidden></p>
   <p><label><input id="dcg-workload-proposals" type="checkbox"> Include proposed rollout and gap work</label></p>
+  <button id="dcg-workload-recompute" type="button">Recompute workload</button>
   <p id="dcg-workload-result" role="status"></p>
   <p><label>Scenario label <input id="dcg-workload-label" type="text" placeholder="Optional, for example Principal A"></label>
     <button id="dcg-workload-add" type="button">Add to comparison</button></p>
@@ -61,7 +63,7 @@ Roles for rollout work and gap checks are proposed. Verified adoption makes roll
   <summary>{{ register.duties.size }} steps from reviewed procedures</summary>
   <ul>
   {% for duty in register.duties %}
-    <li data-task-roles="{{ duty.roles | jsonify | escape }}"{% if duty.stale %} data-workload-stale{% else %} data-workload-label="{{ duty.title | escape }} · {{ duty.task | escape }}"{% endif %}>
+    <li data-task-roles="{{ duty.roles | jsonify | escape }}"{% if duty.stale %} data-workload-stale{% else %} data-workload-label="{{ duty.title | escape }} · {{ duty.task | escape }}" data-duty="{{ duty.workflow | escape }}" data-duty-role="{{ duty.role | escape }}" data-duty-text="{{ duty.task | escape }}"{% endif %}>
       <strong>{{ duty.role | escape }}.</strong>
       {% if duty.stale %}Source changed. Review the current record before relying on the earlier instructions.{% else %}{{ duty.task | escape }}{% endif %}
       <a href="{{ workflow_base }}#{{ duty.workflow | escape }}">{{ duty.title | escape }} and sources</a>
@@ -151,4 +153,5 @@ These are proposed evidence checks. The staff time examples use ${{ register.ill
 </article>
 {% endfor %}
 
+<script id="dcg-workload-examples" type="application/json">{{ site.data.dcg_workload_examples | jsonify }}</script>
 <script src="{{ '/dcg-task-register.js' | relative_url }}" defer></script>

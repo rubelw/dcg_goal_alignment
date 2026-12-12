@@ -1,0 +1,87 @@
+{
+  "Activities director": {
+    "capacity": 80,
+    "capacity_note": "Example budget for these listed duties: 2 hours per week for 40 weeks, after other work.",
+    "duties": {
+      "activities-eligibility-appeal": {
+        "role": "Activities director",
+        "text": "Check that the activity and conduct are covered by the Good Conduct Rule. Use the notice and appeal steps when the rule applies.",
+        "count": 4,
+        "hours": 1.5,
+        "note": "One eligibility check per quarter, with 90 minutes for review and coordination."
+      },
+      "student-performances": {
+        "role": "Activities director",
+        "text": "Review the play synopsis with the principal. Use the requisition process and follow copyright and contract terms.",
+        "count": 4,
+        "hours": 1.5,
+        "note": "Four performance reviews, with 90 minutes each for the synopsis, approval and paperwork."
+      },
+      "school-fundraising": {
+        "role": "Activities director",
+        "text": "Work with the communications director on sponsorship packages. Bring solicitation proposals through the applicable approval path.",
+        "count": 8,
+        "hours": 1.5,
+        "note": "Eight sponsorship or solicitation reviews, with 90 minutes of Activities director time each."
+      },
+      "community-facility-use": {
+        "role": "Activities director",
+        "text": "Check availability and the group’s eligibility. Give school activities priority and confirm paperwork, charges and supervision. Check who approves alternate supervision and which eligibility rule applies to student-led groups.",
+        "count": 60,
+        "hours": 0.5,
+        "note": "Five requests per month across 12 months, with 30 minutes per request for a routine check."
+      },
+      "community-camp-or-clinic": {
+        "role": "Activities director",
+        "text": "Review the schedule and any request for a higher camp charge under the policy.",
+        "count": 12,
+        "hours": 0.75,
+        "note": "Twelve event reviews, with 45 minutes each for scheduling and fee checks."
+      }
+    },
+    "one_time": {
+      "winter-athletics-verify-eligibility": {
+        "count": 1,
+        "hours": 1,
+        "team_hours": "1–3",
+        "note": "Allow one hour for the director’s part of the eligibility check.",
+        "text": "Confirm the adopted eligibility rule, effective season, and applicable association requirements."
+      },
+      "winter-athletics-brief-coaches": {
+        "count": 1,
+        "hours": 2,
+        "team_hours": "3–8",
+        "note": "Allow two hours for the director to prepare and deliver the briefing.",
+        "text": "Brief coaches and school offices, then update the handbook and registration instructions."
+      },
+      "winter-athletics-check-registration": {
+        "count": 1,
+        "hours": 1,
+        "team_hours": "1–3",
+        "note": "Allow one hour for the director’s review of the first registrations.",
+        "text": "Check the first dual-level registrations for consistent application."
+      },
+      "gap-student-group-facility-access": {
+        "count": 1,
+        "hours": 2,
+        "team_hours": "2–5",
+        "note": "Allow two hours for the director to review the request process with school staff.",
+        "text": "Clarify facility access for student-led groups unrelated to the curriculum"
+      },
+      "gap-activity-private-ride-check": {
+        "count": 1,
+        "hours": 2,
+        "team_hours": "2–5",
+        "note": "Allow two hours for the director’s check of the coach instructions and ride form.",
+        "text": "Clarify approval for private rides after a school activity"
+      },
+      "gap-facility-use-supervision-approval": {
+        "count": 1,
+        "hours": 1,
+        "team_hours": "1–3",
+        "note": "Allow one hour for the director’s check of the agreement and approval route.",
+        "text": "Clarify who approves alternate supervision for a facility rental"
+      }
+    }
+  }
+}
