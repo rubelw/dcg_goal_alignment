@@ -5,6 +5,8 @@
 **Prepared:** November 24, 2026  
 **Scope:** Compare the superintendent’s 2026–2027 goal areas with DCG’s published strategic direction and relevant board policies.
 
+**December 11 evidence update.** The Board’s July 2025 Roadmap adoption and the four May 2029 targets are documented in the [district goal history](../../dcg-current/district-goals.md). The [November 23 minutes](../../docs/board-portal/2026-11-23.html#superintendent-goal-vote) confirm approval of the 2026–27 superintendent goals. The December 2 note above describes what was available in that earlier check.
+
 ## Executive summary
 
 The superintendent’s three 2026–2027 goal areas are **generally aligned** with DCG’s July 2025 Strategic Roadmap. The strongest links are facilities and operations (Strategic Direction E), strategic-plan implementation across the district (all directions, especially E), and financial stewardship/workforce allocation (primarily C and E). The materials reviewed show **no direct contradiction** between the superintendent’s goals and the roadmap.
@@ -15,7 +17,7 @@ The main issue is **uneven coverage and accountability detail**, rather than con
 2. Workforce investment (C) is reflected in professional learning, leadership development, and staffing analysis, but recruitment, retention, professional growth outcomes, and staff satisfaction are not explicitly measured.
 3. Connected community (D) is reflected mainly through progress updates and project/budget communications. The goals do not specify two-way family engagement, response to family input, or supportive resources for families.
 4. The goals call for KPIs, indicators, regular updates, and multi-year forecasts, but do not name the indicators, baselines, target levels, owners, or thresholds needed to judge progress consistently.
-5. The roadmap is a current strategic direction, not a documented 25-year goal set. Board Policy 103 calls for the Board to develop long-range goals and plans, but no distinct 25-year goals were found in the sources reviewed. The superintendent’s facilities and financial planning references do not fill that broader long-range gap.
+5. The Board adopted the Strategic Roadmap in July 2025, and the approved improvement plans document four May 2029 targets. The public records reviewed through December 11, 2026, did not identify a separate Board-adopted 25-year framework. A 25-year horizon is a case-study proposal. [Board decisions and targets](../../dcg-current/district-goals.md).
 
 **Recommended priority:** For each superintendent goal, explicitly map the work to the roadmap directions and agree on the measures with the Board, then establish a small number of measurable student, workforce, family-engagement, and sustainability outcomes. Separately, the Board should decide whether it wants a 25-year direction and how that direction will be reviewed and translated into shorter plans.
 
@@ -25,7 +27,7 @@ The main issue is **uneven coverage and accountability detail**, rather than con
 
 The DCG website says the district completed its strategic planning process in July 2025 and presents the resulting Strategic Roadmap as the district’s “true north.” It sets the mission, vision, core values, five strategic directions, and desired daily experiences for students, staff, and families. This is the best current public statement of DCG’s strategic direction located for this analysis.
 
-The website does not itself identify a separate list of annual school-board goals or give a board resolution/adoption date for the roadmap. Therefore, this report treats the roadmap as the Board’s **published strategic direction**, not as a verified set of separate annual board goals. Board Policy 103 (adopted; last revised and reviewed October 27, 2025) assigns the Board responsibility to determine and prioritize needs, develop long-range goals and plans, set shorter-range plans, evaluate progress, and report annually. Policy 302.05 (adopted; last reviewed December 1, 2021) says the annual superintendent evaluation should clarify Board priorities and its criteria should relate to the job description and District goals.
+The district website describes the Roadmap. The meeting records establish adoption and the approved improvement targets. [District goal history and vote records](../../dcg-current/district-goals.md). Board Policy 103 (adopted; last revised and reviewed October 27, 2025) assigns the Board responsibility to determine and prioritize needs, develop long-range goals and plans, set shorter-range plans, evaluate progress, and report annually. Policy 302.05 (adopted; last reviewed December 1, 2021) says the annual superintendent evaluation should clarify Board priorities and its criteria should relate to the job description and District goals.
 
 ### Superintendent goals used
 
@@ -35,7 +37,7 @@ The supplied four-page document, titled **2026–2027 Superintendent Goal Areas*
 2. Facilities Master Plan Execution and Long-Term Planning.
 3. Fiscal Responsibility, Enrollment Management, and Long-Term Financial Sustainability.
 
-The user identified this as the current goals document. Its text does not state an approval date. The analysis uses its goal statements and measurable-outcome sections (PDF pages 1–3) and its summary of alignment to district vision (page 4).
+The goals attachment itself does not state an approval date. The November 23 minutes record unanimous approval under item 13(l). This analysis uses the goal statements and measures on PDF pages 1–3 and the district vision summary on page 4. [Recorded vote and approved attachment](../../docs/board-portal/2026-11-23.html#superintendent-goal-vote).
 
 ### Limits
 
