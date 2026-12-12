@@ -5,6 +5,7 @@
   const summary = document.querySelector("#map-summary");
   const list = document.querySelector("#map-roles");
   const examples = JSON.parse(document.querySelector("#workload-map-examples").textContent);
+  const model = JSON.parse(document.querySelector("#workload-map-model").textContent);
   const register = JSON.parse(document.querySelector("#workload-map-register").textContent);
   const numbers = new Intl.NumberFormat(undefined, {maximumFractionDigits: 2});
 
@@ -38,9 +39,55 @@
     return total;
   }
 
+  function modeledDuties(role) {
+    const roles = [role];
+    if (role === "High school principal") roles.push("Building principal");
+    const duties = register.duties.filter(duty => roles.some(label => duty.roles.includes(label)));
+    const byCategory = new Map();
+    let unestimated = 0;
+    for (const duty of duties) {
+      const assumption = model.categories[duty.category];
+      if (duty.stale || !assumption) {
+        unestimated += 1;
+        continue;
+      }
+      byCategory.set(duty.category, (byCategory.get(duty.category) ?? 0) + 1);
+    }
+    const notes = [];
+    let total = 0;
+    for (const [category, count] of byCategory) {
+      const [occurrences, effort] = model.categories[category];
+      const hours = count * occurrences * effort;
+      total += hours;
+      notes.push(`${category} · ${count} duties × ${occurrences} times × ${effort} hours = ${numbers.format(hours)} hours.`);
+    }
+    if (duties.length) {
+      if (unestimated) notes.push(`${unestimated} duties still need source review or assumptions.`);
+      return {hours: notes.length > 0 && byCategory.size ? total : null, notes, kind: "documented", partial: unestimated > 0};
+    }
+    const proposed = [...register.tasks, ...register.gaps].filter(task => task.roles.includes(role));
+    for (const task of proposed) {
+      const range = task.cost?.hours;
+      if (!range) {
+        unestimated += 1;
+        continue;
+      }
+      const hours = (range[0] + range[1]) / 2 * model.proposed_share;
+      total += hours;
+      notes.push(`${task.task ?? task.title} · ${numbers.format(hours)} sample role hours from ${range.join("–")} team hours.`);
+    }
+    if (unestimated) notes.push(`${unestimated} proposed tasks still need a team estimate.`);
+    return {hours: proposed.length > unestimated ? total : null, notes, kind: "proposed", partial: unestimated > 0};
+  }
+
+  const generalDefault = modeledDuties("Employee");
   const rows = register.roles.map(role => {
     const example = examples[role];
-    const defaultHours = startingHours(role, example);
+    const budget = model.budgets.find(group => group.roles.includes(role));
+    const modeled = modeledDuties(role);
+    const detailedHours = startingHours(role, example);
+    const defaultHours = detailedHours ?? modeled.hours;
+    const available = example?.capacity ?? budget?.hours;
     const item = document.createElement("li");
     const title = document.createElement("h3");
     title.textContent = role;
@@ -60,20 +107,35 @@
     toggle.textContent = "Edit hours";
     const controls = document.createElement("div");
     controls.className = "dcg-load-inputs";
-    const capacity = input("Available hours per year", example?.capacity);
+    const capacity = input("Available hours per year", available);
     const position = input("Position-specific hours per year", defaultHours);
-    const employee = input("General employee hours per year");
+    const employee = input("General employee hours per year", budget?.employee ? generalDefault.hours : null);
     if (role === "Employee") position.label.hidden = true;
+    if (!budget?.employee) employee.label.hidden = true;
     controls.append(capacity.label, position.label, employee.label);
     details.append(toggle, controls);
-    if (example && defaultHours !== null) {
+    if (example && detailedHours !== null) {
       const defaults = document.createElement("p");
       defaults.textContent = `Register default: ${numbers.format(defaultHours)} of ${numbers.format(example.capacity)} hours. ${example.capacity_note}`;
       details.append(defaults);
     }
+    if (detailedHours === null && modeled.notes.length) {
+      const basis = document.createElement("p");
+      basis.textContent = modeled.kind === "proposed"
+        ? "One-time proposed work only. The register has no documented duties for this role."
+        : "Sample hours for duties linked to this role in the register.";
+      details.append(basis);
+      const assumptions = document.createElement("ul");
+      for (const note of modeled.notes) {
+        const assumption = document.createElement("li");
+        assumption.textContent = note;
+        assumptions.append(assumption);
+      }
+      details.append(assumptions);
+    }
     item.append(title, result, track, details);
     list.append(item);
-    return {role, item, result, bar, capacity, position, employee};
+    return {role, item, result, bar, capacity, position, employee, budget, modeled, detailedHours};
   });
 
   function update() {
@@ -83,11 +145,15 @@
     for (const row of rows) {
       const groups = [];
       if (specific.checked && row.role !== "Employee") groups.push(read(row.position));
-      if (general.checked) groups.push(read(row.employee));
+      if (row.budget?.employee && (general.checked || (specific.checked && row.role === "Employee"))) {
+        groups.push(read(row.employee));
+      }
       const capacity = read(row.capacity);
       const known = groups.filter(hours => hours !== null);
       const hours = known.reduce((sum, value) => sum + value, 0);
-      const complete = groups.length > 0 && known.length === groups.length;
+      const usesPosition = specific.checked && row.role !== "Employee";
+      const partialModel = usesPosition && row.modeled.partial && row.detailedHours === null;
+      const complete = groups.length > 0 && known.length === groups.length && !partialModel;
       const measured = capacity !== null && known.length > 0;
       const above = measured && hours > capacity;
       const below = measured && complete && hours < capacity;
@@ -104,6 +170,7 @@
       else if (!complete) label = "More estimates needed";
       if (measured) label += ` · ${numbers.format(hours)} of ${numbers.format(capacity)} annual hours`;
       if (known.length && !complete) label += " · Partial estimate";
+      if (usesPosition && row.modeled.kind === "proposed") label += " · Includes proposed work";
       row.result.textContent = label;
       if (above) over += 1;
       if (below) spare += 1;

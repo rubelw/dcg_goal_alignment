@@ -4,7 +4,7 @@ description: Compare annual task hours with available time by role in the indepe
 permalink: /dcg-case-study/workflows/workload-map/
 ---
 
-**Independent planning tool.** Compare the annual work entered for each role with the time available for that work. The chart starts with sample hours for the Activities director, Board president, and Transportation director. These examples cover the listed duties only. Actual district workloads and available hours still need evidence.
+**Independent planning tool.** Compare the annual work entered for each role with the time available for that work. Every role starts with editable sample hours for the work listed in the register. Actual district workloads and available hours still need evidence.
 
 [Open the task register and see the task-by-task assumptions]({{ '/dcg-case-study/workflows/policy-impacts/tasks/' | relative_url }})
 
@@ -49,12 +49,19 @@ permalink: /dcg-case-study/workflows/workload-map/
     <label><input type="checkbox" id="map-general"> General employee duties</label>
   </fieldset>
   <p>The vertical line represents <strong>100% of available hours</strong>. Red marks work over the line. Blue marks possible spare hours. If a group has no estimate, the map leaves the result open unless the known hours already exceed capacity.</p>
-  <p>Every role is shown. An empty bar track means the role needs more inputs. Use <strong>Edit hours</strong> to add them.</p>
+  <p>Open <strong>Edit hours</strong> to see each role’s assumptions and replace the sample numbers. An empty track means there is no number for the selected duties.</p>
   <p id="map-summary" role="status"></p>
   <div class="dcg-load-scale" aria-hidden="true"><span>0%</span><span>100% · Available hours</span><span>200%</span></div>
   <ul id="map-roles" role="list" aria-label="Annual workload chart by role"></ul>
 </div>
 
+### How the starting hours were estimated
+
+Three roles use task-by-task examples from the register. Other roles use sample counts and time per duty by topic. A sample time budget shows how much time might be set aside for the listed work. These budgets are for comparison and do not measure anyone’s actual workload or capacity.
+
+For roles with only proposed rollout or gap work, the chart shows a one-time planning scenario. It uses one-quarter of the midpoint of each saved team estimate as a sample role share. These are proposed tasks, with no confirmed staff assignments. Where general employee duties apply, the chart can add their separate sample hours.
+
 <script id="workload-map-examples" type="application/json">{{ site.data.dcg_workload_examples | jsonify }}</script>
-<script id="workload-map-register" type="application/json">{"roles":{{ site.data.dcg_policy_impacts.roles | jsonify }},"duties":{{ site.data.dcg_policy_impacts.duties | jsonify }}}</script>
+<script id="workload-map-model" type="application/json">{{ site.data.dcg_workload_model | jsonify }}</script>
+<script id="workload-map-register" type="application/json">{"roles":{{ site.data.dcg_policy_impacts.roles | jsonify }},"duties":{{ site.data.dcg_policy_impacts.duties | jsonify }},"tasks":{{ site.data.dcg_policy_impacts.tasks | jsonify }},"gaps":{{ site.data.dcg_policy_impacts.gap_tasks | jsonify }}}</script>
 <script src="{{ '/dcg-workload-map.js' | relative_url }}" defer></script>

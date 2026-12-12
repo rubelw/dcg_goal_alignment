@@ -1,0 +1,36 @@
+{
+  "categories": {
+    "Attendance and enrollment": [8, 0.5],
+    "Board governance": [6, 0.75],
+    "Community partnerships": [3, 1],
+    "District finance": [12, 1],
+    "District leadership": [4, 1.5],
+    "Emergency planning": [2, 2],
+    "Employee health and safety": [2, 1],
+    "Employees and volunteers": [3, 0.75],
+    "Facilities and operations": [4, 1],
+    "Instruction and curriculum": [4, 1],
+    "Purchasing and payments": [12, 0.5],
+    "School nutrition": [4, 0.75],
+    "Staff learning and evaluation": [3, 1],
+    "Staffing and personnel": [4, 1],
+    "Student activities": [6, 0.75],
+    "Student health": [6, 0.5],
+    "Student records and privacy": [4, 0.5],
+    "Student safety and discipline": [4, 1],
+    "Student support and access": [4, 1],
+    "Technology and privacy": [4, 1],
+    "Transportation": [6, 0.75]
+  },
+  "budgets": [
+    {"hours": 16, "roles": ["Architect", "Community group", "Community member", "Complainant", "Either party", "Researcher", "Student or family", "Volunteer"], "employee": false},
+    {"hours": 40, "roles": ["Board member", "Board president", "Board vice president", "Camp director", "Committee chair", "Committee secretary", "Decision-maker", "Hearing officer", "Investigator", "Jersey Retirement Committee", "Review panel"], "employee": false},
+    {"hours": 120, "roles": ["Board secretary", "Board treasurer", "School Board"], "employee": false},
+    {"hours": 24, "roles": ["Case-study maintainer"], "employee": false},
+    {"hours": 32, "roles": ["Substitute coordinator", "Volunteer coordinator"], "employee": true},
+    {"hours": 80, "roles": ["Activities director", "Affirmative action coordinator", "Bus driver", "Classified employee", "Classroom staff", "Coach", "District assessment coordinator", "Employee", "Equity coordinator", "Event supervisor", "Program staff", "Records custodian", "School counselor", "School health staff", "School nutrition staff", "School official", "School staff", "Substitute", "Teacher-librarian", "Therapy dog handler", "Title IX coordinator", "Transportation director", "Transportation staff", "Truancy officer"], "employee": true},
+    {"hours": 160, "roles": ["Activities office", "Administrator", "Alternative Education Team", "District records staff", "District staff", "Facilities staff", "Individualized Education Program team", "Lead administrator", "Payroll lead", "School nurse", "School office staff", "Superintendent’s office", "Supervisor", "Teacher", "Technology director"], "employee": true},
+    {"hours": 320, "roles": ["Associate Superintendent", "Building principal", "Business Office", "Director of Human Resources", "Director of Student Services", "Director of Teaching and Learning", "District office", "High school principal", "Human Resources", "School Business Official", "Superintendent"], "employee": true}
+  ],
+  "proposed_share": 0.25
+}
