@@ -112,7 +112,8 @@
       "related_rollouts": [
         "winter-athletics"
       ],
-      "cost_basis": "003a9df2ce629b2bc07d1f30d773b798afe481a9afc6e1d9c1e37662f7d4830c"
+      "cost_basis": "003a9df2ce629b2bc07d1f30d773b798afe481a9afc6e1d9c1e37662f7d4830c",
+      "same_work_as": "winter-athletics-verify-eligibility"
     },
     {
       "priority": 3,
