@@ -93,5 +93,41 @@
     "ownership": "Director of Student Services. Keep plan preparation separate from individual referrals.",
     "duration": "The job description establishes frequency and leaves hours open.",
     "source": "director-of-student-services.pdf#page=2"
+  },
+  {
+    "role": "Building principal",
+    "workflow": "student-threat-response",
+    "task": "Start an investigation when a credible report comes in. Notify the parents or guardians of the student who made the reported threat and the students it was directed against within 24 hours of receiving the teacher’s report.",
+    "cadence": "event",
+    "scope": "unknown",
+    "timing": "Within 24 hours of receiving the teacher’s credible-threat report. A deadline does not establish how often a report occurs.",
+    "ownership": "Building principal starts the inquiry and handles family notice. Record one share per person.",
+    "duration": "The workflow does not state effort. Confirm the time and whether it fell within scheduled work.",
+    "estimateFor": "Initial review and calls",
+    "sampleHours": 0.75
+  },
+  {
+    "role": "Building principal",
+    "workflow": "student-threat-response",
+    "task": "Complete the investigation promptly. If a threat occurred, assess its severity and choose the appropriate safety and discipline response. Contact law enforcement when appropriate.",
+    "cadence": "event",
+    "scope": "unknown",
+    "timing": "Promptly after the report. Use case records for the actual date and scope.",
+    "ownership": "Building principal leads the investigation. Use the same case count and avoid including intake calls again.",
+    "duration": "The workflow does not state effort. Confirm the time and whether it fell within scheduled work.",
+    "estimateFor": "Follow-up investigation for one case",
+    "sampleHours": 2
+  },
+  {
+    "role": "Building principal",
+    "workflow": "student-threat-response",
+    "task": "If a suspension is considered, use the notice and response steps in the separate suspension and expulsion workflow. Apply any disability safeguards.",
+    "cadence": "event",
+    "scope": "unknown",
+    "timing": "Only if a suspension is considered. Use the separate suspension procedure for any applicable deadlines.",
+    "ownership": "Count the work under the suspension workflow so it is not added again under threat response.",
+    "duration": "The workflow does not state effort. Confirm the time and whether it fell within scheduled work.",
+    "estimateFor": "Cross-reference only",
+    "crossReference": true
   }
 ]
