@@ -5,7 +5,7 @@ permalink: /dcg-case-study/workflows/gaps/
 
 **Independent case-study review.** These are issues with the records or diagrams on this site. Each entry explains what would resolve it. A coverage gap means the case study still needs to map a procedure.
 
-[Back to policy workflows]({{ '/dcg-case-study/workflows/' | relative_url }}) · [December packet review](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/agenda-history/2026-december/2026-12-14-record-check.md)
+[Back to policy workflows]({{ '/dcg-case-study/workflows/' | relative_url }}) · [Duties and task register]({{ '/dcg-case-study/workflows/policy-impacts/tasks/' | relative_url }}) · [December packet review](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/agenda-history/2026-december/2026-12-14-record-check.md)
 
 {% assign gaps = site.data.dcg_workflow_gaps %}
 {% assign coverage = site.data.dcg_workflow_coverage %}
@@ -26,12 +26,17 @@ This table counts source files linked from a workflow. A policy can contain more
 Start with **priority 1** for safety, rights, or access. **Priority 2** covers decisions or handoffs that could change with the governing edition. **Priority 3** covers missing instructions or catalog coverage.
 
 {% assign ordered_issues = gaps.items | sort: 'priority' %}
+{% assign register = site.data.dcg_policy_impacts %}
 {% for item in ordered_issues %}
 ### {{ item.title }}
+{: #gap-{{ item.id }} }
 
 **Priority {{ item.priority }} · {{ item.status }}.** {{ item.evidence }}
 
 {{ item.next }}
+
+{% assign task = register.gap_tasks | where: 'id', item.id | first %}
+**Proposed owner.** {{ task.owner | escape }}. {% if task.cost %}The evidence check is estimated at {{ task.cost.hours[0] }}–{{ task.cost.hours[1] }} staff hours, or ${{ task.cost.dollars[0] }}–${{ task.cost.dollars[1] }} at the example rate of ${{ register.illustrative_hourly_rate }}/hour. {% else %}Staff time and cost need review. {% endif %}[Task and estimate assumptions]({{ '/dcg-case-study/workflows/policy-impacts/tasks/' | relative_url }}#gap-{{ item.id }})
 
 {% if item.workflow != "" %}[Related workflow]({{ '/dcg-case-study/workflows/' | relative_url }}#{{ item.workflow }}){% endif %}
 

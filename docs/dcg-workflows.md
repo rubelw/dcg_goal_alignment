@@ -11,6 +11,8 @@ permalink: /dcg-case-study/workflows/
 
 [Proposed policy impacts]({{ '/dcg-case-study/workflows/policy-impacts/' | relative_url }})
 
+[Duties and task register]({{ '/dcg-case-study/workflows/policy-impacts/tasks/' | relative_url }})
+
 {% assign workflows = site.data.dcg_workflows %}
 {% assign source_base = 'https://github.com/rubelw/dcg_goal_alignment/blob/main/' %}
 {% assign categories = workflows | map: 'category' | uniq | sort %}
