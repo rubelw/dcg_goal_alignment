@@ -5,7 +5,7 @@ permalink: /dcg-case-study/board-questions/
 last_modified: 2026-12-11
 ---
 
-This independent case study summarizes public Dallas Center–Grimes Board discussion. Each timestamp opens the recording. Speaker labels show how the name was checked. Use the minutes to verify Board decisions. [Back to the DCG case study]({{ '/dcg-case-study/' | relative_url }}) · [Board meeting records]({{ '/board-portal/' | relative_url }})
+This independent case study summarizes public Dallas Center–Grimes Board discussion. Each timestamp opens the recording. Speaker labels show how the name was checked. Use the minutes to verify Board decisions. [Board meeting records]({{ '/board-portal/' | relative_url }})
 
 [See questions by topic and person](#question-topics) · [Find a meeting in the review index](#review-coverage)
 
@@ -7460,6 +7460,8 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 The transcript catalog lists **54 meeting entries with 55 saved transcript or caption files**. Codex CLI reviewed the saved captions or transcript for each meeting entry. Some same-day sessions share a recording. Recording times are approximate. An unavailable time means the saved source or the exchange did not establish it. A meeting with no question found may have a short or incomplete saved recording. Use the official minutes for motions and votes.
 
+<div class="dcg-table-scroll" role="region" aria-label="Meeting review index table" tabindex="0" markdown="1">
+
 | Meeting | Board questions | Source note |
 | --- | --- | --- |
 | [2026-11-23 · regular]({{ '/board-portal/2026-11-23.html' | relative_url }}) | [41 questions](#november-23-2026) |  |
@@ -7516,5 +7518,7 @@ The transcript catalog lists **54 meeting entries with 55 saved transcript or ca
 | [2024-05-28 · special]({{ '/board-portal/2024-05-28-special.html' | relative_url }}) | [4 questions](#may-28-2024) |  |
 | [2024-05-20 · regular]({{ '/board-portal/2024-05-20.html' | relative_url }}) | [36 questions](#may-20-2024) |  |
 | [2024-04-22 · regular]({{ '/board-portal/2024-04-22.html' | relative_url }}) | [20 questions](#april-22-2024) |  |
+
+</div>
 
 [Transcript catalog and recording gaps](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/transcript-index.md) · [Earlier superintendent-goal question screening](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/monthly-goal-question-coverage.md) · [Roadmap, Portrait of a Graduate, and advisory committee index](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/roadmap-portrait-siac-question-index.md)

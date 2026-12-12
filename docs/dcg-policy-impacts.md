@@ -21,7 +21,7 @@ Staff hours count the time of everyone involved, including people who attend tra
 ## Changes to review before use
 
 {% for review in impact.reviews %}
-<section id="{{ review.id | escape }}">
+<section class="dcg-impact-review" id="{{ review.id | escape }}">
   <h3>{{ review.title | escape }}</h3>
   {% assign draft = impact.drafts | where: 'review', review.id | first %}
   <p><strong>{{ draft.stage | escape }}</strong> · {{ draft.date }} · Item {{ draft.item | escape }}</p>
@@ -90,17 +90,18 @@ Staff hours count the time of everyone involved, including people who attend tra
 
 {{ impact.drafts.size }} draft attachments from saved packet indexes. An open impact review means the case study still needs to compare the draft with the related records.
 
-<table>
-  <thead><tr><th scope="col">Meeting and item</th><th scope="col">Draft</th><th scope="col">Agenda stage</th><th scope="col">Impact review</th><th scope="col">Cost review</th></tr></thead>
-  <tbody>
+<ul class="dcg-draft-list">
   {% for draft in impact.drafts %}
-    <tr>
-      <td><a href="{{ source_base }}{{ draft.index | uri_escape }}#policy-readings">{{ draft.date }} · {{ draft.item | escape }}</a></td>
-      <td>{% if draft.pdf != '' %}<a href="{{ source_base }}{{ draft.pdf | uri_escape }}">{{ draft.title | escape }}</a>{% else %}{{ draft.title | escape }} · saved draft missing{% endif %}</td>
-      <td>{{ draft.stage | escape }}</td>
-      <td>{% if draft.review %}<a href="#{{ draft.review | escape }}">{% if draft.review_stale %}Impact review needs recheck{% else %}See impact review{% endif %}</a>{% else %}Impact review open{% endif %}</td>
-      <td>{% if draft.review %}{% assign reviewed = impact.reviews | where: 'id', draft.review | first %}<a href="#{{ draft.review | escape }}-cost">{{ reviewed.cost.status | escape }}</a>{% else %}Cost review open{% endif %}</td>
-    </tr>
+    <li>
+      <h3>{% if draft.pdf != '' %}<a href="{{ source_base }}{{ draft.pdf | uri_escape }}">{{ draft.title | escape }}</a>{% else %}{{ draft.title | escape }} · saved draft missing{% endif %}</h3>
+      <p><a href="{{ source_base }}{{ draft.index | uri_escape }}#policy-readings">{{ draft.date }} · {{ draft.item | escape }}</a> · {{ draft.stage | escape }}</p>
+      <p>
+        {% if draft.review %}
+        <a href="#{{ draft.review | escape }}">{% if draft.review_stale %}Impact review needs recheck{% else %}See impact review{% endif %}</a>
+        {% assign reviewed = impact.reviews | where: 'id', draft.review | first %}
+        · <a href="#{{ draft.review | escape }}-cost">{{ reviewed.cost.status | escape }}</a>
+        {% else %}Impact review open · Cost review open{% endif %}
+      </p>
+    </li>
   {% endfor %}
-  </tbody>
-</table>
+</ul>
