@@ -35,6 +35,7 @@ The Board approved the 2026–27 district calendar in January. The December pack
   <p>Red shows a shortfall. Blue shows possible spare time for the selected work. A blank bar means the comparison has no hours to display.</p>
   <button type="button" id="map-reset">Reset hours</button>
   <p id="map-summary" role="status"></p>
+  <p><a href="#weekly-workload">Check a typical or peak week</a></p>
   <div class="dcg-load-scale" aria-hidden="true"><span>0%</span><span>100% · Available hours</span><span>200%</span></div>
   <ul id="map-roles" role="list" aria-label="Annual workload chart by role"></ul>
 </div>
@@ -74,5 +75,5 @@ The starting values allow 30 minutes per assigned rollout or gap task to review 
 <script id="workload-map-examples" type="application/json">{{ site.data.dcg_workload_examples | jsonify }}</script>
 <script id="workload-map-model" type="application/json">{{ site.data.dcg_workload_model | jsonify }}</script>
 <script id="workload-map-register" type="application/json">{"roles":{{ site.data.dcg_policy_impacts.roles | jsonify }},"duties":{{ site.data.dcg_policy_impacts.duties | jsonify }},"tasks":{{ site.data.dcg_policy_impacts.tasks | jsonify }},"gaps":{{ site.data.dcg_policy_impacts.gap_tasks | jsonify }}}</script>
-{% assign workload_revision = site.github.build_revision | default: 'weekly-workload-v8' %}
+{% assign workload_revision = site.github.build_revision | default: 'capacity-summary-v9' %}
 <script src="{{ '/dcg-workload-map.js' | relative_url }}?v={{ workload_revision }}" defer></script>

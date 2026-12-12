@@ -117,6 +117,7 @@
     let over = 0;
     let spare = 0;
     let pending = 0;
+    let atCapacity = 0;
     for (const row of rows) {
       const usesPosition = specific.checked && row.role !== "Employee";
       const usesGeneral = row.hasGeneralDuties && (general.checked || (specific.checked && row.role === "Employee"));
@@ -158,8 +159,12 @@
       if (above) over += 1;
       if (below) spare += 1;
       if (state === "open") pending += 1;
+      if (state === "at") atCapacity += 1;
     }
-    summary.textContent = `${over} over capacity · ${spare} with possible spare capacity · ${pending} awaiting a complete comparison`;
+    const compared = over + spare + atCapacity;
+    summary.textContent = compared
+      ? `${compared} of ${rows.length} roles assessed · ${over} over capacity · ${atCapacity} at capacity · ${spare} with possible spare capacity · ${pending} need inputs`
+      : `Capacity unverified for all ${rows.length} roles. The gray bars show sample work. Enter available hours to compare capacity.`;
   }
 
   map.addEventListener("input", event => {
