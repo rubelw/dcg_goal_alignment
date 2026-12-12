@@ -50,7 +50,7 @@ last_modified: 2026-12-10
       <li><a href="{{ '/dcg-case-study/workflows/' | relative_url }}">Policy workflows by category and role</a></li>
       <li><a href="{{ '/dcg-case-study/workflows/policy-impacts/' | relative_url }}">Proposed policy impacts</a></li>
       <li><a href="{{ '/dcg-case-study/workflows/gaps/' | relative_url }}">Workflow gaps and issues</a></li>
-      <li><a href="{{ '/dcg-case-study/workflows/policy-impacts/tasks/' | relative_url }}">Task register and annual workload check</a></li>
+      <li><a href="{{ '/dcg-case-study/workflows/policy-impacts/tasks/' | relative_url }}">Task register and annual workload check</a> · <a href="{{ '/dcg-case-study/workflows/workload-map/' | relative_url }}">Annual workload map</a></li>
     </ul>
   </section>
 </nav>

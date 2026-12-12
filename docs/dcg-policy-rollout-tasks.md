@@ -3,6 +3,8 @@ title: DCG duties and task register
 permalink: /dcg-case-study/workflows/policy-impacts/tasks/
 ---
 
+[Compare roles on the annual workload map]({{ '/dcg-case-study/workflows/workload-map/' | relative_url }})
+
 **Independent case-study task register.** Find duties from reviewed policies and handbooks, proposed rollout work, and steps to resolve gaps. The documented duties are a guide to the saved sources. Some apply only when an event occurs. The register covers the procedures mapped so far, and its coverage grows as more sources are reviewed.
 
 Roles for rollout work and gap checks are proposed. Verified adoption makes rollout work active for follow-up in the case study. Staff assignments, availability and completion need district evidence.
