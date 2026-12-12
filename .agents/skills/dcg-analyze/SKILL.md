@@ -21,6 +21,8 @@ Use the [monthly record review guide](../../../dcg-current/monthly-record-review
 
 ## Review first-reading policy changes
 
+When minutes confirm action, set `outcome` to `first_reading`, `waiver_and_adoption`, or `final_adoption` and point `decision` to the saved public record. Leave `effective_date` blank if the applicable date is unverified. Enter a date only for an adopted version with evidence for that date.
+
 For every rollout, compare the effective date with the adopted school calendar and any amendment under review. Record candidate dates separately from available professional development minutes. Confirm the staff groups, time needed, other plans for that block, and coverage or paid time for staff who cannot attend. If the calendar or its use is unclear, label feasibility pending and record the interim briefing or other timing decision needed before rollout. Recheck the windows when a calendar vote, staff schedule, or effective date changes.
 
 For each impact review, record proposed training, implementation and the first check using milestones tied to the verified effective date or first use. Identify the roles to train and distinguish suspected changes in job expectations from changes required by the adopted text. Check the applicable evaluation policy, rubric and agreement before describing an individual evaluation change as required. If the review identifies none, say so. Keep personnel ratings and individual records private.

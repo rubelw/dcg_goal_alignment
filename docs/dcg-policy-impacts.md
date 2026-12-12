@@ -36,8 +36,9 @@ Training dates are candidates from the district calendar. Staff availability and
     <dt>Individual evaluations</dt><dd>{{ review.evaluation | escape }}</dd>
   </dl>
   <p>
-    {% if review.decision %}<a href="{{ source_base }}{{ review.decision | uri_escape }}">Board decision</a>{% if review.effective_date %} · Effective {{ review.effective_date }}{% endif %}
-    {% else %}Board action and effective date unverified.{% endif %}
+    {{ review.outcome_label | escape }}
+    {% if review.effective_date_label %} · {{ review.effective_date_label | escape }}{% endif %}
+    {% if review.decision %} · <a href="{{ source_base }}{{ review.decision | uri_escape }}">Board decision record</a>{% endif %}
     · <a href="{{ source_base }}{{ review.source | uri_escape }}">Dated record check</a>
   </p>
 </section>
