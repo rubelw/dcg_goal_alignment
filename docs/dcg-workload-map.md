@@ -4,7 +4,7 @@ description: Compare annual task hours with available time by role in the indepe
 permalink: /dcg-case-study/workflows/workload-map/
 ---
 
-**Independent planning tool.** This map shows duties found in the register. Enter only work hours that need a separate time budget. Full workloads and available time need a role’s schedule and actual duty records.
+**Independent planning tool.** This map shows duties found in the register. Start with the sample hours and replace them with figures for your situation. Full workloads and available time need a role’s schedule and actual duty records.
 
 [Open the task register and source links]({{ '/dcg-case-study/workflows/policy-impacts/tasks/' | relative_url }})
 
@@ -29,9 +29,9 @@ The Board approved the 2026–27 district calendar in January. The December pack
     <label><input type="checkbox" id="map-specific" checked> Position-specific duties</label>
     <label><input type="checkbox" id="map-general"> General employee duties</label>
   </fieldset>
-  <p>Enter hours for work outside time already counted. Add regular work, such as classroom teaching, to a separate schedule first. Use the same duty scope for the hours needed and the hours available. Changing duty groups clears the available-hours input.</p>
-  <p>Red shows a shortfall. Blue shows possible spare time for the selected work. A blank bar means the comparison needs inputs.</p>
-  <button type="button" id="map-reset">Clear entered hours</button>
+  <p>Enter hours for work outside time already counted. Add regular work, such as classroom teaching, to a separate schedule first. Use the same duty scope for the hours needed and the hours available. Changing duty groups resets the suggested time budget for that selection. A gray bar shows the planning scenario. Enter available time to check for a shortfall or spare time.</p>
+  <p>Red shows a shortfall. Blue shows possible spare time for the selected work. A blank bar means the comparison has no hours to display.</p>
+  <button type="button" id="map-reset">Reset hours</button>
   <p id="map-summary" role="status"></p>
   <div class="dcg-load-scale" aria-hidden="true"><span>0%</span><span>100% · Available hours</span><span>200%</span></div>
   <ul id="map-roles" role="list" aria-label="Annual workload chart by role"></ul>
@@ -39,9 +39,12 @@ The Board approved the 2026–27 district calendar in January. The December pack
 
 ### How the chart handles every role
 
-Each row uses the register to identify mapped duties and rollout or gap tasks. Shared work needs a role’s own share. A proposed task with a team estimate still needs an individual time estimate. The chart leaves hours open until you enter them. Where general employee duties apply, enter only the work that is separate from the position hours already entered.
+Each role starts with a planning scenario. For most roles it allows one occurrence per mapped duty, using a sample time by topic. Three roles use their saved task-by-task examples for mapped duties. The Teacher scenario skips regular work already counted in the schedule and uses one occurrence for each mapped event or assignment. The one-occurrence assumption does not establish annual frequency.
 
+The starting values allow 30 minutes per assigned rollout or gap task to review the work. They leave completion effort and staff shares open. General employee duties are a separate group. When selected, the model adds one sample occurrence per mapped general duty without repeating an entry already mapped to that position. Suggested budgets round the selected hours up to a whole hour. Actual annual workload and available time remain unverified.
+
+<script id="workload-map-examples" type="application/json">{{ site.data.dcg_workload_examples | jsonify }}</script>
 <script id="workload-map-model" type="application/json">{{ site.data.dcg_workload_model | jsonify }}</script>
 <script id="workload-map-register" type="application/json">{"roles":{{ site.data.dcg_policy_impacts.roles | jsonify }},"duties":{{ site.data.dcg_policy_impacts.duties | jsonify }},"tasks":{{ site.data.dcg_policy_impacts.tasks | jsonify }},"gaps":{{ site.data.dcg_policy_impacts.gap_tasks | jsonify }}}</script>
-{% assign workload_revision = site.github.build_revision | default: 'evidence-scope-v5' %}
+{% assign workload_revision = site.github.build_revision | default: 'task-scenarios-v7' %}
 <script src="{{ '/dcg-workload-map.js' | relative_url }}?v={{ workload_revision }}" defer></script>
