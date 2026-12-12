@@ -37,6 +37,40 @@
       "evaluation": "Review role instructions for staff who handle complaints. The draft review identifies no required change to an individual evaluation.",
       "calendar_window": "December 16 for a short briefing if the final vote and notice are verified in time. January 6 or 13 for follow-up practice.",
       "calendar_feasibility": "Conditional. Confirm whether school offices, Human Resources and Section 504 staff can attend. If the change takes effect before a shared session, brief intake staff directly before switching contacts.",
+      "tasks": [
+        {
+          "id": "confirm-version",
+          "department": "Superintendent’s office",
+          "owner": "Superintendent",
+          "task": "Confirm the adopted versions, effective date, and approved intake roles.",
+          "when": "Before changing public instructions.",
+          "evidence": "Motion and final policy, regulation, exhibits and applicable effective date."
+        },
+        {
+          "id": "train-intake",
+          "department": "Human Resources",
+          "owner": "Director of Human Resources",
+          "task": "Brief school offices and Section 504 staff on complaint routing and handoffs.",
+          "when": "Before the effective date. Use a confirmed staff window or a direct briefing.",
+          "evidence": "Dated training outline and aggregate record of roles briefed."
+        },
+        {
+          "id": "replace-notices",
+          "department": "Human Resources",
+          "owner": "Director of Human Resources",
+          "task": "Replace the public notices, forms, handbook references and contact listings together.",
+          "when": "At rollout after checking governing versions.",
+          "evidence": "Links to the revised public materials with dates."
+        },
+        {
+          "id": "test-routing",
+          "department": "Student Services",
+          "owner": "Director of Student Services",
+          "task": "Run a sample referral through the published routes and check the Section 504 handoff.",
+          "when": "Within the first month of use.",
+          "evidence": "De-identified test result showing the route and any correction."
+        }
+      ],
       "stale": false,
       "outcome_label": "Board action unverified.",
       "effective_date_label": "Effective date unverified"
@@ -63,6 +97,32 @@
       "evaluation": "No individual evaluation change identified. Use registration checks to verify rollout.",
       "calendar_window": "January 6 or 13 for an activities briefing if adoption is verified and the date precedes the first affected registration or competition.",
       "calendar_feasibility": "Timing depends on the winter sports calendar. Confirm coaches’ availability and use a separate briefing if the first affected event comes sooner.",
+      "tasks": [
+        {
+          "id": "verify-eligibility",
+          "department": "Activities",
+          "owner": "Activities Director",
+          "task": "Confirm the adopted eligibility rule, effective season, and applicable association requirements.",
+          "when": "Before advising families or opening affected registration.",
+          "evidence": "Final wording, decision citation and eligibility guidance."
+        },
+        {
+          "id": "brief-coaches",
+          "department": "Activities",
+          "owner": "Activities Director",
+          "task": "Brief coaches and school offices, then update the handbook and registration instructions.",
+          "when": "Before the first affected registration or event.",
+          "evidence": "Dated guidance and record of roles briefed."
+        },
+        {
+          "id": "check-registration",
+          "department": "Activities",
+          "owner": "Activities Director",
+          "task": "Check the first dual-level registrations for consistent application.",
+          "when": "After the first registration group.",
+          "evidence": "Aggregate check with any guidance corrections."
+        }
+      ],
       "stale": false,
       "outcome_label": "Board action unverified.",
       "effective_date_label": "Effective date unverified"
@@ -89,6 +149,40 @@
       "evaluation": "Consider whether existing teacher and principal expectations cover reporting and documentation. Confirm applicable evaluation criteria and required approvals before scoring any new duty.",
       "calendar_window": "January 13 for scenarios and January 20 for follow-up, if both fall before first use or are appropriate for follow-up under the effective date.",
       "calendar_feasibility": "Conditional. Confirm enough time for teachers, principals and special education staff. If the effective date comes sooner, document how staff will be briefed before they apply the revised procedure.",
+      "tasks": [
+        {
+          "id": "check-safeguards",
+          "department": "Student Services",
+          "owner": "Director of Student Services",
+          "task": "Compare the adopted procedure and reporting form with related discipline and disability safeguards.",
+          "when": "Before staff use the revised procedure.",
+          "evidence": "Dated checklist and revised form or public guidance."
+        },
+        {
+          "id": "train-staff",
+          "department": "Teaching and Learning",
+          "owner": "Director of Teaching and Learning",
+          "task": "Train teachers and principals on the trigger, how to record a request, and when to involve Student Services.",
+          "when": "Before first use. Confirm a professional development window or interim briefing.",
+          "evidence": "Scenario guide and dated training summary."
+        },
+        {
+          "id": "check-evaluation",
+          "department": "Human Resources",
+          "owner": "Director of Human Resources",
+          "task": "Check whether existing teacher and principal evaluation criteria cover the duties. Verify approval requirements for any change.",
+          "when": "Before scoring any new duty.",
+          "evidence": "Dated decision on criteria or a record that no rubric change was needed."
+        },
+        {
+          "id": "review-rollout",
+          "department": "Student Services",
+          "owner": "Director of Student Services",
+          "task": "Check a sample of completed records for consistent routing and documentation.",
+          "when": "After the first month of use.",
+          "evidence": "De-identified or aggregate review results."
+        }
+      ],
       "stale": false,
       "outcome_label": "Board action unverified.",
       "effective_date_label": "Effective date unverified"
@@ -115,6 +209,32 @@
       "evaluation": "No individual evaluation change identified. Check the purchasing process and records.",
       "calendar_window": "Schedule a Business Office briefing before the first purchase under the new thresholds. Check January 6 or 13 only if purchasing staff have confirmed time.",
       "calendar_feasibility": "The school calendar does not establish purchasing staff availability. Verify coverage and avoid switching forms during an open purchase without checking the transition rules.",
+      "tasks": [
+        {
+          "id": "confirm-thresholds",
+          "department": "Business Office",
+          "owner": "School Business Official",
+          "task": "Verify the thresholds, scope and transition rules against the adopted procurement policy.",
+          "when": "Before changing forms or approval instructions.",
+          "evidence": "Final policy and dated threshold comparison."
+        },
+        {
+          "id": "update-buying",
+          "department": "Business Office",
+          "owner": "School Business Official",
+          "task": "Brief purchasers and approvers. Update quote forms, bid instructions and approval tables.",
+          "when": "Before the new thresholds take effect.",
+          "evidence": "Dated instructions and record of roles briefed."
+        },
+        {
+          "id": "check-purchases",
+          "department": "Business Office",
+          "owner": "School Business Official",
+          "task": "Review purchases near each changed threshold for accurate routing.",
+          "when": "After the first affected purchases.",
+          "evidence": "De-identified sample or aggregate review."
+        }
+      ],
       "stale": false,
       "outcome_label": "Board action unverified.",
       "effective_date_label": "Effective date unverified"
@@ -141,6 +261,32 @@
       "evaluation": "No individual evaluation change identified. Confirm any new role duties through the applicable staffing process.",
       "calendar_window": "Consider January 20 or 27 for a staff briefing after adoption. Confirm a separate paid or scheduled session for substitutes and payroll if needed.",
       "calendar_feasibility": "Pending. Fit training and the payroll test before the first affected assignment or pay cycle. A teacher professional development block does not establish substitute or payroll availability.",
+      "tasks": [
+        {
+          "id": "align-instructions",
+          "department": "Human Resources",
+          "owner": "Substitute Coordinator",
+          "task": "Compare the adopted policy with the operative substitute handbook, qualification checks and assignment instructions.",
+          "when": "Before advising substitutes under the new policy.",
+          "evidence": "Dated comparison and revised instructions."
+        },
+        {
+          "id": "train-payroll",
+          "department": "Business Office",
+          "owner": "Payroll lead",
+          "task": "Confirm the pay trigger with Human Resources and brief payroll and school offices.",
+          "when": "Before the first affected assignment or pay cycle.",
+          "evidence": "Approved pay instructions and dated briefing record."
+        },
+        {
+          "id": "check-first-pay",
+          "department": "Business Office",
+          "owner": "Payroll lead",
+          "task": "Verify the first qualifying assignment was routed and paid under the applicable rule.",
+          "when": "After the first qualifying pay cycle.",
+          "evidence": "Aggregate or de-identified payroll check."
+        }
+      ],
       "stale": false,
       "outcome_label": "Board action unverified.",
       "effective_date_label": "Effective date unverified"
@@ -167,6 +313,32 @@
       "evaluation": "No individual evaluation change identified. Route any changes in job expectations through the applicable employee process.",
       "calendar_window": "Use the first confirmed staff window after the annual Board decision and before the first affected leave or pay cycle. January 20 or 27 are candidates if those conditions are met.",
       "calendar_feasibility": "Pending the annual decision, staff availability and payroll timing. Provide separate supervisor and payroll time if the staff block cannot cover both.",
+      "tasks": [
+        {
+          "id": "confirm-benefits",
+          "department": "Human Resources",
+          "owner": "Director of Human Resources",
+          "task": "Match the annual Board decision to eligible employee groups, agreements and treatment of accrued balances.",
+          "when": "After the applicable annual decision and before changing leave rules.",
+          "evidence": "Decision citation and employee-group comparison."
+        },
+        {
+          "id": "update-leave",
+          "department": "Business Office",
+          "owner": "Payroll lead",
+          "task": "Coordinate supervisor and payroll briefings and update leave forms and balance instructions.",
+          "when": "Before the first affected leave or pay cycle.",
+          "evidence": "Dated instructions and record of roles briefed."
+        },
+        {
+          "id": "sample-balances",
+          "department": "Business Office",
+          "owner": "Payroll lead",
+          "task": "Check sample leave requests and balances against the approved rules.",
+          "when": "After the first affected pay cycle.",
+          "evidence": "Aggregate check and any documented corrections."
+        }
+      ],
       "stale": false,
       "outcome_label": "Board action unverified.",
       "effective_date_label": "Effective date unverified"
@@ -195,6 +367,24 @@
       "evaluation": "No individual evaluation change identified. Use the meeting record to verify the procedure.",
       "calendar_window": "Brief the Board president and secretary before posting the first affected meeting agenda. Use a separately confirmed briefing rather than reserving staff professional development time.",
       "calendar_feasibility": "Potentially feasible as a short briefing. Confirm the date with the secretary after adoption and before the agenda is posted.",
+      "tasks": [
+        {
+          "id": "check-templates",
+          "department": "Board office",
+          "owner": "Board secretary",
+          "task": "Match the agenda, motion, minutes and recording templates to the applicable adopted procedures.",
+          "when": "Before posting the first affected agenda.",
+          "evidence": "Dated templates and the relevant adopted policy."
+        },
+        {
+          "id": "brief-board",
+          "department": "Board office",
+          "owner": "Board secretary",
+          "task": "Brief the Board president and check the first applicable public meeting record.",
+          "when": "Brief before first use and check after the meeting.",
+          "evidence": "Dated briefing and link to the public record of the required steps."
+        }
+      ],
       "stale": false,
       "outcome_label": "Board action unverified.",
       "effective_date_label": "Effective date unverified"
@@ -850,6 +1040,294 @@
       "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
       "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Policy 414 Classified Employee Professional Leave.pdf",
       "sha256": "e2164e59a55b0229175ac0f94c0fdfe09793db42d8309418cbd48ce6f3d974ae"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "equity-intake-confirm-version",
+      "department": "Superintendent’s office",
+      "owner": "Superintendent",
+      "task": "Confirm the adopted versions, effective date, and approved intake roles.",
+      "when": "Before changing public instructions.",
+      "evidence": "Motion and final policy, regulation, exhibits and applicable effective date.",
+      "review": "equity-intake",
+      "policy": "Equal opportunity notices and grievance intake",
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "equity-intake-train-intake",
+      "department": "Human Resources",
+      "owner": "Director of Human Resources",
+      "task": "Brief school offices and Section 504 staff on complaint routing and handoffs.",
+      "when": "Before the effective date. Use a confirmed staff window or a direct briefing.",
+      "evidence": "Dated training outline and aggregate record of roles briefed.",
+      "review": "equity-intake",
+      "policy": "Equal opportunity notices and grievance intake",
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "equity-intake-replace-notices",
+      "department": "Human Resources",
+      "owner": "Director of Human Resources",
+      "task": "Replace the public notices, forms, handbook references and contact listings together.",
+      "when": "At rollout after checking governing versions.",
+      "evidence": "Links to the revised public materials with dates.",
+      "review": "equity-intake",
+      "policy": "Equal opportunity notices and grievance intake",
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "equity-intake-test-routing",
+      "department": "Student Services",
+      "owner": "Director of Student Services",
+      "task": "Run a sample referral through the published routes and check the Section 504 handoff.",
+      "when": "Within the first month of use.",
+      "evidence": "De-identified test result showing the route and any correction.",
+      "review": "equity-intake",
+      "policy": "Equal opportunity notices and grievance intake",
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "winter-athletics-verify-eligibility",
+      "department": "Activities",
+      "owner": "Activities Director",
+      "task": "Confirm the adopted eligibility rule, effective season, and applicable association requirements.",
+      "when": "Before advising families or opening affected registration.",
+      "evidence": "Final wording, decision citation and eligibility guidance.",
+      "review": "winter-athletics",
+      "policy": "Eighth-grade winter sports eligibility",
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "winter-athletics-brief-coaches",
+      "department": "Activities",
+      "owner": "Activities Director",
+      "task": "Brief coaches and school offices, then update the handbook and registration instructions.",
+      "when": "Before the first affected registration or event.",
+      "evidence": "Dated guidance and record of roles briefed.",
+      "review": "winter-athletics",
+      "policy": "Eighth-grade winter sports eligibility",
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "winter-athletics-check-registration",
+      "department": "Activities",
+      "owner": "Activities Director",
+      "task": "Check the first dual-level registrations for consistent application.",
+      "when": "After the first registration group.",
+      "evidence": "Aggregate check with any guidance corrections.",
+      "review": "winter-athletics",
+      "policy": "Eighth-grade winter sports eligibility",
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "classroom-removal-check-safeguards",
+      "department": "Student Services",
+      "owner": "Director of Student Services",
+      "task": "Compare the adopted procedure and reporting form with related discipline and disability safeguards.",
+      "when": "Before staff use the revised procedure.",
+      "evidence": "Dated checklist and revised form or public guidance.",
+      "review": "classroom-removal",
+      "policy": "Disruptive behavior and classroom removal",
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "classroom-removal-train-staff",
+      "department": "Teaching and Learning",
+      "owner": "Director of Teaching and Learning",
+      "task": "Train teachers and principals on the trigger, how to record a request, and when to involve Student Services.",
+      "when": "Before first use. Confirm a professional development window or interim briefing.",
+      "evidence": "Scenario guide and dated training summary.",
+      "review": "classroom-removal",
+      "policy": "Disruptive behavior and classroom removal",
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "classroom-removal-check-evaluation",
+      "department": "Human Resources",
+      "owner": "Director of Human Resources",
+      "task": "Check whether existing teacher and principal evaluation criteria cover the duties. Verify approval requirements for any change.",
+      "when": "Before scoring any new duty.",
+      "evidence": "Dated decision on criteria or a record that no rubric change was needed.",
+      "review": "classroom-removal",
+      "policy": "Disruptive behavior and classroom removal",
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "classroom-removal-review-rollout",
+      "department": "Student Services",
+      "owner": "Director of Student Services",
+      "task": "Check a sample of completed records for consistent routing and documentation.",
+      "when": "After the first month of use.",
+      "evidence": "De-identified or aggregate review results.",
+      "review": "classroom-removal",
+      "policy": "Disruptive behavior and classroom removal",
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "procurement-thresholds-confirm-thresholds",
+      "department": "Business Office",
+      "owner": "School Business Official",
+      "task": "Verify the thresholds, scope and transition rules against the adopted procurement policy.",
+      "when": "Before changing forms or approval instructions.",
+      "evidence": "Final policy and dated threshold comparison.",
+      "review": "procurement-thresholds",
+      "policy": "Purchasing thresholds",
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "procurement-thresholds-update-buying",
+      "department": "Business Office",
+      "owner": "School Business Official",
+      "task": "Brief purchasers and approvers. Update quote forms, bid instructions and approval tables.",
+      "when": "Before the new thresholds take effect.",
+      "evidence": "Dated instructions and record of roles briefed.",
+      "review": "procurement-thresholds",
+      "policy": "Purchasing thresholds",
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "procurement-thresholds-check-purchases",
+      "department": "Business Office",
+      "owner": "School Business Official",
+      "task": "Review purchases near each changed threshold for accurate routing.",
+      "when": "After the first affected purchases.",
+      "evidence": "De-identified sample or aggregate review.",
+      "review": "procurement-thresholds",
+      "policy": "Purchasing thresholds",
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "substitute-rules-align-instructions",
+      "department": "Human Resources",
+      "owner": "Substitute Coordinator",
+      "task": "Compare the adopted policy with the operative substitute handbook, qualification checks and assignment instructions.",
+      "when": "Before advising substitutes under the new policy.",
+      "evidence": "Dated comparison and revised instructions.",
+      "review": "substitute-rules",
+      "policy": "Substitute assignments and pay",
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "substitute-rules-train-payroll",
+      "department": "Business Office",
+      "owner": "Payroll lead",
+      "task": "Confirm the pay trigger with Human Resources and brief payroll and school offices.",
+      "when": "Before the first affected assignment or pay cycle.",
+      "evidence": "Approved pay instructions and dated briefing record.",
+      "review": "substitute-rules",
+      "policy": "Substitute assignments and pay",
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "substitute-rules-check-first-pay",
+      "department": "Business Office",
+      "owner": "Payroll lead",
+      "task": "Verify the first qualifying assignment was routed and paid under the applicable rule.",
+      "when": "After the first qualifying pay cycle.",
+      "evidence": "Aggregate or de-identified payroll check.",
+      "review": "substitute-rules",
+      "policy": "Substitute assignments and pay",
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "employee-leave-confirm-benefits",
+      "department": "Human Resources",
+      "owner": "Director of Human Resources",
+      "task": "Match the annual Board decision to eligible employee groups, agreements and treatment of accrued balances.",
+      "when": "After the applicable annual decision and before changing leave rules.",
+      "evidence": "Decision citation and employee-group comparison.",
+      "review": "employee-leave",
+      "policy": "Vacation and holidays",
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "employee-leave-update-leave",
+      "department": "Business Office",
+      "owner": "Payroll lead",
+      "task": "Coordinate supervisor and payroll briefings and update leave forms and balance instructions.",
+      "when": "Before the first affected leave or pay cycle.",
+      "evidence": "Dated instructions and record of roles briefed.",
+      "review": "employee-leave",
+      "policy": "Vacation and holidays",
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "employee-leave-sample-balances",
+      "department": "Business Office",
+      "owner": "Payroll lead",
+      "task": "Check sample leave requests and balances against the approved rules.",
+      "when": "After the first affected pay cycle.",
+      "evidence": "Aggregate check and any documented corrections.",
+      "review": "employee-leave",
+      "policy": "Vacation and holidays",
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "closed-session-check-templates",
+      "department": "Board office",
+      "owner": "Board secretary",
+      "task": "Match the agenda, motion, minutes and recording templates to the applicable adopted procedures.",
+      "when": "Before posting the first affected agenda.",
+      "evidence": "Dated templates and the relevant adopted policy.",
+      "review": "closed-session",
+      "policy": "Closed and exempt sessions",
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "closed-session-brief-board",
+      "department": "Board office",
+      "owner": "Board secretary",
+      "task": "Brief the Board president and check the first applicable public meeting record.",
+      "when": "Brief before first use and check after the meeting.",
+      "evidence": "Dated briefing and link to the public record of the required steps.",
+      "review": "closed-session",
+      "policy": "Closed and exempt sessions",
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
     }
   ]
 }

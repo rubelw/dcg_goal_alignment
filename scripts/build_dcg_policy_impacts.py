@@ -17,7 +17,10 @@ OUTCOME_LABELS = {
     "first_reading": "First reading approved. Final adoption unverified.",
     "waiver_and_adoption": "Second reading waived and policy adopted.",
     "final_adoption": "Final adoption approved.",
+    "deferred": "Board deferred action.",
+    "rejected": "Board declined adoption.",
 }
+ADOPTION_OUTCOMES = {"waiver_and_adoption", "final_adoption"}
 
 
 def set_decision_labels(review):
@@ -28,7 +31,7 @@ def set_decision_labels(review):
         raise ValueError(f"Board decision and a recognized outcome are required together: {review['id']}")
     if decision and not (ROOT / decision).is_file():
         raise ValueError(f"Missing Board decision citation: {decision}")
-    adopted = outcome in {"waiver_and_adoption", "final_adoption"}
+    adopted = outcome in ADOPTION_OUTCOMES
     if effective and not adopted:
         raise ValueError(f"Effective date needs a verified adoption decision: {review['id']}")
     review["outcome_label"] = OUTCOME_LABELS.get(outcome, "Board action unverified.")
@@ -38,6 +41,40 @@ def set_decision_labels(review):
         )
     elif not outcome:
         review["effective_date_label"] = "Effective date unverified"
+
+
+def rollout_tasks(reviews):
+    tasks = []
+    ids = set()
+    for review in reviews:
+        outcome = review.get("outcome")
+        status = "Proposed · adoption unverified"
+        if outcome == "deferred":
+            status = "On hold · Board deferred action"
+        elif outcome == "rejected":
+            status = "Closed · Board declined adoption"
+        elif review["stale"]:
+            status = "Needs review · draft changed or missing"
+        elif outcome == "first_reading":
+            status = "Proposed · first reading only"
+        elif outcome in ADOPTION_OUTCOMES:
+            status = "Active · adoption verified"
+
+        for task in review.get("tasks", []):
+            task_id = f"{review['id']}-{task['id']}"
+            if task_id in ids or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", task_id):
+                raise ValueError(f"Invalid or duplicate rollout task ID: {task_id}")
+            ids.add(task_id)
+            for field in ("department", "owner", "task", "when", "evidence"):
+                if not task.get(field, "").strip():
+                    raise ValueError(f"Rollout task needs {field}: {task_id}")
+            completion = task.get("completion")
+            if completion and not (ROOT / completion).is_file():
+                raise ValueError(f"Missing rollout completion evidence: {task_id}")
+            tasks.append(dict(task, id=task_id, review=review["id"], policy=review["title"],
+                              status="Complete · public evidence linked" if completion and status.startswith("Active") else status,
+                              decision=review.get("decision"), effective_date_label=review.get("effective_date_label")))
+    return tasks
 
 
 def agenda_items(path):
@@ -94,7 +131,7 @@ def build():
             drafts[key]["review_stale"] = review["reviewed_drafts"].get(key) != drafts[key]["sha256"] or not drafts[key]["sha256"]
         review["stale"] = any(drafts[key]["review_stale"] for key in review["drafts"])
         set_decision_labels(review)
-    return dict(reviews=reviews, drafts=list(drafts.values()))
+    return dict(reviews=reviews, drafts=list(drafts.values()), tasks=rollout_tasks(reviews))
 
 
 def main():
