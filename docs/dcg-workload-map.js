@@ -16,7 +16,7 @@
     field.type = "number";
     field.min = "0";
     field.step = "any";
-    field.value = value ?? "";
+    field.defaultValue = value ?? "";
     label.append(field);
     return {label, field};
   }
@@ -180,6 +180,16 @@
   }
 
   map.addEventListener("input", update);
+  map.querySelector("#map-reset").addEventListener("click", () => {
+    specific.checked = specific.defaultChecked;
+    general.checked = general.defaultChecked;
+    for (const row of rows) {
+      for (const {field} of [row.capacity, row.position, row.employee]) {
+        field.value = field.defaultValue;
+      }
+    }
+    update();
+  });
   update();
   map.hidden = false;
   document.querySelector("#workload-map-preview").hidden = true;

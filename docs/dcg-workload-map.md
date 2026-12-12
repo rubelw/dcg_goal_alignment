@@ -50,6 +50,7 @@ permalink: /dcg-case-study/workflows/workload-map/
   </fieldset>
   <p>The vertical line represents <strong>100% of available hours</strong>. Red marks work over the line. Blue marks possible spare hours. If a group has no estimate, the map leaves the result open unless the known hours already exceed capacity.</p>
   <p>Open <strong>Edit hours</strong> to see each role’s assumptions and replace the sample numbers. An empty track means there is no number for the selected duties.</p>
+  <button type="button" id="map-reset">Reset to sample hours</button>
   <p id="map-summary" role="status"></p>
   <div class="dcg-load-scale" aria-hidden="true"><span>0%</span><span>100% · Available hours</span><span>200%</span></div>
   <ul id="map-roles" role="list" aria-label="Annual workload chart by role"></ul>
@@ -64,4 +65,5 @@ For roles with only proposed rollout or gap work, the chart shows a one-time pla
 <script id="workload-map-examples" type="application/json">{{ site.data.dcg_workload_examples | jsonify }}</script>
 <script id="workload-map-model" type="application/json">{{ site.data.dcg_workload_model | jsonify }}</script>
 <script id="workload-map-register" type="application/json">{"roles":{{ site.data.dcg_policy_impacts.roles | jsonify }},"duties":{{ site.data.dcg_policy_impacts.duties | jsonify }},"tasks":{{ site.data.dcg_policy_impacts.tasks | jsonify }},"gaps":{{ site.data.dcg_policy_impacts.gap_tasks | jsonify }}}</script>
-<script src="{{ '/dcg-workload-map.js' | relative_url }}" defer></script>
+{% assign workload_revision = site.github.build_revision | default: 'role-defaults-v2' %}
+<script src="{{ '/dcg-workload-map.js' | relative_url }}?v={{ workload_revision }}" defer></script>
