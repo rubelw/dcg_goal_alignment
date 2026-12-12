@@ -244,16 +244,24 @@
     "Building principal": ["principal.pdf#page=1", "The job description lists a 12-month work year and work shares. It does not state weekly hours or time left after regular assignments."],
     "High school principal": ["principal.pdf#page=1", "The general Principal description gives a 12-month work year. Confirm the high school assignment and schedule."],
     "Teacher": ["teacher.pdf#page=1", "The description gives a 10-month work year and daily duties. Use the contract and building schedule to check available time."],
-    "Bus driver": ["bus-driver.pdf#page=1", "The description gives a nine-month work year and shares for driving and inspections. Use the assigned route schedule for hours."],
+    "Bus driver": ["bus-driver.pdf#page=1", "The job description gives a nine-month work year. The employee handbook leaves actual hours to the assigned route. Compare the selected week with the route assignment and account for extra trips separately."],
     "Activities director": ["director-of-activities.pdf#page=1", "The description gives a 12-month work year. Confirm event coverage and any time off against this week’s schedule."],
     "Transportation director": ["director-of-transportation.pdf#page=1", "The description gives a 12-month work year and shares across duties. Use the role’s actual weekly schedule."],
     "Director of Student Services": ["director-of-student-services.pdf#page=1", "The description gives program responsibilities and some frequencies. A posted duration or available weekly budget is still needed."],
   };
 
-  // A regular-week scenario from the Teacher agreement and handbook.
-  // Calendar exceptions and individual schedules are still unverified.
+  // These are regular-week planning scenarios. Actual assignments and exceptions need confirmation.
   const scheduleScenarios = new Map([
-    ["Teacher", {available: 38, scheduled: 38}],
+    ["Teacher", {
+      available: 38, scheduled: 38,
+      basis: "Five regular days × (8 hours less 24 minutes of duty-free lunch).",
+    }],
+    ["Bus driver", {
+      available: 17.5, scheduled: 17.5,
+      basis: "The posting gives 3–4 hours a day for a regular route. Five assigned days would be 15–20 hours. This example uses the midpoint and excludes trips, training and other assignments.",
+      source: "https://www.applitrack.com/dcg/OnlineApp/JobPostings/view.asp?AppliTrackJobId=2517&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1&all=1%3D&category=Technology%3D",
+      sourceLabel: "DCG regular-route posting #2517",
+    }],
   ]);
 
   function renderScheduleStatus(role, hours) {
@@ -262,8 +270,14 @@
     const pending = ["available", "scheduled"].filter(name => hours[name] == null
       && !hours[`${name}Edited`]);
     status.textContent = scenario && pending.length
-      ? `Prefilled for planning only: ${pending.map(name => `${scenario[name]} ${name === "available" ? "available" : "scheduled"} hours`).join(" and ")}. Five regular days × (8 hours less 24 minutes of duty-free lunch). Replace or confirm each value for the selected week before it counts.`
+      ? `Prefilled for planning only: ${pending.map(name => `${scenario[name]} ${name === "available" ? "available" : "scheduled"} hours`).join(" and ")}. ${scenario.basis} Replace or confirm each value for the selected week before it counts.`
       : "The capacity chart uses only hours entered or confirmed for this role and week.";
+    if (scenario?.source && pending.length) {
+      const link = document.createElement("a");
+      link.href = scenario.source;
+      link.textContent = scenario.sourceLabel;
+      status.append(" ", link);
+    }
     for (const [name, input] of [["available", availableInput], ["scheduled", scheduledInput]]) {
       const button = get(`recurring-confirm-${name}`);
       button.hidden = !scenario || !pending.includes(name);

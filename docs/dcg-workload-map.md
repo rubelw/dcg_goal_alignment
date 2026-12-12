@@ -62,6 +62,7 @@ The starting values allow 30 minutes per assigned rollout or gap task to review 
     <h3 id="recurring-role-heading">Role details</h3>
     <label for="recurring-role">Role</label> <select id="recurring-role"></select>
     <p id="recurring-schedule-evidence"></p>
+    <p><a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/job-descriptions/2026-12-12/weekly-schedule-review.md">See the role schedule evidence</a>.</p>
     <div class="dcg-load-inputs">
       <label>Available hours this week <input id="recurring-available" type="number" min="0" step="any"></label>
       <label>Work already in the schedule, in hours <input id="recurring-scheduled" type="number" min="0" step="any"></label>
@@ -119,7 +120,7 @@ The starting values allow 30 minutes per assigned rollout or gap task to review 
 <script id="workload-map-examples" type="application/json">{{ site.data.dcg_workload_examples | jsonify }}</script>
 <script id="workload-map-model" type="application/json">{{ site.data.dcg_workload_model | jsonify }}</script>
 <script id="workload-map-register" type="application/json">{"roles":{{ site.data.dcg_policy_impacts.roles | jsonify }},"duties":{{ site.data.dcg_policy_impacts.duties | jsonify }},"tasks":{{ site.data.dcg_policy_impacts.tasks | jsonify }},"gaps":{{ site.data.dcg_policy_impacts.gap_tasks | jsonify }}}</script>
-{% assign workload_revision = site.github.build_revision | default: 'recurring-schedule-v15' %}
+{% assign workload_revision = site.github.build_revision | default: 'recurring-schedule-v16' %}
 <script src="{{ '/dcg-workload-map.js' | relative_url }}?v={{ workload_revision }}" defer></script>
 
 <script id="workload-recurring-data" type="application/json">{{ site.data.dcg_recurring_duties | jsonify }}</script>
