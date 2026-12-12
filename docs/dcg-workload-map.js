@@ -113,6 +113,7 @@
   }
 
   map.addEventListener("input", update);
-  map.hidden = false;
   update();
+  map.hidden = false;
+  document.querySelector("#workload-map-preview").hidden = true;
 })();
