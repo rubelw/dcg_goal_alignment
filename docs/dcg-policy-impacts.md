@@ -12,6 +12,8 @@ permalink: /dcg-case-study/workflows/policy-impacts/
 
 [Go to the packet inventory](#packet-inventory)
 
+[Browse rollout tasks by department]({{ '/dcg-case-study/workflows/policy-impacts/tasks/' | relative_url }})
+
 Training dates are candidates from the district calendar. Staff availability and professional development minutes remain unverified. [Calendar sources and feasibility check]({{ source_base }}dcg-current/2026-12-12-policy-rollout-calendar.md)
 
 ## Changes to review before use
@@ -28,6 +30,15 @@ Training dates are candidates from the district calendar. Staff availability and
   </ul>
   <p><strong>Before use.</strong> {{ review.before_use | escape }}</p>
   <h4>Proposed rollout</h4>
+  {% assign tasks = impact.tasks | where: 'review', review.id %}
+  {% if tasks.size > 0 %}
+  <p>Proposed owners and tasks</p>
+  <ul>
+    {% for task in tasks %}
+    <li><a href="{{ '/dcg-case-study/workflows/policy-impacts/tasks/' | relative_url }}#{{ task.id | escape }}">{{ task.owner | escape }} · {{ task.task | escape }}</a></li>
+    {% endfor %}
+  </ul>
+  {% endif %}
   <dl>
     <dt>Training</dt><dd>{{ review.training | escape }}</dd>
     <dt>Candidate calendar window</dt><dd>{{ review.calendar_window | escape }}</dd>
