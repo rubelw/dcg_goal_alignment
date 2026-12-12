@@ -54,6 +54,7 @@ last_modified: 2026-12-10
   <p>This case study is part of the K–12 School Board Goal-Setting Playbook, an independent project with no affiliation with Dallas Center–Grimes Community School District. Find the source files and templates in the <a href="https://github.com/rubelw/dcg_goal_alignment">DCG Goal Alignment GitHub repository</a>.</p>
   <p>See what the Dallas Center–Grimes Board approved, what staff reported, and what still needs evidence.</p>
   <p><a href="{{ '/dcg-case-study/' | relative_url }}">Read the DCG case study and dated AI analysis</a>. See suggested improvements and which district actions the records verify.</p>
+  <p><a href="{{ '/dcg-case-study/workflows/policy-impacts/tasks/' | relative_url }}">Task register and annual workload check</a> · <a href="{{ '/dcg-case-study/workflows/workload-map/' | relative_url }}">Annual workload map</a></p>
   <p><a href="{{ '/dcg-map/' | relative_url }}">Explore the DCG goal-alignment map</a>. Follow decisions, evidence, and who reports next.</p>
   <p><a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/README.md">Current goals and progress</a> · <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/public-evidence.md">Packets and minutes</a> · <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md">Open follow-ups</a></p>
 </section>
