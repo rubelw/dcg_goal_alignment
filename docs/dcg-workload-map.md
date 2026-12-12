@@ -48,7 +48,7 @@ The starting values allow 30 minutes per assigned rollout or gap task to review 
 
 <section id="recurring-workload" aria-labelledby="recurring-workload-heading">
   <h2 id="recurring-workload-heading">Recurring duties and selected-week capacity</h2>
-  <p>Choose a week to see all 75 roles. Select a role below to check its duties and sources. The register starts with mapped policy and handbook steps. Reviewed entries add timing and job-description evidence where available. A missing rule or duration stays open.</p>
+  <p>Choose a week to see all 75 roles. Open <a href="#recurring-role-heading">Role details</a> to load a planning example for one role and check its duties and sources. Each value counts in the chart only after you confirm it for that week.</p>
   <p>Enter scheduled work once. Add only duties outside that work block. For shared work, enter the hours for this role’s part. Changes are planning inputs and stay on this page until it reloads.</p>
   <p><a href="{{ '/dcg-case-study/workflows/policy-impacts/tasks/' | relative_url }}">Open the task register</a> · <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/job-descriptions/2026-12-12/duties-crosswalk.md">Check the job-description crosswalk</a></p>
   <noscript><p>Enable JavaScript to use the recurring-duty chart.</p></noscript>
@@ -59,10 +59,11 @@ The starting values allow 30 minutes per assigned rollout or gap task to review 
     <p>Bars share a scale in hours. Blue shows scheduled work, purple shows timed duties outside it, and the dark line marks entered available hours. Gray shows either mapped-work reference hours or estimated extra hours awaiting confirmation. Gray hours stay out of the capacity calculation.</p>
     <div id="recurring-axis" class="weekly-sample-axis" aria-hidden="true"></div>
     <ul id="recurring-chart" role="list" aria-label="Selected-week hours by role"></ul>
-    <h3 id="recurring-role-heading">Role details</h3>
+    <h3 id="recurring-role-heading" tabindex="-1">Role details</h3>
     <label for="recurring-role">Role</label> <select id="recurring-role"></select>
     <p id="recurring-schedule-evidence"></p>
     <p><a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/job-descriptions/2026-12-12/weekly-schedule-review.md">See the role schedule evidence</a>.</p>
+    <button type="button" id="recurring-load-schedule-example" hidden aria-controls="recurring-available recurring-scheduled">Load planning example</button>
     <div class="dcg-load-inputs">
       <label>Available hours this week <input id="recurring-available" type="number" min="0" step="any"></label>
       <label>Work already in the schedule, in hours <input id="recurring-scheduled" type="number" min="0" step="any"></label>
@@ -125,4 +126,4 @@ The starting values allow 30 minutes per assigned rollout or gap task to review 
 
 <script id="workload-recurring-data" type="application/json">{{ site.data.dcg_recurring_duties | jsonify }}</script>
 <script id="workload-workflow-base" type="application/json">{{ '/dcg-case-study/workflows/' | relative_url | jsonify }}</script>
-<script src="{{ '/dcg-recurring-workload.js' | relative_url }}?v={{ workload_revision }}" defer></script>
+<script src="{{ '/dcg-recurring-workload.js' | relative_url }}?v={{ workload_revision }}-school-week-examples-8" defer></script>
