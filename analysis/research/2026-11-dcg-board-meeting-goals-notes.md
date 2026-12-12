@@ -1,13 +1,17 @@
 # November 2026 DCG Board Meeting: Goals and Evaluation Discussion
 
 **Prepared:** November 24, 2026  
-**Meeting date:** November 23, 2026 (date supplied by the user; exact date is not stated in transcript files)  
-**Evidence:** User-provided transcript exports, with timestamps; no YouTube URL or speaker labels provided  
+**Meeting date:** November 23, 2026, verified against the minutes.
+
+**Evidence:** Saved timestamped captions and later [verification against the meeting record](../../docs/board-portal/2026-11-23.html). The captions carry no reliable speaker labels.
+
 **Status:** Transcript-based research note, not official minutes
+
+**December 11 evidence update.** The minutes confirm unanimous approval of the three superintendent goals under item 13(l). The [district goal history](../../dcg-current/district-goals.md) documents the Board’s July 2025 Roadmap adoption and four May 2029 improvement targets. This note describes what was discussed at the November meeting. [Goal vote and minutes](../../docs/board-portal/2026-11-23.html#superintendent-goal-vote).
 
 ## Executive summary
 
-The transcript records two related discussions: an HR presentation about building a superintendent evaluation and goal-setting framework, and the Board’s consideration of the updated 2026–2027 superintendent goals. The transcript indicates the Board approved the goal set by motion, while leaving open the possibility of modifying it after planned December work on the evaluation framework. The discussion shows a need to clarify how district strategic priorities, superintendent professional goals, evaluation standards, and evidence of progress fit together.
+The transcript records two related discussions: an HR presentation about building a superintendent evaluation and goal-setting framework, and the Board’s consideration of the updated 2026–2027 superintendent goals. The transcript indicates the Board approved the goal set by motion, while leaving open the possibility of modifying it after planned December work on the evaluation framework. In the reviewed discussion, participants raised questions about how district priorities, superintendent goals, evaluation standards and evidence would fit together. This is a case-study reading of that meeting.
 
 The transcript does **not** contain a substantive discussion or adoption of broad 25-year DCG Board goals. A separate mention of “the last 25 years” concerns transportation history, not long-range Board goal-setting.
 
@@ -28,7 +32,7 @@ At approximately **01:02:00–01:23:42**, the Board considered the updated 2026�
 - The superintendent described the goals as professional growth and improvement goals, rather than a checklist of every strategic-plan task. He asked for more specific feedback and said the evaluation process should support meaningful professional growth. He also observed that feedback for the next school year’s goals may be more useful during the spring/summer goal-setting period.
 - Participants discussed connecting IASB standards and the Strong framework, including the district strategic plan’s stated timeline for extending evaluation frameworks to administrators. The transcript contains some uncertainty about the precise year and which employee groups are covered; confirm that detail against the adopted roadmap and official minutes.
 
-At the close of the discussion, the chair summarized that the Board could proceed with the goals as written and revisit or modify them after the December framework session. The transcript then records that the motion carried at approximately **01:23:42**. Confirm the exact motion, vote, and approved goal document in the official minutes and meeting packet before treating this as the formal record.
+At the close of the discussion, the chair summarized that the Board could proceed with the goals as written and revisit or modify them after the December framework session. The transcript then records that the motion carried at approximately **01:23:42**. Use the [recorded motion and approved goal attachment](../../docs/board-portal/2026-11-23.html#superintendent-goal-vote) for the formal decision. The December work session was discussed. Its date remains unverified in the records reviewed December 11.
 
 ## Governance and alignment implications
 

@@ -21,6 +21,8 @@ Use the [Simbli sync skill](../.agents/skills/dcg-simbli-sync/SKILL.md#check-tra
 - [ ] Link the official record and the saved copy with its item or page. Record the motion and vote separately from any later Board approval of the minutes. If the minutes do not give a tally or name a mover, leave that detail unverified.
 - [ ] Check the [source catalog](public-evidence.md#source-catalog), [goal register](README.md#public-goal-register), monthly log, and any active workshop material that used the earlier evidence. Add a dated note where an old check needs new evidence.
 - [ ] Link any existing follow-up by ID. Verify its owner, proposed or confirmed date, and status against [Open follow-ups](open-follow-ups.md). Keep open requests open when the new record does not answer them. If it does answer a request, identify the row, exact evidence, and proposed update in the dated review.
+Use the [public claim check](../analysis/guides/board-github-publishing.md#check-claims-before-sharing) on the review and any post, chart, or graphic made from it.
+
 - [ ] Run the playbook checks. Open the new links and compare the summary with the motion. The automated link check verifies destinations. The reader verifies what the record says.
 
 ## Check policy first readings

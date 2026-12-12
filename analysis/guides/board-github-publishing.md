@@ -56,6 +56,16 @@ If a district adopts this model, host its copy in a district-controlled GitHub o
 
 [Try the public goal register](public-goal-register-pilot.md). It includes a source catalog and a backup and restore plan. Use the district’s approved retention schedule and holds for live work.
 
+## Check claims before sharing
+
+Use this check for public pages, tracker summaries, charts, graphics, and social posts.
+
+1. **Check for newer facts.** Compare the draft with the latest dated source and link any older finding to the record that updates it. Keep the earlier check date visible.
+2. **Say what we know.** Keep the source, scope, date and limits beside the claim. Say “not found in the public records reviewed through [date]” when a search comes up empty. Distinguish a gap in the records from a finding about district practice.
+3. **Check names and quotes.** Use the recording or a named passage in the official record to verify the exact remark. If the source cannot confirm the speaker, leave the name out or label the speaker unverified. Voice-match scores and captions alone are insufficient to verify a name. Check the words against the recording before quoting.
+4. **Name the source of authority.** Label verified law or rule, adopted district policy, professional guidance, and case-study recommendations. Check the current primary source before stating a legal requirement. Leave uncertain legal conclusions out of public copy or seek qualified review before sharing them.
+5. **Keep proposed roles and dates visible.** When summarizing follow-ups, say they are independent proposals next to the role or date. Use the official record for Board actions and staff assignments. Carry the same wording and qualifications into short posts and images. Use public or group-level evidence and keep private information out.
+
 ## Publishing and restore checklist
 
 Use this checklist for one agenda item at a time. The publisher prepares the public update. A backup publisher checks the final wording and tests recovery.

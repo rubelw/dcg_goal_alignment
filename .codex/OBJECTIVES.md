@@ -25,6 +25,12 @@ Make public decisions easy to follow. A reader should be able to see what was pr
 | Make the public playbook accessible | Reach the same decisions, evidence, and next steps by keyboard, screen reader, and phone. Aim for WCAG 2.1 Level AA and record the results and gaps in [Accessibility](../ACCESSIBILITY.md). |
 | Maintain a public, reusable guide | Keep the README, wiki, forms, and prompts linked to one maintained record. Verify links and the public copy. Label fictional, proposed, public, and unverified records clearly. |
 
+## Long-term objective · Publish claims readers can verify
+
+Keep the public case study accurate as new records arrive. Readers should be able to tell what the Board did, what the case study found in the records reviewed, and what it proposes. Use the [public claim check](../analysis/guides/board-github-publishing.md#check-claims-before-sharing) before sharing a page, tracker summary, chart, graphic, or social post.
+
+Check that each consequential claim has a dated source and a clear limit. Verify names against the recording or official record, identify which rules apply, and show proposed roles and dates beside the claim. Link older conclusions to newer evidence. When the evidence cannot support the wording, revise it before publication.
+
 ## What to verify next
 
 | Objective | What counts as done | Evidence now and next check |
