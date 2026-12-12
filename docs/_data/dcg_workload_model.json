@@ -1,27 +1,4 @@
 {
-  "categories": {
-    "Attendance and enrollment": [8, 0.5],
-    "Board governance": [6, 0.75],
-    "Community partnerships": [3, 1],
-    "District finance": [12, 1],
-    "District leadership": [4, 1.5],
-    "Emergency planning": [2, 2],
-    "Employee health and safety": [2, 1],
-    "Employees and volunteers": [3, 0.75],
-    "Facilities and operations": [4, 1],
-    "Instruction and curriculum": [4, 1],
-    "Purchasing and payments": [12, 0.5],
-    "School nutrition": [4, 0.75],
-    "Staff learning and evaluation": [3, 1],
-    "Staffing and personnel": [4, 1],
-    "Student activities": [6, 0.75],
-    "Student health": [6, 0.5],
-    "Student records and privacy": [4, 0.5],
-    "Student safety and discipline": [4, 1],
-    "Student support and access": [4, 1],
-    "Technology and privacy": [4, 1],
-    "Transportation": [6, 0.75]
-  },
   "general_duty_roles": [
     "Activities director",
     "Activities office",
@@ -76,5 +53,35 @@
     "Truancy officer",
     "Volunteer coordinator"
   ],
-  "proposed_share": 0.25
+  "teacher_timing": {
+    "Regular work or within scheduled time": [
+      "emergency-plans",
+      "digital-instruction",
+      "attendance-records",
+      "student-device-use",
+      "student-progress",
+      "staff-assignment",
+      "curriculum-cycle",
+      "online-learning-platforms",
+      "iep-implementation-and-graduation",
+      "sensitive-classroom-topics",
+      "copyright-permission",
+      "review-instructional-materials",
+      "classroom-ai-use",
+      "school-observance",
+      "religious-expression-guidance"
+    ],
+    "Event-triggered or assignment-specific": [
+      "student-threat-response",
+      "student-expression",
+      "classroom-removal",
+      "student-performances",
+      "assessment-security",
+      "student-gifts-and-trips",
+      "restraint-follow-up",
+      "instructional-field-trip",
+      "classroom-animal",
+      "classroom-guest-speaker"
+    ]
+  }
 }
