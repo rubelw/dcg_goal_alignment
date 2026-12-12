@@ -422,6 +422,7 @@ nav { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; }
 
 .recurring-track span:first-child { background: #165b8d; }
 .recurring-track span:nth-child(2) { background: #735296; }
+.recurring-track .recurring-reference { background: #65758a; }
 .recurring-track i {
   position: absolute;
   height: 100%;
