@@ -138,6 +138,8 @@
     return {role, item, result, bar, capacity, position, employee, hasGeneralDuties, modeled, detailedHours, exampleCapacity};
   });
 
+  const editedBudgets = new Set();
+
   function update() {
     let over = 0;
     let spare = 0;
@@ -151,18 +153,24 @@
         groups.push(read(row.employee));
       }
       const sampleCapacity = usesPosition && !usesGeneral ? row.exampleCapacity : null;
-      row.capacity.field.placeholder = sampleCapacity ?? "";
-      const capacity = row.capacity.field.value === "" ? sampleCapacity : read(row.capacity);
       const known = groups.filter(hours => hours !== null);
       const hours = known.reduce((sum, value) => sum + value, 0);
       const partialModel = usesPosition && row.modeled.partial && row.detailedHours === null;
       const complete = groups.length > 0 && known.length === groups.length && !partialModel;
+      const suggestedBudget = complete ? Math.ceil(hours) : null;
+      const automatic = !editedBudgets.has(row.capacity.field);
+      if (automatic) row.capacity.field.value = sampleCapacity ?? suggestedBudget ?? "";
+      const budget = read(row.capacity);
+      const suggestedOnly = automatic && sampleCapacity === null && budget !== null;
+      const capacity = suggestedOnly ? null : budget;
       const measured = capacity !== null && known.length > 0;
       const above = measured && hours > capacity;
       const below = measured && complete && hours < capacity;
       const state = above ? "over" : below ? "spare" : measured && complete ? "at" : "open";
       row.item.dataset.state = state;
-      const percent = !measured ? 0 : capacity === 0 ? (hours > 0 ? 200 : 0) : hours / capacity * 100;
+      const chartBudget = suggestedOnly ? budget : capacity;
+      const percent = chartBudget === null || !known.length ? 0
+        : chartBudget === 0 ? (hours > 0 ? 200 : 0) : hours / chartBudget * 100;
       row.bar.setAttribute("width", Math.min(percent, 200));
       row.bar.setAttribute("fill", above ? "#a52b22" : below ? "#165b8d" : "#4d6075");
       let label = "Estimate needed";
@@ -173,7 +181,8 @@
       else if (!complete) label = "More estimates needed";
       if (known.length && capacity === null) label = `${numbers.format(hours)} estimated hours · Available time unverified`;
       if (measured) label += ` · ${numbers.format(hours)} of ${numbers.format(capacity)} annual hours`;
-      if (measured && row.capacity.field.value === "") label += " · Sample time budget";
+      if (measured && automatic) label += " · Sample time budget";
+      if (suggestedOnly) label += ` · ${numbers.format(budget)} hours suggested for planning`;
       if (known.length && !complete) label += " · Partial estimate";
       if (usesPosition && row.modeled.kind === "proposed") label += " · Includes proposed work";
       row.result.textContent = label;
@@ -186,12 +195,14 @@
 
   map.addEventListener("input", event => {
     if (event.target === specific || event.target === general) {
-      // A capacity entered for one duty selection does not carry over to another.
-      for (const row of rows) row.capacity.field.value = "";
+      editedBudgets.clear();
+    } else if (rows.some(row => row.capacity.field === event.target)) {
+      editedBudgets.add(event.target);
     }
     update();
   });
   map.querySelector("#map-reset").addEventListener("click", () => {
+    editedBudgets.clear();
     specific.checked = specific.defaultChecked;
     general.checked = general.defaultChecked;
     for (const row of rows) {
