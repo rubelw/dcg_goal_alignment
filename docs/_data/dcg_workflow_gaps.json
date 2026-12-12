@@ -8,16 +8,16 @@
       "status": "Verify adoption",
       "title": "Confirm which Section 504 notice and forms families should use",
       "evidence": "December items 11(e) and 11(k) include a proposed notice and handbook. The proposed handbook leaves its approval date blank.",
-      "next": "Match any vote to the version and effective date. Compare the notice, hearing and complaint steps, and family forms before adding the workflow.",
-      "workflow": ""
+      "next": "The workflow now shows rights in the April 2026 notice. Match any December vote to the exact version and effective date, then check current forms and complaint routing before updating it.",
+      "workflow": "section-504-rights"
     },
     {
       "priority": 1,
       "id": "equity-intake-contact",
       "status": "Resolve source conflict",
       "title": "Confirm the equal opportunity grievance contact",
-      "evidence": "The saved Regulation 102-R(1) directs formal grievances to the Associate Superintendent. The final 2026–27 student handbook names the Director of Human Resources in its nondiscrimination notice. December item 11(e) proposes changes to the listed contact.",
-      "next": "Check the exact version adopted and confirm which contact applies to each complaint route before publishing a single intake instruction.",
+      "evidence": "Saved Regulation 102-R(1) and the annual and continuous nondiscrimination notices name the Associate Superintendent. Saved Policy 102 names the affirmative action coordinator for student inquiries, and the final 2026–27 student handbook lists the Director of Human Resources in its notice. Policy 106 gives a separate Title IX route. December item 11(e) proposes contact changes.",
+      "next": "Confirm the contact for general student inquiries, the formal grievance, the Section 504 notice, and Title IX separately. Match any December changes to the adopted wording and effective date before updating the public instructions.",
       "workflow": "equity-complaint"
     },
     {
@@ -73,6 +73,143 @@
       "evidence": "This pass added procedures from six handbook reviews. Custodial procedures and further steps in the current or proposed handbooks remain unmapped.",
       "next": "Confirm operative editions, start with safety and access procedures, and cite the governing policy and handbook page for each new workflow. Keep archive-only copies out of the site.",
       "workflow": ""
+    },
+    {
+      "priority": 1,
+      "id": "student-fee-waiver-appeal",
+      "status": "Confirm published appeal instructions",
+      "title": "Find the appeal route for a denied school fee waiver",
+      "evidence": "Saved Regulation 503.03-R(1) has a placeholder for appeals. Regulation 704.06-R(1) names the superintendent and lists Supplemental Security Income among its full-waiver criteria.",
+      "next": "Compare the current application and registration notice with both regulations. Confirm that families see the same appeal route and eligibility criteria across the two series.",
+      "workflow": "student-fee-waiver"
+    },
+    {
+      "priority": 1,
+      "id": "student-identity-current-procedure",
+      "status": "Verify governing instructions",
+      "title": "Confirm which student identity instructions apply",
+      "evidence": "Saved Policy 503.07 and two forms describe requests involving student identity. The archived copies document the saved wording.",
+      "next": "Verify the governing requirements and current district instructions before turning these records into a public reporting workflow.",
+      "workflow": ""
+    },
+    {
+      "priority": 2,
+      "id": "school-screening-source-label",
+      "status": "Confirm policy filing",
+      "title": "Check the label for the student screening regulation",
+      "evidence": "The saved file titled Administration of Medication to Students, Regulation 507.02-R(1), opens with student screening procedures.",
+      "next": "Confirm how the district indexes the screening rules and which medication procedures it uses. Cite the screening text under its saved title until the source is clarified.",
+      "workflow": "school-screenings"
+    },
+    {
+      "priority": 1,
+      "id": "child-abuse-reporting-written-instruction",
+      "status": "Reconcile state and district sources",
+      "title": "Check the written-report instruction in the saved child abuse policy",
+      "evidence": "Saved Policy 402.02 directs mandatory reporters to give an oral report and send a written report. Iowa Health and Human Services says a written report is no longer required.",
+      "next": "Use the state reporting route. Check the current district policy and training materials before mapping the saved written-report step.",
+      "workflow": "",
+      "source_url": "https://hhs.iowa.gov/report-abuse-fraud/mandatory-reporters",
+      "source_label": "Iowa Health and Human Services reporting guidance"
+    },
+    {
+      "priority": 2,
+      "id": "bond-compliance-role",
+      "status": "Confirm the assigned role",
+      "title": "Confirm who owns post-issuance bond checks",
+      "evidence": "Saved Regulation 704.02-R(1), reviewed April 27, 2026, names the Board Secretary/Treasurer. Regulation 704.03-R(1), reviewed July 21, 2025, names the Board Treasurer for substantially similar work.",
+      "next": "Check the district’s role assignment and the signed documents for each bond issue. Confirm who keeps the financing record and who verifies the required filings.",
+      "workflow": "bond-compliance-records"
+    },
+    {
+      "priority": 1,
+      "id": "materials-reconsideration-intake",
+      "status": "Confirm the filing route",
+      "title": "Confirm where a family files a materials reconsideration request",
+      "evidence": "Regulation 605.03-R(1) directs the person to file with the building principal, who forwards the objection. The saved Exhibit 605.03-E(2) says to submit the request to the superintendent.",
+      "next": "Confirm the filing contact and what starts the review clock. Check the published form and instructions together.",
+      "workflow": "instructional-material-review"
+    },
+    {
+      "priority": 2,
+      "id": "online-course-credit-approval",
+      "status": "Confirm which rule applies",
+      "title": "Clarify online course approval and credit limits",
+      "evidence": "Policy 602.30 allows approval by the principal or counselor. Regulation 602.29-R(1) specifies principal approval and describes a four-credit limit and petition process, even though it is filed under Dual Enrollment.",
+      "next": "Confirm when each record applies and which staff member approves the course before enrollment.",
+      "workflow": "online-course-credit"
+    },
+    {
+      "priority": 2,
+      "id": "asset-inventory-thresholds",
+      "status": "Clarify record thresholds",
+      "title": "Clarify which assets go on the inventory",
+      "evidence": "Regulation 802.04-R(1) sets a $1,000 minimum for the annual inventory and later gives a standard asset range starting at $250. It also lists a separate $500 nutrition equipment capitalization threshold. Policy 802.04 gives a general $5,000 threshold for fixed assets reported in financial statements.",
+      "next": "Check the district’s written instructions and reconcile the standard list, annual inventory, and financial reporting before publishing one threshold.",
+      "workflow": "district-asset-inventory"
+    },
+    {
+      "priority": 1,
+      "id": "stock-medication-consent-scope",
+      "status": "Confirm policy and form instructions",
+      "title": "Clarify how the stock medication form is used",
+      "evidence": "Policy 804.05 describes stock opioid antagonist for a student or other individual. Exhibit 804.05E1 is a parent authorization and release for a named student.",
+      "next": "Confirm how the district uses the student form within its emergency procedure and which version staff and families should use.",
+      "workflow": "stock-opioid-antagonist-oversight"
+    },
+    {
+      "priority": 1,
+      "id": "student-group-facility-access",
+      "status": "Confirm which rule applies",
+      "title": "Clarify facility access for student-led groups unrelated to the curriculum",
+      "evidence": "Policy 504.02 allows secondary school student-led groups unrelated to the curriculum to request school space. Regulation 905.01-R(1) says student-led groups meeting on district property outside instruction must have a curriculum-related subject.",
+      "next": "Confirm which rule applies to student-led groups and align the published request instructions before using the facility rule to decide eligibility.",
+      "workflow": "community-facility-use"
+    },
+    {
+      "priority": 2,
+      "id": "facility-use-supervision-approval",
+      "status": "Confirm who approves exceptions",
+      "title": "Clarify who approves alternate supervision for a facility rental",
+      "evidence": "Policy 905.01 sends special supervision arrangements to the activities director or designee. Regulation 905.01-R(1) names the superintendent.",
+      "next": "Check the current facility agreement and approval instructions. Confirm who signs off before a group uses an alternate supervision arrangement.",
+      "workflow": "community-facility-use"
+    },
+    {
+      "priority": 2,
+      "id": "policy-effective-date-source-order",
+      "status": "Check the adopted wording and vote",
+      "title": "Check the policy effective date when later minutes arrive",
+      "evidence": "Policy 209.02 gives the later of the passage date and the date stated in the proposal. The impact review requires a verified date before displaying one.",
+      "next": "Once the decision is verified, match the recorded motion to the exact adopted version. Check that version for a later date before using the passage date under Policy 209.02. Record the sources for the date.",
+      "workflow": "board-policy-development"
+    },
+    {
+      "priority": 2,
+      "id": "administrator-contract-extension-wording",
+      "status": "Confirm the contract wording",
+      "title": "Clarify the automatic extension clause before a nonrenewal",
+      "evidence": "Policy 303.03 says a contract extends automatically when it is not being renewed. The saved superintendent appointment exhibit has similar wording, although it covers a different role.",
+      "next": "Check the district’s current wording and applicable signed contract before using this clause to set a notice or decision date.",
+      "workflow": "administrator-recruitment-and-contract"
+    },
+    {
+      "priority": 2,
+      "id": "administrative-regulation-review-handoff",
+      "status": "Confirm how prior review is recorded",
+      "title": "Confirm the Board review step before an administrative rule is used",
+      "evidence": "Policy 209.07 says the Board will review regulations before use. Policy 304.01 calls for keeping the Board informed and describes when it may review and recommend a change.",
+      "next": "Confirm how the superintendent submits a new or revised rule and where the prior Board review is recorded.",
+      "workflow": "administrative-regulation-cycle"
+    },
+    {
+      "priority": 1,
+      "id": "activity-private-ride-check",
+      "status": "Confirm the prior approval step",
+      "title": "Clarify approval for private rides after a school activity",
+      "evidence": "Regulation 711.03-R(1) describes written parent permission and contact with the coach. Policy 904.01 requires advance superintendent approval when employees coordinate private rides. It separately allows parents to arrange travel for their own child.",
+      "next": "Check the activity travel form and coaches’ instructions for when staff coordination requires superintendent approval.",
+      "workflow": "activity-transportation"
     }
   ]
 }
