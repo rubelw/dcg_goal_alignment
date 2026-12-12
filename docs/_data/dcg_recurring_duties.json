@@ -1,0 +1,97 @@
+[
+  {
+    "role": "Teacher",
+    "workflow": "attendance-records",
+    "task": "Record daily attendance and follow up on absences.",
+    "cadence": "workday",
+    "scope": "included",
+    "timing": "On assigned school days. Use the school and teacher calendar for closures and breaks.",
+    "ownership": "Teacher records attendance. Building principal has a separate filing and oversight step.",
+    "duration": "Daily frequency is stated. No minutes per day are given.",
+    "source": "teacher.pdf#page=1"
+  },
+  {
+    "role": "Bus driver",
+    "workflow": "bus-crash-response",
+    "task": "Assess injuries, call 911 and dispatch or the school, and give first aid as needed.",
+    "cadence": "event",
+    "scope": "unknown",
+    "timing": "If a crash occurs. Use the incident record for date and duration.",
+    "ownership": "Driver handles the initial response. Dispatch and the Transportation director have separate notification steps.",
+    "duration": "No standard incident duration is established."
+  },
+  {
+    "role": "Bus driver",
+    "workflow": "bus-weather-and-drills",
+    "task": "Perform and document the pre-trip inspection.",
+    "cadence": "workday",
+    "scope": "included",
+    "timing": "Before driving on assigned route days.",
+    "ownership": "Count the driver's inspection separately from a technician's maintenance work.",
+    "duration": "The job description allocates 5% of the position's time to the pre-trip inspection task. A route assignment is needed to convert the share to hours.",
+    "source": "bus-driver.pdf#page=1"
+  },
+  {
+    "role": "Transportation staff",
+    "workflow": "bus-weather-and-drills",
+    "task": "Teach safe riding and hold emergency drills at least twice each school year. Plan how to help students who need assistance.",
+    "cadence": "event",
+    "scope": "unknown",
+    "timing": "At least twice each school year. Use scheduled drill dates. The minimum does not establish a six-month interval.",
+    "ownership": "Use the assigned staff member's share of preparation and drills.",
+    "duration": "No duration is given for the drill or preparation."
+  },
+  {
+    "role": "Business Office",
+    "workflow": "payroll-and-deductions",
+    "task": "Run monthly payroll using the policy and any applicable collective bargaining terms. Process eligible deduction requests.",
+    "cadence": "monthly",
+    "scope": "unknown",
+    "timing": "Monthly. Use the assigned payroll processing date for the calendar anchor.",
+    "ownership": "The Payroll & Benefits Specialist performs processing. Confirm which shares belong to processing and approval before totaling Business Office work.",
+    "duration": "Frequency is documented. Processing time and the share of each role are unverified.",
+    "source": "payroll-benefits-specialist.pdf#page=1"
+  },
+  {
+    "role": "Activities director",
+    "workflow": "activities-eligibility-appeal",
+    "task": "Check that the activity and conduct are covered by the Good Conduct Rule. Use the notice and appeal steps when the rule applies.",
+    "cadence": "event",
+    "scope": "unknown",
+    "timing": "When a covered conduct or eligibility appeal occurs.",
+    "ownership": "The director checks applicability. The administrator, panel and principal handle separate steps.",
+    "duration": "The handbook procedure gives steps and deadlines. Confirm actual time per case."
+  },
+  {
+    "role": "Activities director",
+    "workflow": "activities-registration",
+    "task": "Review and update the high school activities handbook.",
+    "cadence": "annual",
+    "scope": "unknown",
+    "timing": "Annually. Use the assigned review and approval window.",
+    "ownership": "Activities director prepares the update. Track any separate approval once.",
+    "duration": "The job description states annual frequency. Review hours are not provided.",
+    "source": "director-of-activities.pdf#page=1"
+  },
+  {
+    "role": "Director of Student Services",
+    "task": "Prepare the district English learner plan.",
+    "cadence": "annual",
+    "scope": "unknown",
+    "timing": "Annually. Confirm the due window from the applicable reporting calendar.",
+    "ownership": "Director of Student Services. Confirm how writing and review are shared.",
+    "duration": "The job description establishes frequency and leaves hours open.",
+    "source": "director-of-student-services.pdf#page=1"
+  },
+  {
+    "role": "Director of Student Services",
+    "workflow": "gifted-program-referral",
+    "task": "Prepare the district gifted program plan.",
+    "cadence": "annual",
+    "scope": "unknown",
+    "timing": "Annually. Confirm the assigned review date.",
+    "ownership": "Director of Student Services. Keep plan preparation separate from individual referrals.",
+    "duration": "The job description establishes frequency and leaves hours open.",
+    "source": "director-of-student-services.pdf#page=2"
+  }
+]
