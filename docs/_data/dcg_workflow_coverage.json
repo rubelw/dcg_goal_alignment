@@ -1,0 +1,56 @@
+[
+  {
+    "series": "100",
+    "saved": 19,
+    "linked": 4,
+    "remaining": 15
+  },
+  {
+    "series": "200",
+    "saved": 49,
+    "linked": 2,
+    "remaining": 47
+  },
+  {
+    "series": "300",
+    "saved": 18,
+    "linked": 0,
+    "remaining": 18
+  },
+  {
+    "series": "400",
+    "saved": 71,
+    "linked": 2,
+    "remaining": 69
+  },
+  {
+    "series": "500",
+    "saved": 110,
+    "linked": 10,
+    "remaining": 100
+  },
+  {
+    "series": "600",
+    "saved": 64,
+    "linked": 1,
+    "remaining": 63
+  },
+  {
+    "series": "700",
+    "saved": 71,
+    "linked": 2,
+    "remaining": 69
+  },
+  {
+    "series": "800",
+    "saved": 31,
+    "linked": 1,
+    "remaining": 30
+  },
+  {
+    "series": "900",
+    "saved": 21,
+    "linked": 1,
+    "remaining": 20
+  }
+]

@@ -7,6 +7,8 @@ permalink: /dcg-case-study/workflows/
 
 [Back to the DCG case study]({{ '/dcg-case-study/' | relative_url }})
 
+[Workflow gaps and issues]({{ '/dcg-case-study/workflows/gaps/' | relative_url }})
+
 {% assign workflows = site.data.dcg_workflows %}
 {% assign source_base = 'https://github.com/rubelw/dcg_goal_alignment/blob/main/' %}
 {% assign categories = workflows | map: 'category' | uniq | sort %}
@@ -31,6 +33,7 @@ permalink: /dcg-case-study/workflows/
 <section id="{{ workflow.id }}" data-workflow data-category="{{ workflow.category | escape }}" data-roles="{{ workflow.roles | jsonify | escape }}">
   <h2>{{ workflow.title | escape }}</h2>
   <p>{{ workflow.category | escape }} · Reviewed {{ workflow.reviewed | date: "%B %-d, %Y" }}</p>
+  {% if workflow.edition %}<p>{{ workflow.edition | escape }}</p>{% endif %}
   <ol class="dcg-workflow-steps">
     {% for step in workflow.steps %}
     <li><strong>{{ step.role | escape }}</strong><br>{{ step.text | escape }}</li>
@@ -39,7 +42,7 @@ permalink: /dcg-case-study/workflows/
   <p>Sources</p>
   <ul>
     {% for source in workflow.sources %}
-    <li><a href="{{ source_base }}{{ source.path | uri_escape }}">{{ source.label | escape }}</a></li>
+    <li><a href="{{ source_base }}{{ source.path | uri_escape }}{% if source.anchor %}#{{ source.anchor | escape }}{% endif %}">{{ source.label | escape }}</a></li>
     {% endfor %}
   </ul>
 </section>

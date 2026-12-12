@@ -1,0 +1,78 @@
+{
+  "reviewed": "2026-12-12",
+  "local_handbook_editions_screened": 15,
+  "items": [
+    {
+      "priority": 1,
+      "id": "section-504-forms",
+      "status": "Verify adoption",
+      "title": "Confirm which Section 504 notice and forms families should use",
+      "evidence": "December items 11(e) and 11(k) include a proposed notice and handbook. The proposed handbook leaves its approval date blank.",
+      "next": "Match any vote to the version and effective date. Compare the notice, hearing and complaint steps, and family forms before adding the workflow.",
+      "workflow": ""
+    },
+    {
+      "priority": 1,
+      "id": "equity-intake-contact",
+      "status": "Resolve source conflict",
+      "title": "Confirm the equal opportunity grievance contact",
+      "evidence": "The saved Regulation 102-R(1) directs formal grievances to the Associate Superintendent. The final 2026–27 student handbook names the Director of Human Resources in its nondiscrimination notice. December item 11(e) proposes changes to the listed contact.",
+      "next": "Check the exact version adopted and confirm which contact applies to each complaint route before publishing a single intake instruction.",
+      "workflow": "equity-complaint"
+    },
+    {
+      "priority": 1,
+      "id": "volunteer-revised-edition",
+      "status": "Verify approved copy",
+      "title": "Confirm the two volunteer handbook revisions",
+      "evidence": "July 16 minutes record two revisions before the consent vote. The saved 2026–27 handbook has a blank approval date. Policy 903.02 independently confirms the background check.",
+      "next": "Obtain the final revised edition, identify both changes, and verify the school-office clearance and supervision steps.",
+      "workflow": "volunteer-clearance"
+    },
+    {
+      "priority": 2,
+      "id": "employee-handbook-approval-date",
+      "status": "Resolve source conflict",
+      "title": "Reconcile the employee handbook approval date",
+      "evidence": "The saved cover says July 17, 2026. The public July 16 minutes record consent approval of district handbooks without listing individual attachment versions.",
+      "next": "Confirm the signed final edition and map leave instructions to the applicable policy and employment agreement.",
+      "workflow": "professional-leave"
+    },
+    {
+      "priority": 2,
+      "id": "substitute-approved-version",
+      "status": "Verify approved copy",
+      "title": "Confirm the substitute handbook in use",
+      "evidence": "The saved handbook describes the 12-hour cancellation cutoff. The July 16 consent minutes do not identify the exact version, and the proposed December Policy 410.01 revision needs its own vote check.",
+      "next": "Check the approved attachment, confirm the cutoff with the final edition, and compare any later adopted policy wording.",
+      "workflow": "substitute-assignment"
+    },
+    {
+      "priority": 2,
+      "id": "activities-winter-sports",
+      "status": "Verify adoption",
+      "title": "Check the proposed change to eighth-grade sports participation",
+      "evidence": "December item 10(a) lists a second reading of Policy 504.06. The packet draft changes the rule on playing at both levels during winter sports.",
+      "next": "Verify Board action and the effective wording before changing the activity procedure.",
+      "workflow": "student-activities"
+    },
+    {
+      "priority": 3,
+      "id": "alternative-learning-referral-route",
+      "status": "Find missing evidence",
+      "title": "Find the alternative learning referral route",
+      "evidence": "The approved handbook describes collaborative placement review. The saved copy does not name a standard referral form or response deadline.",
+      "next": "Find the district’s intake instructions and confirm who receives a referral, how families are notified, and whether there is a review timeline.",
+      "workflow": "alternative-learning-placement"
+    },
+    {
+      "priority": 3,
+      "id": "handbook-procedure-coverage",
+      "status": "Build workflows",
+      "title": "Map procedures in the remaining handbook editions",
+      "evidence": "This pass added procedures from six handbook reviews. Custodial procedures and further steps in the current or proposed handbooks remain unmapped.",
+      "next": "Confirm operative editions, start with safety and access procedures, and cite the governing policy and handbook page for each new workflow. Keep archive-only copies out of the site.",
+      "workflow": ""
+    }
+  ]
+}
