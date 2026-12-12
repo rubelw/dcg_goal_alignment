@@ -33,6 +33,7 @@ permalink: /dcg-case-study/workflows/
 
 {% for workflow in workflows %}
 <section id="{{ workflow.id }}" data-workflow data-category="{{ workflow.category | escape }}" data-roles="{{ workflow.roles | jsonify | escape }}">
+  {% for alias in workflow.aliases %}<span id="{{ alias | escape }}"></span>{% endfor %}
   <h2>{{ workflow.title | escape }}</h2>
   <p>{{ workflow.category | escape }} · Reviewed {{ workflow.reviewed | date: "%B %-d, %Y" }}</p>
   {% if workflow.edition %}<p>{{ workflow.edition | escape }}</p>{% endif %}

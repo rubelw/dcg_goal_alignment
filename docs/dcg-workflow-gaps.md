@@ -13,12 +13,12 @@ permalink: /dcg-case-study/workflows/gaps/
 
 ## Coverage of the saved policy manual
 
-This table counts source files linked from a workflow. A policy can contain more than one procedure. A linked file may still need further review.
+This table counts source files linked from a workflow. A policy can contain more than one procedure. A linked file may still need further review. [See every file and its workflow links](#source-by-source-map).
 
-| Policy series | Saved files | Linked from a workflow | Still to map or screen out |
-| --- | ---: | ---: | ---: |
+| Policy series | Saved files | Linked from a workflow | Reviewed without a workflow | Still to review |
+| --- | ---: | ---: | ---: | ---: |
 {% for row in coverage -%}
-| {{ row.series }} | {{ row.saved }} | {{ row.linked }} | {{ row.remaining }} |
+| {{ row.series }} | {{ row.saved }} | {{ row.linked }} | {{ row.screened }} | {{ row.remaining }} |
 {% endfor %}
 
 ## Issues and next checks
@@ -35,4 +35,30 @@ Start with **priority 1** for safety, rights, or access. **Priority 2** covers d
 
 {% if item.workflow != "" %}[Related workflow]({{ '/dcg-case-study/workflows/' | relative_url }}#{{ item.workflow }}){% endif %}
 
+{% if item.source_url %}[{{ item.source_label }}]({{ item.source_url }}){% endif %}
+
+{% endfor %}
+
+## Source-by-source map
+
+Open a series to see its saved files. A workflow link shows which diagram uses that file. **Needs procedure review** means the file still needs screening for steps, forms, or a reason to leave it out.
+
+{% assign workflow_base = '/dcg-case-study/workflows/' | relative_url %}
+{% assign source_base = 'https://github.com/rubelw/dcg_goal_alignment/blob/main/' %}
+{% for row in coverage %}
+<details id="series-{{ row.series }}">
+  <summary>Series {{ row.series }} · {{ row.remaining }} need procedure review</summary>
+  <ul>
+    {% for file in row.files %}
+    <li><a href="{{ source_base }}{{ file.path | uri_escape }}">{{ file.title | escape }}</a>
+      {% if file.screening %} · {{ file.screening | escape }}{% elsif file.workflows.size == 0 %} · Needs procedure review{% else %}
+      {% for id in file.workflows %}
+        {% assign workflow = site.data.dcg_workflows | where: 'id', id | first %}
+        · <a href="{{ workflow_base }}#{{ id }}">{{ workflow.title | escape }}</a>
+      {% endfor %}
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</details>
 {% endfor %}

@@ -2,55 +2,3246 @@
   {
     "series": "100",
     "saved": 19,
-    "linked": 4,
-    "remaining": 15
+    "linked": 17,
+    "screened": 2,
+    "remaining": 0,
+    "files": [
+      {
+        "title": "Policy 100 · Legal Status of the School District",
+        "path": "policies/verified/manual-2026-12-04/100.md",
+        "workflows": [],
+        "screening": "Screened out as a standalone diagram. This policy identifies the district, its elected Board, and its jurisdiction. It does not give a request, decision, or reporting procedure."
+      },
+      {
+        "title": "Policy 101 · Educational Philosophy",
+        "path": "policies/verified/manual-2026-12-04/101.md",
+        "workflows": [],
+        "screening": "Screened out as a standalone diagram. The educational philosophy sets expectations for learning and community involvement. The long-range needs assessment and curriculum workflows show how the district gathers input and reviews progress."
+      },
+      {
+        "title": "Exhibit 102-E(1) · Equal Educational Opportunity - Annual Notice of Nondiscrimination",
+        "path": "policies/verified/manual-2026-12-04/102-e-1.md",
+        "workflows": [
+          "equity-complaint"
+        ]
+      },
+      {
+        "title": "Exhibit 102-E(2) · Equal Educational Opportunity - Continuous Notice of Nondiscrimination",
+        "path": "policies/verified/manual-2026-12-04/102-e-2.md",
+        "workflows": [
+          "equity-complaint"
+        ]
+      },
+      {
+        "title": "Exhibit 102-E(3) · Equal Educational Opportunity - Notice of Section 504 Student and Parental Rights",
+        "path": "policies/verified/manual-2026-12-04/102-e-3.md",
+        "workflows": [
+          "section-504-rights"
+        ]
+      },
+      {
+        "title": "Exhibit 102-E(4) · Equal Educational Opportunity - Discrimination Complaint Form",
+        "path": "policies/verified/manual-2026-12-04/102-e-4.md",
+        "workflows": [
+          "equity-complaint"
+        ]
+      },
+      {
+        "title": "Exhibit 102-E(5) · Equal Educational Opportunity - Witness Disclosure Form",
+        "path": "policies/verified/manual-2026-12-04/102-e-5.md",
+        "workflows": [
+          "equity-complaint"
+        ]
+      },
+      {
+        "title": "Exhibit 102-E(6) · Equal Educational Opportunity - Disposition of Complaint Form",
+        "path": "policies/verified/manual-2026-12-04/102-e-6.md",
+        "workflows": [
+          "equity-complaint"
+        ]
+      },
+      {
+        "title": "Regulation 102-R(1) · Equal Educational Opportunity - Grievance Procedure",
+        "path": "policies/verified/manual-2026-12-04/102-r-1.md",
+        "workflows": [
+          "equity-complaint"
+        ]
+      },
+      {
+        "title": "Policy 102 · Equal Educational Opportunity",
+        "path": "policies/verified/manual-2026-12-04/102.md",
+        "workflows": [
+          "equity-complaint"
+        ]
+      },
+      {
+        "title": "Exhibit 104-E(1) · Anti-Bullying/Harassment - Bully/Harassment Incident Report",
+        "path": "policies/verified/manual-2026-12-04/104-e-1.md",
+        "workflows": [
+          "bullying-report"
+        ]
+      },
+      {
+        "title": "Exhibit 104-E(2) · Anti-Bullying/Harassment - Witness Disclosure Form",
+        "path": "policies/verified/manual-2026-12-04/104-e-2.md",
+        "workflows": [
+          "bullying-report"
+        ]
+      },
+      {
+        "title": "Exhibit 104-E(3) · Anti-Bullying/Harassment - Disposition of Complaint Form",
+        "path": "policies/verified/manual-2026-12-04/104-e-3.md",
+        "workflows": [
+          "bullying-report"
+        ]
+      },
+      {
+        "title": "Regulation 104-R(1) · Anti-Bullying/Harassment - Investigation Procedures",
+        "path": "policies/verified/manual-2026-12-04/104-r-1.md",
+        "workflows": [
+          "bullying-report"
+        ]
+      },
+      {
+        "title": "Policy 104 · Anti-Bullying/Harassment",
+        "path": "policies/verified/manual-2026-12-04/104.md",
+        "workflows": [
+          "bullying-report"
+        ]
+      },
+      {
+        "title": "Policy 105 · Assistance Animals",
+        "path": "policies/verified/manual-2026-12-04/105.md",
+        "workflows": [
+          "district-service-animal-access"
+        ]
+      },
+      {
+        "title": "Regulation 106-R(1) · Discrimination and Harassment Based on Sex - Dallas Center-Grimes Community School District Sexual Harassment Procedures Manual",
+        "path": "policies/verified/manual-2026-12-04/106-r-1.md",
+        "workflows": [
+          "title-ix-report-and-support"
+        ]
+      },
+      {
+        "title": "Regulation 106-R(2) · Discrimination and Harassment Based on Sex - Dallas Center-Grimes Community School District Title IX Form Bank",
+        "path": "policies/verified/manual-2026-12-04/106-r-2.md",
+        "workflows": [
+          "title-ix-report-and-support"
+        ]
+      },
+      {
+        "title": "Policy 106 · Discrimination and Harassment Based on Sex",
+        "path": "policies/verified/manual-2026-12-04/106.md",
+        "workflows": [
+          "title-ix-report-and-support"
+        ]
+      }
+    ]
   },
   {
     "series": "200",
     "saved": 49,
-    "linked": 2,
-    "remaining": 47
+    "linked": 45,
+    "screened": 4,
+    "remaining": 0,
+    "files": [
+      {
+        "title": "Regulation 200.01-R(1) · Organization of the Board of Directors - Organizational Meeting Procedures",
+        "path": "policies/verified/manual-2026-12-04/200-01-r-1.md",
+        "workflows": [
+          "organize-the-board"
+        ]
+      },
+      {
+        "title": "Policy 200.01 · Organization of the Board of Directors",
+        "path": "policies/verified/manual-2026-12-04/200-01.md",
+        "workflows": [
+          "organize-the-board"
+        ]
+      },
+      {
+        "title": "Policy 200.02 · General Powers and Duties Board",
+        "path": "policies/verified/manual-2026-12-04/200-02.md",
+        "workflows": [],
+        "screening": "Screened out as a standalone diagram. The policy defines the Board’s authority. The specific meeting, policy adoption, and hearing records give the steps for using that authority."
+      },
+      {
+        "title": "Policy 200.03 · Responsibilities of the Board of Directors",
+        "path": "policies/verified/manual-2026-12-04/200-03.md",
+        "workflows": [],
+        "screening": "Screened out as a standalone diagram. This policy assigns legislative, executive, and evaluative responsibilities at a high level. The specific policy and reporting workflows identify the handoffs."
+      },
+      {
+        "title": "Policy 200.04 · Board Member Social Media Engagement",
+        "path": "policies/verified/manual-2026-12-04/200-04.md",
+        "workflows": [
+          "board-social-media-privacy"
+        ]
+      },
+      {
+        "title": "Policy 201 · Elections to the Board",
+        "path": "policies/verified/manual-2026-12-04/201.md",
+        "workflows": [
+          "board-election-and-oath"
+        ]
+      },
+      {
+        "title": "Policy 202.01 · Membership of the Board",
+        "path": "policies/verified/manual-2026-12-04/202-01.md",
+        "workflows": [
+          "board-election-and-oath"
+        ]
+      },
+      {
+        "title": "Policy 202.02 · Oath of Office",
+        "path": "policies/verified/manual-2026-12-04/202-02.md",
+        "workflows": [
+          "board-election-and-oath"
+        ]
+      },
+      {
+        "title": "Policy 202.03 · Term of Office of Board Members",
+        "path": "policies/verified/manual-2026-12-04/202-03.md",
+        "workflows": [
+          "board-election-and-oath"
+        ]
+      },
+      {
+        "title": "Policy 202.04 · Vacancies",
+        "path": "policies/verified/manual-2026-12-04/202-04.md",
+        "workflows": [
+          "board-vacancy"
+        ]
+      },
+      {
+        "title": "Policy 203 · Board of Directors' Conflict of Interest",
+        "path": "policies/verified/manual-2026-12-04/203.md",
+        "workflows": [
+          "board-conflict-and-gift"
+        ]
+      },
+      {
+        "title": "Policy 204 · Code of Ethics of the Board",
+        "path": "policies/verified/manual-2026-12-04/204.md",
+        "workflows": [],
+        "screening": "Screened out as a standalone diagram. The ethics code gives conduct commitments such as listening and respecting others. It gives no separate report, decision, or follow-up route."
+      },
+      {
+        "title": "Policy 205 · Board Member Liability",
+        "path": "policies/verified/manual-2026-12-04/205.md",
+        "workflows": [
+          "board-counsel-and-liability"
+        ]
+      },
+      {
+        "title": "Policy 206.01 · President of the Board",
+        "path": "policies/verified/manual-2026-12-04/206-01.md",
+        "workflows": [
+          "organize-the-board"
+        ]
+      },
+      {
+        "title": "Policy 206.02 · Vice-President of the Board",
+        "path": "policies/verified/manual-2026-12-04/206-02.md",
+        "workflows": [
+          "organize-the-board"
+        ]
+      },
+      {
+        "title": "Policy 206.03 · Secretary-Treasurer of the Board",
+        "path": "policies/verified/manual-2026-12-04/206-03.md",
+        "workflows": [
+          "organize-the-board"
+        ]
+      },
+      {
+        "title": "Policy 207 · Legal Counsel",
+        "path": "policies/verified/manual-2026-12-04/207.md",
+        "workflows": [
+          "board-counsel-and-liability"
+        ]
+      },
+      {
+        "title": "Regulation 208-R(1) · Board Committees - Regulation",
+        "path": "policies/verified/manual-2026-12-04/208-r-1.md",
+        "workflows": [
+          "board-advisory-committee"
+        ]
+      },
+      {
+        "title": "Policy 208 · Board Committees",
+        "path": "policies/verified/manual-2026-12-04/208.md",
+        "workflows": [
+          "board-advisory-committee"
+        ]
+      },
+      {
+        "title": "Policy 209.01 · Development of Policy",
+        "path": "policies/verified/manual-2026-12-04/209-01.md",
+        "workflows": [
+          "board-policy-development"
+        ]
+      },
+      {
+        "title": "Policy 209.02 · Adoption of Policy",
+        "path": "policies/verified/manual-2026-12-04/209-02.md",
+        "workflows": [
+          "board-policy-development"
+        ]
+      },
+      {
+        "title": "Policy 209.03 · Dissemination of Policy",
+        "path": "policies/verified/manual-2026-12-04/209-03.md",
+        "workflows": [
+          "board-policy-development"
+        ]
+      },
+      {
+        "title": "Policy 209.04 · Suspension of Policy",
+        "path": "policies/verified/manual-2026-12-04/209-04.md",
+        "workflows": [
+          "board-policy-exceptions"
+        ]
+      },
+      {
+        "title": "Policy 209.05 · Administration in the Absence of Policy",
+        "path": "policies/verified/manual-2026-12-04/209-05.md",
+        "workflows": [
+          "board-policy-exceptions"
+        ]
+      },
+      {
+        "title": "Policy 209.06 · Review and Revision of Policy",
+        "path": "policies/verified/manual-2026-12-04/209-06.md",
+        "workflows": [
+          "board-policy-development"
+        ]
+      },
+      {
+        "title": "Policy 209.07 · Review of Administrative Regulations",
+        "path": "policies/verified/manual-2026-12-04/209-07.md",
+        "workflows": [
+          "administrative-regulation-cycle",
+          "board-policy-development"
+        ]
+      },
+      {
+        "title": "Policy 210.01 · Annual Meeting of the Board",
+        "path": "policies/verified/manual-2026-12-04/210-01.md",
+        "workflows": [
+          "board-meeting-types"
+        ]
+      },
+      {
+        "title": "Policy 210.02 · Regular Board Meetings",
+        "path": "policies/verified/manual-2026-12-04/210-02.md",
+        "workflows": [
+          "board-meeting-types"
+        ]
+      },
+      {
+        "title": "Policy 210.03 · Special Board Meetings",
+        "path": "policies/verified/manual-2026-12-04/210-03.md",
+        "workflows": [
+          "board-meeting-types"
+        ]
+      },
+      {
+        "title": "Policy 210.04 · Work Sessions",
+        "path": "policies/verified/manual-2026-12-04/210-04.md",
+        "workflows": [
+          "board-meeting-types"
+        ]
+      },
+      {
+        "title": "Policy 210.06 · Quorum for Board Meetings",
+        "path": "policies/verified/manual-2026-12-04/210-06.md",
+        "workflows": [
+          "board-motion"
+        ]
+      },
+      {
+        "title": "Regulation 210.07-R(1) · Rules of Order - Regulations",
+        "path": "policies/verified/manual-2026-12-04/210-07-r-1.md",
+        "workflows": [
+          "board-motion"
+        ]
+      },
+      {
+        "title": "Policy 210.07 · Rules of Order",
+        "path": "policies/verified/manual-2026-12-04/210-07.md",
+        "workflows": [
+          "board-motion"
+        ]
+      },
+      {
+        "title": "Exhibit 210.08-E(1) · Agenda Board Meetings - Order of Regular Business Meeting",
+        "path": "policies/verified/manual-2026-12-04/210-08-e-1.md",
+        "workflows": [
+          "board-agenda-and-consent"
+        ]
+      },
+      {
+        "title": "Regulation 210.08-R(1) · Agenda Board Meetings - Regulations",
+        "path": "policies/verified/manual-2026-12-04/210-08-r-1.md",
+        "workflows": [
+          "board-agenda-and-consent"
+        ]
+      },
+      {
+        "title": "Policy 210.08 · Agenda Board Meetings",
+        "path": "policies/verified/manual-2026-12-04/210-08.md",
+        "workflows": [
+          "board-agenda-and-consent"
+        ]
+      },
+      {
+        "title": "Policy 210.09 · Consent Agendas",
+        "path": "policies/verified/manual-2026-12-04/210-09.md",
+        "workflows": [
+          "board-agenda-and-consent"
+        ]
+      },
+      {
+        "title": "Policy 211 · Open Meetings",
+        "path": "policies/verified/manual-2026-12-04/211.md",
+        "workflows": [
+          "board-meeting-types"
+        ]
+      },
+      {
+        "title": "Policy 212.01 · Exempt Meetings",
+        "path": "policies/verified/manual-2026-12-04/212-01.md",
+        "workflows": [
+          "closed-session"
+        ]
+      },
+      {
+        "title": "Policy 212 · Closed Sessions of the Board",
+        "path": "policies/verified/manual-2026-12-04/212.md",
+        "workflows": [
+          "closed-session"
+        ]
+      },
+      {
+        "title": "Policy 213.01 · Citizen's Concerns",
+        "path": "policies/verified/manual-2026-12-04/213-01.md",
+        "workflows": [
+          "community-school-concern"
+        ]
+      },
+      {
+        "title": "Policy 213 · Public Participation in Board Meetings",
+        "path": "policies/verified/manual-2026-12-04/213.md",
+        "workflows": [
+          "public-comment",
+          "public-petition-for-board-agenda"
+        ]
+      },
+      {
+        "title": "Policy 214 · Public Hearings",
+        "path": "policies/verified/manual-2026-12-04/214.md",
+        "workflows": [
+          "board-hearing"
+        ]
+      },
+      {
+        "title": "Exhibit 215-E(1) · Board of Directors' Records - Board Meeting Minutes",
+        "path": "policies/verified/manual-2026-12-04/215-e-1.md",
+        "workflows": [
+          "board-minutes"
+        ]
+      },
+      {
+        "title": "Policy 215 · Board of Directors' Records",
+        "path": "policies/verified/manual-2026-12-04/215.md",
+        "workflows": [
+          "board-minutes"
+        ]
+      },
+      {
+        "title": "Policy 216.02 · Board of Directors' Member Development and Training",
+        "path": "policies/verified/manual-2026-12-04/216-02.md",
+        "workflows": [],
+        "screening": "Screened out as a standalone diagram. The policy encourages Board learning and participation in qualifying opportunities. It does not give an approval or enrollment process."
+      },
+      {
+        "title": "Policy 216.03 · Board of Directors' Member Compensation and Expenses",
+        "path": "policies/verified/manual-2026-12-04/216-03.md",
+        "workflows": [
+          "board-expense-claim"
+        ]
+      },
+      {
+        "title": "Policy 216.05 · Board Member Insurance",
+        "path": "policies/verified/manual-2026-12-04/216-05.md",
+        "workflows": [
+          "board-counsel-and-liability"
+        ]
+      },
+      {
+        "title": "Policy 217 · Gifts to Board of Directors",
+        "path": "policies/verified/manual-2026-12-04/217.md",
+        "workflows": [
+          "board-conflict-and-gift"
+        ]
+      }
+    ]
   },
   {
     "series": "300",
     "saved": 18,
-    "linked": 0,
-    "remaining": 18
+    "linked": 15,
+    "screened": 3,
+    "remaining": 0,
+    "files": [
+      {
+        "title": "Policy 300 · Role of School District Administration",
+        "path": "policies/verified/manual-2026-12-04/300.md",
+        "workflows": [],
+        "screening": "Screened out as a standalone diagram. This policy describes the roles of administrators, principals, and the superintendent. Policies 302.04, 303.05, and 310.03 support the diagram on assignment and oversight."
+      },
+      {
+        "title": "Exhibit 302.01-E(1) · Superintendent Qualifications, Recruitment, Appointment - Superintendent of Schools - Appointment",
+        "path": "policies/verified/manual-2026-12-04/302-01-e-1.md",
+        "workflows": [
+          "superintendent-recruitment-and-contract"
+        ]
+      },
+      {
+        "title": "Policy 302.01 · Superintendent Qualifications, Recruitment, Appointment",
+        "path": "policies/verified/manual-2026-12-04/302-01.md",
+        "workflows": [
+          "superintendent-recruitment-and-contract"
+        ]
+      },
+      {
+        "title": "Policy 302.03 · Superintendent Salary and Other Compensation",
+        "path": "policies/verified/manual-2026-12-04/302-03.md",
+        "workflows": [
+          "administrator-compensation"
+        ]
+      },
+      {
+        "title": "Policy 302.06 · Superintendent Professional Development",
+        "path": "policies/verified/manual-2026-12-04/302-06.md",
+        "workflows": [
+          "superintendent-conference"
+        ]
+      },
+      {
+        "title": "Policy 302.07 · Superintendent Civic Activities",
+        "path": "policies/verified/manual-2026-12-04/302-07.md",
+        "workflows": [],
+        "screening": "Screened out as a standalone diagram. This policy encourages community involvement and gives the Board discretion over certain annual fees. The superintendent compensation and professional development policies supply the related payment and reporting procedures."
+      },
+      {
+        "title": "Policy 302.08 · Superintendent Consulting/Outside Employment",
+        "path": "policies/verified/manual-2026-12-04/302-08.md",
+        "workflows": [
+          "administrator-outside-work"
+        ]
+      },
+      {
+        "title": "Policy 303.02 · Administrator Qualifications, Recruitment, Appointment",
+        "path": "policies/verified/manual-2026-12-04/303-02.md",
+        "workflows": [
+          "administrator-recruitment-and-contract"
+        ]
+      },
+      {
+        "title": "Policy 303.03 · Administrator Contract and Contract Nonrenewal",
+        "path": "policies/verified/manual-2026-12-04/303-03.md",
+        "workflows": [
+          "administrator-recruitment-and-contract"
+        ]
+      },
+      {
+        "title": "Policy 303.04 · Administrator Salary and Other Compensation",
+        "path": "policies/verified/manual-2026-12-04/303-04.md",
+        "workflows": [
+          "administrator-compensation"
+        ]
+      },
+      {
+        "title": "Policy 303.05 · Administrator Duties",
+        "path": "policies/verified/manual-2026-12-04/303-05.md",
+        "workflows": [
+          "administrator-duties"
+        ]
+      },
+      {
+        "title": "Policy 303.07 · Administrator Professional Development",
+        "path": "policies/verified/manual-2026-12-04/303-07.md",
+        "workflows": [
+          "administrator-professional-learning"
+        ]
+      },
+      {
+        "title": "Policy 303.09 · Administrator Consulting/Outside Employment",
+        "path": "policies/verified/manual-2026-12-04/303-09.md",
+        "workflows": [
+          "administrator-outside-work"
+        ]
+      },
+      {
+        "title": "Policy 304.01 · Development and Enforcement of Administrative Regulations",
+        "path": "policies/verified/manual-2026-12-04/304-01.md",
+        "workflows": [
+          "administrative-regulation-cycle"
+        ]
+      },
+      {
+        "title": "Policy 304.02 · Monitoring of Administrative Regulations",
+        "path": "policies/verified/manual-2026-12-04/304-02.md",
+        "workflows": [
+          "administrative-regulation-cycle"
+        ]
+      },
+      {
+        "title": "Policy 305 · Administrator Code of Ethics",
+        "path": "policies/verified/manual-2026-12-04/305.md",
+        "workflows": [],
+        "screening": "Screened out as a standalone diagram. The code gives ethics standards and identifies possible discipline. It does not give a separate complaint, investigation, or decision procedure."
+      },
+      {
+        "title": "Policy 306 · Succession of Authority to the Superintendent",
+        "path": "policies/verified/manual-2026-12-04/306.md",
+        "workflows": [
+          "superintendent-acting-authority"
+        ]
+      },
+      {
+        "title": "Policy 310.03 · Administrative Structure",
+        "path": "policies/verified/manual-2026-12-04/310-03.md",
+        "workflows": [
+          "administrator-duties"
+        ]
+      }
+    ]
   },
   {
     "series": "400",
     "saved": 71,
-    "linked": 2,
-    "remaining": 69
+    "linked": 68,
+    "screened": 3,
+    "remaining": 0,
+    "files": [
+      {
+        "title": "Policy 400.01 · Board Rights",
+        "path": "policies/verified/manual-2026-12-04/400-01.md",
+        "workflows": [
+          "staff-position-and-hiring"
+        ]
+      },
+      {
+        "title": "Policy 400 · Statement of Guiding Principles",
+        "path": "policies/verified/manual-2026-12-04/400.md",
+        "workflows": [
+          "staff-position-and-hiring"
+        ]
+      },
+      {
+        "title": "Policy 401.01 · Equal Employment Opportunity/Affirmation Action",
+        "path": "policies/verified/manual-2026-12-04/401-01.md",
+        "workflows": [
+          "equal-employment"
+        ]
+      },
+      {
+        "title": "Policy 401.02 · Employee Conflict of Interest",
+        "path": "policies/verified/manual-2026-12-04/401-02.md",
+        "workflows": [
+          "employee-outside-work-conflict"
+        ]
+      },
+      {
+        "title": "Policy 401.03 · Nepotism",
+        "path": "policies/verified/manual-2026-12-04/401-03.md",
+        "workflows": [
+          "staff-position-and-hiring"
+        ]
+      },
+      {
+        "title": "Regulation 401.05-R(1) · Employee Records",
+        "path": "policies/verified/manual-2026-12-04/401-05-r-1.md",
+        "workflows": [
+          "staff-records"
+        ]
+      },
+      {
+        "title": "Policy 401.05 · Employee Records",
+        "path": "policies/verified/manual-2026-12-04/401-05.md",
+        "workflows": [
+          "staff-records"
+        ]
+      },
+      {
+        "title": "Policy 401.06 · Limitations to Employment References",
+        "path": "policies/verified/manual-2026-12-04/401-06.md",
+        "workflows": [
+          "employee-abuse-response"
+        ]
+      },
+      {
+        "title": "Regulation 401.07-R(1) · Employee Travel Compensation - Administrative Regs.",
+        "path": "policies/verified/manual-2026-12-04/401-07-r-1.md",
+        "workflows": [
+          "staff-travel"
+        ]
+      },
+      {
+        "title": "Policy 401.07 · Employee Travel Compensation",
+        "path": "policies/verified/manual-2026-12-04/401-07.md",
+        "workflows": [
+          "staff-travel"
+        ]
+      },
+      {
+        "title": "Policy 401.08 · Service Awards",
+        "path": "policies/verified/manual-2026-12-04/401-08.md",
+        "workflows": [
+          "staff-awards-and-passes"
+        ]
+      },
+      {
+        "title": "Policy 401.09 · Employee Political Activity",
+        "path": "policies/verified/manual-2026-12-04/401-09.md",
+        "workflows": [
+          "staff-use-of-resources"
+        ]
+      },
+      {
+        "title": "Regulation 401.12-R(1) · Employee Use of Cell Phones - Regulation",
+        "path": "policies/verified/manual-2026-12-04/401-12-r-1.md",
+        "workflows": [
+          "staff-use-of-resources"
+        ]
+      },
+      {
+        "title": "Policy 401.12 · Employee Use of Cell Phones",
+        "path": "policies/verified/manual-2026-12-04/401-12.md",
+        "workflows": [
+          "staff-use-of-resources"
+        ]
+      },
+      {
+        "title": "Policy 401.14 · Employee Expression",
+        "path": "policies/verified/manual-2026-12-04/401-14.md",
+        "workflows": [
+          "staff-use-of-resources"
+        ]
+      },
+      {
+        "title": "Policy 401.21 · Complimentary Passes",
+        "path": "policies/verified/manual-2026-12-04/401-21.md",
+        "workflows": [
+          "staff-awards-and-passes"
+        ]
+      },
+      {
+        "title": "Policy 402.01 · Release of Credit Information",
+        "path": "policies/verified/manual-2026-12-04/402-01.md",
+        "workflows": [
+          "staff-records"
+        ]
+      },
+      {
+        "title": "Policy 402.02 · Child Abuse Reporting",
+        "path": "policies/verified/manual-2026-12-04/402-02.md",
+        "workflows": [],
+        "screening": "Reviewed. The saved written-report instruction differs from the current Iowa HHS reporting guide. Use the state reporting route while the district wording is checked."
+      },
+      {
+        "title": "Policy 402.03 · Abuse of Students by School District Employees",
+        "path": "policies/verified/manual-2026-12-04/402-03.md",
+        "workflows": [
+          "employee-abuse-response"
+        ]
+      },
+      {
+        "title": "Policy 402.04 · Gifts to Employees",
+        "path": "policies/verified/manual-2026-12-04/402-04.md",
+        "workflows": [
+          "staff-use-of-resources"
+        ]
+      },
+      {
+        "title": "Policy 402.05 · Required Professional Development for Employees",
+        "path": "policies/verified/manual-2026-12-04/402-05.md",
+        "workflows": [
+          "staff-learning"
+        ]
+      },
+      {
+        "title": "Policy 403.01 · Physical Examinations",
+        "path": "policies/verified/manual-2026-12-04/403-01.md",
+        "workflows": [
+          "staff-position-and-hiring"
+        ]
+      },
+      {
+        "title": "Policy 403.02 · Employee Injury on the Job",
+        "path": "policies/verified/manual-2026-12-04/403-02.md",
+        "workflows": [
+          "employee-injury"
+        ]
+      },
+      {
+        "title": "Exhibit 403.03-E(1) · Communicable Diseases - Employees - Hepatitis B Vaccine Information and Record",
+        "path": "policies/verified/manual-2026-12-04/403-03-e-1.md",
+        "workflows": [
+          "staff-exposure"
+        ]
+      },
+      {
+        "title": "Regulation 403.03-R(1) · Communicable Diseases - Employees - Universal Precautions",
+        "path": "policies/verified/manual-2026-12-04/403-03-r-1.md",
+        "workflows": [
+          "staff-exposure"
+        ]
+      },
+      {
+        "title": "Policy 403.03 · Communicable Diseases - Employees",
+        "path": "policies/verified/manual-2026-12-04/403-03.md",
+        "workflows": [
+          "staff-exposure"
+        ]
+      },
+      {
+        "title": "Regulation 403.04-R(1) · Hazardous Chemical Disclosure - Administrative Regs.",
+        "path": "policies/verified/manual-2026-12-04/403-04-r-1.md",
+        "workflows": [
+          "staff-exposure"
+        ]
+      },
+      {
+        "title": "Policy 403.04 · Hazardous Chemical Disclosure",
+        "path": "policies/verified/manual-2026-12-04/403-04.md",
+        "workflows": [
+          "staff-exposure"
+        ]
+      },
+      {
+        "title": "Exhibit 403.05-E(1) · Substance-Free Workplace - Substance-Free Workplace Notice to Employees",
+        "path": "policies/verified/manual-2026-12-04/403-05-e-1.md",
+        "workflows": [
+          "substance-free-workplace"
+        ]
+      },
+      {
+        "title": "Regulation 403.05-R(1) · Substance-Free Workplace - Substance-Free Workplace Regulation",
+        "path": "policies/verified/manual-2026-12-04/403-05-r-1.md",
+        "workflows": [
+          "substance-free-workplace"
+        ]
+      },
+      {
+        "title": "Policy 403.05 · Substance-Free Workplace",
+        "path": "policies/verified/manual-2026-12-04/403-05.md",
+        "workflows": [
+          "substance-free-workplace"
+        ]
+      },
+      {
+        "title": "Exhibit 403.06-E(1) · Drug and Alcohol Testing Program - Notice to Employees",
+        "path": "policies/verified/manual-2026-12-04/403-06-e-1.md",
+        "workflows": [
+          "driver-testing"
+        ]
+      },
+      {
+        "title": "Exhibit 403.06-E(2) · Drug and Alcohol Testing Program - Acknowledgement Form",
+        "path": "policies/verified/manual-2026-12-04/403-06-e-2.md",
+        "workflows": [
+          "driver-testing"
+        ]
+      },
+      {
+        "title": "Exhibit 403.06-E(3) · Drug and Alcohol Testing Program - Written Consent to Share Information",
+        "path": "policies/verified/manual-2026-12-04/403-06-e-3.md",
+        "workflows": [
+          "driver-testing"
+        ]
+      },
+      {
+        "title": "Policy 403.06 · Drug and Alcohol Testing Program",
+        "path": "policies/verified/manual-2026-12-04/403-06.md",
+        "workflows": [
+          "driver-testing"
+        ]
+      },
+      {
+        "title": "Policy 404.01 · Employee Suspension/Administrative Leave",
+        "path": "policies/verified/manual-2026-12-04/404-01.md",
+        "workflows": [
+          "staff-conduct-and-leave"
+        ]
+      },
+      {
+        "title": "Regulation 404-R(1) · Employee Conduct and Appearance - Chapter 25 Code of Professional Conduct and Ethics",
+        "path": "policies/verified/manual-2026-12-04/404-r-1.md",
+        "workflows": [],
+        "screening": "Screened out of the district diagram catalog. This file reproduces the state code of professional ethics. It sets conduct standards and does not give a separate district handoff."
+      },
+      {
+        "title": "Regulation 404-R(2) · Employee Conduct and Appearance - Chapter 26 Professional Code of Conduct",
+        "path": "policies/verified/manual-2026-12-04/404-r-2.md",
+        "workflows": [],
+        "screening": "Screened out of the district diagram catalog. This file summarizes state professional conduct rights and Board of Educational Examiners jurisdiction. Keep it as a reference alongside the district conduct workflow."
+      },
+      {
+        "title": "Policy 404 · Employee Conduct and Appearance",
+        "path": "policies/verified/manual-2026-12-04/404.md",
+        "workflows": [
+          "staff-conduct-and-leave"
+        ]
+      },
+      {
+        "title": "Policy 405.01 · Certified Employee Defined",
+        "path": "policies/verified/manual-2026-12-04/405-01.md",
+        "workflows": [
+          "staff-position-and-hiring"
+        ]
+      },
+      {
+        "title": "Policy 405.02 · Licensed Employee Recruitment, Qualifications and Selection",
+        "path": "policies/verified/manual-2026-12-04/405-02.md",
+        "workflows": [
+          "staff-position-and-hiring"
+        ]
+      },
+      {
+        "title": "Policy 405.06 · Licensed Employee Assignment",
+        "path": "policies/verified/manual-2026-12-04/405-06.md",
+        "workflows": [
+          "staff-assignment"
+        ]
+      },
+      {
+        "title": "Policy 405.08 · Certified Employee Evaluation Criteria",
+        "path": "policies/verified/manual-2026-12-04/405-08.md",
+        "workflows": [
+          "licensed-staff-evaluation"
+        ]
+      },
+      {
+        "title": "Policy 405.09 · Certified Employee Probationary Status",
+        "path": "policies/verified/manual-2026-12-04/405-09.md",
+        "workflows": [
+          "licensed-staff-evaluation"
+        ]
+      },
+      {
+        "title": "Policy 406.04 · Certified Employee Compensation for Extra Duty",
+        "path": "policies/verified/manual-2026-12-04/406-04.md",
+        "workflows": [
+          "extra-duty"
+        ]
+      },
+      {
+        "title": "Policy 407.01 · Resignation of Certified Personnel",
+        "path": "policies/verified/manual-2026-12-04/407-01.md",
+        "workflows": [
+          "staff-separation"
+        ]
+      },
+      {
+        "title": "Policy 407.02 · Certified Employee Contract Release",
+        "path": "policies/verified/manual-2026-12-04/407-02.md",
+        "workflows": [
+          "staff-separation"
+        ]
+      },
+      {
+        "title": "Policy 407.05 · Certified Employee Reduction in Force",
+        "path": "policies/verified/manual-2026-12-04/407-05.md",
+        "workflows": [
+          "staff-reduction"
+        ]
+      },
+      {
+        "title": "Policy 407.06 · Certified Employee Early Retirement Incentive",
+        "path": "policies/verified/manual-2026-12-04/407-06.md",
+        "workflows": [
+          "staff-reduction"
+        ]
+      },
+      {
+        "title": "Policy 408.01 · Certified Employee Professional Development",
+        "path": "policies/verified/manual-2026-12-04/408-01.md",
+        "workflows": [
+          "staff-learning"
+        ]
+      },
+      {
+        "title": "Policy 408.02 · Licensed Employee Publication or Creation of Materials",
+        "path": "policies/verified/manual-2026-12-04/408-02.md",
+        "workflows": [
+          "staff-use-of-resources"
+        ]
+      },
+      {
+        "title": "Policy 408.03 · Licensed Employee Tutoring",
+        "path": "policies/verified/manual-2026-12-04/408-03.md",
+        "workflows": [
+          "staff-use-of-resources"
+        ]
+      },
+      {
+        "title": "Policy 409.01 · Vacation and Holidays",
+        "path": "policies/verified/manual-2026-12-04/409-01.md",
+        "workflows": [
+          "staff-leave-and-payroll"
+        ]
+      },
+      {
+        "title": "Policy 409.02 · Employee Leaves of Absence",
+        "path": "policies/verified/manual-2026-12-04/409-02.md",
+        "workflows": [
+          "staff-leave-and-payroll"
+        ]
+      },
+      {
+        "title": "Exhibit 409.03-E(1) · Family and Medical Leave - Employee Family and Medical Leave Notice Employees",
+        "path": "policies/verified/manual-2026-12-04/409-03-e-1.md",
+        "workflows": [
+          "family-medical-leave"
+        ]
+      },
+      {
+        "title": "Exhibit 409.03-E(2) · Family and Medical Leave - Employee Family and Medical Leave Request Form",
+        "path": "policies/verified/manual-2026-12-04/409-03-e-2.md",
+        "workflows": [
+          "family-medical-leave"
+        ]
+      },
+      {
+        "title": "Regulation 409.03-R(1) · Family and Medical Leave - Administrative Regs.",
+        "path": "policies/verified/manual-2026-12-04/409-03-r-1.md",
+        "workflows": [
+          "family-medical-leave"
+        ]
+      },
+      {
+        "title": "Regulation 409.03-R(2) · Family and Medical Leave - Employee Family and Medical Leave Definitions",
+        "path": "policies/verified/manual-2026-12-04/409-03-r-2.md",
+        "workflows": [
+          "family-medical-leave"
+        ]
+      },
+      {
+        "title": "Policy 409.03 · Family and Medical Leave",
+        "path": "policies/verified/manual-2026-12-04/409-03.md",
+        "workflows": [
+          "family-medical-leave"
+        ]
+      },
+      {
+        "title": "Policy 409.04 · Extended Illness Leave For All Staff",
+        "path": "policies/verified/manual-2026-12-04/409-04.md",
+        "workflows": [
+          "staff-leave-and-payroll"
+        ]
+      },
+      {
+        "title": "Policy 409.06 · Tax Sheltered Annuities",
+        "path": "policies/verified/manual-2026-12-04/409-06.md",
+        "workflows": [
+          "staff-leave-and-payroll"
+        ]
+      },
+      {
+        "title": "Policy 410.01 · Substitutes",
+        "path": "policies/verified/manual-2026-12-04/410-01.md",
+        "workflows": [
+          "substitute-assignment"
+        ]
+      },
+      {
+        "title": "Policy 410.03 · Truancy Officer",
+        "path": "policies/verified/manual-2026-12-04/410-03.md",
+        "workflows": [
+          "building-truancy-officer"
+        ]
+      },
+      {
+        "title": "Policy 410.04 · Education Associate",
+        "path": "policies/verified/manual-2026-12-04/410-04.md",
+        "workflows": [
+          "staff-assignment"
+        ]
+      },
+      {
+        "title": "Regulation 411.02-R(1) · Classified Employee Recruitment, Qualifications and Selection - Administrative Regs.",
+        "path": "policies/verified/manual-2026-12-04/411-02-r-1.md",
+        "workflows": [
+          "staff-position-and-hiring"
+        ]
+      },
+      {
+        "title": "Policy 411.02 · Classified Employee Recruitment, Qualifications and Selection",
+        "path": "policies/verified/manual-2026-12-04/411-02.md",
+        "workflows": [
+          "staff-position-and-hiring"
+        ]
+      },
+      {
+        "title": "Policy 411.03 · Classified Employee Contracts",
+        "path": "policies/verified/manual-2026-12-04/411-03.md",
+        "workflows": [
+          "staff-separation"
+        ]
+      },
+      {
+        "title": "Policy 411.05 · Classified Employee Assignment",
+        "path": "policies/verified/manual-2026-12-04/411-05.md",
+        "workflows": [
+          "staff-assignment"
+        ]
+      },
+      {
+        "title": "Policy 413.01 · Resignation of Classified Personnel",
+        "path": "policies/verified/manual-2026-12-04/413-01.md",
+        "workflows": [
+          "staff-separation"
+        ]
+      },
+      {
+        "title": "Policy 413.05 · Reduction in Force of Classified Staff",
+        "path": "policies/verified/manual-2026-12-04/413-05.md",
+        "workflows": [
+          "staff-reduction"
+        ]
+      },
+      {
+        "title": "Policy 414 · Classified Employee Professional Leave",
+        "path": "policies/verified/manual-2026-12-04/414.md",
+        "workflows": [
+          "professional-leave"
+        ]
+      }
+    ]
   },
   {
     "series": "500",
     "saved": 110,
-    "linked": 10,
-    "remaining": 100
+    "linked": 106,
+    "screened": 4,
+    "remaining": 0,
+    "files": [
+      {
+        "title": "Policy 501.01 · Resident Students",
+        "path": "policies/verified/manual-2026-12-04/501-01.md",
+        "workflows": [
+          "student-enrollment"
+        ]
+      },
+      {
+        "title": "Policy 501.02 · Nonresident Students",
+        "path": "policies/verified/manual-2026-12-04/501-02.md",
+        "workflows": [
+          "student-enrollment"
+        ]
+      },
+      {
+        "title": "Policy 501.03 · Compulsory Attendance",
+        "path": "policies/verified/manual-2026-12-04/501-03.md",
+        "workflows": [
+          "attendance-records"
+        ]
+      },
+      {
+        "title": "Policy 501.04 · Entrance - Admissions",
+        "path": "policies/verified/manual-2026-12-04/501-04.md",
+        "workflows": [
+          "student-enrollment"
+        ]
+      },
+      {
+        "title": "Regulation 501.05-R(1) · School Attendance Assignment - Elementary Students Building Assignment",
+        "path": "policies/verified/manual-2026-12-04/501-05-r-1.md",
+        "workflows": [
+          "elementary-placement"
+        ]
+      },
+      {
+        "title": "Policy 501.05 · School Attendance Assignment",
+        "path": "policies/verified/manual-2026-12-04/501-05.md",
+        "workflows": [
+          "elementary-placement"
+        ]
+      },
+      {
+        "title": "Policy 501.06 · Student Transfers In",
+        "path": "policies/verified/manual-2026-12-04/501-06.md",
+        "workflows": [
+          "student-enrollment"
+        ]
+      },
+      {
+        "title": "Policy 501.07 · Student Transfers Out or Withdrawals",
+        "path": "policies/verified/manual-2026-12-04/501-07.md",
+        "workflows": [
+          "student-enrollment"
+        ]
+      },
+      {
+        "title": "Policy 501.08 · Attendance Records",
+        "path": "policies/verified/manual-2026-12-04/501-08.md",
+        "workflows": [
+          "attendance-records"
+        ]
+      },
+      {
+        "title": "Exhibit 501.09-E(1) · Chronic Absenteeism and Truancy - Request For Remote Learning Form",
+        "path": "policies/verified/manual-2026-12-04/501-09-e-1.md",
+        "workflows": [
+          "attendance"
+        ]
+      },
+      {
+        "title": "Regulation 501.09-R(1) · Chronic Absenteeism and Truancy",
+        "path": "policies/verified/manual-2026-12-04/501-09-r-1.md",
+        "workflows": [
+          "attendance"
+        ]
+      },
+      {
+        "title": "Policy 501.09 · Chronic Absenteeism and Truancy",
+        "path": "policies/verified/manual-2026-12-04/501-09.md",
+        "workflows": [
+          "attendance"
+        ]
+      },
+      {
+        "title": "Policy 501.12 · Pregnant Students",
+        "path": "policies/verified/manual-2026-12-04/501-12.md",
+        "workflows": [
+          "pregnant-student-access"
+        ]
+      },
+      {
+        "title": "Policy 501.13 · Students of Legal Age",
+        "path": "policies/verified/manual-2026-12-04/501-13.md",
+        "workflows": [
+          "student-records"
+        ]
+      },
+      {
+        "title": "Policy 501.14 · Open Enrollment Transfers - Procedures as a Sending District",
+        "path": "policies/verified/manual-2026-12-04/501-14.md",
+        "workflows": [
+          "open-enrollment"
+        ]
+      },
+      {
+        "title": "Policy 501.15 · Open Enrollment Transfers - Procedures as a Receiving District",
+        "path": "policies/verified/manual-2026-12-04/501-15.md",
+        "workflows": [
+          "open-enrollment"
+        ]
+      },
+      {
+        "title": "Policy 501.16 · Homeless Children and Youth",
+        "path": "policies/verified/manual-2026-12-04/501-16.md",
+        "workflows": [
+          "enrollment-housing"
+        ]
+      },
+      {
+        "title": "Policy 501 · Student Attendance Philosophy",
+        "path": "policies/verified/manual-2026-12-04/501.md",
+        "workflows": [
+          "attendance-records"
+        ]
+      },
+      {
+        "title": "Policy 502.02 · Vandalism (Elementary & Secondary)",
+        "path": "policies/verified/manual-2026-12-04/502-02.md",
+        "workflows": [
+          "student-conduct-review"
+        ]
+      },
+      {
+        "title": "Regulation 502.03-R(1) · Student Expression and Student Publications Code",
+        "path": "policies/verified/manual-2026-12-04/502-03-r-1.md",
+        "workflows": [
+          "student-expression"
+        ]
+      },
+      {
+        "title": "Policy 502.03 · Student Expression and Student Publications Code",
+        "path": "policies/verified/manual-2026-12-04/502-03.md",
+        "workflows": [
+          "student-expression"
+        ]
+      },
+      {
+        "title": "Policy 502.04 · Student Complaints and Grievances",
+        "path": "policies/verified/manual-2026-12-04/502-04.md",
+        "workflows": [
+          "student-complaint"
+        ]
+      },
+      {
+        "title": "Regulation 502.06-R(1) · Weapons",
+        "path": "policies/verified/manual-2026-12-04/502-06-r-1.md",
+        "workflows": [
+          "weapon-response"
+        ]
+      },
+      {
+        "title": "Policy 502.06 · Weapons",
+        "path": "policies/verified/manual-2026-12-04/502-06.md",
+        "workflows": [
+          "weapon-response"
+        ]
+      },
+      {
+        "title": "Policy 502.07 · Student Substance Use",
+        "path": "policies/verified/manual-2026-12-04/502-07.md",
+        "workflows": [
+          "student-conduct-review"
+        ]
+      },
+      {
+        "title": "Exhibit 502.08-E(1) · Search and Seizure - Search and Seizure Checklist",
+        "path": "policies/verified/manual-2026-12-04/502-08-e-1.md",
+        "workflows": [
+          "student-search"
+        ]
+      },
+      {
+        "title": "Regulation 502.08-R(1) · Search and Seizure",
+        "path": "policies/verified/manual-2026-12-04/502-08-r-1.md",
+        "workflows": [
+          "student-search"
+        ]
+      },
+      {
+        "title": "Policy 502.08 · Search and Seizure",
+        "path": "policies/verified/manual-2026-12-04/502-08.md",
+        "workflows": [
+          "student-search"
+        ]
+      },
+      {
+        "title": "Policy 502.09 · Interviews of Students by Outside Agencies",
+        "path": "policies/verified/manual-2026-12-04/502-09.md",
+        "workflows": [
+          "student-interviews"
+        ]
+      },
+      {
+        "title": "Policy 502.091 · Cooperation With Law Enforcement Officials",
+        "path": "policies/verified/manual-2026-12-04/502-091.md",
+        "workflows": [
+          "student-interviews"
+        ]
+      },
+      {
+        "title": "Policy 502.10 · Student Use of Motor Vehicles",
+        "path": "policies/verified/manual-2026-12-04/502-10.md",
+        "workflows": [
+          "student-parking"
+        ]
+      },
+      {
+        "title": "Policy 502.11 · Student Use of Bicycles",
+        "path": "policies/verified/manual-2026-12-04/502-11.md",
+        "workflows": [
+          "student-parking"
+        ]
+      },
+      {
+        "title": "Policy 502.12 · Student Work Permits",
+        "path": "policies/verified/manual-2026-12-04/502-12.md",
+        "workflows": [],
+        "screening": "Screened out of the diagram catalog. The saved policy identifies administration as the issuer on request. It gives no form, steps or handoff to diagram."
+      },
+      {
+        "title": "Regulation 503.01-R(1)-R(1) · Student Conduct - Regulation - Regulation",
+        "path": "policies/verified/manual-2026-12-04/503-01-r-1-r-1.md",
+        "workflows": [
+          "student-threat-response",
+          "suspension-expulsion"
+        ]
+      },
+      {
+        "title": "Policy 503.01 · Student Conduct",
+        "path": "policies/verified/manual-2026-12-04/503-01.md",
+        "workflows": [
+          "student-conduct-review"
+        ]
+      },
+      {
+        "title": "Policy 503.02 · Student Expulsion",
+        "path": "policies/verified/manual-2026-12-04/503-02.md",
+        "workflows": [
+          "student-threat-response",
+          "suspension-expulsion"
+        ]
+      },
+      {
+        "title": "Regulation 503.03-R(1) · Fines - Fees - Charges - Student Fee Waiver and Reduction Procedures",
+        "path": "policies/verified/manual-2026-12-04/503-03-r-1.md",
+        "workflows": [
+          "student-fee-waiver"
+        ]
+      },
+      {
+        "title": "Policy 503.03 · Fines - Fees - Charges",
+        "path": "policies/verified/manual-2026-12-04/503-03.md",
+        "workflows": [
+          "student-fee-waiver"
+        ]
+      },
+      {
+        "title": "Regulation 503.04-R(1) · Good Conduct Rule",
+        "path": "policies/verified/manual-2026-12-04/503-04-r-1.md",
+        "workflows": [
+          "activities-eligibility-appeal"
+        ]
+      },
+      {
+        "title": "Policy 503.04 · Good Conduct Rule",
+        "path": "policies/verified/manual-2026-12-04/503-04.md",
+        "workflows": [
+          "activities-eligibility-appeal"
+        ]
+      },
+      {
+        "title": "Policy 503.05 · Corporal Punishment, Mechanical Restraint and Prone Restraint",
+        "path": "policies/verified/manual-2026-12-04/503-05.md",
+        "workflows": [
+          "restraint-follow-up"
+        ]
+      },
+      {
+        "title": "Exhibit 503.06-E(1) · Physical Restraint and Seclusion of Students - Use of Physical Restraint And/Or Seclusion Documentation Form",
+        "path": "policies/verified/manual-2026-12-04/503-06-e-1.md",
+        "workflows": [
+          "restraint-follow-up"
+        ]
+      },
+      {
+        "title": "Exhibit 503.06-E(2) · Physical Restraint and Seclusion of Students",
+        "path": "policies/verified/manual-2026-12-04/503-06-e-2.md",
+        "workflows": [
+          "restraint-follow-up"
+        ]
+      },
+      {
+        "title": "Exhibit 503.06-E(3) · Physical Restraint and Seclusion of Students - Debriefing Meeting Document",
+        "path": "policies/verified/manual-2026-12-04/503-06-e-3.md",
+        "workflows": [
+          "restraint-follow-up"
+        ]
+      },
+      {
+        "title": "Regulation 503.06-R(1) · Physical Restraint and Seclusion of Students - Use of Physical Restraint and Seclusion with Students",
+        "path": "policies/verified/manual-2026-12-04/503-06-r-1.md",
+        "workflows": [
+          "restraint-follow-up"
+        ]
+      },
+      {
+        "title": "Policy 503.06 · Physical Restraint and Seclusion of Students",
+        "path": "policies/verified/manual-2026-12-04/503-06.md",
+        "workflows": [
+          "restraint-follow-up"
+        ]
+      },
+      {
+        "title": "Policy 503.07 · Student Disclosure of Identity",
+        "path": "policies/verified/manual-2026-12-04/503-07.md",
+        "workflows": [],
+        "screening": "Reviewed. Verify current governing requirements and district instructions before publishing a reporting workflow."
+      },
+      {
+        "title": "Exhibit 503.07E1-E(1) · Report of Student Disclosure of Identity - Report of Student Disclosure of Identity",
+        "path": "policies/verified/manual-2026-12-04/503-07e1-e-1.md",
+        "workflows": [],
+        "screening": "Reviewed with Policy 503.07. The parent notice form belongs with the reporting workflow once the governing instructions are verified."
+      },
+      {
+        "title": "Exhibit 503.07E2-E(1) · Request to Update Student Identity - Request to Update Student Identity",
+        "path": "policies/verified/manual-2026-12-04/503-07e2-e-1.md",
+        "workflows": [],
+        "screening": "Reviewed with Policy 503.07. The identity update request form belongs with the same review of current instructions."
+      },
+      {
+        "title": "Regulation 503.08-R(1) · Discipline of Students Who Make Threats of Violence or Cause Incidents of Violence",
+        "path": "policies/verified/manual-2026-12-04/503-08-r-1.md",
+        "workflows": [
+          "student-threat-response"
+        ]
+      },
+      {
+        "title": "Policy 503.08 · Discipline of Students Who Make Threats of Violence or Cause Incidents of Violence",
+        "path": "policies/verified/manual-2026-12-04/503-08.md",
+        "workflows": [
+          "student-threat-response"
+        ]
+      },
+      {
+        "title": "Regulation 503.09-R(1) · Student Use of Personal Electronic Devices",
+        "path": "policies/verified/manual-2026-12-04/503-09-r-1.md",
+        "workflows": [
+          "student-device-use"
+        ]
+      },
+      {
+        "title": "Policy 503.09 · Student Use of Personal Electronic Devices",
+        "path": "policies/verified/manual-2026-12-04/503-09.md",
+        "workflows": [
+          "student-device-use"
+        ]
+      },
+      {
+        "title": "Regulation 503.11-R(1) · Disruptive Behavior - Removal Procedures",
+        "path": "policies/verified/manual-2026-12-04/503-11-r-1.md",
+        "workflows": [
+          "classroom-removal"
+        ]
+      },
+      {
+        "title": "Regulation 503.11-R(2) · Disruptive Behavior - Removal Procedures for Nonviolent Behavior for Students with an IEP",
+        "path": "policies/verified/manual-2026-12-04/503-11-r-2.md",
+        "workflows": [
+          "classroom-removal"
+        ]
+      },
+      {
+        "title": "Policy 503.11 · Disruptive Behavior",
+        "path": "policies/verified/manual-2026-12-04/503-11.md",
+        "workflows": [
+          "classroom-removal"
+        ]
+      },
+      {
+        "title": "Policy 504.01 · Student Government",
+        "path": "policies/verified/manual-2026-12-04/504-01.md",
+        "workflows": [
+          "student-groups"
+        ]
+      },
+      {
+        "title": "Policy 504.02 · Secondary School Student Organizations",
+        "path": "policies/verified/manual-2026-12-04/504-02.md",
+        "workflows": [
+          "student-groups"
+        ]
+      },
+      {
+        "title": "Regulation 504.04-R(1) · Student Performances - Play Approval Process",
+        "path": "policies/verified/manual-2026-12-04/504-04-r-1.md",
+        "workflows": [
+          "student-performances"
+        ]
+      },
+      {
+        "title": "Policy 504.04 · Student Performances",
+        "path": "policies/verified/manual-2026-12-04/504-04.md",
+        "workflows": [
+          "student-performances"
+        ]
+      },
+      {
+        "title": "Policy 504.06 · Student Activity Program",
+        "path": "policies/verified/manual-2026-12-04/504-06.md",
+        "workflows": [
+          "student-activities"
+        ]
+      },
+      {
+        "title": "Policy 504.07 · Student Social Events",
+        "path": "policies/verified/manual-2026-12-04/504-07.md",
+        "workflows": [
+          "student-performances"
+        ]
+      },
+      {
+        "title": "Policy 505.01 · Student Progress Reports and Conferences",
+        "path": "policies/verified/manual-2026-12-04/505-01.md",
+        "workflows": [
+          "student-progress"
+        ]
+      },
+      {
+        "title": "Policy 505.02 · Promotion - Retention - Acceleration",
+        "path": "policies/verified/manual-2026-12-04/505-02.md",
+        "workflows": [
+          "student-progress"
+        ]
+      },
+      {
+        "title": "Regulation 505.03-R(1) · Student Honors and Awards",
+        "path": "policies/verified/manual-2026-12-04/505-03-r-1.md",
+        "workflows": [
+          "graduation-review"
+        ]
+      },
+      {
+        "title": "Policy 505.03 · Student Honors and Awards",
+        "path": "policies/verified/manual-2026-12-04/505-03.md",
+        "workflows": [
+          "graduation-review"
+        ]
+      },
+      {
+        "title": "Policy 505.04-R(1) · Testing Programs - Test Security Regulation",
+        "path": "policies/verified/manual-2026-12-04/505-04-r-1.md",
+        "workflows": [
+          "assessment-security"
+        ]
+      },
+      {
+        "title": "Policy 505.04 · Testing Program",
+        "path": "policies/verified/manual-2026-12-04/505-04.md",
+        "workflows": [
+          "assessment-security"
+        ]
+      },
+      {
+        "title": "Regulation 505.05-R(1) · Graduation Requirements",
+        "path": "policies/verified/manual-2026-12-04/505-05-r-1.md",
+        "workflows": [
+          "graduation-review"
+        ]
+      },
+      {
+        "title": "Policy 505.05 · Graduation Requirements",
+        "path": "policies/verified/manual-2026-12-04/505-05.md",
+        "workflows": [
+          "graduation-review"
+        ]
+      },
+      {
+        "title": "Policy 505.06 · Early Graduation",
+        "path": "policies/verified/manual-2026-12-04/505-06.md",
+        "workflows": [
+          "graduation-review"
+        ]
+      },
+      {
+        "title": "Policy 505.07 · Commencement School",
+        "path": "policies/verified/manual-2026-12-04/505-07.md",
+        "workflows": [
+          "graduation-review"
+        ]
+      },
+      {
+        "title": "Regulation 505.08-R(1) · Parent and Family Engagement District-Wide Policy (Formerly Parental Involvement)",
+        "path": "policies/verified/manual-2026-12-04/505-08-r-1.md",
+        "workflows": [
+          "family-engagement"
+        ]
+      },
+      {
+        "title": "Policy 505.08 · Parent and Family Engagement District-Wide Policy (Formerly Parental Involvement)",
+        "path": "policies/verified/manual-2026-12-04/505-08.md",
+        "workflows": [
+          "family-engagement"
+        ]
+      },
+      {
+        "title": "Policy 505.09 · Grading",
+        "path": "policies/verified/manual-2026-12-04/505-09.md",
+        "workflows": [
+          "student-progress"
+        ]
+      },
+      {
+        "title": "Exhibit 506.01-E(1) · Student Records Access - Request of Nonparent Examination or Copies of Education Records",
+        "path": "policies/verified/manual-2026-12-04/506-01-e-1.md",
+        "workflows": [
+          "student-records"
+        ]
+      },
+      {
+        "title": "Exhibit 506.01-E(2) · Student Records Access - Authorization for Release of Education Records",
+        "path": "policies/verified/manual-2026-12-04/506-01-e-2.md",
+        "workflows": [
+          "student-records"
+        ]
+      },
+      {
+        "title": "Exhibit 506.01-E(3) · Student Records Access - Request for Hearing on Correction of Records",
+        "path": "policies/verified/manual-2026-12-04/506-01-e-3.md",
+        "workflows": [
+          "student-records"
+        ]
+      },
+      {
+        "title": "Exhibit 506.01-E(4) · Student Records Access - Request for Examination of Records",
+        "path": "policies/verified/manual-2026-12-04/506-01-e-4.md",
+        "workflows": [
+          "student-records"
+        ]
+      },
+      {
+        "title": "Exhibit 506.01-E(5) · Student Records Access - Notification of Transfer of Records",
+        "path": "policies/verified/manual-2026-12-04/506-01-e-5.md",
+        "workflows": [
+          "student-records"
+        ]
+      },
+      {
+        "title": "Exhibit 506.01-E(6) · Student Records Access - Receipt of Subpoena",
+        "path": "policies/verified/manual-2026-12-04/506-01-e-6.md",
+        "workflows": [
+          "student-records"
+        ]
+      },
+      {
+        "title": "Exhibit 506.01-E(7) · Student Records Access - Juvenile Justice Agency Information Sharing Agreement",
+        "path": "policies/verified/manual-2026-12-04/506-01-e-7.md",
+        "workflows": [
+          "student-records"
+        ]
+      },
+      {
+        "title": "Exhibit 506.01-E(8) · Student Records Access - Annual Notice",
+        "path": "policies/verified/manual-2026-12-04/506-01-e-8.md",
+        "workflows": [
+          "student-records"
+        ]
+      },
+      {
+        "title": "Regulation 506.01-R(1) · Student Records Access",
+        "path": "policies/verified/manual-2026-12-04/506-01-r-1.md",
+        "workflows": [
+          "student-records"
+        ]
+      },
+      {
+        "title": "Policy 506.01 · Student Records Access",
+        "path": "policies/verified/manual-2026-12-04/506-01.md",
+        "workflows": [
+          "student-records"
+        ]
+      },
+      {
+        "title": "Exhibit 506.02-E(1) · Student Directory Information - Authorization for Releasing Information",
+        "path": "policies/verified/manual-2026-12-04/506-02-e-1.md",
+        "workflows": [
+          "directory-and-library-records"
+        ]
+      },
+      {
+        "title": "Regulation 506.02-R(1) · Student Directory Information - Use of Directory Information",
+        "path": "policies/verified/manual-2026-12-04/506-02-r-1.md",
+        "workflows": [
+          "directory-and-library-records"
+        ]
+      },
+      {
+        "title": "Policy 506.02 · Student Directory Information",
+        "path": "policies/verified/manual-2026-12-04/506-02.md",
+        "workflows": [
+          "directory-and-library-records"
+        ]
+      },
+      {
+        "title": "Regulation 506.04-R(1) · Student Library Circulation Records",
+        "path": "policies/verified/manual-2026-12-04/506-04-r-1.md",
+        "workflows": [
+          "directory-and-library-records"
+        ]
+      },
+      {
+        "title": "Policy 506.04 · Student Library Circulation Records",
+        "path": "policies/verified/manual-2026-12-04/506-04.md",
+        "workflows": [
+          "directory-and-library-records"
+        ]
+      },
+      {
+        "title": "Policy 507.01 · Student Health and Immunization Certificates",
+        "path": "policies/verified/manual-2026-12-04/507-01.md",
+        "workflows": [
+          "immunization",
+          "student-enrollment"
+        ]
+      },
+      {
+        "title": "Exhibit 507.02-E(1) · Administration of Medication to Students - Consent Form",
+        "path": "policies/verified/manual-2026-12-04/507-02-e-1.md",
+        "workflows": [
+          "medication-and-health-plans"
+        ]
+      },
+      {
+        "title": "Exhibit 507.02-E(2) · Administration of Medication to Students - Release Form",
+        "path": "policies/verified/manual-2026-12-04/507-02-e-2.md",
+        "workflows": [
+          "medication-and-health-plans"
+        ]
+      },
+      {
+        "title": "Regulation 507.02-R(1) · Administration of Medication to Students",
+        "path": "policies/verified/manual-2026-12-04/507-02-r-1.md",
+        "workflows": [
+          "school-screenings"
+        ]
+      },
+      {
+        "title": "Policy 507.02 · Administration of Medication to Students",
+        "path": "policies/verified/manual-2026-12-04/507-02.md",
+        "workflows": [
+          "medication-and-health-plans"
+        ]
+      },
+      {
+        "title": "Exhibit 507.02E3-E(1) · Parental Authorization and Release Form for the Independent Self Carry and Administration of Prescribed Medication or Independent Delivery of Health Services by the Student - Parental Authorization and Release Form for Independent Self Carry and Administration of Prescribed Medication of Independent Delivery of Health Services by the Student",
+        "path": "policies/verified/manual-2026-12-04/507-02e3-e-1.md",
+        "workflows": [
+          "medication-and-health-plans"
+        ]
+      },
+      {
+        "title": "Exhibit 507.02E4-E(1) · Parental Authorization and Release Form for the Administration of Voluntary School Stock Over-The-Counter Medication to Students - Parental Authorization and Release Form for the Administration of Voluntary School Stock of Over-the-Counter Medication to Students",
+        "path": "policies/verified/manual-2026-12-04/507-02e4-e-1.md",
+        "workflows": [
+          "medication-and-health-plans"
+        ]
+      },
+      {
+        "title": "Regulation 507.03-R(1) · Communicable Diseases - Students - Communicable Diseases Regulation",
+        "path": "policies/verified/manual-2026-12-04/507-03-r-1.md",
+        "workflows": [
+          "school-injury-and-illness"
+        ]
+      },
+      {
+        "title": "Policy 507.03 · Communicable Diseases - Students",
+        "path": "policies/verified/manual-2026-12-04/507-03.md",
+        "workflows": [
+          "school-injury-and-illness"
+        ]
+      },
+      {
+        "title": "Regulation 507.04-R(1) · Student Injury or Illness at School",
+        "path": "policies/verified/manual-2026-12-04/507-04-r-1.md",
+        "workflows": [
+          "school-injury-and-illness"
+        ]
+      },
+      {
+        "title": "Policy 507.04 · Student Injury or Illness at School",
+        "path": "policies/verified/manual-2026-12-04/507-04.md",
+        "workflows": [
+          "school-injury-and-illness"
+        ]
+      },
+      {
+        "title": "Policy 507.05 · Emergency Plans and Drills",
+        "path": "policies/verified/manual-2026-12-04/507-05.md",
+        "workflows": [
+          "emergency-plans"
+        ]
+      },
+      {
+        "title": "Policy 507.07 · Custody and Parental Rights",
+        "path": "policies/verified/manual-2026-12-04/507-07.md",
+        "workflows": [
+          "parental-rights"
+        ]
+      },
+      {
+        "title": "Regulation 507.08-R(1) · Student Special Health Services",
+        "path": "policies/verified/manual-2026-12-04/507-08-r-1.md",
+        "workflows": [
+          "medication-and-health-plans"
+        ]
+      },
+      {
+        "title": "Policy 507.08 · Student Special Health Services",
+        "path": "policies/verified/manual-2026-12-04/507-08.md",
+        "workflows": [
+          "medication-and-health-plans"
+        ]
+      },
+      {
+        "title": "Regulation 507.09-R(1) · Wellness Policy - Wellness Regulation",
+        "path": "policies/verified/manual-2026-12-04/507-09-r-1.md",
+        "workflows": [
+          "school-wellness"
+        ]
+      },
+      {
+        "title": "Policy 507.09 · Wellness Policy",
+        "path": "policies/verified/manual-2026-12-04/507-09.md",
+        "workflows": [
+          "school-wellness"
+        ]
+      },
+      {
+        "title": "Policy 507.16 · Life-Threatening Allergy Policy",
+        "path": "policies/verified/manual-2026-12-04/507-16.md",
+        "workflows": [
+          "medication-and-health-plans"
+        ]
+      },
+      {
+        "title": "Policy 508.01 · Class or Student Group Gifts",
+        "path": "policies/verified/manual-2026-12-04/508-01.md",
+        "workflows": [
+          "student-gifts-and-trips"
+        ]
+      },
+      {
+        "title": "Policy 508.03 · Student Policies for Special Trips",
+        "path": "policies/verified/manual-2026-12-04/508-03.md",
+        "workflows": [
+          "student-gifts-and-trips"
+        ]
+      }
+    ]
   },
   {
     "series": "600",
     "saved": 64,
-    "linked": 1,
-    "remaining": 63
+    "linked": 63,
+    "screened": 1,
+    "remaining": 0,
+    "files": [
+      {
+        "title": "Policy 601.01 · School Calendar",
+        "path": "policies/verified/manual-2026-12-04/601-01.md",
+        "workflows": [
+          "annual-school-calendar"
+        ]
+      },
+      {
+        "title": "Policy 601.02 · School Day",
+        "path": "policies/verified/manual-2026-12-04/601-02.md",
+        "workflows": [
+          "annual-school-calendar"
+        ]
+      },
+      {
+        "title": "Policy 602.01 · Curriculum Development",
+        "path": "policies/verified/manual-2026-12-04/602-01.md",
+        "workflows": [
+          "curriculum-cycle"
+        ]
+      },
+      {
+        "title": "Policy 602.02 · Curriculum Implementation",
+        "path": "policies/verified/manual-2026-12-04/602-02.md",
+        "workflows": [
+          "curriculum-cycle"
+        ]
+      },
+      {
+        "title": "Policy 602.03 · Curriculum Evaluation",
+        "path": "policies/verified/manual-2026-12-04/602-03.md",
+        "workflows": [
+          "curriculum-cycle"
+        ]
+      },
+      {
+        "title": "Policy 602.09 · Curriculum Research",
+        "path": "policies/verified/manual-2026-12-04/602-09.md",
+        "workflows": [
+          "student-research-consent"
+        ]
+      },
+      {
+        "title": "Regulation 602.29-R(1) · Dual Enrollment",
+        "path": "policies/verified/manual-2026-12-04/602-29-r-1.md",
+        "workflows": [
+          "online-course-credit"
+        ]
+      },
+      {
+        "title": "Policy 602.29 · Dual Enrollment",
+        "path": "policies/verified/manual-2026-12-04/602-29.md",
+        "workflows": [
+          "private-instruction-and-dual-enrollment"
+        ]
+      },
+      {
+        "title": "Policy 602.30 · Virtual/On-Line Courses",
+        "path": "policies/verified/manual-2026-12-04/602-30.md",
+        "workflows": [
+          "online-course-credit"
+        ]
+      },
+      {
+        "title": "Policy 602.31 · Appropriate Use of Online Learning Platforms",
+        "path": "policies/verified/manual-2026-12-04/602-31.md",
+        "workflows": [
+          "online-learning-platforms"
+        ]
+      },
+      {
+        "title": "Policy 603.01 · Basic Instruction Program",
+        "path": "policies/verified/manual-2026-12-04/603-01.md",
+        "workflows": [
+          "curriculum-cycle"
+        ]
+      },
+      {
+        "title": "Policy 603.02 · Summer School Instruction",
+        "path": "policies/verified/manual-2026-12-04/603-02.md",
+        "workflows": [
+          "summer-and-extended-year"
+        ]
+      },
+      {
+        "title": "Policy 603.02* · Field Trips and Excursions",
+        "path": "policies/verified/manual-2026-12-04/603-02.star.md",
+        "workflows": [
+          "instructional-field-trip"
+        ]
+      },
+      {
+        "title": "Regulation 603.03-R(1) · Special Education",
+        "path": "policies/verified/manual-2026-12-04/603-03-r-1.md",
+        "workflows": [
+          "iep-implementation-and-graduation"
+        ]
+      },
+      {
+        "title": "Policy 603.03 · Special Education",
+        "path": "policies/verified/manual-2026-12-04/603-03.md",
+        "workflows": [
+          "iep-implementation-and-graduation"
+        ]
+      },
+      {
+        "title": "Policy 603.05 · Health Education",
+        "path": "policies/verified/manual-2026-12-04/603-05.md",
+        "workflows": [
+          "health-and-pe-excusal"
+        ]
+      },
+      {
+        "title": "Policy 603.06 · Physical Education",
+        "path": "policies/verified/manual-2026-12-04/603-06.md",
+        "workflows": [
+          "health-and-pe-excusal"
+        ]
+      },
+      {
+        "title": "Policy 603.07 · Career Education",
+        "path": "policies/verified/manual-2026-12-04/603-07.md",
+        "workflows": [
+          "curriculum-cycle"
+        ]
+      },
+      {
+        "title": "Regulation 603.08-R(1) · Teaching About Religion",
+        "path": "policies/verified/manual-2026-12-04/603-08-r-1.md",
+        "workflows": [
+          "sensitive-classroom-topics"
+        ]
+      },
+      {
+        "title": "Policy 603.08 · Teaching About Religion",
+        "path": "policies/verified/manual-2026-12-04/603-08.md",
+        "workflows": [
+          "sensitive-classroom-topics"
+        ]
+      },
+      {
+        "title": "Regulation 603.09-R(1) · Academic Freedom",
+        "path": "policies/verified/manual-2026-12-04/603-09-r-1.md",
+        "workflows": [
+          "sensitive-classroom-topics"
+        ]
+      },
+      {
+        "title": "Policy 603.09 · Academic Freedom",
+        "path": "policies/verified/manual-2026-12-04/603-09.md",
+        "workflows": [
+          "sensitive-classroom-topics"
+        ]
+      },
+      {
+        "title": "Policy 603.11 · Citizenship",
+        "path": "policies/verified/manual-2026-12-04/603-11.md",
+        "workflows": [],
+        "screening": "Screened out as a standalone diagram. The citizenship policy sets a learning expectation about rights and responsibilities. It gives no referral, approval, form, or separate district handoff. The curriculum cycle shows how content expectations are put into use and reviewed."
+      },
+      {
+        "title": "Regulation 603.16-R(1) · Use of Information Resources - Use of Information Resources Regulation",
+        "path": "policies/verified/manual-2026-12-04/603-16-r-1.md",
+        "workflows": [
+          "copyright-permission"
+        ]
+      },
+      {
+        "title": "Policy 603.16 · Use of Information Resources",
+        "path": "policies/verified/manual-2026-12-04/603-16.md",
+        "workflows": [
+          "copyright-permission"
+        ]
+      },
+      {
+        "title": "Policy 603.17 · Postsecondary Education Counseling",
+        "path": "policies/verified/manual-2026-12-04/603-17.md",
+        "workflows": [
+          "postsecondary-planning"
+        ]
+      },
+      {
+        "title": "Policy 604.01 · Competent Private Instruction",
+        "path": "policies/verified/manual-2026-12-04/604-01.md",
+        "workflows": [
+          "private-instruction-and-dual-enrollment"
+        ]
+      },
+      {
+        "title": "Regulation 604.03-R(1) · Program for Talented and Gifted Students - Regulation",
+        "path": "policies/verified/manual-2026-12-04/604-03-r-1.md",
+        "workflows": [
+          "gifted-program-referral"
+        ]
+      },
+      {
+        "title": "Policy 604.03 · Program for Talented and Gifted Students",
+        "path": "policies/verified/manual-2026-12-04/604-03.md",
+        "workflows": [
+          "gifted-program-referral"
+        ]
+      },
+      {
+        "title": "Policy 604.04 · Program for At-Risk Students",
+        "path": "policies/verified/manual-2026-12-04/604-04.md",
+        "workflows": [
+          "at-risk-program"
+        ]
+      },
+      {
+        "title": "Policy 604.05 · Religion Based Exclusion from School Program",
+        "path": "policies/verified/manual-2026-12-04/604-05.md",
+        "workflows": [
+          "religious-program-exclusion"
+        ]
+      },
+      {
+        "title": "Policy 604.06 · Instruction at a Post-Secondary Educational Institution",
+        "path": "policies/verified/manual-2026-12-04/604-06.md",
+        "workflows": [
+          "postsecondary-planning"
+        ]
+      },
+      {
+        "title": "Regulation 604.08-R(1) · International Students - International Students",
+        "path": "policies/verified/manual-2026-12-04/604-08-r-1.md",
+        "workflows": [
+          "international-student-admission"
+        ]
+      },
+      {
+        "title": "Policy 604.08 · International Students",
+        "path": "policies/verified/manual-2026-12-04/604-08.md",
+        "workflows": [
+          "international-student-admission"
+        ]
+      },
+      {
+        "title": "Exhibit 604.11-E(1) · Guidelines for the Use of Professional Therapy Dogs - Professional Therapy Dogs",
+        "path": "policies/verified/manual-2026-12-04/604-11-e-1.md",
+        "workflows": [
+          "therapy-dog-approval"
+        ]
+      },
+      {
+        "title": "Regulation 604.11-R(1) · Guidelines for the Use of Professional Therapy Dogs - Professional Therapy Dog Handler Ethics",
+        "path": "policies/verified/manual-2026-12-04/604-11-r-1.md",
+        "workflows": [
+          "therapy-dog-approval"
+        ]
+      },
+      {
+        "title": "Policy 604.11 · Guidelines for the Use of Professional Therapy Dogs",
+        "path": "policies/verified/manual-2026-12-04/604-11.md",
+        "workflows": [
+          "therapy-dog-approval"
+        ]
+      },
+      {
+        "title": "Policy 604.20 · Supervision After School Events",
+        "path": "policies/verified/manual-2026-12-04/604-20.md",
+        "workflows": [
+          "after-school-supervision"
+        ]
+      },
+      {
+        "title": "Regulation 605.01-R(1) · Instructional Materials Selection - Regulation",
+        "path": "policies/verified/manual-2026-12-04/605-01-r-1.md",
+        "workflows": [
+          "review-instructional-materials"
+        ]
+      },
+      {
+        "title": "Policy 605.01 · Instructional Materials Selection",
+        "path": "policies/verified/manual-2026-12-04/605-01.md",
+        "workflows": [
+          "review-instructional-materials"
+        ]
+      },
+      {
+        "title": "Regulation 605.02-R(1) · Instructional and Library Materials Inspection and Display",
+        "path": "policies/verified/manual-2026-12-04/605-02-r-1.md",
+        "workflows": [
+          "review-instructional-materials"
+        ]
+      },
+      {
+        "title": "Policy 605.02 · Instructional and Library Materials Inspection and Display",
+        "path": "policies/verified/manual-2026-12-04/605-02.md",
+        "workflows": [
+          "review-instructional-materials"
+        ]
+      },
+      {
+        "title": "Exhibit 605.03-E(1) · Objection to Instructional Materials - Instructions to the Reconsideration Committee",
+        "path": "policies/verified/manual-2026-12-04/605-03-e-1.md",
+        "workflows": [
+          "instructional-material-review"
+        ]
+      },
+      {
+        "title": "Exhibit 605.03-E(2) · Objection to Instructional Materials - Reconsideration of Instructional and Library Materials Request Form",
+        "path": "policies/verified/manual-2026-12-04/605-03-e-2.md",
+        "workflows": [
+          "instructional-material-review"
+        ]
+      },
+      {
+        "title": "Exhibit 605.03-E(3) · Objection to Instructional Materials - Sample Letter to Individual Challenging Instructional Materials",
+        "path": "policies/verified/manual-2026-12-04/605-03-e-3.md",
+        "workflows": [
+          "instructional-material-review"
+        ]
+      },
+      {
+        "title": "Exhibit 605.03-E(4) · Objection to Instructional Materials - Request to Prohibit a Student from Checking out Specific Library Materials",
+        "path": "policies/verified/manual-2026-12-04/605-03-e-4.md",
+        "workflows": [
+          "individual-material-access-request"
+        ]
+      },
+      {
+        "title": "Regulation 605.03-R(1) · Objection to Instructional Materials - Reconsideration of Instructional Materials Regulation",
+        "path": "policies/verified/manual-2026-12-04/605-03-r-1.md",
+        "workflows": [
+          "instructional-material-review"
+        ]
+      },
+      {
+        "title": "Policy 605.03 · Objection to Instructional Materials",
+        "path": "policies/verified/manual-2026-12-04/605-03.md",
+        "workflows": [
+          "instructional-material-review"
+        ]
+      },
+      {
+        "title": "Exhibit 605.03E5-E(1) · Request to Prohibit a Student from Accessing Specific Instructional and Library Materials - Request to Prohibit a Student from Accessing Specific Instructional Material",
+        "path": "policies/verified/manual-2026-12-04/605-03e5-e-1.md",
+        "workflows": [
+          "individual-material-access-request"
+        ]
+      },
+      {
+        "title": "Exhibit 605.04-E(1) · Technology and Instructional Materials",
+        "path": "policies/verified/manual-2026-12-04/605-04-e-1.md",
+        "workflows": [
+          "digital-instruction"
+        ]
+      },
+      {
+        "title": "Policy 605.04 · Technology and Instructional Materials",
+        "path": "policies/verified/manual-2026-12-04/605-04.md",
+        "workflows": [
+          "digital-instruction"
+        ]
+      },
+      {
+        "title": "Policy 605.05 · School Library",
+        "path": "policies/verified/manual-2026-12-04/605-05.md",
+        "workflows": [
+          "review-instructional-materials"
+        ]
+      },
+      {
+        "title": "Regulation 605.06-R(1) · Internet and Digital Device - Appropriate Use by Students",
+        "path": "policies/verified/manual-2026-12-04/605-06-r-1.md",
+        "workflows": [
+          "online-learning-platforms"
+        ]
+      },
+      {
+        "title": "Policy 605.06 · Internet and Digital Device - Appropriate Use by Students",
+        "path": "policies/verified/manual-2026-12-04/605-06.md",
+        "workflows": [
+          "online-learning-platforms"
+        ]
+      },
+      {
+        "title": "Regulation 605.07-R(1) · Use of Information Resources",
+        "path": "policies/verified/manual-2026-12-04/605-07-r-1.md",
+        "workflows": [
+          "copyright-permission"
+        ]
+      },
+      {
+        "title": "Policy 605.07 · Use of Information Resources",
+        "path": "policies/verified/manual-2026-12-04/605-07.md",
+        "workflows": [
+          "copyright-permission"
+        ]
+      },
+      {
+        "title": "Policy 605.08 · Artificial Intelligence in the Educational Environment",
+        "path": "policies/verified/manual-2026-12-04/605-08.md",
+        "workflows": [
+          "classroom-ai-use"
+        ]
+      },
+      {
+        "title": "Policy 606.02 · School Ceremonies and Observances",
+        "path": "policies/verified/manual-2026-12-04/606-02.md",
+        "workflows": [
+          "school-observance"
+        ]
+      },
+      {
+        "title": "Policy 606.03 · Animals in the Classroom",
+        "path": "policies/verified/manual-2026-12-04/606-03.md",
+        "workflows": [
+          "classroom-animal"
+        ]
+      },
+      {
+        "title": "Policy 606.06 · Insufficient Classroom Space",
+        "path": "policies/verified/manual-2026-12-04/606-06.md",
+        "workflows": [
+          "class-size-and-space"
+        ]
+      },
+      {
+        "title": "Policy 607.01 · Student Guidance and Counseling Program",
+        "path": "policies/verified/manual-2026-12-04/607-01.md",
+        "workflows": [
+          "postsecondary-planning"
+        ]
+      },
+      {
+        "title": "Policy 607.02 · Student Health Services",
+        "path": "policies/verified/manual-2026-12-04/607-02.md",
+        "workflows": [
+          "school-health-consent"
+        ]
+      },
+      {
+        "title": "Regulation 607.04-R(1) · Class Size - Class Grouping",
+        "path": "policies/verified/manual-2026-12-04/607-04-r-1.md",
+        "workflows": [
+          "class-size-and-space"
+        ]
+      },
+      {
+        "title": "Policy 607.04 · Class Size - Class Grouping",
+        "path": "policies/verified/manual-2026-12-04/607-04.md",
+        "workflows": [
+          "class-size-and-space"
+        ]
+      }
+    ]
   },
   {
     "series": "700",
     "saved": 71,
-    "linked": 2,
-    "remaining": 69
+    "linked": 69,
+    "screened": 2,
+    "remaining": 0,
+    "files": [
+      {
+        "title": "Policy 701.01 · Fund Management ( Depository)",
+        "path": "policies/verified/manual-2026-12-04/701-01.md",
+        "workflows": [
+          "district-deposits-and-investment"
+        ]
+      },
+      {
+        "title": "Policy 701.02 · Transfer of Funds",
+        "path": "policies/verified/manual-2026-12-04/701-02.md",
+        "workflows": [
+          "fund-accounting"
+        ]
+      },
+      {
+        "title": "Policy 701.03 · Financial Records",
+        "path": "policies/verified/manual-2026-12-04/701-03.md",
+        "workflows": [
+          "fund-accounting"
+        ]
+      },
+      {
+        "title": "Regulation 701.04-R(1) · Free or Reduced-Costs Meals Eligibility - Free or Reduced Cost Meals Eligibility",
+        "path": "policies/verified/manual-2026-12-04/701-04-r-1.md",
+        "workflows": [
+          "meal-benefit-application"
+        ]
+      },
+      {
+        "title": "Policy 701.04 · Free or Reduced-Costs Meals Eligibility",
+        "path": "policies/verified/manual-2026-12-04/701-04.md",
+        "workflows": [
+          "meal-benefit-application"
+        ]
+      },
+      {
+        "title": "Regulation 701.05 -R(1) · Fiscal Management",
+        "path": "policies/verified/manual-2026-12-04/701-05-r-1.md",
+        "workflows": [
+          "budget-and-financial-reporting"
+        ]
+      },
+      {
+        "title": "Policy 701.05 · Fiscal Management",
+        "path": "policies/verified/manual-2026-12-04/701-05.md",
+        "workflows": [
+          "budget-and-financial-reporting"
+        ]
+      },
+      {
+        "title": "Policy 702.01 · Local and State Transportation Regulations",
+        "path": "policies/verified/manual-2026-12-04/702-01.md",
+        "workflows": [],
+        "screening": "Screened out of the diagram catalog. This general rule points to state and local transportation requirements and does not identify a separate district handoff. The specific transportation policies supply the workflow steps."
+      },
+      {
+        "title": "Policy 702.02 · Student School Transportation Eligibility",
+        "path": "policies/verified/manual-2026-12-04/702-02.md",
+        "workflows": [
+          "school-bus-access"
+        ]
+      },
+      {
+        "title": "Policy 702.05 · Transportation of Non-School Groups",
+        "path": "policies/verified/manual-2026-12-04/702-05.md",
+        "workflows": [
+          "outside-bus-use"
+        ]
+      },
+      {
+        "title": "Policy 702.06 · Transportation Insurance Program",
+        "path": "policies/verified/manual-2026-12-04/702-06.md",
+        "workflows": [
+          "outside-bus-use"
+        ]
+      },
+      {
+        "title": "Policy 702.09 · Special Convenience Bus Stops",
+        "path": "policies/verified/manual-2026-12-04/702-09.md",
+        "workflows": [
+          "school-bus-access"
+        ]
+      },
+      {
+        "title": "Policy 702.10 · School Bus Safety Instruction",
+        "path": "policies/verified/manual-2026-12-04/702-10.md",
+        "workflows": [
+          "bus-weather-and-drills"
+        ]
+      },
+      {
+        "title": "Policy 702.11 · Inclement Weather",
+        "path": "policies/verified/manual-2026-12-04/702-11.md",
+        "workflows": [
+          "bus-weather-and-drills"
+        ]
+      },
+      {
+        "title": "Regulation 702-R(1) · Cash in School Buildings",
+        "path": "policies/verified/manual-2026-12-04/702-r-1.md",
+        "workflows": [
+          "district-cash-and-revenue"
+        ]
+      },
+      {
+        "title": "Policy 702 · Cash in School Buildings",
+        "path": "policies/verified/manual-2026-12-04/702.md",
+        "workflows": [
+          "district-cash-and-revenue"
+        ]
+      },
+      {
+        "title": "Policy 703.01 · Budget Planning",
+        "path": "policies/verified/manual-2026-12-04/703-01.md",
+        "workflows": [
+          "budget-and-financial-reporting"
+        ]
+      },
+      {
+        "title": "Policy 703.02 · Governmental Accounting Practices and Regulations",
+        "path": "policies/verified/manual-2026-12-04/703-02.md",
+        "workflows": [
+          "fund-accounting"
+        ]
+      },
+      {
+        "title": "Policy 703.03 · Classification of Accounts",
+        "path": "policies/verified/manual-2026-12-04/703-03.md",
+        "workflows": [],
+        "screening": "Screened out as a standalone diagram. This accounting rule requires proper classification of revenue and spending. The fund-accounting workflow shows who receives revenue and reviews a transfer."
+      },
+      {
+        "title": "Policy 704.01 · Local - State - Federal - Miscellaneous Revenue",
+        "path": "policies/verified/manual-2026-12-04/704-01.md",
+        "workflows": [
+          "fund-accounting"
+        ]
+      },
+      {
+        "title": "Regulation 704.02-R(1) · Debt Management Policy - Post-Issuance Compliance Regulation For Tax-Exempt Obligations",
+        "path": "policies/verified/manual-2026-12-04/704-02-r-1.md",
+        "workflows": [
+          "bond-compliance-records"
+        ]
+      },
+      {
+        "title": "Policy 704.02 · Debt Management Policy",
+        "path": "policies/verified/manual-2026-12-04/704-02.md",
+        "workflows": [
+          "district-bond-issuance"
+        ]
+      },
+      {
+        "title": "Regulation 704.03-R(1) · Sale of Bonds - Sale of Bonds",
+        "path": "policies/verified/manual-2026-12-04/704-03-r-1.md",
+        "workflows": [
+          "bond-compliance-records"
+        ]
+      },
+      {
+        "title": "Policy 704.03 · Sale of Bonds",
+        "path": "policies/verified/manual-2026-12-04/704-03.md",
+        "workflows": [
+          "district-bond-issuance"
+        ]
+      },
+      {
+        "title": "Policy 704.04 · Investments",
+        "path": "policies/verified/manual-2026-12-04/704-04.md",
+        "workflows": [
+          "district-deposits-and-investment"
+        ]
+      },
+      {
+        "title": "Policy 704.05 · Student Activity Fund",
+        "path": "policies/verified/manual-2026-12-04/704-05.md",
+        "workflows": [
+          "student-activity-money"
+        ]
+      },
+      {
+        "title": "Regulation 704.06-R(1) · Student Fee Waiver - Student Fee Waiver and Reduction Procedures",
+        "path": "policies/verified/manual-2026-12-04/704-06-r-1.md",
+        "workflows": [
+          "student-fee-waiver"
+        ]
+      },
+      {
+        "title": "Policy 704.06 · Student Fee Waiver",
+        "path": "policies/verified/manual-2026-12-04/704-06.md",
+        "workflows": [
+          "student-fee-waiver"
+        ]
+      },
+      {
+        "title": "Policy 704.07 · Material Fees-Students",
+        "path": "policies/verified/manual-2026-12-04/704-07.md",
+        "workflows": [
+          "student-fee-waiver"
+        ]
+      },
+      {
+        "title": "Policy 704.08 · Solicitation Projects By Groups or Individual",
+        "path": "policies/verified/manual-2026-12-04/704-08.md",
+        "workflows": [
+          "school-fundraising"
+        ]
+      },
+      {
+        "title": "Policy 704.09 · Athletic Sponsorships",
+        "path": "policies/verified/manual-2026-12-04/704-09.md",
+        "workflows": [
+          "school-fundraising"
+        ]
+      },
+      {
+        "title": "Regulation 705.01-R(1) · Purchasing – Bidding- Procurement - Suspension and Department of Vendors and Contractors Procedure",
+        "path": "policies/verified/manual-2026-12-04/705-01-r-1.md",
+        "workflows": [
+          "federal-purchasing"
+        ]
+      },
+      {
+        "title": "Regulation 705.01-R(2) · Purchasing – Bidding- Procurement - Purchasing – Bidding - Using Federal Funds in Procurement Contracts",
+        "path": "policies/verified/manual-2026-12-04/705-01-r-2.md",
+        "workflows": [
+          "federal-purchasing"
+        ]
+      },
+      {
+        "title": "Policy 705.01 · Purchasing – Bidding- Procurement",
+        "path": "policies/verified/manual-2026-12-04/705-01.md",
+        "workflows": [
+          "purchasing"
+        ]
+      },
+      {
+        "title": "Regulation 705.02-R(1) · Credit and Procurement Cards",
+        "path": "policies/verified/manual-2026-12-04/705-02-r-1.md",
+        "workflows": [
+          "district-card-and-stipend"
+        ]
+      },
+      {
+        "title": "Policy 705.02 · Credit and Procurement Cards",
+        "path": "policies/verified/manual-2026-12-04/705-02.md",
+        "workflows": [
+          "district-card-and-stipend"
+        ]
+      },
+      {
+        "title": "Policy 705.02* · Advertisements",
+        "path": "policies/verified/manual-2026-12-04/705-02.star.md",
+        "workflows": [
+          "school-advertising"
+        ]
+      },
+      {
+        "title": "Regulation 705.03-R(1) · Payment for Goods and Services - Issuance of Checks",
+        "path": "policies/verified/manual-2026-12-04/705-03-r-1.md",
+        "workflows": [
+          "purchase-to-payment"
+        ]
+      },
+      {
+        "title": "Policy 705.03 · Payment for Goods and Services",
+        "path": "policies/verified/manual-2026-12-04/705-03.md",
+        "workflows": [
+          "purchase-to-payment"
+        ]
+      },
+      {
+        "title": "Regulation 705.04-R(1) · Requisitions/Purchase Orders - Requisitions/Purchase Orders",
+        "path": "policies/verified/manual-2026-12-04/705-04-r-1.md",
+        "workflows": [
+          "purchase-to-payment"
+        ]
+      },
+      {
+        "title": "Policy 705.04 · Requisitions/Purchase Orders",
+        "path": "policies/verified/manual-2026-12-04/705-04.md",
+        "workflows": [
+          "purchase-to-payment"
+        ]
+      },
+      {
+        "title": "Policy 705.05 · Private Purchases",
+        "path": "policies/verified/manual-2026-12-04/705-05.md",
+        "workflows": [
+          "purchase-to-payment"
+        ]
+      },
+      {
+        "title": "Policy 705.06 · District Provided Electronic Communication Devices",
+        "path": "policies/verified/manual-2026-12-04/705-06.md",
+        "workflows": [
+          "district-card-and-stipend"
+        ]
+      },
+      {
+        "title": "Regulation 705.07-R(1) · Fundraising Within the District",
+        "path": "policies/verified/manual-2026-12-04/705-07-r-1.md",
+        "workflows": [
+          "school-fundraising"
+        ]
+      },
+      {
+        "title": "Policy 705.07 · Fundraising Within the District",
+        "path": "policies/verified/manual-2026-12-04/705-07.md",
+        "workflows": [
+          "school-fundraising"
+        ]
+      },
+      {
+        "title": "Regulation 705.08-R(1) · Expenditures For A Public Purpose",
+        "path": "policies/verified/manual-2026-12-04/705-08-r-1.md",
+        "workflows": [
+          "purchase-to-payment"
+        ]
+      },
+      {
+        "title": "Policy 705.08 · Expenditures For A Public Purpose",
+        "path": "policies/verified/manual-2026-12-04/705-08.md",
+        "workflows": [
+          "purchase-to-payment"
+        ]
+      },
+      {
+        "title": "Policy 705.09 · Federal Awards Compliance",
+        "path": "policies/verified/manual-2026-12-04/705-09.md",
+        "workflows": [
+          "federal-award-records"
+        ]
+      },
+      {
+        "title": "Policy 706.01 · Payroll Periods",
+        "path": "policies/verified/manual-2026-12-04/706-01.md",
+        "workflows": [
+          "payroll-and-deductions"
+        ]
+      },
+      {
+        "title": "Policy 706.02 · Payroll Deductions",
+        "path": "policies/verified/manual-2026-12-04/706-02.md",
+        "workflows": [
+          "payroll-and-deductions"
+        ]
+      },
+      {
+        "title": "Regulation 706.03-R(1) · Reduction in Employee Pay - Regulation",
+        "path": "policies/verified/manual-2026-12-04/706-03-r-1.md",
+        "workflows": [
+          "payroll-and-deductions"
+        ]
+      },
+      {
+        "title": "Policy 706.03 · Reduction in Employee Pay",
+        "path": "policies/verified/manual-2026-12-04/706-03.md",
+        "workflows": [
+          "payroll-and-deductions"
+        ]
+      },
+      {
+        "title": "Policy 706.04 · Time and Effort Reporting",
+        "path": "policies/verified/manual-2026-12-04/706-04.md",
+        "workflows": [
+          "federal-award-records"
+        ]
+      },
+      {
+        "title": "Policy 707.01 · Presentation and Publication of Financial Information",
+        "path": "policies/verified/manual-2026-12-04/707-01.md",
+        "workflows": [
+          "budget-and-financial-reporting"
+        ]
+      },
+      {
+        "title": "Policy 707.04 · Audits",
+        "path": "policies/verified/manual-2026-12-04/707-04.md",
+        "workflows": [
+          "annual-audit-and-record-retention"
+        ]
+      },
+      {
+        "title": "Regulation 707.05-R(1) · Internal Controls - Internal Controls Procedures",
+        "path": "policies/verified/manual-2026-12-04/707-05-r-1.md",
+        "workflows": [
+          "financial-control-concern"
+        ]
+      },
+      {
+        "title": "Policy 707.05 · Internal Controls",
+        "path": "policies/verified/manual-2026-12-04/707-05.md",
+        "workflows": [
+          "financial-control-concern"
+        ]
+      },
+      {
+        "title": "Policy 707.07 · Fraud Reporting",
+        "path": "policies/verified/manual-2026-12-04/707-07.md",
+        "workflows": [
+          "financial-control-concern"
+        ]
+      },
+      {
+        "title": "Policy 707.08 · Personally Identifiable Protection",
+        "path": "policies/verified/manual-2026-12-04/707-08.md",
+        "workflows": [
+          "federal-award-records"
+        ]
+      },
+      {
+        "title": "Policy 708 · Care, Maintenance and Disposal of School District Records",
+        "path": "policies/verified/manual-2026-12-04/708.md",
+        "workflows": [
+          "annual-audit-and-record-retention"
+        ]
+      },
+      {
+        "title": "Policy 709 · Insurance Program",
+        "path": "policies/verified/manual-2026-12-04/709.md",
+        "workflows": [
+          "district-insurance-review"
+        ]
+      },
+      {
+        "title": "Exhibit 710.01-E(1) · Nutrition Program Sales and Account Balances - School Nutrition Program Notices of Nondiscrimination",
+        "path": "policies/verified/manual-2026-12-04/710-01-e-1.md",
+        "workflows": [
+          "school-nutrition-complaint"
+        ]
+      },
+      {
+        "title": "Exhibit 710.01-E(2) · Nutrition Program Sales and Account Balances - Child Nutrition Programs Civil Rights Complaint Form",
+        "path": "policies/verified/manual-2026-12-04/710-01-e-2.md",
+        "workflows": [
+          "school-nutrition-complaint"
+        ]
+      },
+      {
+        "title": "Regulation 710.01-R(1) · Nutrition Program Sales and Account Balances - School Nutrition Program Civil Rights Complaint Procedure",
+        "path": "policies/verified/manual-2026-12-04/710-01-r-1.md",
+        "workflows": [
+          "school-nutrition-complaint"
+        ]
+      },
+      {
+        "title": "Policy 710.01 · Nutrition Program Sales and Account Balances",
+        "path": "policies/verified/manual-2026-12-04/710-01.md",
+        "workflows": [
+          "school-meal-charges"
+        ]
+      },
+      {
+        "title": "Policy 710.04 · Meal Charges",
+        "path": "policies/verified/manual-2026-12-04/710-04.md",
+        "workflows": [
+          "school-meal-charges"
+        ]
+      },
+      {
+        "title": "Policy 711.02 · Student Conduct On School Transportation",
+        "path": "policies/verified/manual-2026-12-04/711-02.md",
+        "workflows": [
+          "bus-conduct"
+        ]
+      },
+      {
+        "title": "Regulation 711.03-R(1) · Transportation ( Activities) - Transportation ( Activities)",
+        "path": "policies/verified/manual-2026-12-04/711-03-r-1.md",
+        "workflows": [
+          "activity-transportation"
+        ]
+      },
+      {
+        "title": "Policy 711.03 · Transportation ( Activities)",
+        "path": "policies/verified/manual-2026-12-04/711-03.md",
+        "workflows": [
+          "activity-transportation"
+        ]
+      },
+      {
+        "title": "Regulation 713-R(1) · Responsible Technology Use & Social Networking - Administrative Regs.",
+        "path": "policies/verified/manual-2026-12-04/713-r-1.md",
+        "workflows": [
+          "staff-technology-access"
+        ]
+      },
+      {
+        "title": "Policy 713 · Responsible Technology Use & Social Networking",
+        "path": "policies/verified/manual-2026-12-04/713.md",
+        "workflows": [
+          "staff-technology-access"
+        ]
+      }
+    ]
   },
   {
     "series": "800",
     "saved": 31,
-    "linked": 1,
-    "remaining": 30
+    "linked": 30,
+    "screened": 1,
+    "remaining": 0,
+    "files": [
+      {
+        "title": "Policy 801.01 · Site Acquisitions and Building Construction",
+        "path": "policies/verified/manual-2026-12-04/801-01.md",
+        "workflows": [
+          "facilities-planning-and-site-selection"
+        ]
+      },
+      {
+        "title": "Policy 801.02 · School Facilities Surveys",
+        "path": "policies/verified/manual-2026-12-04/801-02.md",
+        "workflows": [
+          "facilities-planning-and-site-selection"
+        ]
+      },
+      {
+        "title": "Policy 801.03 · Educational Specifications for Buildings & Sites",
+        "path": "policies/verified/manual-2026-12-04/801-03.md",
+        "workflows": [
+          "facilities-planning-and-site-selection"
+        ]
+      },
+      {
+        "title": "Policy 801.04 · Site Acquisition",
+        "path": "policies/verified/manual-2026-12-04/801-04.md",
+        "workflows": [
+          "facilities-planning-and-site-selection"
+        ]
+      },
+      {
+        "title": "Policy 801.05 · Selection of an Architect",
+        "path": "policies/verified/manual-2026-12-04/801-05.md",
+        "workflows": [
+          "design-and-construction-award"
+        ]
+      },
+      {
+        "title": "Policy 801.06 · Preliminary Building Specifications",
+        "path": "policies/verified/manual-2026-12-04/801-06.md",
+        "workflows": [
+          "design-and-construction-award"
+        ]
+      },
+      {
+        "title": "Policy 801.07 · Bids and Awards for Construction Contracts",
+        "path": "policies/verified/manual-2026-12-04/801-07.md",
+        "workflows": [
+          "design-and-construction-award"
+        ]
+      },
+      {
+        "title": "Policy 802.01 · Maintenance Schedule",
+        "path": "policies/verified/manual-2026-12-04/802-01.md",
+        "workflows": [
+          "facilities-maintenance-and-inspection"
+        ]
+      },
+      {
+        "title": "Policy 802.02 · Requests for Improvements",
+        "path": "policies/verified/manual-2026-12-04/802-02.md",
+        "workflows": [
+          "facilities-maintenance-and-inspection"
+        ]
+      },
+      {
+        "title": "Policy 802.03 · Emergency Repairs",
+        "path": "policies/verified/manual-2026-12-04/802-03.md",
+        "workflows": [
+          "emergency-facility-repair"
+        ]
+      },
+      {
+        "title": "Regulation 802.04-R(1) · Fixed Assets Management System - Fixed Assets Management System",
+        "path": "policies/verified/manual-2026-12-04/802-04-r-1.md",
+        "workflows": [
+          "district-asset-inventory"
+        ]
+      },
+      {
+        "title": "Policy 802.04 · Fixed Assets Management System",
+        "path": "policies/verified/manual-2026-12-04/802-04.md",
+        "workflows": [
+          "district-asset-inventory"
+        ]
+      },
+      {
+        "title": "Policy 802.05 · Buildings & Sites Adaptation for Persons with Disabilities",
+        "path": "policies/verified/manual-2026-12-04/802-05.md",
+        "workflows": [
+          "facilities-accessibility"
+        ]
+      },
+      {
+        "title": "Policy 802.06 · Vandalism",
+        "path": "policies/verified/manual-2026-12-04/802-06.md",
+        "workflows": [
+          "vandalism-on-school-property"
+        ]
+      },
+      {
+        "title": "Policy 802.07 · Energy Conservation",
+        "path": "policies/verified/manual-2026-12-04/802-07.md",
+        "workflows": [],
+        "screening": "Reviewed as a handbook-dependent policy. It calls for the superintendent to develop energy guidelines and for staff and students to follow them. The saved policy does not give a request, review or follow-up process to diagram. Check the governing handbook for any building-specific steps."
+      },
+      {
+        "title": "Policy 803.01 · Disposition of Obsolete Equipment",
+        "path": "policies/verified/manual-2026-12-04/803-01.md",
+        "workflows": [
+          "equipment-disposal"
+        ]
+      },
+      {
+        "title": "Policy 803.02 · Lease, Sale or Disposal of School District Buildings & Sites",
+        "path": "policies/verified/manual-2026-12-04/803-02.md",
+        "workflows": [
+          "district-real-property-disposition"
+        ]
+      },
+      {
+        "title": "Policy 803.03 · Public Conduct on School Premises",
+        "path": "policies/verified/manual-2026-12-04/803-03.md",
+        "workflows": [
+          "school-premises-conduct"
+        ]
+      },
+      {
+        "title": "Policy 804.01 · Facilities Inspections",
+        "path": "policies/verified/manual-2026-12-04/804-01.md",
+        "workflows": [
+          "facilities-maintenance-and-inspection"
+        ]
+      },
+      {
+        "title": "Regulation 804.02-R(1) · Warning System and Emergency Plans - Warning System and Emergency Plans",
+        "path": "policies/verified/manual-2026-12-04/804-02-r-1.md",
+        "workflows": [
+          "emergency-plans"
+        ]
+      },
+      {
+        "title": "Policy 804.02 · Warning System and Emergency Plans",
+        "path": "policies/verified/manual-2026-12-04/804-02.md",
+        "workflows": [
+          "emergency-plans"
+        ]
+      },
+      {
+        "title": "Policy 804.03 · Asbestos Containing Material",
+        "path": "policies/verified/manual-2026-12-04/804-03.md",
+        "workflows": [
+          "asbestos-management"
+        ]
+      },
+      {
+        "title": "Policy 804.04 · Bomb Threats",
+        "path": "policies/verified/manual-2026-12-04/804-04.md",
+        "workflows": [
+          "emergency-plans"
+        ]
+      },
+      {
+        "title": "Policy 804.05 · Stock Prescription Medication Supply",
+        "path": "policies/verified/manual-2026-12-04/804-05.md",
+        "workflows": [
+          "stock-opioid-antagonist-oversight"
+        ]
+      },
+      {
+        "title": "Exhibit 804.05E1-E(1) · Parental Authorization and Release Form for the Administration of a Voluntary School Supply of Stock Medication for the Life Threatening Incidents - Parental Authorization and Release Form for the Administration of a Voluntary School Supply of Stock Medication for Life Threatening Incidents",
+        "path": "policies/verified/manual-2026-12-04/804-05e1-e-1.md",
+        "workflows": [
+          "stock-opioid-antagonist-oversight"
+        ]
+      },
+      {
+        "title": "Regulation 804.06-R(1) · Use of Recording Devices on School Property - Regulation",
+        "path": "policies/verified/manual-2026-12-04/804-06-r-1.md",
+        "workflows": [
+          "school-recording-access"
+        ]
+      },
+      {
+        "title": "Policy 804.06 · Use of Recording Devices on School Property",
+        "path": "policies/verified/manual-2026-12-04/804-06.md",
+        "workflows": [
+          "school-recording-access"
+        ]
+      },
+      {
+        "title": "Regulation 804.07-R(1) · Radon Mitigation",
+        "path": "policies/verified/manual-2026-12-04/804-07-r-1.md",
+        "workflows": [
+          "radon-testing-and-follow-up"
+        ]
+      },
+      {
+        "title": "Policy 804.07 · Radon Mitigation",
+        "path": "policies/verified/manual-2026-12-04/804-07.md",
+        "workflows": [
+          "radon-testing-and-follow-up"
+        ]
+      },
+      {
+        "title": "Policy 804.21 · District Operation During Public Emergencies",
+        "path": "policies/verified/manual-2026-12-04/804-21.md",
+        "workflows": [
+          "public-emergency-operations"
+        ]
+      },
+      {
+        "title": "Policy 804.22 · District Operations During a Public Health Emergencies Regulation",
+        "path": "policies/verified/manual-2026-12-04/804-22.md",
+        "workflows": [
+          "public-emergency-operations"
+        ]
+      }
+    ]
   },
   {
     "series": "900",
     "saved": 21,
-    "linked": 1,
-    "remaining": 20
+    "linked": 21,
+    "screened": 0,
+    "remaining": 0,
+    "files": [
+      {
+        "title": "Policy 901.01 · Gifts - Grants - Bequests- Memorial to School",
+        "path": "policies/verified/manual-2026-12-04/901-01.md",
+        "workflows": [
+          "district-gift-approval"
+        ]
+      },
+      {
+        "title": "Policy 901 · Public Examination of School District Records",
+        "path": "policies/verified/manual-2026-12-04/901.md",
+        "workflows": [
+          "district-public-records"
+        ]
+      },
+      {
+        "title": "Policy 903.01 · School - Community Groups",
+        "path": "policies/verified/manual-2026-12-04/903-01.md",
+        "workflows": [
+          "school-community-group-purchase"
+        ]
+      },
+      {
+        "title": "Policy 903.02 · Community Resource Persons and Volunteers",
+        "path": "policies/verified/manual-2026-12-04/903-02.md",
+        "workflows": [
+          "volunteer-clearance"
+        ]
+      },
+      {
+        "title": "Policy 903.03 · Visitors to School District Buildings & Sites",
+        "path": "policies/verified/manual-2026-12-04/903-03.md",
+        "workflows": [
+          "school-visitor-check-in"
+        ]
+      },
+      {
+        "title": "Regulation 903.05-R(1) · Distribution of Materials - Guidelines",
+        "path": "policies/verified/manual-2026-12-04/903-05-r-1.md",
+        "workflows": [
+          "community-materials-and-notices"
+        ]
+      },
+      {
+        "title": "Policy 903.05 · Distribution of Materials",
+        "path": "policies/verified/manual-2026-12-04/903-05.md",
+        "workflows": [
+          "community-materials-and-notices"
+        ]
+      },
+      {
+        "title": "Policy 904.01 · Transporting Students in Private Vehicles",
+        "path": "policies/verified/manual-2026-12-04/904-01.md",
+        "workflows": [
+          "activity-transportation",
+          "school-private-transport"
+        ]
+      },
+      {
+        "title": "Regulation 905.01-R(1) · Use of Facilities and Equipment",
+        "path": "policies/verified/manual-2026-12-04/905-01-r-1.md",
+        "workflows": [
+          "community-facility-use"
+        ]
+      },
+      {
+        "title": "Policy 905.01 · Use of Facilities and Equipment",
+        "path": "policies/verified/manual-2026-12-04/905-01.md",
+        "workflows": [
+          "community-facility-use"
+        ]
+      },
+      {
+        "title": "Policy 905.02 · Tobacco/Nicotine-Free Environment",
+        "path": "policies/verified/manual-2026-12-04/905-02.md",
+        "workflows": [
+          "tobacco-free-school-sites"
+        ]
+      },
+      {
+        "title": "Policy 905.03 · Weapons in the School District",
+        "path": "policies/verified/manual-2026-12-04/905-03.md",
+        "workflows": [
+          "district-weapons-authorization"
+        ]
+      },
+      {
+        "title": "Exhibit 906-E(1) · Unmanned Aircraft/Drones",
+        "path": "policies/verified/manual-2026-12-04/906-e-1.md",
+        "workflows": [
+          "district-drone-request"
+        ]
+      },
+      {
+        "title": "Policy 906 · Unmanned Aircraft/Drones",
+        "path": "policies/verified/manual-2026-12-04/906.md",
+        "workflows": [
+          "district-drone-request"
+        ]
+      },
+      {
+        "title": "Policy 909.01 · Posting Announcements",
+        "path": "policies/verified/manual-2026-12-04/909-01.md",
+        "workflows": [
+          "community-materials-and-notices"
+        ]
+      },
+      {
+        "title": "Policy 909.02 · Outside Resources People",
+        "path": "policies/verified/manual-2026-12-04/909-02.md",
+        "workflows": [
+          "classroom-guest-speaker"
+        ]
+      },
+      {
+        "title": "Policy 909.03 · Camps, Clinics and Tournaments",
+        "path": "policies/verified/manual-2026-12-04/909-03.md",
+        "workflows": [
+          "community-camp-or-clinic"
+        ]
+      },
+      {
+        "title": "Policy 909.05 · Naming School Facilities",
+        "path": "policies/verified/manual-2026-12-04/909-05.md",
+        "workflows": [
+          "school-facility-naming"
+        ]
+      },
+      {
+        "title": "Regulation 909.06-R(1) · Retiring Athletic Jerseys - Nomination Form",
+        "path": "policies/verified/manual-2026-12-04/909-06-r-1.md",
+        "workflows": [
+          "jersey-retirement-nomination"
+        ]
+      },
+      {
+        "title": "Policy 909.06 · Retiring Athletic Jerseys",
+        "path": "policies/verified/manual-2026-12-04/909-06.md",
+        "workflows": [
+          "jersey-retirement-nomination"
+        ]
+      },
+      {
+        "title": "Policy 909 · Passes for Senior Citizens",
+        "path": "policies/verified/manual-2026-12-04/909.md",
+        "workflows": [
+          "senior-activity-pass"
+        ]
+      }
+    ]
   }
 ]
