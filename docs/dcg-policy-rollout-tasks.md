@@ -28,6 +28,19 @@ Roles for rollout work and gap checks are proposed. Verified adoption makes roll
 
 [Documented duties](#documented-duties) · [Policy rollout tasks](#departments) · [Drafts awaiting review](#drafts-awaiting-review) · [Workflow gap tasks](#workflow-gap-tasks)
 
+<section id="dcg-workload-comparison" hidden>
+  <h2>Compare annual workload scenarios</h2>
+  <p>Flag a scenario when its entered hours exceed or fall below available hours by at least the percentage below. A flag describes the hours entered. It takes a complete estimate to show possible spare capacity. Labels and inputs stay in this browser tab and clear on reload.</p>
+  <label for="dcg-workload-threshold">Flag a gap of at least this percentage of available hours</label>
+  <input id="dcg-workload-threshold" type="number" min="1" max="100" step="1" value="20">
+  <p id="dcg-workload-comparison-status" role="status"></p>
+  <table>
+    <caption>Workload compared with available hours by scenario</caption>
+    <thead><tr><th scope="col">Scenario</th><th scope="col">Entered and available hours</th><th scope="col">Result</th><th scope="col">Remove</th></tr></thead>
+    <tbody id="dcg-workload-scenarios"></tbody>
+  </table>
+</section>
+
 <details id="dcg-workload" hidden>
   <summary>Check annual workload for the selected role</summary>
   <p>Select a role above. School-specific principal roles also include Building principal duties. Add general employee duties where they apply. Enter the hours available for this work after other duties, leave, and existing commitments. For shared tasks, enter only this role’s share. Enter 0 occurrences for a task that will not apply this year.</p>
@@ -36,6 +49,8 @@ Roles for rollout work and gap checks are proposed. Verified adoption makes roll
   <input id="dcg-workload-capacity" type="number" min="0" step="any">
   <p><label><input id="dcg-workload-proposals" type="checkbox"> Include proposed rollout and gap work</label></p>
   <p id="dcg-workload-result" role="status"></p>
+  <p><label>Scenario label <input id="dcg-workload-label" type="text" placeholder="Optional, for example Principal A"></label>
+    <button id="dcg-workload-add" type="button">Add to comparison</button></p>
   <p>Use this estimate to discuss workload. A task count alone cannot show burnout or spare capacity. Check peak weeks, coverage, and duties that are outside the catalog before adding work.</p>
   <ol id="dcg-workload-entries"></ol>
 </details>
