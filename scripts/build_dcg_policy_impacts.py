@@ -22,6 +22,84 @@ OUTCOME_LABELS = {
 }
 ADOPTION_OUTCOMES = {"waiver_and_adoption", "final_adoption"}
 ILLUSTRATIVE_HOURLY_RATE = 50
+STEP_ROLES = {
+    "Board": ["School Board"],
+    "Board and secretary": ["School Board", "Board secretary"],
+    "Board and superintendent": ["School Board", "Superintendent"],
+    "Principal": ["Building principal"],
+    "Principal or lead administrator": ["Building principal", "Lead administrator"],
+    "Superintendent and Board": ["Superintendent", "School Board"],
+    "Parent or guardian": ["Student or family"],
+    "Parent or eligible student": ["Student or family"],
+    "Student and family": ["Student or family"],
+    "Student, family, or staff": ["Student or family", "Employee"],
+    "Student, family, and coach": ["Student or family", "Coach"],
+    "School and family": ["School staff", "Student or family"],
+    "School, student, and family": ["School staff", "Student or family"],
+    "Classroom and office staff": ["Classroom staff", "School office staff"],
+    "Building principal and transportation director": ["Building principal", "Transportation director"],
+    "Superintendent and principal": ["Superintendent", "Building principal"],
+    "Business Office and superintendent": ["Business Office", "Superintendent"],
+    "Teacher and principal": ["Teacher", "Building principal"],
+    "Volunteer and administration office": ["Volunteer", "District office"],
+    "School staff and volunteer": ["School staff", "Volunteer"],
+    "Review panel and principal": ["Review panel", "Building principal"],
+    "Student and Board": ["Student or family", "School Board"],
+    "Investigator and administrator": ["Investigator", "Administrator"],
+    "School Board and superintendent": ["School Board", "Superintendent"],
+    "School": ["School staff"],
+    "District": ["District staff"],
+    "School district staff": ["District staff"],
+}
+
+
+def task_roles(role):
+    return STEP_ROLES.get(role, [role])
+
+
+def build_duties():
+    duties = []
+    workflows = json.loads((DATA / "dcg_workflows.json").read_text(encoding="utf-8"))
+    for workflow in workflows:
+        stale = any(
+            not (ROOT / source["path"]).is_file()
+            or hashlib.sha256((ROOT / source["path"]).read_bytes()).hexdigest() != source["sha256"]
+            for source in workflow["sources"]
+        )
+        for step in workflow["steps"]:
+            duties.append(dict(
+                workflow=workflow["id"], title=workflow["title"], category=workflow["category"],
+                role=step["role"], roles=task_roles(step["role"]), task=step["text"], stale=stale,
+            ))
+    return duties
+
+
+def build_gap_tasks(review_ids):
+    gaps = json.loads((DATA / "dcg_workflow_gaps.json").read_text(encoding="utf-8"))["items"]
+    tasks = {}
+    for gap in gaps:
+        id = gap["id"]
+        if id in tasks:
+            raise ValueError(f"Duplicate gap task: {id}")
+        owner = gap.get("owner")
+        related = gap.get("related_rollouts", [])
+        if set(related) - review_ids:
+            raise ValueError(f"Unknown rollout linked from gap: {id}")
+        task = dict(gap, owner=owner or "Owner to propose", related_rollouts=related)
+        task["roles"] = task_roles(task["owner"])
+        basis = hashlib.sha256(
+            json.dumps([gap["evidence"], gap["next"], owner], ensure_ascii=False).encode()
+        ).hexdigest()
+        if owner and gap.get("cost_basis") == basis:
+            low, high = gap["hours"]
+            if type(low) is not int or type(high) is not int or not 0 <= low <= high or not gap["assumption"].strip():
+                raise ValueError(f"Invalid gap estimate: {id}")
+            task["cost"] = dict(hours=[low, high], assumption=gap["assumption"],
+                                dollars=[low * ILLUSTRATIVE_HOURLY_RATE, high * ILLUSTRATIVE_HOURLY_RATE])
+        else:
+            task["cost"] = None
+        tasks[id] = task
+    return sorted(tasks.values(), key=lambda task: task["priority"])
 
 
 def cost_basis(review):
@@ -115,6 +193,7 @@ def rollout_tasks(reviews):
             if completion and not (ROOT / completion).is_file():
                 raise ValueError(f"Missing rollout completion evidence: {task_id}")
             tasks.append(dict(task, id=task_id, review=review["id"], policy=review["title"],
+                              roles=task_roles(task["owner"]),
                               cost=review["cost"].get("tasks", {}).get(task["id"]),
                               status="Complete · public evidence linked" if completion and status.startswith("Active") else status,
                               decision=review.get("decision"), effective_date_label=review.get("effective_date_label")))
@@ -179,7 +258,20 @@ def build():
         review["stale"] = any(drafts[key]["review_stale"] for key in review["drafts"])
         review["cost"] = build_cost(review, costs.get(review["id"]))
         set_decision_labels(review)
-    return dict(reviews=reviews, drafts=list(drafts.values()), tasks=rollout_tasks(reviews))
+    tasks = rollout_tasks(reviews)
+    duties = build_duties()
+    gaps = build_gap_tasks({review["id"] for review in reviews})
+    # An unreviewed draft gets intake work only, until a review identifies supported rollout tasks.
+    reviewed_rollouts = {review["id"] for review in reviews if review.get("tasks")}
+    draft_reviews = [
+        dict(draft, roles=["Case-study maintainer"])
+        for draft in drafts.values()
+        if draft.get("review") not in reviewed_rollouts
+    ]
+    roles = sorted({role for task in [*tasks, *duties, *gaps, *draft_reviews] for role in task["roles"]})
+    return dict(reviews=reviews, drafts=list(drafts.values()), tasks=tasks, duties=duties,
+                gap_tasks=gaps, draft_reviews=draft_reviews, roles=roles,
+                illustrative_hourly_rate=ILLUSTRATIVE_HOURLY_RATE)
 
 
 def main():

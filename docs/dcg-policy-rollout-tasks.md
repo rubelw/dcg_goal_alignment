@@ -1,15 +1,59 @@
 ---
-title: DCG policy rollout tasks
+title: DCG duties and task register
 permalink: /dcg-case-study/workflows/policy-impacts/tasks/
 ---
 
-**Independent case-study task register.** The roles and timing below are proposed. A verified policy adoption makes related tasks **active for follow-up in this register**. It does not assign the tasks on the Board's behalf or confirm that training can fit the staff calendar. Completion requires public evidence.
+**Independent case-study task register.** Find duties from reviewed policies and handbooks, proposed rollout work, and steps to resolve gaps. The documented duties are a guide to the saved sources. Some apply only when an event occurs. The register covers the procedures mapped so far, and its coverage grows as more sources are reviewed.
 
-[Back to proposed policy impacts]({{ '/dcg-case-study/workflows/policy-impacts/' | relative_url }})
+Roles for rollout work and gap checks are proposed. Verified adoption makes rollout work active for follow-up in the case study. Staff assignments, availability and completion need district evidence.
 
-{% assign tasks = site.data.dcg_policy_impacts.tasks %}
+[Proposed policy impacts]({{ '/dcg-case-study/workflows/policy-impacts/' | relative_url }}) · [Workflow gaps]({{ '/dcg-case-study/workflows/gaps/' | relative_url }})
+
+{% assign register = site.data.dcg_policy_impacts %}
+{% assign tasks = register.tasks %}
 {% assign departments = tasks | group_by: 'department' | sort: 'name' %}
 {% assign source_base = 'https://github.com/rubelw/dcg_goal_alignment/blob/main/' %}
+{% assign workflow_base = '/dcg-case-study/workflows/' | relative_url %}
+{% assign impact_base = '/dcg-case-study/workflows/policy-impacts/' | relative_url %}
+
+<div id="dcg-task-filters" hidden>
+  <label for="dcg-task-role">Role</label>
+  <select id="dcg-task-role">
+    <option value="">All roles</option>
+    {% for role in register.roles %}<option>{{ role | escape }}</option>{% endfor %}
+  </select>
+  <label><input id="dcg-task-employee" type="checkbox"> Include general employee duties</label>
+  <p id="dcg-task-count" role="status"></p>
+</div>
+
+[Documented duties](#documented-duties) · [Policy rollout tasks](#departments) · [Drafts awaiting review](#drafts-awaiting-review) · [Workflow gap tasks](#workflow-gap-tasks)
+
+<details id="dcg-workload" hidden>
+  <summary>Check annual workload for the selected role</summary>
+  <p>Select a role above. School-specific principal roles also include Building principal duties. Add general employee duties where they apply. Enter the hours available for this work after other duties, leave, and existing commitments. For shared tasks, enter only this role’s share. Enter 0 occurrences for a task that will not apply this year.</p>
+  <p>Enter staff hours per occurrence where the source gives no effort estimate. A deadline tells when work is due, while an effort estimate tells how long it takes.</p>
+  <label for="dcg-workload-capacity">Available staff hours per year</label>
+  <input id="dcg-workload-capacity" type="number" min="0" step="any">
+  <p><label><input id="dcg-workload-proposals" type="checkbox"> Include proposed rollout and gap work</label></p>
+  <p id="dcg-workload-result" role="status"></p>
+  <p>Use this estimate to discuss workload. A task count alone cannot show burnout or spare capacity. Check peak weeks, coverage, and duties that are outside the catalog before adding work.</p>
+  <ol id="dcg-workload-entries"></ol>
+</details>
+
+## Documented duties
+
+<details data-task-group>
+  <summary>{{ register.duties.size }} steps from reviewed procedures</summary>
+  <ul>
+  {% for duty in register.duties %}
+    <li data-task-roles="{{ duty.roles | jsonify | escape }}"{% if duty.stale %} data-workload-stale{% else %} data-workload-label="{{ duty.title | escape }} · {{ duty.task | escape }}"{% endif %}>
+      <strong>{{ duty.role | escape }}.</strong>
+      {% if duty.stale %}Source changed. Review the current record before relying on the earlier instructions.{% else %}{{ duty.task | escape }}{% endif %}
+      <a href="{{ workflow_base }}#{{ duty.workflow | escape }}">{{ duty.title | escape }} and sources</a>
+    </li>
+  {% endfor %}
+  </ul>
+</details>
 
 ## Departments
 
@@ -20,10 +64,15 @@ permalink: /dcg-case-study/workflows/policy-impacts/tasks/
 </ul>
 
 {% for department in departments %}
-<section id="{{ department.name | slugify }}">
+<section id="{{ department.name | slugify }}" data-task-group>
   <h2>{{ department.name | escape }}</h2>
   {% for task in department.items %}
-  <article id="{{ task.id | escape }}">
+  <article id="{{ task.id | escape }}" data-task-roles="{{ task.roles | jsonify | escape }}"
+    {% if task.status contains 'Needs review' %}data-workload-stale data-workload-proposed
+    {% elsif task.status contains 'Active' or task.status contains 'Proposed' %}
+    data-workload-label="{{ task.task | escape }}"{% if task.status contains 'Proposed' %} data-workload-proposed{% endif %}
+    {% if task.cost %}data-team-hours="{{ task.cost.hours[0] }}–{{ task.cost.hours[1] }}"{% endif %}
+    {% endif %}>
     <h3>{{ task.task | escape }}</h3>
     <p><strong>{{ task.status | escape }}</strong> · Proposed owner: {{ task.owner | escape }}</p>
     <p><strong>When.</strong> {{ task.when | escape }}</p>
@@ -43,3 +92,44 @@ permalink: /dcg-case-study/workflows/policy-impacts/tasks/
   {% endfor %}
 </section>
 {% endfor %}
+
+## Drafts awaiting review
+
+<details data-task-group>
+  <summary>{{ register.draft_reviews.size }} drafts without mapped rollout tasks</summary>
+  <ul>
+  {% for draft in register.draft_reviews %}
+    <li data-task-roles="{{ draft.roles | jsonify | escape }}" data-workload-label="Review {{ draft.title | escape }}" data-workload-proposed>
+      <strong>Case-study maintainer.</strong> Compare {{ draft.title | escape }} with the governing policy, handbook, forms and workflows. Record any supported rollout work and what it could cost.
+      <a href="{{ source_base }}{{ draft.index | uri_escape }}#policy-readings">{{ draft.date }} · Item {{ draft.item | escape }}</a> · {{ draft.stage | escape }} · Review open
+    </li>
+  {% endfor %}
+  </ul>
+</details>
+
+## Workflow gap tasks
+
+These are proposed evidence checks. The staff time examples use ${{ register.illustrative_hourly_rate }} per hour. Actual staffing, outside fees and the costs of any later fixes need confirmation. Where a gap overlaps rollout work, check for shared time before adding estimates.
+
+{% for task in register.gap_tasks %}
+<article id="gap-{{ task.id | escape }}" data-task-roles="{{ task.roles | jsonify | escape }}"
+  data-workload-label="{{ task.title | escape }}" data-workload-proposed
+  {% if task.cost %}data-team-hours="{{ task.cost.hours[0] }}–{{ task.cost.hours[1] }}"{% endif %}>
+  <h3>{{ task.title | escape }}</h3>
+  <p><strong>Priority {{ task.priority }} · Proposed owner</strong> {{ task.owner | escape }} · {{ task.status | escape }}</p>
+  <p>{{ task.next | escape }}</p>
+  {% if task.cost %}
+  <p><strong>Estimated staff time.</strong> {{ task.cost.hours[0] }}–{{ task.cost.hours[1] }} hours (${{ task.cost.dollars[0] }}–${{ task.cost.dollars[1] }} in the planning example). {{ task.cost.assumption | escape }}</p>
+  {% else %}
+  <p><strong>Cost review open.</strong> Confirm the owner and update the estimate before relying on it.</p>
+  {% endif %}
+  <p><a href="{{ workflow_base }}gaps/#gap-{{ task.id | escape }}">Evidence gap</a>
+  {% for id in task.related_rollouts %}
+    {% assign review = register.reviews | where: 'id', id | first %}
+    · <a href="{{ impact_base }}#{{ id | escape }}">{{ review.title | escape }} rollout</a>
+  {% endfor %}
+  </p>
+</article>
+{% endfor %}
+
+<script src="{{ '/dcg-task-register.js' | relative_url }}" defer></script>
