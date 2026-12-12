@@ -1,0 +1,180 @@
+[
+  {
+    "id": "equity-intake",
+    "title": "Equal opportunity notices and grievance intake",
+    "drafts": [
+      "34087:11e:Policy 102",
+      "34087:11e:Regulation 102-R(1)",
+      "34087:11e:Exhibit 102-E(1)",
+      "34087:11e:Exhibit 102-E(2)",
+      "34087:11e:Exhibit 102-E(3)",
+      "34087:11e:Exhibit 102-E(4)",
+      "34087:11e:Exhibit 102-E(5)",
+      "34087:11e:Exhibit 102-E(6)"
+    ],
+    "change": "The drafts change the contact named in the policy, grievance procedure and several notices. The annual notice PDF contains two marked versions.",
+    "affected": [
+      "Equal opportunity policy and grievance procedure",
+      "Family notices and complaint forms",
+      "Student and employee handbook contact sections",
+      "Section 504 rights notice and handbook (item 11(k))"
+    ],
+    "before_use": "Confirm the waiver, vote, effective date and exact notice version. Match the published contact, notice, complaint form and Section 504 hearing instructions before use.",
+    "source": "dcg-current/agenda-history/2026-december/2026-12-14-record-check.md",
+    "reviewed_drafts": {
+      "34087:11e:Policy 102": "2c6be770ed3ee9fe389967a2043abf7bb1434bae9958621634f7a3fca2de8dce",
+      "34087:11e:Regulation 102-R(1)": "bb202e558b9e250de621beee6ddb492f714c69a4d42c368355ba8e6dee8dd912",
+      "34087:11e:Exhibit 102-E(1)": "3ed77812a588595a4473604888065586f691467b435722dff49dd55f2ac9cb52",
+      "34087:11e:Exhibit 102-E(2)": "64df7866752126c0e6eecf07206950ffdf3dee78486205c80161a3c62b60ba22",
+      "34087:11e:Exhibit 102-E(3)": "6cde6af03e0bff6b262163c71cec53955e5b63670d39636ea1e6cc3bdb1440fb",
+      "34087:11e:Exhibit 102-E(4)": "db63d2e3ea0c015abe410c8f37d6fc46fce96fbd9cafff9af636faae0c60cf92",
+      "34087:11e:Exhibit 102-E(5)": "cb4b2fa506b1996ce3ba6aa922684f43183af40f8ef61ddd2ffe8061f09cad9c",
+      "34087:11e:Exhibit 102-E(6)": "4828a495f48535e8c1f354f4cd7ab3a1f3ea2f2d53bb5af521fa7fb0764c593c"
+    },
+    "training": "Before the effective date, brief school offices, Human Resources and Section 504 staff on where to route each complaint.",
+    "implementation": "At go-live, replace the notices, forms and contact listings together. In the first month, test a sample referral to confirm it reaches the right person.",
+    "evaluation": "Review role instructions for staff who handle complaints. The draft review identifies no required change to an individual evaluation.",
+    "calendar_window": "December 16 for a short briefing if the final vote and notice are verified in time. January 6 or 13 for follow-up practice.",
+    "calendar_feasibility": "Conditional. Confirm whether school offices, Human Resources and Section 504 staff can attend. If the change takes effect before a shared session, brief intake staff directly before switching contacts."
+  },
+  {
+    "id": "winter-athletics",
+    "title": "Eighth-grade winter sports eligibility",
+    "drafts": [
+      "34087:10a:Policy 504.06"
+    ],
+    "change": "The draft permits participation at both junior high and high school levels in the same sport during the winter season, subject to the applicable rules.",
+    "affected": [
+      "Student Activities Handbook",
+      "Athletics registration and eligibility checks",
+      "Activities approval workflow"
+    ],
+    "before_use": "Confirm the adopted wording, effective season and association rules before advising families or changing eligibility checks.",
+    "source": "dcg-current/agenda-history/2026-december/2026-12-14-record-check.md",
+    "reviewed_drafts": {
+      "34087:10a:Policy 504.06": "114b0109630ea04910ed4d4834ba1446e37b8b2703a92d867fe5e96c515cd0b2"
+    },
+    "training": "Before registration for the first affected winter season, brief the activities office, coaches and school offices on eligibility and scheduling.",
+    "implementation": "Update registration guidance before families enroll. Check the first set of dual-level registrations against the adopted rule.",
+    "evaluation": "No individual evaluation change identified. Use registration checks to verify rollout.",
+    "calendar_window": "January 6 or 13 for an activities briefing if adoption is verified and the date precedes the first affected registration or competition.",
+    "calendar_feasibility": "Timing depends on the winter sports calendar. Confirm coaches’ availability and use a separate briefing if the first affected event comes sooner."
+  },
+  {
+    "id": "classroom-removal",
+    "title": "Disruptive behavior and classroom removal",
+    "drafts": [
+      "34087:10a:Regulation 503.11-R(1)"
+    ],
+    "change": "The draft specifies when a principal must impose the maximum disciplinary action allowed under district policy after a teacher request.",
+    "affected": [
+      "Student handbook discipline section",
+      "Classroom removal and suspension workflows",
+      "Related disability safeguards and staff reporting forms"
+    ],
+    "before_use": "Compare the trigger, teacher request and principal response with the adopted discipline policies and disability safeguards. Check that forms distinguish classroom removal from school suspension.",
+    "source": "dcg-current/agenda-history/2026-december/2026-12-14-record-check.md",
+    "reviewed_drafts": {
+      "34087:10a:Regulation 503.11-R(1)": "d56159bee7faedf7295a8bfadcb9b65000c25e0d648b1458c51ec88761c78012"
+    },
+    "training": "Before using the revised procedure, train teachers and principals with sample scenarios. Include disability safeguards and how to record a teacher request.",
+    "implementation": "Update the reporting form and handbook instructions before use. Review a sample of records after the first month for consistent routing and documentation.",
+    "evaluation": "Consider whether existing teacher and principal expectations cover reporting and documentation. Confirm applicable evaluation criteria and required approvals before scoring any new duty.",
+    "calendar_window": "January 13 for scenarios and January 20 for follow-up, if both fall before first use or are appropriate for follow-up under the effective date.",
+    "calendar_feasibility": "Conditional. Confirm enough time for teachers, principals and special education staff. If the effective date comes sooner, document how staff will be briefed before they apply the revised procedure."
+  },
+  {
+    "id": "procurement-thresholds",
+    "title": "Purchasing thresholds",
+    "drafts": [
+      "34087:10a:Policy 705.01"
+    ],
+    "change": "The marked draft replaces the $82,000 and $206,000 thresholds with $87,000 and $220,000.",
+    "affected": [
+      "Purchasing approval workflow",
+      "Quote and bid forms",
+      "Delegation and approval references used by the Business Office"
+    ],
+    "before_use": "Confirm the adopted thresholds, effective date and scope before updating the forms. Keep public-improvement requirements separate.",
+    "source": "dcg-current/agenda-history/2026-december/2026-12-14-record-check.md",
+    "reviewed_drafts": {
+      "34087:10a:Policy 705.01": "445186c27d5bbb59d7d98e822e86c3d1e66f1dcafb61de680f5c3d677b3c2daf"
+    },
+    "training": "Before new thresholds take effect, brief staff who request, approve or process purchases.",
+    "implementation": "Update approval tables, quote forms and purchasing instructions at go-live. Check the first purchases near each threshold.",
+    "evaluation": "No individual evaluation change identified. Check the purchasing process and records.",
+    "calendar_window": "Schedule a Business Office briefing before the first purchase under the new thresholds. Check January 6 or 13 only if purchasing staff have confirmed time.",
+    "calendar_feasibility": "The school calendar does not establish purchasing staff availability. Verify coverage and avoid switching forms during an open purchase without checking the transition rules."
+  },
+  {
+    "id": "substitute-rules",
+    "title": "Substitute assignments and pay",
+    "drafts": [
+      "34087:11f:Policy 410.01"
+    ],
+    "change": "The draft adds procedures for substitute lists and assignments and addresses pay for 11 or more consecutive days.",
+    "affected": [
+      "Substitute Handbook",
+      "Substitute assignment workflow",
+      "Payroll rules and approval forms"
+    ],
+    "before_use": "Compare licensing, list ownership and the consecutive-day trigger with the operative handbook and payroll instructions. Resolve any discrepancy before use.",
+    "source": "dcg-current/agenda-history/2026-december/2026-12-14-record-check.md",
+    "reviewed_drafts": {
+      "34087:11f:Policy 410.01": "fadf32491127b6b3887a09ad256c495a93b7bf111609fff7af9ed953866e16c1"
+    },
+    "training": "Before rollout, brief school offices, the substitute coordinator and payroll on assignment records and the consecutive-day pay trigger.",
+    "implementation": "Align assignment and payroll instructions before go-live. Check the first pay cycle with a qualifying assignment.",
+    "evaluation": "No individual evaluation change identified. Confirm any new role duties through the applicable staffing process.",
+    "calendar_window": "Consider January 20 or 27 for a staff briefing after adoption. Confirm a separate paid or scheduled session for substitutes and payroll if needed.",
+    "calendar_feasibility": "Pending. Fit training and the payroll test before the first affected assignment or pay cycle. A teacher professional development block does not establish substitute or payroll availability."
+  },
+  {
+    "id": "employee-leave",
+    "title": "Vacation and holidays",
+    "drafts": [
+      "34087:11f:Policy 409.01"
+    ],
+    "change": "The draft moves from detailed vacation provisions to annual Board determinations with an administrative recommendation.",
+    "affected": [
+      "Employee handbook leave provisions",
+      "Applicable contracts and leave forms",
+      "Payroll and leave tracking instructions"
+    ],
+    "before_use": "Verify which employee groups and contracts apply, how accrued balances would be handled, and which annual Board action sets the benefits.",
+    "source": "dcg-current/agenda-history/2026-december/2026-12-14-record-check.md",
+    "reviewed_drafts": {
+      "34087:11f:Policy 409.01": "2e936d34d424156ccbc125df86c5916672973bdad37a0268639a7b47569a1675"
+    },
+    "training": "After the annual Board decision and before the first affected leave cycle, brief supervisors, Human Resources and payroll.",
+    "implementation": "Update leave instructions and balances before the first affected pay cycle. Check a sample of balances and requests after processing.",
+    "evaluation": "No individual evaluation change identified. Route any changes in job expectations through the applicable employee process.",
+    "calendar_window": "Use the first confirmed staff window after the annual Board decision and before the first affected leave or pay cycle. January 20 or 27 are candidates if those conditions are met.",
+    "calendar_feasibility": "Pending the annual decision, staff availability and payroll timing. Provide separate supervisor and payroll time if the staff block cannot cover both."
+  },
+  {
+    "id": "closed-session",
+    "title": "Closed and exempt sessions",
+    "drafts": [
+      "34087:10a:Policy 212",
+      "34087:10a:Policy 212.01"
+    ],
+    "change": "The packet presents separate revisions for closed sessions and exempt meetings.",
+    "affected": [
+      "Board agenda and motion templates",
+      "Secretary minutes and recording checklists",
+      "Closed-session workflow"
+    ],
+    "before_use": "Confirm which legal basis and process apply to each meeting type. Match the adopted versions to the templates before use.",
+    "source": "dcg-current/agenda-history/2026-december/2026-12-14-record-check.md",
+    "reviewed_drafts": {
+      "34087:10a:Policy 212": "b9d04701b0269a3205a43e04dc685b458d4b1924e00f12bd009c2e3b4f1bc24b",
+      "34087:10a:Policy 212.01": "dbd183fd3a91752068de32689777add9837a0ee12bddddf0112191a091ea4cc9"
+    },
+    "training": "Before the first meeting using the revised procedures, brief the Board president and secretary on agenda, motion and recording steps.",
+    "implementation": "Update templates before posting the first affected agenda. Review the first applicable meeting record for the required steps.",
+    "evaluation": "No individual evaluation change identified. Use the meeting record to verify the procedure.",
+    "calendar_window": "Brief the Board president and secretary before posting the first affected meeting agenda. Use a separately confirmed briefing rather than reserving staff professional development time.",
+    "calendar_feasibility": "Potentially feasible as a short briefing. Confirm the date with the secretary after adoption and before the agenda is posted."
+  }
+]

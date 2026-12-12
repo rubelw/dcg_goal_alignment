@@ -1,0 +1,841 @@
+{
+  "reviews": [
+    {
+      "id": "equity-intake",
+      "title": "Equal opportunity notices and grievance intake",
+      "drafts": [
+        "34087:11e:Policy 102",
+        "34087:11e:Regulation 102-R(1)",
+        "34087:11e:Exhibit 102-E(1)",
+        "34087:11e:Exhibit 102-E(2)",
+        "34087:11e:Exhibit 102-E(3)",
+        "34087:11e:Exhibit 102-E(4)",
+        "34087:11e:Exhibit 102-E(5)",
+        "34087:11e:Exhibit 102-E(6)"
+      ],
+      "change": "The drafts change the contact named in the policy, grievance procedure and several notices. The annual notice PDF contains two marked versions.",
+      "affected": [
+        "Equal opportunity policy and grievance procedure",
+        "Family notices and complaint forms",
+        "Student and employee handbook contact sections",
+        "Section 504 rights notice and handbook (item 11(k))"
+      ],
+      "before_use": "Confirm the waiver, vote, effective date and exact notice version. Match the published contact, notice, complaint form and Section 504 hearing instructions before use.",
+      "source": "dcg-current/agenda-history/2026-december/2026-12-14-record-check.md",
+      "reviewed_drafts": {
+        "34087:11e:Policy 102": "2c6be770ed3ee9fe389967a2043abf7bb1434bae9958621634f7a3fca2de8dce",
+        "34087:11e:Regulation 102-R(1)": "bb202e558b9e250de621beee6ddb492f714c69a4d42c368355ba8e6dee8dd912",
+        "34087:11e:Exhibit 102-E(1)": "3ed77812a588595a4473604888065586f691467b435722dff49dd55f2ac9cb52",
+        "34087:11e:Exhibit 102-E(2)": "64df7866752126c0e6eecf07206950ffdf3dee78486205c80161a3c62b60ba22",
+        "34087:11e:Exhibit 102-E(3)": "6cde6af03e0bff6b262163c71cec53955e5b63670d39636ea1e6cc3bdb1440fb",
+        "34087:11e:Exhibit 102-E(4)": "db63d2e3ea0c015abe410c8f37d6fc46fce96fbd9cafff9af636faae0c60cf92",
+        "34087:11e:Exhibit 102-E(5)": "cb4b2fa506b1996ce3ba6aa922684f43183af40f8ef61ddd2ffe8061f09cad9c",
+        "34087:11e:Exhibit 102-E(6)": "4828a495f48535e8c1f354f4cd7ab3a1f3ea2f2d53bb5af521fa7fb0764c593c"
+      },
+      "training": "Before the effective date, brief school offices, Human Resources and Section 504 staff on where to route each complaint.",
+      "implementation": "At go-live, replace the notices, forms and contact listings together. In the first month, test a sample referral to confirm it reaches the right person.",
+      "evaluation": "Review role instructions for staff who handle complaints. The draft review identifies no required change to an individual evaluation.",
+      "calendar_window": "December 16 for a short briefing if the final vote and notice are verified in time. January 6 or 13 for follow-up practice.",
+      "calendar_feasibility": "Conditional. Confirm whether school offices, Human Resources and Section 504 staff can attend. If the change takes effect before a shared session, brief intake staff directly before switching contacts.",
+      "stale": false
+    },
+    {
+      "id": "winter-athletics",
+      "title": "Eighth-grade winter sports eligibility",
+      "drafts": [
+        "34087:10a:Policy 504.06"
+      ],
+      "change": "The draft permits participation at both junior high and high school levels in the same sport during the winter season, subject to the applicable rules.",
+      "affected": [
+        "Student Activities Handbook",
+        "Athletics registration and eligibility checks",
+        "Activities approval workflow"
+      ],
+      "before_use": "Confirm the adopted wording, effective season and association rules before advising families or changing eligibility checks.",
+      "source": "dcg-current/agenda-history/2026-december/2026-12-14-record-check.md",
+      "reviewed_drafts": {
+        "34087:10a:Policy 504.06": "114b0109630ea04910ed4d4834ba1446e37b8b2703a92d867fe5e96c515cd0b2"
+      },
+      "training": "Before registration for the first affected winter season, brief the activities office, coaches and school offices on eligibility and scheduling.",
+      "implementation": "Update registration guidance before families enroll. Check the first set of dual-level registrations against the adopted rule.",
+      "evaluation": "No individual evaluation change identified. Use registration checks to verify rollout.",
+      "calendar_window": "January 6 or 13 for an activities briefing if adoption is verified and the date precedes the first affected registration or competition.",
+      "calendar_feasibility": "Timing depends on the winter sports calendar. Confirm coaches’ availability and use a separate briefing if the first affected event comes sooner.",
+      "stale": false
+    },
+    {
+      "id": "classroom-removal",
+      "title": "Disruptive behavior and classroom removal",
+      "drafts": [
+        "34087:10a:Regulation 503.11-R(1)"
+      ],
+      "change": "The draft specifies when a principal must impose the maximum disciplinary action allowed under district policy after a teacher request.",
+      "affected": [
+        "Student handbook discipline section",
+        "Classroom removal and suspension workflows",
+        "Related disability safeguards and staff reporting forms"
+      ],
+      "before_use": "Compare the trigger, teacher request and principal response with the adopted discipline policies and disability safeguards. Check that forms distinguish classroom removal from school suspension.",
+      "source": "dcg-current/agenda-history/2026-december/2026-12-14-record-check.md",
+      "reviewed_drafts": {
+        "34087:10a:Regulation 503.11-R(1)": "d56159bee7faedf7295a8bfadcb9b65000c25e0d648b1458c51ec88761c78012"
+      },
+      "training": "Before using the revised procedure, train teachers and principals with sample scenarios. Include disability safeguards and how to record a teacher request.",
+      "implementation": "Update the reporting form and handbook instructions before use. Review a sample of records after the first month for consistent routing and documentation.",
+      "evaluation": "Consider whether existing teacher and principal expectations cover reporting and documentation. Confirm applicable evaluation criteria and required approvals before scoring any new duty.",
+      "calendar_window": "January 13 for scenarios and January 20 for follow-up, if both fall before first use or are appropriate for follow-up under the effective date.",
+      "calendar_feasibility": "Conditional. Confirm enough time for teachers, principals and special education staff. If the effective date comes sooner, document how staff will be briefed before they apply the revised procedure.",
+      "stale": false
+    },
+    {
+      "id": "procurement-thresholds",
+      "title": "Purchasing thresholds",
+      "drafts": [
+        "34087:10a:Policy 705.01"
+      ],
+      "change": "The marked draft replaces the $82,000 and $206,000 thresholds with $87,000 and $220,000.",
+      "affected": [
+        "Purchasing approval workflow",
+        "Quote and bid forms",
+        "Delegation and approval references used by the Business Office"
+      ],
+      "before_use": "Confirm the adopted thresholds, effective date and scope before updating the forms. Keep public-improvement requirements separate.",
+      "source": "dcg-current/agenda-history/2026-december/2026-12-14-record-check.md",
+      "reviewed_drafts": {
+        "34087:10a:Policy 705.01": "445186c27d5bbb59d7d98e822e86c3d1e66f1dcafb61de680f5c3d677b3c2daf"
+      },
+      "training": "Before new thresholds take effect, brief staff who request, approve or process purchases.",
+      "implementation": "Update approval tables, quote forms and purchasing instructions at go-live. Check the first purchases near each threshold.",
+      "evaluation": "No individual evaluation change identified. Check the purchasing process and records.",
+      "calendar_window": "Schedule a Business Office briefing before the first purchase under the new thresholds. Check January 6 or 13 only if purchasing staff have confirmed time.",
+      "calendar_feasibility": "The school calendar does not establish purchasing staff availability. Verify coverage and avoid switching forms during an open purchase without checking the transition rules.",
+      "stale": false
+    },
+    {
+      "id": "substitute-rules",
+      "title": "Substitute assignments and pay",
+      "drafts": [
+        "34087:11f:Policy 410.01"
+      ],
+      "change": "The draft adds procedures for substitute lists and assignments and addresses pay for 11 or more consecutive days.",
+      "affected": [
+        "Substitute Handbook",
+        "Substitute assignment workflow",
+        "Payroll rules and approval forms"
+      ],
+      "before_use": "Compare licensing, list ownership and the consecutive-day trigger with the operative handbook and payroll instructions. Resolve any discrepancy before use.",
+      "source": "dcg-current/agenda-history/2026-december/2026-12-14-record-check.md",
+      "reviewed_drafts": {
+        "34087:11f:Policy 410.01": "fadf32491127b6b3887a09ad256c495a93b7bf111609fff7af9ed953866e16c1"
+      },
+      "training": "Before rollout, brief school offices, the substitute coordinator and payroll on assignment records and the consecutive-day pay trigger.",
+      "implementation": "Align assignment and payroll instructions before go-live. Check the first pay cycle with a qualifying assignment.",
+      "evaluation": "No individual evaluation change identified. Confirm any new role duties through the applicable staffing process.",
+      "calendar_window": "Consider January 20 or 27 for a staff briefing after adoption. Confirm a separate paid or scheduled session for substitutes and payroll if needed.",
+      "calendar_feasibility": "Pending. Fit training and the payroll test before the first affected assignment or pay cycle. A teacher professional development block does not establish substitute or payroll availability.",
+      "stale": false
+    },
+    {
+      "id": "employee-leave",
+      "title": "Vacation and holidays",
+      "drafts": [
+        "34087:11f:Policy 409.01"
+      ],
+      "change": "The draft moves from detailed vacation provisions to annual Board determinations with an administrative recommendation.",
+      "affected": [
+        "Employee handbook leave provisions",
+        "Applicable contracts and leave forms",
+        "Payroll and leave tracking instructions"
+      ],
+      "before_use": "Verify which employee groups and contracts apply, how accrued balances would be handled, and which annual Board action sets the benefits.",
+      "source": "dcg-current/agenda-history/2026-december/2026-12-14-record-check.md",
+      "reviewed_drafts": {
+        "34087:11f:Policy 409.01": "2e936d34d424156ccbc125df86c5916672973bdad37a0268639a7b47569a1675"
+      },
+      "training": "After the annual Board decision and before the first affected leave cycle, brief supervisors, Human Resources and payroll.",
+      "implementation": "Update leave instructions and balances before the first affected pay cycle. Check a sample of balances and requests after processing.",
+      "evaluation": "No individual evaluation change identified. Route any changes in job expectations through the applicable employee process.",
+      "calendar_window": "Use the first confirmed staff window after the annual Board decision and before the first affected leave or pay cycle. January 20 or 27 are candidates if those conditions are met.",
+      "calendar_feasibility": "Pending the annual decision, staff availability and payroll timing. Provide separate supervisor and payroll time if the staff block cannot cover both.",
+      "stale": false
+    },
+    {
+      "id": "closed-session",
+      "title": "Closed and exempt sessions",
+      "drafts": [
+        "34087:10a:Policy 212",
+        "34087:10a:Policy 212.01"
+      ],
+      "change": "The packet presents separate revisions for closed sessions and exempt meetings.",
+      "affected": [
+        "Board agenda and motion templates",
+        "Secretary minutes and recording checklists",
+        "Closed-session workflow"
+      ],
+      "before_use": "Confirm which legal basis and process apply to each meeting type. Match the adopted versions to the templates before use.",
+      "source": "dcg-current/agenda-history/2026-december/2026-12-14-record-check.md",
+      "reviewed_drafts": {
+        "34087:10a:Policy 212": "b9d04701b0269a3205a43e04dc685b458d4b1924e00f12bd009c2e3b4f1bc24b",
+        "34087:10a:Policy 212.01": "dbd183fd3a91752068de32689777add9837a0ee12bddddf0112191a091ea4cc9"
+      },
+      "training": "Before the first meeting using the revised procedures, brief the Board president and secretary on agenda, motion and recording steps.",
+      "implementation": "Update templates before posting the first affected agenda. Review the first applicable meeting record for the required steps.",
+      "evaluation": "No individual evaluation change identified. Use the meeting record to verify the procedure.",
+      "calendar_window": "Brief the Board president and secretary before posting the first affected meeting agenda. Use a separately confirmed briefing rather than reserving staff professional development time.",
+      "calendar_feasibility": "Potentially feasible as a short briefing. Confirm the date with the secretary after adoption and before the agenda is posted.",
+      "stale": false
+    }
+  ],
+  "drafts": [
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 105: Assistance Animals",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 105 Assistance Animals.pdf",
+      "sha256": "704bfedc38946ca75b03faead0efd29ec4196d68378ed070ece437b6784baf5c"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 200.01: Organization of the Board of Directors",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 200.01 Organization of the Board of Directors.pdf",
+      "sha256": "26317df12acc76346a30df0421edc01a49d94003d274b8fef1d22c01bfbf2791"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Regulation 200.01-R(1): Organization of the Board of Directors - Organizational Meeting Procedures",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Regulation 200.01-R(1) Organization of the Board of Directors - Organizational Meeting Procedures.pdf",
+      "sha256": "dc5d355d97b1e08e24a9e65382879fa264a7de068226b36029b4756d663c0c4e"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 212: Closed Sessions of the Board",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 212 Closed Sessions of the Board.pdf",
+      "sha256": "b9d04701b0269a3205a43e04dc685b458d4b1924e00f12bd009c2e3b4f1bc24b",
+      "review": "closed-session",
+      "review_stale": false
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 212.01: Exempt Meetings",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 212.01 Exempt Meetings.pdf",
+      "sha256": "dbd183fd3a91752068de32689777add9837a0ee12bddddf0112191a091ea4cc9",
+      "review": "closed-session",
+      "review_stale": false
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 401.04: Employee Complaints",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 401.04 Employee Complaints.pdf",
+      "sha256": "9931076d356d2312dd57b7fea3f97c5338afed5a21746a7f78d7443ae53a5b33"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 401.21: Complimentary Passes",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 401.21 Complimentary Passes.pdf",
+      "sha256": "9559b65b2682face231751f700a72aa747756597c46d81de5f343c1dd01b68c6"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 404.01: Employee Suspension/Administrative Leave",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 404.01 Employee SuspensionAdministrative Leave.pdf",
+      "sha256": "2243ccd8c0c022deabeb871d543d3a9a308eeabb42b65782323da27fb6461028"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 405.07: Licensed Employee Transfers",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 405.07 Licensed Employee Transfers.pdf",
+      "sha256": "b4cb1e3fd44febc5f8a2e27a860dc50c8f2de245614f4e1b276fa6b82b32359c"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 407.04: Licensed Employee Suspension",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 407.04 Licensed Employee Suspension.pdf",
+      "sha256": "7522a66d0ea0e74447338495aa41df982343a92475d81fdfb5a1244b0c90cd1e"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 411.06: Classified Employee Transfers",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 411.06 Classified Employee Transfers.pdf",
+      "sha256": "bb215e9dccfbb3b391ee70a3a807e352836235608ee64f1c596fdd33153bc54b"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 411.08: Classified Employee Probationary Status",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 411.08 Classified Employee Probationary Status.pdf",
+      "sha256": "84004640364e6a0efb6bb8fad038312c38abdfe10a3d77ac347bd4cab703854c"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 413.03: Classified Employee Suspension",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 413.03 Classified Employee Suspension.pdf",
+      "sha256": "e5dbf6366dd8aee06068c1ecc2276449ef98cf1ba552d12d5d1be60df0f0557f"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 413.04: Classified Employee Dismissal",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 413.04 Classified Employee Dismissal.pdf",
+      "sha256": "75e21199f9a0221c6517a56df3308b7bee04462ee66b08cf02f8907b521dd025"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 501.07: Student Transfers Out or Withdrawals",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 501.07 Student Transfers Out or Withdrawals.pdf",
+      "sha256": "8d3333ca63478168c22bc7bc95960ba5f30ff69e17cf20122799a9c8e44986f5"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 501.09: Chronic Absenteeism and Truancy",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 501.09 Chronic Absenteeism and Truancy.pdf",
+      "sha256": "5a65223bb35ab3da6aaf893f7ed1020f98248f054e7d226c4e0978d05e05d1ed"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 502.04: Student Complaints and Grievances",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 502.04 Student Complaints and Grievances.pdf",
+      "sha256": "87846839a13ab1a7e431b7008cad5a97109ee0b5bbbc30f8d37f855cf6736a2f"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Regulation 503.11-R(1): Disruptive Behavior - Removal Procedures",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Regulation 503.11-R(1) Disruptive Behavior - Removal Procedures.pdf",
+      "sha256": "d56159bee7faedf7295a8bfadcb9b65000c25e0d648b1458c51ec88761c78012",
+      "review": "classroom-removal",
+      "review_stale": false
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 504.06: Student Activity Program",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 504.06 Student Activity Program.pdf",
+      "sha256": "114b0109630ea04910ed4d4834ba1446e37b8b2703a92d867fe5e96c515cd0b2",
+      "review": "winter-athletics",
+      "review_stale": false
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 507.01: Student Health and Immunization Certificates",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 507.01 Student Health and Immunization Certificates.pdf",
+      "sha256": "4d8a0d0c9e16f1941a1061bb77f9fe79f958de1d77b612332f065414b57db83b"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 600: Goals and Objectives of the Education Program (I & II)",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 600 Goals and Objectives of the Education Program (I  II).pdf",
+      "sha256": "25a50346228cc827a178d2be6532d2ced5dd9d8bc7f0284433e350b49562c678"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 603.01: Basic Instruction Program",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 603.01 Basic Instruction Program.pdf",
+      "sha256": "348ea956be8e43e6036a5f3933d215c2a3a30de02bc8a4081f6297f80ee81b6d"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 603.08: Teaching About Religion",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 603.08 Teaching About Religion.pdf",
+      "sha256": "a07f808f4f1b80129144c8028c8afb0058bde5389636813b91c27215cdfacad0"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 605.04: Technology and Instructional Materials",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 605.04 Technology and Instructional Materials.pdf",
+      "sha256": "7bb44580a924845019568c2e98582db12c3f0040ffe4c50f500dfe398c6a9f71"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 606.06: Insufficient Classroom Space",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 606.06 Insufficient Classroom Space.pdf",
+      "sha256": "c8d52d4a33b7dc7867fdb96fa4976ab0bfb0b28e3fb2e27506d9e702ba538ea7"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Regulation 701.05 -R(1): Fiscal Management",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Regulation 701.05 -R(1) Fiscal Management.pdf",
+      "sha256": "5412b0f895585d788d4c4b5427f0f69268916b2db60dab6f388cb630c63fe1d3"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 705.01: Purchasing – Bidding- Procurement",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 705.01 Purchasing  Bidding- Procurement.pdf",
+      "sha256": "445186c27d5bbb59d7d98e822e86c3d1e66f1dcafb61de680f5c3d677b3c2daf",
+      "review": "procurement-thresholds",
+      "review_stale": false
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "10a",
+      "title": "Policy 909: Passes for Senior Citizens",
+      "stage": "Second reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 909 Passes for Senior Citizens.pdf",
+      "sha256": "82509c6ea813ab059b026c74335afaff6d79f76aef9fb75caafd3e325b41d2bf"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11e",
+      "title": "Policy 102: Equal Educational Opportunity",
+      "stage": "First reading with proposed waiver and adoption",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11e - Policy 102 Equal Educational Opportunity.pdf",
+      "sha256": "2c6be770ed3ee9fe389967a2043abf7bb1434bae9958621634f7a3fca2de8dce",
+      "review": "equity-intake",
+      "review_stale": false
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11e",
+      "title": "Regulation 102-R(1): Equal Educational Opportunity - Grievance Procedure",
+      "stage": "First reading with proposed waiver and adoption",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11e - Regulation 102-R(1) Equal Educational Opportunity - Grievance Procedure.pdf",
+      "sha256": "bb202e558b9e250de621beee6ddb492f714c69a4d42c368355ba8e6dee8dd912",
+      "review": "equity-intake",
+      "review_stale": false
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11e",
+      "title": "Exhibit 102-E(1): Equal Educational Opportunity - Annual Notice of Nondiscrimination",
+      "stage": "First reading with proposed waiver and adoption",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11e - Exhibit 102-E(1) Equal Educational Opportunity - Annual Notice of Nondiscrimination.pdf",
+      "sha256": "3ed77812a588595a4473604888065586f691467b435722dff49dd55f2ac9cb52",
+      "review": "equity-intake",
+      "review_stale": false
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11e",
+      "title": "Exhibit 102-E(2): Equal Educational Opportunity - Continuous Notice of Nondiscrimination",
+      "stage": "First reading with proposed waiver and adoption",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11e - Exhibit 102-E(2) Equal Educational Opportunity - Continuous Notice of Nondiscrimination.pdf",
+      "sha256": "64df7866752126c0e6eecf07206950ffdf3dee78486205c80161a3c62b60ba22",
+      "review": "equity-intake",
+      "review_stale": false
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11e",
+      "title": "Exhibit 102-E(3): Equal Educational Opportunity - Notice of Section 504 Student and Parental Rights",
+      "stage": "First reading with proposed waiver and adoption",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11e - Exhibit 102-E(3) Equal Educational Opportunity - Notice of Section 504 Student and Parental Rights.pdf",
+      "sha256": "6cde6af03e0bff6b262163c71cec53955e5b63670d39636ea1e6cc3bdb1440fb",
+      "review": "equity-intake",
+      "review_stale": false
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11e",
+      "title": "Exhibit 102-E(4): Equal Educational Opportunity - Discrimination Complaint Form",
+      "stage": "First reading with proposed waiver and adoption",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11e - Exhibit 102-E(4) Equal Educational Opportunity - Discrimination Complaint Form.pdf",
+      "sha256": "db63d2e3ea0c015abe410c8f37d6fc46fce96fbd9cafff9af636faae0c60cf92",
+      "review": "equity-intake",
+      "review_stale": false
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11e",
+      "title": "Exhibit 102-E(5): Equal Educational Opportunity - Witness Disclosure Form",
+      "stage": "First reading with proposed waiver and adoption",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11e - Exhibit 102-E(5) Equal Educational Opportunity - Witness Disclosure Form.pdf",
+      "sha256": "cb4b2fa506b1996ce3ba6aa922684f43183af40f8ef61ddd2ffe8061f09cad9c",
+      "review": "equity-intake",
+      "review_stale": false
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11e",
+      "title": "Exhibit 102-E(6): Equal Educational Opportunity - Disposition of Complaint Form",
+      "stage": "First reading with proposed waiver and adoption",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11e - Exhibit 102-E(6) Equal Educational Opportunity - Disposition of Complaint Form.pdf",
+      "sha256": "4828a495f48535e8c1f354f4cd7ab3a1f3ea2f2d53bb5af521fa7fb0764c593c",
+      "review": "equity-intake",
+      "review_stale": false
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Policy 403.06: Drug and Alcohol Testing Program",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Policy 403.06 Drug and Alcohol Testing Program.pdf",
+      "sha256": "2127bf7656c44693c64af58d4d88b8f7d33701e115839a3c77551cbb08276423"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Exhibit 403.06-E(1): Drug and Alcohol Testing Program - Notice to Employees",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Exhibit 403.06-E(1) Drug and Alcohol Testing Program - Notice to Employees.pdf",
+      "sha256": "92238070204ec5d410809b921bc5d0a136ee44eb867fa0eea0a7152c90af418c"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Exhibit 403.06-E(2): Drug and Alcohol Testing Program - Acknowledgement Form",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Exhibit 403.06-E(2) Drug and Alcohol Testing Program - Acknowledgement Form.pdf",
+      "sha256": "496f8003043b396bbb33585c8e3f35df87dc3be95e6f026204172707113a4fc4"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Exhibit 403.06-E(3): Drug and Alcohol Testing Program - Written Consent to Share Information",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Exhibit 403.06-E(3) Drug and Alcohol Testing Program - Written Consent to Share Information.pdf",
+      "sha256": "136f49c8c634f3a05106561fcdfcd015cd361c8bb4807ad92a448e940afb9d15"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Policy 404: Employee Conduct and Appearance",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Policy 404 Employee Conduct and Appearance.pdf",
+      "sha256": "b9d31ac0c0c37600856b64e18d59df4d3a576e85783ba557a4979cb66df162cd"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Regulation 404-R(1): Employee Conduct and Appearance - Chapter 25 Code of Professional Conduct and Ethics",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Regulation 404-R(1) Employee Conduct and Appearance - Chapter 25 Code of Professional Conduct and Ethics.pdf",
+      "sha256": "053e777d8aa75cbd3d0a63319719973125f65052e6d3b6a372cd9d768a4d0cf0"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Regulation 404-R(2): Employee Conduct and Appearance - Chapter 26 Professional Code of Conduct",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Regulation 404-R(2) Employee Conduct and Appearance - Chapter 26 Professional Code of Conduct.pdf",
+      "sha256": "3dae4976b3d1a261d6567c81ef49f9c41c49603002bc85b00cc7e41bef15f398"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Policy 405.01: Certified Employee Defined",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Policy 405.01 Certified Employee Defined.pdf",
+      "sha256": "db2a0b4243be1021b1707279eb72ab34dc3d09439da4fa6d37a076e85ca9d9a6"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Policy 405.08: Certified Employee Evaluation Criteria",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Policy 405.08 Certified Employee Evaluation Criteria.pdf",
+      "sha256": "5c1ddfbf944a4cc5c8500d48142e0c6478f8fc744c7ccfe7d83c069bceddbf5f"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Policy 405.09: Certified Employee Probationary Status",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Policy 405.09 Certified Employee Probationary Status.pdf",
+      "sha256": "3e73626c7bb23e9fe416752a4c8250619a3ad1bcbda9333340533ca24c9194db"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Policy 406.04: Certified Employee Compensation for Extra Duty",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Policy 406.04 Certified Employee Compensation for Extra Duty.pdf",
+      "sha256": "7acd86a0a3c567d7474002a9a39b5dfe3ffe5414448c44b8efb953b3a4c5632d"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Policy 408.02: Licensed Employee Publication or Creation of Materials",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Policy 408.02 Licensed Employee Publication or Creation of Materials.pdf",
+      "sha256": "f348f4ae83026ec6d6d5fc8eb2b153325489df198fe39f1cadf43d9263433a85"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Policy 409.01: Vacation and Holidays",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Policy 409.01 Vacation and Holidays.pdf",
+      "sha256": "2e936d34d424156ccbc125df86c5916672973bdad37a0268639a7b47569a1675",
+      "review": "employee-leave",
+      "review_stale": false
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Policy 409.03: Family and Medical Leave",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Policy 409.03 Family and Medical Leave.pdf",
+      "sha256": "074c6e4745a3b4651b47fcd4fb2844bc94e235ac627daa9b52d9a8cdc04ab3c8"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Regulation 409.03-R(1): Family and Medical Leave - Administrative Regs.",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Regulation 409.03-R(1) Family and Medical Leave - Administrative Regs..pdf",
+      "sha256": "13d88fa7dc75d93089975cb017221258cf43fce4ffd685100bb671a70da8c8e5"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Regulation 409.03-R(2): Family and Medical Leave - Employee Family and Medical Leave Definitions",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Regulation 409.03-R(2) Family and Medical Leave - Employee Family and Medical Leave Definitions.pdf",
+      "sha256": "6b93bf419cbbc8ff2a68486d568a388b8626f9f7a23edcdfd3d2227f03a127c7"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Exhibit 409.03-E(1): Family and Medical Leave - Employee Family and Medical Leave Notice Employees",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Exhibit 409.03-E(1) Family and Medical Leave - Employee Family and Medical Leave Notice Employees.pdf",
+      "sha256": "b6c321859fb874bdd98a43ecf514addca7486cd747f372713a0425041dd83633"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Exhibit 409.03-E(2): Family and Medical Leave - Employee Family and Medical Leave Request Form",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Exhibit 409.03-E(2) Family and Medical Leave - Employee Family and Medical Leave Request Form.pdf",
+      "sha256": "f10b8b4d843ab9964d4b4dda0278dcb99174b6acb1cddd870e60632a98360e23"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Policy 409.04: Extended Illness Leave For All Staff",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Policy 409.04 Extended Illness Leave For All Staff.pdf",
+      "sha256": "3e892ad85e1c6899a5a759dca33c88f00067597b97f43f2ea7fc96620a2fc2c0"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Policy 410.01: Substitutes",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Policy 410.01 Substitutes.pdf",
+      "sha256": "fadf32491127b6b3887a09ad256c495a93b7bf111609fff7af9ed953866e16c1",
+      "review": "substitute-rules",
+      "review_stale": false
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Policy 410.03: Truancy Officer",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Policy 410.03 Truancy Officer.pdf",
+      "sha256": "747cda9311cd4a520dd1f2ed98540731b6fba8efa3f891a2e7a5e6cbaaa99ef7"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Policy 410.04: Education Associate",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Policy 410.04 Education Associate.pdf",
+      "sha256": "6f979b7c335a6b7d5b9dd97ccf0f7dcf0f5c35da77ec7ba50363f1b3f039e9c3"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Policy 411.03: Classified Employee Contracts",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Policy 411.03 Classified Employee Contracts.pdf",
+      "sha256": "23c215e6955fcfae19d1fc48b6c864df78d347555f7b3f95bb26124522ed55fa"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Policy 413.01: Resignation of Classified Personnel",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Policy 413.01 Resignation of Classified Personnel.pdf",
+      "sha256": "9f9e60761898e2095b5fa5a89136547843a42b0ba9549c8ad82b41efee10be7d"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Policy 413.05: Reduction in Force of Classified Staff",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Policy 413.05 Reduction in Force of Classified Staff.pdf",
+      "sha256": "25e1daba82be3a45b8defc04031e36f201b42c11e4a115ea01c260d827041f8e"
+    },
+    {
+      "meeting": "34087",
+      "date": "2026-12-14",
+      "item": "11f",
+      "title": "Policy 414: Classified Employee Professional Leave",
+      "stage": "First reading",
+      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
+      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Policy 414 Classified Employee Professional Leave.pdf",
+      "sha256": "e2164e59a55b0229175ac0f94c0fdfe09793db42d8309418cbd48ce6f3d974ae"
+    }
+  ]
+}

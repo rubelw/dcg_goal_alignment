@@ -1,0 +1,95 @@
+"""Build the public review queue from the saved Simbli draft indexes."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import re
+from urllib.parse import unquote
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "docs/_data"
+PACKETS = ROOT / "sources/dcg/board_meetings/public_packets"
+DRAFT = re.compile(r"^\|\s*(\w+)\s*\|\s*\[\[DRAFT\s*-\s*([^\]]+)\]\s*(.+?)\]\(https?://[^)]+\)\s*\|")
+HEADING = re.compile(r"^#{2,}\s+(\d+)\.")
+AGENDA_ITEM = re.compile(r"^-\s+([a-z])\.\s+(.+)", re.IGNORECASE)
+
+
+def agenda_items(path):
+    section = ""
+    items = {}
+    for line in path.read_text(encoding="utf-8").splitlines() if path.is_file() else ():
+        heading = HEADING.match(line)
+        item = AGENDA_ITEM.match(line)
+        if heading:
+            section = heading[1]
+        elif item and section:
+            items[section + item[1].lower()] = item[2]
+    return items
+
+
+def build():
+    reviews = json.loads((DATA / "dcg_policy_impact_reviews.json").read_text(encoding="utf-8"))
+    drafts = {}
+    for index in sorted(PACKETS.rglob("Simbli-*-attachment-index.md")):
+        meeting = index.name.split("-")[1]
+        agenda = agenda_items(index.with_name(f"Simbli-{meeting}-agenda.md"))
+        for line in index.read_text(encoding="utf-8").splitlines():
+            match = DRAFT.match(line)
+            if match is None:
+                continue
+            item, reading, title = (part.strip() for part in match.groups())
+            key = f"{meeting}:{item}:{title.split(':', 1)[0]}"
+            motion = agenda.get(item.lower(), "").lower()
+            stage = (
+                "First reading with proposed waiver and adoption"
+                if "waiv" in motion and "adopt" in motion
+                else "Proposed immediate adoption"
+                if "adopt" in motion and "immediat" in motion
+                else reading.replace("1st", "First").replace("2nd", "Second").capitalize()
+            )
+            saved = re.search(r"\[Saved PDF\]\(([^)]+)\)", line)
+            path = index.parent / unquote(saved[1]) if saved else None
+            if key in drafts:
+                raise ValueError(f"Duplicate policy item: {key}")
+            drafts[key] = dict(
+                meeting=meeting, date=index.relative_to(PACKETS).parts[0], item=item,
+                title=title, stage=stage, index=index.relative_to(ROOT).as_posix(),
+                pdf=path.relative_to(ROOT).as_posix() if path and path.is_file() else "",
+                sha256=hashlib.sha256(path.read_bytes()).hexdigest() if path and path.is_file() else "",
+            )
+    for review in reviews:
+        source = ROOT / review["source"]
+        if not source.is_file():
+            raise ValueError(f"Missing impact review source: {review['source']}")
+        for key in review["drafts"]:
+            if key not in drafts or "review" in drafts[key]:
+                raise ValueError(f"Missing or multiply reviewed policy item: {key}")
+            drafts[key]["review"] = review["id"]
+            drafts[key]["review_stale"] = review["reviewed_drafts"].get(key) != drafts[key]["sha256"] or not drafts[key]["sha256"]
+        review["stale"] = any(drafts[key]["review_stale"] for key in review["drafts"])
+        decision = review.get("decision")
+        if decision and not (ROOT / decision).is_file():
+            raise ValueError(f"Missing Board decision citation: {decision}")
+        if review.get("effective_date") and not decision:
+            raise ValueError(f"Effective date needs a Board decision citation: {review['id']}")
+    return dict(reviews=reviews, drafts=list(drafts.values()))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true")
+    args = parser.parse_args()
+    target = DATA / "dcg_policy_impacts.json"
+    expected = json.dumps(build(), ensure_ascii=False, indent=2) + "\n"
+    if args.check:
+        if not target.is_file() or target.read_text(encoding="utf-8") != expected:
+            print("Policy impact queue changed. Run python3 scripts/build_dcg_policy_impacts.py.")
+            return 1
+    else:
+        target.write_text(expected, encoding="utf-8")
+    print("Policy impact queue matches the saved packet indexes and review data.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
