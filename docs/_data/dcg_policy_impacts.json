@@ -37,7 +37,9 @@
       "evaluation": "Review role instructions for staff who handle complaints. The draft review identifies no required change to an individual evaluation.",
       "calendar_window": "December 16 for a short briefing if the final vote and notice are verified in time. January 6 or 13 for follow-up practice.",
       "calendar_feasibility": "Conditional. Confirm whether school offices, Human Resources and Section 504 staff can attend. If the change takes effect before a shared session, brief intake staff directly before switching contacts.",
-      "stale": false
+      "stale": false,
+      "outcome_label": "Board action unverified.",
+      "effective_date_label": "Effective date unverified"
     },
     {
       "id": "winter-athletics",
@@ -61,7 +63,9 @@
       "evaluation": "No individual evaluation change identified. Use registration checks to verify rollout.",
       "calendar_window": "January 6 or 13 for an activities briefing if adoption is verified and the date precedes the first affected registration or competition.",
       "calendar_feasibility": "Timing depends on the winter sports calendar. Confirm coaches’ availability and use a separate briefing if the first affected event comes sooner.",
-      "stale": false
+      "stale": false,
+      "outcome_label": "Board action unverified.",
+      "effective_date_label": "Effective date unverified"
     },
     {
       "id": "classroom-removal",
@@ -85,7 +89,9 @@
       "evaluation": "Consider whether existing teacher and principal expectations cover reporting and documentation. Confirm applicable evaluation criteria and required approvals before scoring any new duty.",
       "calendar_window": "January 13 for scenarios and January 20 for follow-up, if both fall before first use or are appropriate for follow-up under the effective date.",
       "calendar_feasibility": "Conditional. Confirm enough time for teachers, principals and special education staff. If the effective date comes sooner, document how staff will be briefed before they apply the revised procedure.",
-      "stale": false
+      "stale": false,
+      "outcome_label": "Board action unverified.",
+      "effective_date_label": "Effective date unverified"
     },
     {
       "id": "procurement-thresholds",
@@ -109,7 +115,9 @@
       "evaluation": "No individual evaluation change identified. Check the purchasing process and records.",
       "calendar_window": "Schedule a Business Office briefing before the first purchase under the new thresholds. Check January 6 or 13 only if purchasing staff have confirmed time.",
       "calendar_feasibility": "The school calendar does not establish purchasing staff availability. Verify coverage and avoid switching forms during an open purchase without checking the transition rules.",
-      "stale": false
+      "stale": false,
+      "outcome_label": "Board action unverified.",
+      "effective_date_label": "Effective date unverified"
     },
     {
       "id": "substitute-rules",
@@ -133,7 +141,9 @@
       "evaluation": "No individual evaluation change identified. Confirm any new role duties through the applicable staffing process.",
       "calendar_window": "Consider January 20 or 27 for a staff briefing after adoption. Confirm a separate paid or scheduled session for substitutes and payroll if needed.",
       "calendar_feasibility": "Pending. Fit training and the payroll test before the first affected assignment or pay cycle. A teacher professional development block does not establish substitute or payroll availability.",
-      "stale": false
+      "stale": false,
+      "outcome_label": "Board action unverified.",
+      "effective_date_label": "Effective date unverified"
     },
     {
       "id": "employee-leave",
@@ -157,7 +167,9 @@
       "evaluation": "No individual evaluation change identified. Route any changes in job expectations through the applicable employee process.",
       "calendar_window": "Use the first confirmed staff window after the annual Board decision and before the first affected leave or pay cycle. January 20 or 27 are candidates if those conditions are met.",
       "calendar_feasibility": "Pending the annual decision, staff availability and payroll timing. Provide separate supervisor and payroll time if the staff block cannot cover both.",
-      "stale": false
+      "stale": false,
+      "outcome_label": "Board action unverified.",
+      "effective_date_label": "Effective date unverified"
     },
     {
       "id": "closed-session",
@@ -183,7 +195,9 @@
       "evaluation": "No individual evaluation change identified. Use the meeting record to verify the procedure.",
       "calendar_window": "Brief the Board president and secretary before posting the first affected meeting agenda. Use a separately confirmed briefing rather than reserving staff professional development time.",
       "calendar_feasibility": "Potentially feasible as a short briefing. Confirm the date with the secretary after adoption and before the agenda is posted.",
-      "stale": false
+      "stale": false,
+      "outcome_label": "Board action unverified.",
+      "effective_date_label": "Effective date unverified"
     }
   ],
   "drafts": [

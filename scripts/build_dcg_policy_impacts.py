@@ -1,5 +1,6 @@
 """Build the public review queue from the saved Simbli draft indexes."""
 import argparse
+from datetime import date
 import hashlib
 import json
 from pathlib import Path
@@ -12,6 +13,31 @@ PACKETS = ROOT / "sources/dcg/board_meetings/public_packets"
 DRAFT = re.compile(r"^\|\s*(\w+)\s*\|\s*\[\[DRAFT\s*-\s*([^\]]+)\]\s*(.+?)\]\(https?://[^)]+\)\s*\|")
 HEADING = re.compile(r"^#{2,}\s+(\d+)\.")
 AGENDA_ITEM = re.compile(r"^-\s+([a-z])\.\s+(.+)", re.IGNORECASE)
+OUTCOME_LABELS = {
+    "first_reading": "First reading approved. Final adoption unverified.",
+    "waiver_and_adoption": "Second reading waived and policy adopted.",
+    "final_adoption": "Final adoption approved.",
+}
+
+
+def set_decision_labels(review):
+    decision = review.get("decision")
+    outcome = review.get("outcome")
+    effective = review.get("effective_date")
+    if bool(decision) != bool(outcome) or (outcome and outcome not in OUTCOME_LABELS):
+        raise ValueError(f"Board decision and a recognized outcome are required together: {review['id']}")
+    if decision and not (ROOT / decision).is_file():
+        raise ValueError(f"Missing Board decision citation: {decision}")
+    adopted = outcome in {"waiver_and_adoption", "final_adoption"}
+    if effective and not adopted:
+        raise ValueError(f"Effective date needs a verified adoption decision: {review['id']}")
+    review["outcome_label"] = OUTCOME_LABELS.get(outcome, "Board action unverified.")
+    if adopted:
+        review["effective_date_label"] = (
+            f"Effective {date.fromisoformat(effective).isoformat()}" if effective else "Effective date unverified"
+        )
+    elif not outcome:
+        review["effective_date_label"] = "Effective date unverified"
 
 
 def agenda_items(path):
@@ -67,11 +93,7 @@ def build():
             drafts[key]["review"] = review["id"]
             drafts[key]["review_stale"] = review["reviewed_drafts"].get(key) != drafts[key]["sha256"] or not drafts[key]["sha256"]
         review["stale"] = any(drafts[key]["review_stale"] for key in review["drafts"])
-        decision = review.get("decision")
-        if decision and not (ROOT / decision).is_file():
-            raise ValueError(f"Missing Board decision citation: {decision}")
-        if review.get("effective_date") and not decision:
-            raise ValueError(f"Effective date needs a Board decision citation: {review['id']}")
+        set_decision_labels(review)
     return dict(reviews=reviews, drafts=list(drafts.values()))
 
 
