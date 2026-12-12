@@ -5,6 +5,9 @@
   const count = document.querySelector("#dcg-task-count");
   const workload = document.querySelector("#dcg-workload");
   const capacity = document.querySelector("#dcg-workload-capacity");
+  const exampleNote = document.querySelector("#dcg-workload-example");
+  const recompute = document.querySelector("#dcg-workload-recompute");
+  const examples = JSON.parse(document.querySelector("#dcg-workload-examples").textContent);
   const proposals = document.querySelector("#dcg-workload-proposals");
   const result = document.querySelector("#dcg-workload-result");
   const entries = document.querySelector("#dcg-workload-entries");
@@ -23,6 +26,7 @@
   const groups = [...document.querySelectorAll("[data-task-group]")];
   let rows = [];
   let staleCount = 0;
+  const roleRows = new Map();
 
   function field(text) {
     const label = document.createElement("label");
@@ -69,7 +73,7 @@
     } else if (rows.length === 0) {
       result.textContent = "No tasks are included in this estimate. Check the register scope before estimating spare capacity.";
     } else if (balance > 0) {
-      result.textContent = `${total} The tasks entered leave ${numbers.format(balance)} hours of possible capacity for more work.`;
+      result.textContent = `${total} Within entered capacity. The tasks entered leave ${numbers.format(balance)} hours of possible capacity for more work.`;
     } else {
       result.textContent = `${total} The tasks entered use all available hours.`;
     }
@@ -143,12 +147,12 @@
   threshold.addEventListener("input", renderComparison);
 
   function updateWorkload(visible) {
-    const previous = new Map(rows.map((row) => [row.element, row]));
+    const example = examples[role.value];
     const eligible = visible.filter(({element}) => proposals.checked || !element.hasAttribute("data-workload-proposed"));
     staleCount = eligible.filter(({element}) => !element.hasAttribute("data-workload-label")
       && element.hasAttribute("data-workload-stale")).length;
     rows = eligible.filter(({element}) => element.hasAttribute("data-workload-label")).map(({element}) => {
-      if (previous.has(element)) return previous.get(element);
+      if (roleRows.has(element)) return roleRows.get(element);
       const line = document.createElement("li");
       const title = document.createElement("p");
       title.textContent = element.dataset.workloadLabel;
@@ -157,8 +161,24 @@
       }
       const occurrences = field("Times this year");
       const effort = field("Hours for this role each time");
+      const duty = example?.duties[element.dataset.duty];
+      const oneTime = example?.one_time[element.id];
+      let starting = null;
+      if (duty && duty.role === element.dataset.dutyRole && duty.text === element.dataset.dutyText) {
+        starting = duty;
+      } else if (oneTime && oneTime.team_hours === element.dataset.teamHours
+          && oneTime.text === element.dataset.workloadLabel) {
+        starting = oneTime;
+      }
+      if (starting) {
+        occurrences.input.value = starting.count;
+        effort.input.value = starting.hours;
+        title.textContent += ` · Example assumption: ${starting.note}`;
+      }
       line.append(title, occurrences.label, " ", effort.label);
-      return {line, element, count: occurrences.input, hours: effort.input};
+      const row = {line, element, count: occurrences.input, hours: effort.input};
+      roleRows.set(element, row);
+      return row;
     });
     entries.replaceChildren(...rows.map(({line}) => line));
     calculate();
@@ -193,18 +213,24 @@
     }
   }
 
-  role.addEventListener("change", () => {
-    capacity.value = "";
+  function loadRole() {
+    const example = examples[role.value];
+    capacity.value = example?.capacity ?? "";
+    exampleNote.hidden = !example;
+    exampleNote.textContent = example?.capacity_note ?? "";
     label.value = "";
-    rows = [];
+    roleRows.clear();
     showRole();
-  });
+    if (role.value) workload.open = true;
+  }
+  role.addEventListener("change", loadRole);
   employee.addEventListener("change", showRole);
   proposals.addEventListener("change", showRole);
   entries.addEventListener("input", calculate);
   capacity.addEventListener("input", calculate);
+  recompute.addEventListener("click", calculate);
   window.addEventListener("hashchange", followLink);
-  showRole();
+  loadRole();
   followLink();
   filters.hidden = false;
 })();
