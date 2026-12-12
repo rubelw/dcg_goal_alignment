@@ -66,6 +66,23 @@ Use this check for public pages, tracker summaries, charts, graphics, and social
 4. **Name the source of authority.** Label verified law or rule, adopted district policy, professional guidance, and case-study recommendations. Check the current primary source before stating a legal requirement. Leave uncertain legal conclusions out of public copy or seek qualified review before sharing them.
 5. **Keep proposed roles and dates visible.** When summarizing follow-ups, say they are independent proposals next to the role or date. Use the official record for Board actions and staff assignments. Carry the same wording and qualifications into short posts and images. Use public or group-level evidence and keep private information out.
 
+## Before publishing a case-study page or campaign post
+
+Keep a short review record for the exact page, caption, image, or attachment. Record the version or link, date, reviewer, sources checked, and decision. Hold the material if a required check is unresolved.
+
+- [ ] **Sources and status.** Open the records behind material claims. Record the date, page or timestamp, and what the source supports. Separate proposed wording, recorded votes, and results. Explain the limits of missing evidence.
+- [ ] **AI review.** A person checks AI-written facts, figures, names, quotes, and captions against the original sources. Have a second person check consequential claims about named people, legal duties, or suspected financial irregularities before sharing.
+- [ ] **Privacy.** Review text, images, and attachments for confidential student and employee details. Use totals when individual details are unnecessary. Check embedded text and metadata when redacting a file.
+- [ ] **Branding and separation.** Use a visible independence notice. Check the profile, thumbnails, and graphics for anything that could suggest district authorship or endorsement. Keep campaign advocacy on campaign channels and district records clearly labeled as sources.
+- [ ] **Attribution.** Check whether Iowa's campaign attribution rules apply. Confirm the current sponsor and official registered name where applicable. Check the displayed statement on the campaign homepage or social profile and review paid material separately. [Iowa attribution guidance](https://ethics.iowa.gov/campaigns/attribution-statement) · [Social media advisory opinion](https://ethics.iowa.gov/rulings/advisory-opinions/iecdb-ao-2013-03).
+- [ ] **District resources.** Before campaign publication, confirm that campaign work uses privately or campaign-controlled accounts, equipment, funds, and work time. Keep the confirmation private. Resolve uncertain use before publishing. [Iowa public-resource rules](https://rules.iowa.gov/Notice/Details/0236D).
+
+## Correct material errors where readers saw them
+
+1. Check the original source and record which claim changed and why. Limit further sharing while the claim is under review. Handle exposed private information promptly and keep it out of the public correction note.
+2. Correct the page, caption, graphic, or attachment. Add a dated note beside the correction with the new fact and its source. For a Facebook post, put the note on the original post when possible. If a replacement is needed, point readers to it where the platform allows.
+3. Record where the error appeared, the corrected links, the reviewer, and the date. Recheck shared copies and verify the corrected version as a reader. Use the same public claim check on the correction.
+
 ## Publishing and restore checklist
 
 Use this checklist for one agenda item at a time. The publisher prepares the public update. A backup publisher checks the final wording and tests recovery.
