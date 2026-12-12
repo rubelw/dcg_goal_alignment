@@ -21,6 +21,49 @@ OUTCOME_LABELS = {
     "rejected": "Board declined adoption.",
 }
 ADOPTION_OUTCOMES = {"waiver_and_adoption", "final_adoption"}
+ILLUSTRATIVE_HOURLY_RATE = 50
+
+
+def cost_basis(review):
+    """Invalidate estimates when the checked drafts or implementation plan change."""
+    fields = ("reviewed_drafts", "tasks", "training", "implementation", "calendar_window",
+              "calendar_feasibility", "evaluation", "effective_date")
+    basis = {field: review.get(field) for field in fields}
+    basis["tasks"] = [
+        {field: task[field] for field in ("id", "department", "owner", "task", "when")}
+        for task in review.get("tasks", [])
+    ]
+    return hashlib.sha256(json.dumps(basis, sort_keys=True).encode()).hexdigest()
+
+
+def build_cost(review, estimate):
+    if not estimate:
+        return {"status": "Cost review open"}
+    if review["stale"] or estimate["basis"] != cost_basis(review):
+        return {"status": "Cost estimate needs recheck"}
+    tasks = estimate["tasks"]
+    if set(tasks) != {task["id"] for task in review["tasks"]}:
+        raise ValueError(f"Cost estimate must cover each rollout task: {review['id']}")
+    for task in tasks.values():
+        low, high = task["hours"]
+        if type(low) is not int or type(high) is not int or not 0 <= low <= high or not task["assumption"].strip():
+            raise ValueError(f"Invalid staff hour range or assumption: {review['id']}")
+    low, high = (sum(task["hours"][end] for task in tasks.values()) for end in (0, 1))
+    amounts = {}
+    for kind in ("direct", "recurring"):
+        amount = estimate.get(f"{kind}_amount")
+        if amount:
+            minimum, maximum = amount["dollars"]
+            if (type(minimum) is not int or type(maximum) is not int or minimum > maximum
+                    or not amount["period"].strip() or not (ROOT / amount["source"]).is_file()):
+                raise ValueError(f"Invalid documented {kind} cost: {review['id']}")
+            amounts[kind] = amount
+    return dict(
+        status="Illustrative planning estimate",
+        staff_hours=[low, high], hourly_rate=ILLUSTRATIVE_HOURLY_RATE,
+        labor_dollars=[low * ILLUSTRATIVE_HOURLY_RATE, high * ILLUSTRATIVE_HOURLY_RATE],
+        tasks=tasks, direct=estimate["direct"], recurring=estimate["recurring"], amounts=amounts,
+    )
 
 
 def set_decision_labels(review):
@@ -72,6 +115,7 @@ def rollout_tasks(reviews):
             if completion and not (ROOT / completion).is_file():
                 raise ValueError(f"Missing rollout completion evidence: {task_id}")
             tasks.append(dict(task, id=task_id, review=review["id"], policy=review["title"],
+                              cost=review["cost"].get("tasks", {}).get(task["id"]),
                               status="Complete · public evidence linked" if completion and status.startswith("Active") else status,
                               decision=review.get("decision"), effective_date_label=review.get("effective_date_label")))
     return tasks
@@ -92,6 +136,9 @@ def agenda_items(path):
 
 def build():
     reviews = json.loads((DATA / "dcg_policy_impact_reviews.json").read_text(encoding="utf-8"))
+    costs = json.loads((DATA / "dcg_policy_rollout_costs.json").read_text(encoding="utf-8"))
+    if set(costs) - {review["id"] for review in reviews}:
+        raise ValueError("A policy cost estimate has no matching impact review.")
     drafts = {}
     for index in sorted(PACKETS.rglob("Simbli-*-attachment-index.md")):
         meeting = index.name.split("-")[1]
@@ -130,6 +177,7 @@ def build():
             drafts[key]["review"] = review["id"]
             drafts[key]["review_stale"] = review["reviewed_drafts"].get(key) != drafts[key]["sha256"] or not drafts[key]["sha256"]
         review["stale"] = any(drafts[key]["review_stale"] for key in review["drafts"])
+        review["cost"] = build_cost(review, costs.get(review["id"]))
         set_decision_labels(review)
     return dict(reviews=reviews, drafts=list(drafts.values()), tasks=rollout_tasks(reviews))
 
