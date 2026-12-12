@@ -185,3 +185,110 @@
   map.hidden = false;
   document.querySelector("#workload-map-preview").hidden = true;
 })();
+
+(() => {
+  const form = document.querySelector("#weekly-workload-form");
+  const fields = form.elements;
+  const weeks = document.querySelector("#weekly-workload-weeks");
+  const overview = document.querySelector("#weekly-workload-overview");
+  const summary = document.querySelector("#weekly-workload-summary");
+  const remove = document.querySelector("#weekly-workload-remove");
+  const {roles} = JSON.parse(document.querySelector("#workload-map-register").textContent);
+  const records = new Map(roles.map(role => [role, new Map()]));
+  const numbers = new Intl.NumberFormat(undefined, {maximumFractionDigits: 2});
+  const inputNames = ["available", "regular", "extra", "outside", "deferred"];
+
+  for (const role of roles) {
+    fields.role.add(new Option(role, role));
+  }
+
+  function item(text) {
+    const entry = document.createElement("li");
+    entry.textContent = text;
+    return entry;
+  }
+
+  function hours(name) {
+    const field = fields.namedItem(name);
+    return field.value === "" ? null : field.valueAsNumber;
+  }
+
+  function difference(record) {
+    const {available, regular, extra} = record;
+    return [available, regular, extra].some(value => value === null)
+      ? null : regular + extra - available;
+  }
+
+  function counts(roleWeeks) {
+    const entries = [...roleWeeks.values()];
+    const values = entries.map(difference);
+    return `${values.length} weeks entered · ${values.filter(value => value > 0).length} over available hours · ${values.filter(value => value === null).length} need inputs`;
+  }
+
+  function render() {
+    const roleWeeks = records.get(fields.role.value);
+    daysToList(roleWeeks);
+    summary.textContent = counts(roleWeeks);
+    overview.replaceChildren(...[...records]
+      .filter(([, saved]) => saved.size)
+      .map(([role, saved]) => item(`${role} · ${counts(saved)}`)));
+    remove.disabled = !roleWeeks.has(fields.week.value);
+  }
+
+  function daysToList(roleWeeks) {
+    weeks.replaceChildren(...[...roleWeeks].sort(([first], [second]) => second.localeCompare(first))
+      .map(([week, record]) => {
+        const gap = difference(record);
+        const entry = item(gap === null ? `${week} · Capacity unverified`
+          : `${week} · ${numbers.format(record.regular + record.extra)} of ${numbers.format(record.available)} hours · ${gap > 0
+            ? `${numbers.format(gap)} hours over`
+            : gap < 0 ? `${numbers.format(-gap)} hours available` : "At scheduled hours"}`);
+        if (gap !== null) {
+          const track = document.createElement("div");
+          track.className = "dcg-load-chart";
+          track.setAttribute("aria-hidden", "true");
+          track.innerHTML = '<svg width="100%" height="18" viewBox="0 0 200 18" preserveAspectRatio="none"><rect width="200" height="18" fill="#e2e8ef"></rect><rect height="18"></rect><path d="M100 0V18" stroke="#172438" stroke-width="2" vector-effect="non-scaling-stroke"></path></svg>';
+          const bar = track.querySelector("rect:nth-child(2)");
+          const required = record.regular + record.extra;
+          const width = record.available === 0 ? (required > 0 ? 200 : 0) : required / record.available * 100;
+          bar.setAttribute("width", Math.min(width, 200));
+          bar.setAttribute("fill", gap > 0 ? "#a52b22" : gap < 0 ? "#165b8d" : "#4d6075");
+          entry.append(track);
+        }
+        const note = document.createElement("p");
+        const outside = record.outside === null ? "Outside hours unverified"
+          : `${numbers.format(record.outside)} hours worked outside the schedule`;
+        note.textContent = record.deferred ? `${outside} · Deferred work: ${record.deferred}` : outside;
+        entry.append(note);
+        return entry;
+      }));
+  }
+
+  function loadWeek() {
+    const record = records.get(fields.role.value).get(fields.week.value);
+    for (const name of inputNames) {
+      fields.namedItem(name).value = record?.[name] ?? "";
+    }
+    render();
+  }
+
+  fields.role.addEventListener("change", loadWeek);
+  fields.week.addEventListener("change", loadWeek);
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    records.get(fields.role.value).set(fields.week.value, {
+      available: hours("available"),
+      regular: hours("regular"),
+      extra: hours("extra"),
+      outside: hours("outside"),
+      deferred: fields.deferred.value.trim(),
+    });
+    render();
+  });
+  remove.addEventListener("click", () => {
+    records.get(fields.role.value).delete(fields.week.value);
+    loadWeek();
+  });
+  form.hidden = false;
+  render();
+})();
