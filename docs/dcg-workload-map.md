@@ -54,8 +54,9 @@ The starting values allow 30 minutes per assigned rollout or gap task to review 
   <noscript><p>Enable JavaScript to use the recurring-duty chart.</p></noscript>
   <div id="recurring-workload-controls" hidden>
     <label>Week starting <input id="recurring-week" type="date"></label>
+    <p><label><input type="checkbox" id="recurring-show-samples" checked> Show mapped-work reference bars where hours are missing</label></p>
     <p id="recurring-summary" role="status"></p>
-    <p>Bars share a scale in hours. Blue shows scheduled work, purple shows timed duties outside it, and the dark line marks entered available hours. A short bar can still have missing work.</p>
+    <p>Bars share a scale in hours. Blue shows scheduled work, purple shows timed duties outside it, and the dark line marks entered available hours. Gray shows the annual mapped-work sample divided by 40 for reference. Gray bars are not scheduled work for the selected week and do not count toward capacity.</p>
     <div id="recurring-axis" class="weekly-sample-axis" aria-hidden="true"></div>
     <ul id="recurring-chart" role="list" aria-label="Selected-week hours by role"></ul>
     <h3 id="recurring-role-heading">Role details</h3>
@@ -113,7 +114,7 @@ The starting values allow 30 minutes per assigned rollout or gap task to review 
 <script id="workload-map-examples" type="application/json">{{ site.data.dcg_workload_examples | jsonify }}</script>
 <script id="workload-map-model" type="application/json">{{ site.data.dcg_workload_model | jsonify }}</script>
 <script id="workload-map-register" type="application/json">{"roles":{{ site.data.dcg_policy_impacts.roles | jsonify }},"duties":{{ site.data.dcg_policy_impacts.duties | jsonify }},"tasks":{{ site.data.dcg_policy_impacts.tasks | jsonify }},"gaps":{{ site.data.dcg_policy_impacts.gap_tasks | jsonify }}}</script>
-{% assign workload_revision = site.github.build_revision | default: 'weekly-scope-v12' %}
+{% assign workload_revision = site.github.build_revision | default: 'recurring-reference-v13' %}
 <script src="{{ '/dcg-workload-map.js' | relative_url }}?v={{ workload_revision }}" defer></script>
 
 <script id="workload-recurring-data" type="application/json">{{ site.data.dcg_recurring_duties | jsonify }}</script>

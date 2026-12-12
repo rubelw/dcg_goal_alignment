@@ -11,6 +11,7 @@
   const availableInput = get("recurring-available");
   const completeInput = get("recurring-complete");
   const chart = get("recurring-chart");
+  const showSamples = get("recurring-show-samples");
   const numbers = new Intl.NumberFormat(undefined, {maximumFractionDigits: 2});
   const dayMs = 86400000;
   const cadences = {
@@ -102,6 +103,7 @@
     const inputs = planning.get(weekKey(role)) ?? {};
     let extra = 0;
     let missing = 0;
+    let hasTimedDuty = false;
     for (const [id, duty] of dutiesByRole.get(role)) {
       const rule = rules.get(dutyKey(role, id)) ?? duty;
       const count = occurrenceCount(rule, weekStart(), overrides.get(countKey(role, id)));
@@ -110,12 +112,16 @@
         missing += 1;
       } else {
         extra += count * rule.hours;
+        hasTimedDuty = true;
       }
     }
     const known = (inputs.scheduled ?? 0) + extra;
     const over = inputs.available != null && known > inputs.available;
     const complete = inputs.available != null && inputs.scheduled != null && inputs.complete && !missing;
-    return {...inputs, extra, missing, known, status: over ? "over" : complete ? (known === inputs.available ? "at" : "spare") : "open"};
+    const hasHours = inputs.scheduled != null || hasTimedDuty;
+    const sample = showSamples.checked && !hasHours ? weeklyWorkloadSamples.get(role) : null;
+    const reference = sample ? (sample.mapped + sample.extra) / 40 : null;
+    return {...inputs, extra, missing, known, hasHours, reference, status: over ? "over" : complete ? (known === inputs.available ? "at" : "spare") : "open"};
   }
 
   const rules = new Map();
@@ -125,13 +131,16 @@
 
   function renderChart() {
     const results = data.roles.map(role => ({role, ...stateFor(role)}));
-    const maximum = Math.ceil(Math.max(1, ...results.map(row => Math.max(row.known, row.available ?? 0))));
+    const maximum = Math.ceil(Math.max(1, ...results.map(row => Math.max(row.known, row.available ?? 0, row.reference ?? 0))));
     get("recurring-axis").replaceChildren(...[0, maximum / 2, maximum].map(hours => {
       const tick = document.createElement("span");
       tick.textContent = `${numbers.format(hours)} h`;
       return tick;
     }));
-    get("recurring-summary").textContent = `Week of ${iso(weekStart())} · ${results.filter(row => row.status === "over").length} over capacity · ${results.filter(row => row.status === "spare").length} with possible spare time · ${results.filter(row => row.status === "at").length} at capacity · ${results.filter(row => row.status === "open").length} unverified`;
+    const unverified = results.filter(row => row.status === "open").length;
+    get("recurring-summary").textContent = unverified === results.length
+      ? `Week of ${iso(weekStart())} · Capacity unverified for all ${results.length} roles`
+      : `Week of ${iso(weekStart())} · ${results.filter(row => row.status === "over").length} over capacity · ${results.filter(row => row.status === "spare").length} with possible spare time · ${results.filter(row => row.status === "at").length} at capacity · ${unverified} unverified`;
     chart.replaceChildren(...results.map(row => {
       const entry = listItem();
       entry.dataset.state = row.status;
@@ -148,7 +157,10 @@
         open: "Capacity unverified", over: `At least ${numbers.format(row.known - row.available)} hours over`,
         spare: `${numbers.format(row.available - row.known)} hours of possible spare time`, at: "At capacity",
       }[row.status];
-      label.textContent = `${status} · ${numbers.format(row.known)} known hours · ${row.available == null ? "available time unverified" : `${numbers.format(row.available)} available hours`} · ${row.missing} duties need timing, overlap or duration`;
+      const workload = row.hasHours ? `${numbers.format(row.known)} known hours` : "Work hours unverified";
+      const missing = row.missing === 1 ? "1 duty needs inputs" : `${row.missing} duties need inputs`;
+      const reference = row.reference === null ? "" : ` · ${numbers.format(row.reference)} reference hours`;
+      label.textContent = `${status} · ${workload} · ${row.available == null ? "available time unverified" : `${numbers.format(row.available)} available hours`} · ${missing}${reference}`;
       const track = document.createElement("div");
       track.className = "recurring-track";
       track.setAttribute("aria-hidden", "true");
@@ -156,6 +168,12 @@
         const bar = document.createElement("span");
         bar.style.width = `${hours / maximum * 100}%`;
         track.append(bar);
+      }
+      if (row.reference !== null) {
+        const referenceBar = document.createElement("span");
+        referenceBar.className = "recurring-reference";
+        referenceBar.style.width = `${row.reference / maximum * 100}%`;
+        track.append(referenceBar);
       }
       if (row.available != null) {
         const line = document.createElement("i");
@@ -260,6 +278,7 @@
     renderChart();
   });
   roleInput.addEventListener("change", renderRole);
+  showSamples.addEventListener("change", renderChart);
   for (const control of [scheduledInput, availableInput, completeInput]) {
     control.addEventListener("input", () => {
       if (!weekInput.value) return;
