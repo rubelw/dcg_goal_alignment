@@ -4,7 +4,7 @@ description: Compare annual task hours with available time by role in the indepe
 permalink: /dcg-case-study/workflows/workload-map/
 ---
 
-**Independent planning tool.** Compare the annual work entered for each role with the time available for that work. The Activities director starts with the task register’s planning example. Actual district workloads and available hours still need evidence.
+**Independent planning tool.** Compare the annual work entered for each role with the time available for that work. The chart starts with sample hours for the Activities director, Board president, and Transportation director. These examples cover the listed duties only. Actual district workloads and available hours still need evidence.
 
 [Open the task register and see the task-by-task assumptions]({{ '/dcg-case-study/workflows/policy-impacts/tasks/' | relative_url }})
 
@@ -25,29 +25,34 @@ permalink: /dcg-case-study/workflows/workload-map/
   {% endif %}
 {% endfor %}
 
-<section id="workload-map-preview" aria-labelledby="workload-map-preview-heading">
-  <h2 id="workload-map-preview-heading">Annual hours by role</h2>
+<h2>Annual hours by role</h2>
+
+<section id="workload-map-preview" aria-label="Saved workload example">
   {% if valid_default and matched_duties > 0 and matched_duties == example.duties.size and example.capacity > 0 %}
     {% assign bar_width = default_hours | times: 50.0 | divided_by: example.capacity | at_most: 100 %}
     <h3>Activities director</h3>
     <p><strong>{{ default_hours }} of {{ example.capacity }} hours</strong> in the saved planning example.</p>
-    <div class="dcg-load-track" aria-hidden="true"><div style="width: {{ bar_width }}%"></div></div>
+    <svg class="dcg-load-chart" width="100%" height="26" viewBox="0 0 200 26" preserveAspectRatio="none" aria-hidden="true">
+      <rect width="200" height="26" rx="2" fill="#e2e8ef"></rect>
+      <rect width="{{ bar_width | times: 2 }}" height="26" fill="#165b8d"></rect>
+      <path d="M100 0V26" stroke="#172438" stroke-width="2" vector-effect="non-scaling-stroke"></path>
+    </svg>
     <p>The vertical line marks 100% of available hours.</p>
   {% endif %}
   <p>Other roles need hour estimates. If the interactive chart does not load, use the task register to review their duties.</p>
 </section>
 
 <div id="dcg-workload-map" hidden>
-  <h2>Annual hours by role</h2>
   <fieldset>
     <legend>Choose which duties to count</legend>
     <label><input type="checkbox" id="map-specific" checked> Position-specific duties</label>
     <label><input type="checkbox" id="map-general"> General employee duties</label>
   </fieldset>
   <p>The vertical line represents <strong>100% of available hours</strong>. Red marks work over the line. Blue marks possible spare hours. If a group has no estimate, the map leaves the result open unless the known hours already exceed capacity.</p>
-  <p><label><input type="checkbox" id="map-show-open"> Show all roles, including those that need estimates</label></p>
+  <p>Every role is shown. An empty bar track means the role needs more inputs. Use <strong>Edit hours</strong> to add them.</p>
   <p id="map-summary" role="status"></p>
-  <ul id="map-roles" role="list"></ul>
+  <div class="dcg-load-scale" aria-hidden="true"><span>0%</span><span>100% · Available hours</span><span>200%</span></div>
+  <ul id="map-roles" role="list" aria-label="Annual workload chart by role"></ul>
 </div>
 
 <script id="workload-map-examples" type="application/json">{{ site.data.dcg_workload_examples | jsonify }}</script>

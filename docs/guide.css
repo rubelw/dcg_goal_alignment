@@ -250,61 +250,59 @@ nav { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; }
 
 #map-roles {
   list-style: none;
+  margin-block-start: 0.35rem;
   padding: 0;
 }
 
 #map-roles > li {
-  background: #fff;
-  border: 1px solid #a5b4c4;
-  border-inline-start: 0.35rem solid #65778b;
-  border-radius: 0.45rem;
-  margin-block: 0.75rem;
-  padding: 0.85rem 1rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 0.25rem 0.85rem;
+  align-items: start;
+  border-block-start: 1px solid #a5b4c4;
+  padding: 0.55rem 0.65rem;
 }
 
-#map-roles > li[data-state="over"] {
-  background: #fff1ed;
-  border-inline-start-color: #a52b22;
-  --load-color: #a52b22;
-}
+#map-roles > li[data-state="over"] { background: #fff1ed; }
+#map-roles > li[data-state="spare"] { background: #edf7ff; }
 
-#map-roles > li[data-state="spare"] {
-  background: #edf7ff;
-  border-inline-start-color: #165b8d;
-  --load-color: #165b8d;
-}
-
-#map-roles h2 {
-  font-size: 1.25rem;
+#map-roles h3 {
+  grid-row: span 2;
+  font-size: 1rem;
   margin: 0;
 }
 
-#map-roles h2 + p {
-  margin: 0.35rem 0;
-  font-weight: 650;
+#map-roles .dcg-load-result {
+  grid-column: 2;
+  margin: 0;
+  font-size: 0.875rem;
 }
 
-.dcg-load-track {
-  position: relative;
-  height: 0.85rem;
-  background: #e2e8ef;
-  border-radius: 0.25rem;
-  margin: 0.75rem 0;
+#map-roles .dcg-load-chart {
+  grid-column: 2;
+  grid-row: 1;
+  line-height: 0;
 }
 
-.dcg-load-track::after {
-  content: "";
-  position: absolute;
-  inset-block: -0.15rem;
-  left: 50%;
-  border-inline-start: 0.16rem solid #172438;
+#map-roles details {
+  grid-column: 1 / -1;
+  font-size: 0.875rem;
 }
 
-.dcg-load-track > div {
-  height: 100%;
-  border-radius: inherit;
-  background: var(--load-color, #4d6075);
+#dcg-workload-map[hidden],
+#workload-map-preview[hidden] {
+  display: none;
 }
+
+.dcg-load-scale {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-inline: calc(33.333% + 0.72rem) 0.65rem;
+  font-size: 0.85rem;
+}
+
+.dcg-load-scale span:nth-child(2) { text-align: center; }
+.dcg-load-scale span:last-child { text-align: right; }
 
 .dcg-load-inputs {
   display: flex;
