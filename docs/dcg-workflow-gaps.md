@@ -15,11 +15,15 @@ permalink: /dcg-case-study/workflows/gaps/
 
 This table counts source files linked from a workflow. A policy can contain more than one procedure. A linked file may still need further review. [See every file and its workflow links](#source-by-source-map).
 
+<div class="dcg-table-scroll" role="region" aria-label="Saved policy coverage table" tabindex="0" markdown="1">
+
 | Policy series | Saved files | Linked from a workflow | Reviewed without a workflow | Still to review |
 | --- | ---: | ---: | ---: | ---: |
 {% for row in coverage -%}
 | {{ row.series }} | {{ row.saved }} | {{ row.linked }} | {{ row.screened }} | {{ row.remaining }} |
 {% endfor %}
+
+</div>
 
 ## Issues and next checks
 

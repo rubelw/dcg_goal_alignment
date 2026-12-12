@@ -5,8 +5,11 @@ h1 { margin: .45rem 0; }
 h2 { font-size: 1.2rem; margin: .65rem 0 .3rem; }
 p { margin: .5rem 0; }
 a { color: #0b5983; }
+.dcg-map-nav { display: flex; flex-wrap: wrap; gap: .35rem 1rem; margin-block-end: 1rem; padding-block-end: .65rem; border-block-end: 1px solid #b6c5d1; font-size: .925rem; }
 .tools, .map-controls { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin: .7rem 0; }
 label { display: grid; font-weight: 600; }
+.tools label { min-width: 0; max-width: 100%; }
+.tools input, .tools select { min-width: 0; max-width: 100%; }
 input, select, button { min-height: 2.75rem; box-sizing: border-box; border: 1px solid #657b8f; border-radius: .35rem; background: white; color: #142844; font: inherit; padding: .3rem .55rem; }
 :focus-visible { outline: 3px solid #126893; outline-offset: 2px; }
 .workspace { display: grid; grid-template-columns: minmax(0, 1fr) minmax(15rem, 24rem); gap: .8rem; }

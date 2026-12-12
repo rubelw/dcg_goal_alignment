@@ -13,6 +13,14 @@ REPOSITORY_TREE_URL = "https://github.com/rubelw/dcg_goal_alignment/tree/main/"
 PORTAL = DOCS / "board-portal"
 
 
+def markdown_routes():
+    return {
+        match.group(1): path
+        for path in DOCS.glob("*.md")
+        if (match := re.search(r"^permalink: (\S+)", path.read_text(), re.MULTILINE))
+    }
+
+
 class PortalMarkup(HTMLParser):
     def __init__(self, path):
         super().__init__()
@@ -31,6 +39,7 @@ class PortalMarkup(HTMLParser):
 class PagesNavigationTests(unittest.TestCase):
     def test_portal_indexes_every_meeting_and_links_to_public_sources(self):
         pages = {path: PortalMarkup(path) for path in PORTAL.glob("*.html")}
+        routes = markdown_routes()
         home = PORTAL / "index.html"
         meetings = set(PORTAL.glob("2[0-9][0-9][0-9]-*.html"))
         self.assertTrue(meetings, "Expected dated meeting pages")
@@ -65,6 +74,9 @@ class PagesNavigationTests(unittest.TestCase):
                         target = (path.parent / unquote(url.path)).resolve() if url.path else path
                         if target == DOCS and url.path.endswith("/"):
                             target = DOCS / "index.md"
+                        elif url.path.endswith("/") and target.is_relative_to(DOCS):
+                            route = f"/{target.relative_to(DOCS).as_posix()}/"
+                            target = routes.get(route, target / "index.html")
                         elif target.is_dir():
                             target = target / "index.html"
                         self.assertTrue(target.is_file(), target)
@@ -73,11 +85,7 @@ class PagesNavigationTests(unittest.TestCase):
 
     def test_pages_links_use_published_destinations(self):
         pages = {path: path.read_text() for path in DOCS.glob("*.md")}
-        routes = {
-            match.group(1)
-            for text in pages.values()
-            if (match := re.search(r"^permalink: (\S+)", text, re.MULTILINE))
-        }
+        routes = markdown_routes()
 
         for path, text in pages.items():
             with self.subTest(page=path.name):

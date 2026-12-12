@@ -63,6 +63,104 @@ nav { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; }
 .guide-page h1 { font-size: clamp(2.2rem, 5vw, 3.3rem); }
 .guide-page h2 { margin-top: 2rem; }
 .guide-page li + li { margin-top: .5rem; }
+.guide-page:has(.dcg-record-status) { padding-block-start: clamp(1.5rem, 4vw, 3rem); }
+.dcg-evidence-date { color: var(--muted); font-size: .925rem; margin-block-end: .75rem; }
+.dcg-record-status { margin: 0; border-block-start: 1px solid var(--line); }
+.dcg-record-status > div {
+  display: grid;
+  grid-template-columns: 9rem minmax(0, 1fr);
+  gap: .2rem 1rem;
+  padding-block: .7rem;
+  border-block-end: 1px solid var(--line);
+}
+.dcg-record-status dt, .dcg-recommendations dt { font-weight: 750; }
+.dcg-record-status dd, .dcg-recommendations dd { margin: 0; }
+.dcg-reader-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .85rem;
+}
+.dcg-reader-links section, .dcg-recommendations section {
+  border: 1px solid var(--line);
+  border-radius: .35rem;
+  padding: 1rem;
+  background: white;
+}
+.dcg-reader-links h3 { font-size: 1.08rem; }
+.dcg-reader-links ul { padding-inline-start: 1.1rem; margin: 0; }
+.dcg-reader-links a { display: inline-block; padding-block: .1rem; }
+.dcg-recommendations { display: grid; gap: .9rem; }
+.dcg-recommendations section { border-inline-start: 3px solid #28668a; }
+.dcg-recommendations h3 { font-size: 1.25rem; }
+.dcg-recommendations dl { margin: 0; }
+.dcg-recommendations dl > div + div { margin-block-start: .65rem; }
+.dcg-recommendations dt { font-size: .9rem; color: var(--muted); }
+
+.dcg-subnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 1rem;
+  margin-block-end: 1rem;
+  padding-block-end: .65rem;
+  border-block-end: 1px solid var(--line);
+  font-size: .925rem;
+}
+.dcg-subpage h1 { font-size: clamp(2rem, 5vw, 3.3rem); }
+.dcg-subpage select, .dcg-subpage input, .dcg-subpage button { max-inline-size: 100%; font: inherit; }
+.dcg-subpage select, .dcg-subpage button { min-block-size: 2.5rem; }
+#board-question-filters > div, #workflow-filters > div { min-inline-size: 0; }
+#workflow-filters:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .6rem 1rem;
+}
+#workflow-filters label { display: block; font-weight: 700; }
+#workflow-filters select { inline-size: 100%; }
+#workflow-count { grid-column: 1 / -1; margin: 0; }
+#workflow-filters, #dcg-task-filters, #board-question-filters:not([hidden]) {
+  padding: .9rem;
+  background: #edf1f6;
+  border: 1px solid var(--line);
+  border-radius: .35rem;
+}
+#dcg-task-role { margin-inline: .3rem .6rem; }
+#dcg-task-count { margin: .4rem 0 0; }
+#dcg-workload-entries input { inline-size: 8ch; }
+#dcg-workload-entries li { padding-block: .45rem; }
+.dcg-table-scroll { overflow-x: auto; margin-block: .8rem 1rem; }
+.dcg-table-scroll table { inline-size: 100%; min-inline-size: 28rem; border-collapse: collapse; }
+.dcg-table-scroll th, .dcg-table-scroll td {
+  padding: .45rem .6rem;
+  border-block-end: 1px solid var(--line);
+  text-align: start;
+  vertical-align: top;
+}
+.dcg-table-scroll thead th { background: #edf1f6; }
+.dcg-impact-review, .dcg-draft-list li {
+  padding: .9rem 1rem;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: .35rem;
+}
+.dcg-impact-review + .dcg-impact-review { margin-block-start: 1rem; }
+.dcg-impact-review dt { font-weight: 700; }
+.dcg-impact-review dd { margin: 0 0 .6rem; }
+.dcg-draft-list { padding: 0; list-style: none; }
+.dcg-draft-list h3 { font-size: 1.075rem; margin-block-end: .3rem; }
+.dcg-draft-list p { margin-block-end: .25rem; }
+.dcg-draft-list p:last-child { margin-block-end: 0; }
+.dcg-portal-index { overflow-wrap: anywhere; }
+.dcg-portal-jump { display: flex; flex-wrap: wrap; gap: .35rem 1rem; }
+
+@media (max-width: 42rem) {
+  .dcg-record-status > div, .dcg-reader-links, #workflow-filters:not([hidden]) { grid-template-columns: 1fr; }
+  .guide-page:has(.dcg-record-status) > h1 { font-size: 2rem; }
+  #board-question-filters > div { flex: 1 1 100%; }
+  #board-question-filters select, #dcg-task-role { inline-size: 100%; }
+  #dcg-task-role { margin: .25rem 0; }
+  #dcg-workload-entries label { display: block; margin-block: .3rem; }
+}
+
 .site-footer { padding-block: 1.5rem 2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .925rem; }
 .site-footer p { margin-bottom: .35rem; }
 

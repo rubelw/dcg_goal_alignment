@@ -21,7 +21,13 @@
       </nav>
     </div>
   </header>
-  <main id="main" class="wrap{% unless page.url == "/" %} guide-page{% endunless %}">
+  {% assign case_study = '/dcg-case-study/' %}
+  <main id="main" class="wrap{% unless page.url == "/" %} guide-page{% endunless %}{% if page.url contains case_study and page.url != case_study %} dcg-subpage{% endif %}">
+    {% if page.url contains case_study and page.url != case_study %}
+    <nav class="dcg-subnav" aria-label="Case-study navigation">
+      <a href="{{ case_study | relative_url }}">Back to the DCG case study</a>
+    </nav>
+    {% endif %}
     {% unless page.url == "/" %}<h1>{{ page.title | escape }}</h1>{% endunless %}
     {{ content }}
   </main>

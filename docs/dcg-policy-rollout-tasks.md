@@ -34,11 +34,13 @@ Roles for rollout work and gap checks are proposed. Verified adoption makes roll
   <label for="dcg-workload-threshold">Flag a gap of at least this percentage of available hours</label>
   <input id="dcg-workload-threshold" type="number" min="1" max="100" step="1" value="20">
   <p id="dcg-workload-comparison-status" role="status"></p>
+  <div class="dcg-table-scroll" role="region" aria-label="Workload comparison table" tabindex="0">
   <table>
     <caption>Workload compared with available hours by scenario</caption>
     <thead><tr><th scope="col">Scenario</th><th scope="col">Entered and available hours</th><th scope="col">Result</th><th scope="col">Remove</th></tr></thead>
     <tbody id="dcg-workload-scenarios"></tbody>
   </table>
+  </div>
 </section>
 
 <details id="dcg-workload" hidden>
