@@ -52,9 +52,10 @@ The starting values allow 30 minutes per assigned rollout or gap task to review 
   <p>Check typical and peak weeks. A repeated shortfall, work outside the schedule or work deferred can help identify where coverage needs a closer look. Use role-level figures and keep personal details out. Entries stay on this page until it reloads.</p>
   <noscript><p>Enable JavaScript to enter and compare weekly workloads.</p></noscript>
   <div id="weekly-workload-samples" hidden>
-    <h3 id="weekly-sample-heading">Sample weekly hours</h3>
-    <label>Weeks to spread the annual sample across <input id="weekly-sample-weeks" type="number" min="1" max="53" step="1" value="40" required></label>
-    <p>The default spreads the mapped annual sample over 40 weeks for comparison. It does not schedule events or measure a full workweek. The view starts with the current week in Central time and prefills these duty and task-review hours. Available hours need a schedule for that role.</p>
+    <h3 id="weekly-sample-heading">Mapped-work sample</h3>
+    <label>Weeks to spread the mapped-work sample across <input id="weekly-sample-weeks" type="number" min="1" max="53" step="1" value="40" required></label>
+    <p><strong>Regular weekly hours are unverified for all roles.</strong> The bars show only the work in the annual sample, averaged over 40 weeks. They leave out regular work outside that sample and do not show when events actually fall. The view opens to the current week in Central time.</p>
+    <p>Use the <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/job-descriptions/2026-12-12/duties-crosswalk.md">job description and policy crosswalk</a> to identify assigned work. Confirm the schedule and how long each duty takes before estimating a full week. For a role or group without a matching job description, use its applicable assignment or schedule.</p>
     <p><a href="#weekly-workload-form">Enter or edit a dated week</a></p>
     <p class="weekly-sample-key"><span>Mapped duties</span><span>Additional task review</span></p>
     <div class="weekly-sample-axis" id="weekly-sample-axis" aria-hidden="true"></div>
@@ -71,8 +72,9 @@ The starting values allow 30 minutes per assigned rollout or gap task to review 
       <label>Work deferred <input name="deferred" type="text" maxlength="160"></label>
     </div>
     <p id="weekly-sample-summary" role="status"></p>
-    <button type="button" id="weekly-use-sample">Use sample duty hours</button>
-    <p>Enter zero when there are no hours in a duty group. Leave the field blank when hours are unknown. Outside hours describe work already done. They do not add to the required hours.</p>
+    <button type="button" id="weekly-use-sample">Load mapped-work sample</button>
+    <button type="button" id="weekly-enter-regular">Clear sample and enter full-week duties</button>
+    <p>New entries start with the mapped sample. Clear it to enter the full week. Saved sample weeks are counted separately. Enter zero when there are no hours in a duty group. Leave the field blank when hours are unknown. Outside hours describe work already done. They do not add to the required hours.</p>
     <button type="submit">Save or update week</button>
     <button type="button" id="weekly-workload-remove">Remove selected week</button>
     <p id="weekly-workload-summary" role="status"></p>
@@ -86,5 +88,5 @@ The starting values allow 30 minutes per assigned rollout or gap task to review 
 <script id="workload-map-examples" type="application/json">{{ site.data.dcg_workload_examples | jsonify }}</script>
 <script id="workload-map-model" type="application/json">{{ site.data.dcg_workload_model | jsonify }}</script>
 <script id="workload-map-register" type="application/json">{"roles":{{ site.data.dcg_policy_impacts.roles | jsonify }},"duties":{{ site.data.dcg_policy_impacts.duties | jsonify }},"tasks":{{ site.data.dcg_policy_impacts.tasks | jsonify }},"gaps":{{ site.data.dcg_policy_impacts.gap_tasks | jsonify }}}</script>
-{% assign workload_revision = site.github.build_revision | default: 'weekly-chart-v11' %}
+{% assign workload_revision = site.github.build_revision | default: 'weekly-scope-v12' %}
 <script src="{{ '/dcg-workload-map.js' | relative_url }}?v={{ workload_revision }}" defer></script>

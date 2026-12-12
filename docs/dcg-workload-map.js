@@ -236,8 +236,10 @@ const weeklyWorkloadSamples = (() => {
 
   function counts(roleWeeks) {
     const entries = [...roleWeeks.values()];
-    const values = entries.map(difference);
-    return `${values.length} weeks entered · ${values.filter(value => value > 0).length} over available hours · ${values.filter(value => value === null).length} need inputs`;
+    const entered = entries.filter(record => !record.sample);
+    const samples = entries.length - entered.length;
+    const values = entered.map(difference);
+    return `${entered.length} weeks with entered duties · ${values.filter(value => value > 0).length} over available hours · ${values.filter(value => value === null).length} need inputs · ${samples} sample weeks`;
   }
 
   function sampleFor(role) {
@@ -249,11 +251,11 @@ const weeklyWorkloadSamples = (() => {
 
   function renderSamples() {
     sampleHeading.textContent = fields.week.value
-      ? `Sample hours for the week of ${fields.week.value}` : "Sample weekly hours";
+      ? `Mapped-work sample for the week of ${fields.week.value}` : "Mapped-work sample";
     function label(role) {
       const sample = sampleFor(role);
       if (!sample) return "Enter a number of planning weeks.";
-      return `${numbers.format(sample.regular + sample.extra)} sample hours per week · ${numbers.format(sample.regular)} mapped duty hours + ${numbers.format(sample.extra)} task-review hours`;
+      return `${numbers.format(sample.regular + sample.extra)} mapped sample hours per week · ${numbers.format(sample.regular)} mapped duty hours + ${numbers.format(sample.extra)} task-review hours`;
     }
     sampleSummary.textContent = label(fields.role.value);
     const samples = roles.flatMap(role => {
@@ -276,7 +278,7 @@ const weeklyWorkloadSamples = (() => {
       const name = document.createElement("strong");
       name.textContent = role;
       const total = document.createElement("p");
-      total.textContent = label(role);
+      total.textContent = `${label(role)} · Regular weekly hours unverified`;
       const track = document.createElement("div");
       track.className = "weekly-sample-track";
       track.setAttribute("aria-hidden", "true");
@@ -308,7 +310,7 @@ const weeklyWorkloadSamples = (() => {
           : `${week} · ${numbers.format(record.regular + record.extra)} of ${numbers.format(record.available)} hours · ${gap > 0
             ? `${numbers.format(gap)} hours over`
             : gap < 0 ? `${numbers.format(-gap)} hours available` : "At scheduled hours"}`);
-        if (record.sample) entry.append(" · Based on sample inputs");
+        if (record.sample) entry.append(" · Mapped-work sample only");
         if (gap !== null) {
           const track = document.createElement("div");
           track.className = "dcg-load-chart";
@@ -350,6 +352,12 @@ const weeklyWorkloadSamples = (() => {
     fields.regular.value = sample.regular;
     fields.extra.value = sample.extra;
     usingSample = true;
+  });
+  document.querySelector("#weekly-enter-regular").addEventListener("click", () => {
+    fields.regular.value = "";
+    fields.extra.value = "";
+    usingSample = false;
+    fields.regular.focus();
   });
   form.addEventListener("submit", event => {
     event.preventDefault();
