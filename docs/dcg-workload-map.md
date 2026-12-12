@@ -19,6 +19,8 @@ permalink: /dcg-case-study/workflows/workload-map/
 
 The Board approved the 2026–27 district calendar in January. The December packet contains a proposed amendment. The saved employee handbook gives building attendance windows and refers conflicts to the applicable contract or policy. Its exact approved edition remains unresolved. Policy 601.02 describes the student day. A teacher’s classroom assignment still needs their building timetable and assignment. [April 27 agreement vote]({{ '/board-portal/2026-04-27.html' | relative_url }}) · [January 26 calendar vote]({{ '/board-portal/2026-01-26.html' | relative_url }}) · [December packet]({{ '/board-portal/2026-12-14.html' | relative_url }}) · [Saved handbook review](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/2026-12-12-handbook-workflow-review.md#employee) · [Policy 601.02](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/601-02.md).
 
+<p><a href="#weekly-workload">Compare weekly workload for any role</a></p>
+
 <h2>Annual hours by role</h2>
 
 <p id="workload-map-preview">The chart uses JavaScript. The task register lists the duties and source links.</p>
@@ -43,8 +45,34 @@ Each role starts with a planning scenario. For most roles it allows one occurren
 
 The starting values allow 30 minutes per assigned rollout or gap task to review the work. They leave completion effort and staff shares open. General employee duties are a separate group. When selected, the model adds one sample occurrence per mapped general duty without repeating an entry already mapped to that position. Suggested budgets round the selected hours up to a whole hour. Actual annual workload and available time remain unverified.
 
+<section id="weekly-workload" aria-labelledby="weekly-workload-heading">
+  <h2 id="weekly-workload-heading">Weekly workload by role</h2>
+  <p>Use this view for any role in the register. Enter the hours available for the same person, position or team whose duties you count. Use their schedule for that week, with leave and time off accounted for. Count regular work, outside events and additional tasks once.</p>
+  <p>Check typical and peak weeks. A repeated shortfall, work outside the schedule or work deferred can help identify where coverage needs a closer look. Use role-level figures and keep personal details out. Entries stay on this page until it reloads.</p>
+  <noscript><p>Enable JavaScript to enter and compare weekly workloads.</p></noscript>
+  <form id="weekly-workload-form" hidden>
+    <div class="dcg-load-inputs">
+      <label>Role or group <select name="role" required></select></label>
+      <label>Week starting <input name="week" type="date" required></label>
+      <label>Available hours <input name="available" type="number" min="0" step="any"></label>
+      <label>Regular duty hours <input name="regular" type="number" min="0" step="any"></label>
+      <label>Event and additional duty hours <input name="extra" type="number" min="0" step="any"></label>
+      <label>Hours worked outside the schedule <input name="outside" type="number" min="0" step="any"></label>
+      <label>Work deferred <input name="deferred" type="text" maxlength="160"></label>
+    </div>
+    <p>Enter zero when there are no hours in a duty group. Leave the field blank when hours are unknown. Outside hours describe work already done. They do not add to the required hours.</p>
+    <button type="submit">Save or update week</button>
+    <button type="button" id="weekly-workload-remove">Remove selected week</button>
+    <p id="weekly-workload-summary" role="status"></p>
+    <p>The line on each bar marks that week’s available hours. Red shows a shortfall and blue shows time left over.</p>
+    <ul id="weekly-workload-weeks"></ul>
+    <h3>Roles with saved weeks on this page</h3>
+    <ul id="weekly-workload-overview"></ul>
+  </form>
+</section>
+
 <script id="workload-map-examples" type="application/json">{{ site.data.dcg_workload_examples | jsonify }}</script>
 <script id="workload-map-model" type="application/json">{{ site.data.dcg_workload_model | jsonify }}</script>
 <script id="workload-map-register" type="application/json">{"roles":{{ site.data.dcg_policy_impacts.roles | jsonify }},"duties":{{ site.data.dcg_policy_impacts.duties | jsonify }},"tasks":{{ site.data.dcg_policy_impacts.tasks | jsonify }},"gaps":{{ site.data.dcg_policy_impacts.gap_tasks | jsonify }}}</script>
-{% assign workload_revision = site.github.build_revision | default: 'task-scenarios-v7' %}
+{% assign workload_revision = site.github.build_revision | default: 'weekly-workload-v8' %}
 <script src="{{ '/dcg-workload-map.js' | relative_url }}?v={{ workload_revision }}" defer></script>
