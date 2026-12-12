@@ -13,6 +13,8 @@ last_modified: 2026-12-10
 
 [Policy workflows by category and role]({{ '/dcg-case-study/workflows/' | relative_url }}) · [Workflow gaps and issues]({{ '/dcg-case-study/workflows/gaps/' | relative_url }})
 
+[Task register and annual workload check]({{ '/dcg-case-study/workflows/policy-impacts/tasks/' | relative_url }})
+
 [Proposed policy impacts]({{ '/dcg-case-study/workflows/policy-impacts/' | relative_url }})
 
 [High school addition and renovation · Project update for families](#high-school-addition-and-renovation)

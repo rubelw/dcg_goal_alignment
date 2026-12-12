@@ -8,6 +8,14 @@
   const proposals = document.querySelector("#dcg-workload-proposals");
   const result = document.querySelector("#dcg-workload-result");
   const entries = document.querySelector("#dcg-workload-entries");
+  const label = document.querySelector("#dcg-workload-label");
+  const add = document.querySelector("#dcg-workload-add");
+  const comparison = document.querySelector("#dcg-workload-comparison");
+  const threshold = document.querySelector("#dcg-workload-threshold");
+  const comparisonStatus = document.querySelector("#dcg-workload-comparison-status");
+  const scenarioTable = document.querySelector("#dcg-workload-scenarios");
+  const scenarios = new Map();
+  const numbers = new Intl.NumberFormat(undefined, {maximumFractionDigits: 2});
   const tasks = [...document.querySelectorAll("[data-task-roles]")].map((element) => ({
     element,
     roles: JSON.parse(element.dataset.taskRoles),
@@ -30,8 +38,7 @@
     return input.value !== "" && input.validity.valid && Number.isFinite(input.valueAsNumber);
   }
 
-  function calculate() {
-    const numbers = new Intl.NumberFormat(undefined, {maximumFractionDigits: 2});
+  function workloadTotals() {
     let annualHours = 0;
     let missing = staleCount;
     for (const {hours, count} of rows) {
@@ -42,6 +49,12 @@
         missing += 1;
       }
     }
+    return {annualHours, missing};
+  }
+
+  function calculate() {
+    const {annualHours, missing} = workloadTotals();
+    add.disabled = !role.value || (!rows.length && !staleCount) || !validNumber(capacity);
     const total = `${numbers.format(annualHours)} staff hours per year entered.`;
     const pending = missing ? ` ${missing} ${missing === 1 ? "task still needs" : "tasks still need"} inputs or source review.` : "";
     if (!validNumber(capacity)) {
@@ -61,6 +74,73 @@
       result.textContent = `${total} The tasks entered use all available hours.`;
     }
   }
+
+  function classify({annualHours, available, missing}, percent) {
+    const balance = available - annualHours;
+    const cutoff = available * percent / 100;
+    if (balance < 0 && -balance >= cutoff) {
+      return {rank: 0, label: missing ? "Significantly over capacity with partial inputs" : "Significantly over capacity"};
+    }
+    if (balance < 0) return {rank: 1, label: missing ? "Over capacity with partial inputs" : "Over capacity"};
+    if (missing) return {rank: 2, label: "Needs more inputs"};
+    if (balance > 0 && balance >= cutoff) return {rank: 3, label: "Significant possible spare capacity"};
+    if (balance > 0) return {rank: 4, label: "Possible spare capacity"};
+    return {rank: 5, label: "At capacity"};
+  }
+
+  function renderComparison() {
+    comparison.hidden = scenarios.size === 0;
+    if (!validNumber(threshold)) {
+      comparisonStatus.textContent = "Enter a whole percentage from 1 to 100 to classify scenarios.";
+      scenarioTable.replaceChildren();
+      return;
+    }
+    const ranked = [...scenarios].map(([key, scenario]) => ({
+      key, scenario, rating: classify(scenario, threshold.valueAsNumber),
+    })).sort((a, b) => a.rating.rank - b.rating.rank);
+    const scenarioRows = ranked.map(({key, scenario, rating}) => {
+      const row = document.createElement("tr");
+      const name = document.createElement("th");
+      name.scope = "row";
+      name.textContent = scenario.label ? `${scenario.label} · ${scenario.role}` : scenario.role;
+      const hours = document.createElement("td");
+      hours.textContent = `${numbers.format(scenario.annualHours)} of ${numbers.format(scenario.available)} hours`;
+      if (scenario.missing) hours.textContent += ` · ${scenario.missing} incomplete`;
+      const status = document.createElement("td");
+      const flag = document.createElement("strong");
+      flag.textContent = rating.label;
+      status.append(flag);
+      const actions = document.createElement("td");
+      const remove = document.createElement("button");
+      remove.type = "button";
+      remove.textContent = "Remove";
+      remove.setAttribute("aria-label", `Remove ${name.textContent}`);
+      remove.addEventListener("click", () => {
+        scenarios.delete(key);
+        renderComparison();
+      });
+      actions.append(remove);
+      row.append(name, hours, status, actions);
+      return row;
+    });
+    scenarioTable.replaceChildren(...scenarioRows);
+    const above = ranked.filter(({rating}) => rating.rank === 0).length;
+    const below = ranked.filter(({rating}) => rating.rank === 3).length;
+    comparisonStatus.textContent = `${above} significantly over capacity · ${below} with significant possible spare capacity`;
+  }
+
+  add.addEventListener("click", () => {
+    if (add.disabled) return;
+    const name = label.value.trim();
+    const scope = [employee.checked ? "with general employee duties" : "",
+      proposals.checked ? "with proposed work" : ""].filter(Boolean);
+    const roleLabel = [role.value, ...scope].join(" · ");
+    scenarios.set(JSON.stringify([name, roleLabel]), {
+      ...workloadTotals(), label: name, role: roleLabel, available: capacity.valueAsNumber,
+    });
+    renderComparison();
+  });
+  threshold.addEventListener("input", renderComparison);
 
   function updateWorkload(visible) {
     const previous = new Map(rows.map((row) => [row.element, row]));
@@ -113,7 +193,12 @@
     }
   }
 
-  role.addEventListener("change", showRole);
+  role.addEventListener("change", () => {
+    capacity.value = "";
+    label.value = "";
+    rows = [];
+    showRole();
+  });
   employee.addEventListener("change", showRole);
   proposals.addEventListener("change", showRole);
   entries.addEventListener("input", calculate);
