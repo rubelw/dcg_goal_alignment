@@ -23,6 +23,8 @@ Save cleared public copies in the existing dated folder under `sources/dcg/board
 
 When a packet or later minutes introduce a policy or handbook version, record its document ID, saved path, and whether the public record shows adoption. Pass the changed document to DCG analyze to check the workflows that cite the same policy or handbook, including replacements saved under new names.
 
+Save policy drafts in the meeting's `Simbli-MID-attachment-index.md` using the Policy readings table with agenda item, official draft label and URL, and saved PDF link. Preserve the full motion in the agenda capture when a waiver or immediate adoption is proposed. During a full sync, rebuild the policy impact queue with `python3 scripts/build_dcg_policy_impacts.py`. In review-only mode, report the affected page without writing public files.
+
 For each new or revised packet, inventory the saved meeting folder and matching local archive for enrollment and open-enrollment reports, budget comparisons and financial statements, and school plans and progress reports. Include minutes when they arrive. Give the analysis skill the meeting ID, agenda item, report date and period, attachment ID or fingerprint, source link, saved path and page, and any missing, blocked or conflicting record. Reuse earlier sources and carry forward unresolved gaps. After saving the packet, run the [monthly table refresh](../dcg-analyze/SKILL.md#refresh-enrollment-budget-and-school-plan-tables) as part of the full sync workflow. A saved-only or review-only run reports the proposed updates within that scope. A packet without minutes supplies staff evidence while votes stay pending.
 
 ## Find public personnel actions

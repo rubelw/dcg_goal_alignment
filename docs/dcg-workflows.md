@@ -9,6 +9,8 @@ permalink: /dcg-case-study/workflows/
 
 [Workflow gaps and issues]({{ '/dcg-case-study/workflows/gaps/' | relative_url }})
 
+[Proposed policy impacts]({{ '/dcg-case-study/workflows/policy-impacts/' | relative_url }})
+
 {% assign workflows = site.data.dcg_workflows %}
 {% assign source_base = 'https://github.com/rubelw/dcg_goal_alignment/blob/main/' %}
 {% assign categories = workflows | map: 'category' | uniq | sort %}
