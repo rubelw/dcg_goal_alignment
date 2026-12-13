@@ -1,0 +1,507 @@
+{
+  "documents": {
+    "200-01-r-1": {
+      "path": "policies/verified/manual-2026-12-04/200-01-r-1.md",
+      "authority": "policies/verified/manual-2026-12-04/200-01-r-1.md"
+    },
+    "212": {
+      "path": "policies/verified/manual-2026-12-04/212.md",
+      "authority": "policies/verified/manual-2026-12-04/212.md"
+    },
+    "212-01": {
+      "path": "policies/verified/manual-2026-12-04/212-01.md",
+      "authority": "policies/verified/manual-2026-12-04/212-01.md"
+    },
+    "403-02": {
+      "path": "policies/verified/manual-2026-12-04/403-02.md",
+      "authority": "policies/verified/manual-2026-12-04/403-02.md"
+    },
+    "409-02": {
+      "path": "policies/verified/manual-2026-12-04/409-02.md",
+      "authority": "policies/verified/manual-2026-12-04/409-02.md"
+    },
+    "501-09": {
+      "path": "policies/verified/manual-2026-12-04/501-09.md",
+      "authority": "policies/verified/manual-2026-12-04/501-09.md"
+    },
+    "503-11-r-1": {
+      "path": "policies/verified/manual-2026-12-04/503-11-r-1.md",
+      "authority": "policies/verified/manual-2026-12-04/503-11-r-1.md"
+    },
+    "605-04": {
+      "path": "policies/verified/manual-2026-12-04/605-04.md",
+      "authority": "policies/verified/manual-2026-12-04/605-04.md"
+    },
+    "705-01": {
+      "path": "policies/verified/manual-2026-12-04/705-01.md",
+      "authority": "policies/verified/manual-2026-12-04/705-01.md"
+    },
+    "903-02": {
+      "path": "policies/verified/manual-2026-12-04/903-02.md",
+      "authority": "policies/verified/manual-2026-12-04/903-02.md"
+    },
+    "414": {
+      "path": "policies/verified/manual-2026-12-04/414.md",
+      "authority": "policies/verified/manual-2026-12-04/414.md"
+    },
+    "410-01": {
+      "path": "policies/verified/manual-2026-12-04/410-01.md",
+      "authority": "policies/verified/manual-2026-12-04/410-01.md"
+    },
+    "507-01": {
+      "path": "policies/verified/manual-2026-12-04/507-01.md",
+      "authority": "policies/verified/manual-2026-12-04/507-01.md"
+    },
+    "102-e-3": {
+      "path": "policies/verified/manual-2026-12-04/pdf/102-e-3.pdf",
+      "authority": "policies/verified/manual-2026-12-04/102-e-3.md"
+    },
+    "403-06-e-3": {
+      "path": "policies/verified/manual-2026-12-04/pdf/403-06-e-3.pdf",
+      "authority": "policies/verified/manual-2026-12-04/403-06-e-3.md"
+    },
+    "transportation-handbook": {
+      "path": "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-08-12/special meeting/2026-2027 Transportation Handbook_595756l3gopba1re3sblvzndz4z2gl.pdf",
+      "authority": "dcg-current/2026-12-12-handbook-workflow-review.md#transportation"
+    },
+    "activities-handbook": {
+      "path": "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-06-22/regular meeting/Student Activity Handbook 26-27_580668l3gopba1re3sblvzndz4z2gl.pdf",
+      "authority": "dcg-current/2026-12-12-handbook-workflow-review.md#activities"
+    },
+    "alternative-learning-handbook": {
+      "path": "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-08-12/special meeting/26-27 Alternative Learning Center Handbook_600323l3gopba1re3sblvzndz4z2gl.pdf",
+      "authority": "dcg-current/2026-12-12-handbook-workflow-review.md#alternative-learning"
+    },
+    "employee-handbook": {
+      "path": "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-07-16/regular meeting/District Wide Employee Handbook (26-27)_594450l3gopba1re3sblvzndz4z2gl.pdf",
+      "authority": "dcg-current/2026-12-12-handbook-workflow-review.md#employee"
+    },
+    "substitute-handbook": {
+      "path": "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-07-16/regular meeting/Substitute Handbook 2026-27_594436l3gopba1re3sblvzndz4z2gl.pdf",
+      "authority": "dcg-current/2026-12-12-handbook-workflow-review.md#substitute"
+    },
+    "volunteer-handbook": {
+      "path": "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-07-16/regular meeting/Volunteer Handbook 26-27_594437l3gopba1re3sblvzndz4z2gl.pdf",
+      "authority": "dcg-current/2026-12-12-handbook-workflow-review.md#volunteer"
+    },
+    "student-handbook": {
+      "path": "sources/dcg/board_meetings/public_packets/2026-08-12/special meeting/Final DCG Student Handbook 2026-27_600998l3gopba1re3sblvzndz4z2gl.pdf",
+      "authority": "analysis/research/2026-27-dcg-student-handbook-review.md"
+    },
+    "custodial-handbook": {
+      "path": "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-07-16/regular meeting/2026-27 Custodial Handbook_463949xwyrrbgkk55fsmgr5r0jnndi_594790l3gopba1re3sblvzndz4z2gl.pdf",
+      "authority": "sources/dcg/board_meetings/public_packets/2026-08-24/regular meeting/attachment (2).pdf#page=2"
+    },
+    "302-05": {
+      "path": "policies/verified/policy-302-05-superintendent-evaluation.md",
+      "authority": "policies/verified/policy-302-05-superintendent-evaluation.md"
+    },
+    "303-06": {
+      "path": "policies/verified/policy-303-06-administrator-evaluation.md",
+      "authority": "policies/verified/policy-303-06-administrator-evaluation.md"
+    },
+    "104-r-1": {
+      "path": "policies/verified/manual-2026-12-04/104-r-1.md",
+      "authority": "policies/verified/manual-2026-12-04/104-r-1.md"
+    },
+    "506-01": {
+      "path": "policies/verified/manual-2026-12-04/506-01.md",
+      "authority": "policies/verified/manual-2026-12-04/506-01.md"
+    },
+    "701-05-r-1": {
+      "path": "policies/verified/manual-2026-12-04/701-05-r-1.md",
+      "authority": "policies/verified/manual-2026-12-04/701-05-r-1.md"
+    },
+    "906": {
+      "path": "policies/verified/manual-2026-12-04/906.md",
+      "authority": "policies/verified/manual-2026-12-04/906.md"
+    }
+  },
+  "checks": [
+    {
+      "id": "board-organization-notice",
+      "document": "200-01-r-1",
+      "expectation": "The Board secretary gives notice to members, members-elect and the public.",
+      "required": [
+        "board secretary to each member, member-elect and the public"
+      ]
+    },
+    {
+      "id": "closed-session-motion-and-vote",
+      "document": "212",
+      "expectation": "A stated reason and roll-call vote precede a closed session.",
+      "required": [
+        "specific motion stating the reason",
+        "two-thirds affirmative roll call vote"
+      ]
+    },
+    {
+      "id": "closed-session-final-action",
+      "document": "212",
+      "expectation": "Final action takes place in open session.",
+      "required": [
+        "final action on all matters discussed in closed session shall be taken in open session"
+      ]
+    },
+    {
+      "id": "exempt-meeting-scope",
+      "document": "212-01",
+      "expectation": "The exempt-meeting text distinguishes ministerial or social gatherings.",
+      "required": [
+        "purely ministerial or social purposes",
+        "no discussion of policy"
+      ]
+    },
+    {
+      "id": "injury-report-deadline",
+      "document": "403-02",
+      "expectation": "An injury report is due within 24 hours.",
+      "required": [
+        "injury report completed within 24 hours"
+      ]
+    },
+    {
+      "id": "physical-recovery-coverage",
+      "document": "409-02",
+      "expectation": "The leave text covers teachers injured by student violent disruption in their work.",
+      "required": [
+        "physical recovery to teachers injured due to a student.s violent disruption"
+      ]
+    },
+    {
+      "id": "physical-recovery-intake",
+      "document": "409-02",
+      "expectation": "Injury reporting has a verified path to the applicable leave request.",
+      "blocked": "Human Resources needs to verify the request route when more than one leave rule may apply."
+    },
+    {
+      "id": "section-504-hearing-right",
+      "document": "102-e-3",
+      "expectation": "The rights notice includes an impartial hearing and review of the decision.",
+      "required": [
+        "hearing before an impartial hearing officer",
+        "decision of the impartial hearing officer"
+      ],
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "driver-consent-district-field",
+      "document": "403-06-e-3",
+      "expectation": "The district is identified in the employer sentence.",
+      "required": [
+        "commercial driver.s license in the Dallas Center[-\u2013 ]+Grimes"
+      ],
+      "pages": [
+        1
+      ],
+      "forbidden": [
+        "commercial driver.s license in the _+ District"
+      ]
+    },
+    {
+      "id": "attendance-definition",
+      "document": "501-09",
+      "expectation": "Chronic absence is over 10 percent. Truancy is at least 20 percent.",
+      "required": [
+        "more than ten \\(10\\) percent",
+        "at least twenty \\(20\\) percent"
+      ]
+    },
+    {
+      "id": "readmission-safeguards",
+      "document": "503-11-r-1",
+      "expectation": "The removal and readmission procedure retains IEP and Section 504 safeguards.",
+      "required": [
+        "readmittance decisions involving students with individualized education programs \\(IEP\\) and 504 plans"
+      ]
+    },
+    {
+      "id": "readmission-handoff",
+      "document": "503-11-r-1",
+      "expectation": "Teacher and principal or designee meet before readmission.",
+      "required": [
+        "principal or principal designee and the teacher meet",
+        "immediate subsequent school day at the earliest"
+      ]
+    },
+    {
+      "id": "digital-instruction-limit",
+      "document": "605-04",
+      "expectation": "The K\u20135 daily limit and family reduction request remain explicit.",
+      "required": [
+        "kindergarten through five.{0,140}60\\) minutes per school day",
+        "parent or guardian may request additional reductions"
+      ]
+    },
+    {
+      "id": "digital-instruction-access",
+      "document": "605-04",
+      "expectation": "The rule preserves exceptions for IEP, Section 504 and assistive technology.",
+      "required": [
+        "will not apply in the following circumstances",
+        "plan developed pursuant to section 504",
+        "assistive or adaptive technology"
+      ]
+    },
+    {
+      "id": "purchasing-boundary",
+      "document": "705-01",
+      "expectation": "The saved thresholds identify when quotes and sealed bids apply.",
+      "required": [
+        "more than \\$82,000 and less than \\$206,000",
+        "cost \\$206,000 or more"
+      ]
+    },
+    {
+      "id": "volunteer-background-check",
+      "document": "903-02",
+      "expectation": "Background checks precede volunteer contact with students.",
+      "required": [
+        "background checks prior to interacting with students"
+      ]
+    },
+    {
+      "id": "classified-professional-leave",
+      "document": "414",
+      "expectation": "The classified professional leave request goes to the superintendent seven days before the event.",
+      "required": [
+        "application for the leave must be presented to the superintendent 7 days prior"
+      ]
+    },
+    {
+      "id": "substitute-assignment",
+      "document": "410-01",
+      "expectation": "The building principal fills absences with substitute teachers.",
+      "required": [
+        "building principal to fill absences with substitute teachers"
+      ]
+    },
+    {
+      "id": "immunization-exceptions",
+      "document": "507-01",
+      "expectation": "The enrollment rules preserve conditional admission and medical or religious exemptions.",
+      "required": [
+        "admitted conditionally",
+        "allowed only for medical or religious reasons"
+      ]
+    },
+    {
+      "id": "transportation-crash-response",
+      "document": "transportation-handbook",
+      "expectation": "The driver assesses injuries, calls 911 and contacts dispatch or school.",
+      "required": [
+        "assess injuries and call 911",
+        "call dispatch \\(or school\\)"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "transportation-notification",
+      "document": "transportation-handbook",
+      "expectation": "The Transportation Director notifies the superintendent and families receive notice promptly.",
+      "required": [
+        "superintendent will be notified by the transportation director",
+        "notify parents/guardians as soon as possible"
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "activities-first-appeal",
+      "document": "activities-handbook",
+      "expectation": "A written appeal reaches the principal within seven business days.",
+      "required": [
+        "received by the principal in writing within seven \\(7\\) business days"
+      ],
+      "pages": [
+        12
+      ]
+    },
+    {
+      "id": "activities-second-appeal",
+      "document": "activities-handbook",
+      "expectation": "The next written appeal goes to the superintendent and Board within three business days.",
+      "required": [
+        "in writing to the superintendent and board of education within three \\(3\\) business days"
+      ],
+      "pages": [
+        13
+      ]
+    },
+    {
+      "id": "alternative-learning-placement",
+      "document": "alternative-learning-handbook",
+      "expectation": "Placement uses collaborative team review.",
+      "required": [
+        "placement for all students is a collaborative decision by the alternative education team"
+      ],
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "alternative-learning-attendance",
+      "document": "alternative-learning-handbook",
+      "expectation": "The 80 percent expectation applies to continued program eligibility.",
+      "required": [
+        "to remain eligible for the alternative learning center, students are expected to maintain at least 80% attendance"
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "employee-edition",
+      "document": "employee-handbook",
+      "expectation": "The operative handbook edition matches the recorded action.",
+      "blocked": "The exact edition remains unverified. Confirm the final attachment with Human Resources."
+    },
+    {
+      "id": "substitute-edition",
+      "document": "substitute-handbook",
+      "expectation": "The operative handbook edition matches the recorded action.",
+      "blocked": "The exact edition remains unverified. Confirm the final attachment with Human Resources."
+    },
+    {
+      "id": "volunteer-edition",
+      "document": "volunteer-handbook",
+      "expectation": "The operative handbook edition matches the recorded action.",
+      "blocked": "The exact edition remains unverified. Confirm the final attachment with the Board secretary."
+    },
+    {
+      "id": "student-device-instruction-time",
+      "document": "student-handbook",
+      "expectation": "The student handbook limits personal devices during instructional time.",
+      "pages": [
+        8
+      ],
+      "required": [
+        "personal electronic devices during instructional time is prohibited"
+      ]
+    },
+    {
+      "id": "student-device-plan-exceptions",
+      "document": "student-handbook",
+      "expectation": "The student handbook preserves device use authorized in an IEP or Section 504 plan.",
+      "pages": [
+        8
+      ],
+      "required": [
+        "authorized under a current individual education plan \\(IEP\\), a Section 504 plan"
+      ]
+    },
+    {
+      "id": "custodial-edition",
+      "document": "custodial-handbook",
+      "expectation": "The operative handbook edition matches the recorded action.",
+      "blocked": "The saved packet copy needs to be matched to the version approved for use."
+    },
+    {
+      "id": "superintendent-board-evaluation",
+      "document": "302-05",
+      "expectation": "The Board formally checks the superintendent\u2019s work each year using written criteria.",
+      "required": [
+        "Annually, the Board will formally evaluate the Superintendent",
+        "evaluation criteria shall be in writing",
+        "Iowa Standards for School Leaders, the school district.s goals"
+      ]
+    },
+    {
+      "id": "administrator-evaluation-owner",
+      "document": "303-06",
+      "expectation": "The superintendent or designee evaluates administrators and brings the formal evaluation instrument to the Board.",
+      "required": [
+        "superintendent or his/her designee will formally evaluate the administrators",
+        "present the formal evaluation instrument to the board for approval"
+      ]
+    },
+    {
+      "id": "bullying-report-handoff",
+      "document": "104-r-1",
+      "expectation": "A responsible district staff member forwards the informal complaint to the investigator.",
+      "required": [
+        "responsible District staff member who will then turn the information over to the respective investigator"
+      ]
+    },
+    {
+      "id": "student-record-confidentiality",
+      "document": "506-01",
+      "expectation": "Student records stay confidential across collection, storage, disclosure and destruction.",
+      "required": [
+        "education records are kept confidential at collection, storage, disclosure and destruction stages"
+      ]
+    },
+    {
+      "id": "finance-year-end-trends",
+      "document": "701-05-r-1",
+      "expectation": "The Board receives annual financial indicators as of June 30 with at least four years of data.",
+      "required": [
+        "provided to the Board annually",
+        "as of June 30th of the preceding fiscal year",
+        "minimum of four years of data"
+      ]
+    },
+    {
+      "id": "drone-exception-approval",
+      "document": "906",
+      "expectation": "The superintendent\u2019s exception process requires insurance and FAA documentation before approval.",
+      "required": [
+        "superintendent may make an exception",
+        "prior to approval",
+        "proof of insurance",
+        "registration and authorization issued by the Federal Aviation Administration"
+      ]
+    },
+    {
+      "id": "employee-absence-notice",
+      "document": "employee-handbook",
+      "pages": [
+        3
+      ],
+      "expectation": "The saved employee handbook tells employees to notify their principal about absences.",
+      "required": [
+        "employees must notify their principal of all times when they will be absent"
+      ]
+    },
+    {
+      "id": "substitute-assignment-system",
+      "document": "substitute-handbook",
+      "pages": [
+        7
+      ],
+      "expectation": "The saved substitute handbook directs substitutes to Absence Management for assignments.",
+      "required": [
+        "Absence Management.{0,220}finding potential assignments"
+      ]
+    },
+    {
+      "id": "volunteer-school-office-check-in",
+      "document": "volunteer-handbook",
+      "pages": [
+        4
+      ],
+      "expectation": "The saved volunteer handbook requires volunteers to sign in and out at the school office.",
+      "required": [
+        "every volunteer must sign in and out at the school office"
+      ]
+    },
+    {
+      "id": "custodial-leave-request",
+      "document": "custodial-handbook",
+      "pages": [
+        5
+      ],
+      "expectation": "The saved custodial handbook directs vacation, personal and sick leave requests to Absence Management.",
+      "required": [
+        "to request a vacation, personal or sick leave day, you will log on to the absence management portal"
+      ]
+    }
+  ]
+}
