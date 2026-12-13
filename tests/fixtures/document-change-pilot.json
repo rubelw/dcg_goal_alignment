@@ -1,0 +1,70 @@
+{
+  "fictional": true,
+  "cases": [
+    {
+      "id": "employee-leave",
+      "source_review": "dcg-current/monthly-record-review.md#saved-packet-test--employee-leave",
+      "candidate": {
+        "text": "Continue the workplace injury report. Direct physical recovery leave requests through the current handbook.",
+        "reviewed_sha256": "134fee6ac4883a4869013b489a6c4a05d8a0a35e9ac01cecd0460771e8d72a4e"
+      },
+      "handoffs": [
+        {
+          "id": "injury-report-continues",
+          "from": "Workplace injury reporting",
+          "expected": "Submit workplace injury report",
+          "recorded": "Submit workplace injury report"
+        },
+        {
+          "id": "leave-intake",
+          "from": "Physical recovery leave policy",
+          "expected": "Verified leave request route",
+          "recorded": null
+        }
+      ]
+    },
+    {
+      "id": "section-504",
+      "source_review": "dcg-current/upcoming-agendas/2026-december/2026-12-12-policy-impact-rehearsal.md",
+      "candidate": {
+        "text": "Send family requests to the Section 504 office. Use the revised intake notice.",
+        "reviewed_sha256": "bbffee59c1d2044d72889bf9396dae9f7c85fe24659ad62d03b63d97e2290d67"
+      },
+      "handoffs": [
+        {
+          "id": "family-intake",
+          "from": "Draft handbook → family notice",
+          "expected": "Section 504 office",
+          "recorded": "Prior handbook contact"
+        }
+      ]
+    },
+    {
+      "id": "school-improvement",
+      "source_review": "analysis/research/2026-27-dcg-goal-map.md",
+      "candidate": {
+        "text": "Compare fall and spring reading results while keeping the approved target and starting point.",
+        "reviewed_sha256": "02424e86412be53652065ca6682042a219e2bc7f7f7755bb17da0de19ffd9157"
+      },
+      "trend": {
+        "id": "reading-trend",
+        "baseline": {
+          "period": "Fall",
+          "group": "All grade 5 students",
+          "measure": "Reading proficiency",
+          "definition": "Same assessment and proficiency cut score",
+          "count": 70,
+          "total": 100
+        },
+        "latest": {
+          "period": "Spring",
+          "group": "Grade 5 intervention participants",
+          "measure": "Reading proficiency",
+          "definition": "Same assessment and proficiency cut score",
+          "count": 64,
+          "total": 80
+        }
+      }
+    }
+  ]
+}

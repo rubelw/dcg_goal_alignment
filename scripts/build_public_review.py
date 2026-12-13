@@ -63,6 +63,11 @@ def build(out):
     assets.extend(sorted((ROOT / "sources/iowa-law").glob("*.pdf")))
     assets.extend([simbli_skill / "scripts/local_records.py", simbli_skill / "scripts/transcribe_local.py",
                    ROOT / "scripts/review_simbli_sync.py"])
+    assets.extend(ROOT / "analysis/guides" / name for name in (
+        "dcg-document-checks.json",
+        "dcg-manual-requirements.json",
+        "dcg-policy-scenarios.json",
+    ))
     november_packet = ROOT / "sources/dcg/board_meetings/public_packets/2026-11-23/regular meeting"
     example_records = {
         november_packet / "Regular Meeting - 11-23-2026 - Agenda.pdf",
