@@ -2,13 +2,17 @@
 from pathlib import Path
 import argparse
 import json
+import posixpath
 import re
 from urllib.parse import unquote
 
 from update_follow_up_views import OWNER_VIEW, TRACKER, render_owner_view
 
 ROOT = Path(__file__).resolve().parents[1]
-OMIT = {"analysis/guides/codex-goal-alignment-guide.md"}
+OMIT = {
+    "analysis/guides/codex-goal-alignment-guide.md",
+    "analysis/guides/document-change-tests-proposal.md",
+}
 
 def slug(heading):
     return re.sub(r"[^\w\s-]", "", heading.lower()).replace(" ", "-")
@@ -68,6 +72,16 @@ def build(out):
         "dcg-manual-requirements.json",
         "dcg-policy-scenarios.json",
     ))
+    governance_guide = ROOT / "analysis/guides/dcg-test-driven-governance.md"
+    if governance_guide in docs:
+        assets.extend(governance_guide.with_name(name) for name in (
+            "dcg-governance-pilot.json",
+            "dcg-process-trace.json",
+        ))
+        assets.extend(ROOT / "scripts" / name for name in (
+            "check_dcg_governance_evidence.py",
+            "check_dcg_process_trace.py",
+        ))
     november_packet = ROOT / "sources/dcg/board_meetings/public_packets/2026-11-23/regular meeting"
     example_records = {
         november_packet / "Regular Meeting - 11-23-2026 - Agenda.pdf",
@@ -120,13 +134,20 @@ def build(out):
 
     def adapt(doc, match):
         label, target = match.groups()
-        file, sep, anchor = target.partition("#")
+        file, sep, anchor = target.removeprefix("<").removesuffix(">").partition("#")
         if re.match(r"\w+:", target) or not file:
             return match[0]
         resolved = (doc.parent / unquote(file)).resolve()
         if resolved in included or any(resolved in p.parents for p in included):
             return match[0]
         relative = resolved.relative_to(ROOT).as_posix()
+        if resolved.parent == verified_manual / "pdf" and resolved.suffix == ".pdf":
+            transcription = verified_manual / (resolved.stem + ".md")
+            if transcription in included:
+                guide_link = posixpath.relpath(transcription, doc.parent)
+                return f"[{label} (verified exhibit)]({guide_link})"
+        if relative in {".agents/skills/dcg-meeting-brief/SKILL.md", "scripts/review_dcg_speakers.py"}:
+            return label
         if relative.startswith("sources/") or relative in OMIT or relative in {"AGENTS.md", "PUBLIC-REVIEW.md"}:
             if "/dcg_school_board_policies/" in relative:
                 return f"[{label} (district policy index)](https://dcgschools.com/school-board/)"
@@ -146,7 +167,7 @@ def build(out):
                           "Open the official revision above to view the inline PDF.", text)
         if doc.name == "README.md" and doc.parent == ROOT:
             text = text.replace("# DCG school goals\n", "# DCG school goals\n\n**Community review draft.** The DCG goal-alignment project maintains this guide. It is separate from official district publications. The meetings, votes and future results are practice examples.\n", 1)
-        text = re.sub(r"\[([^\[\]\n]+)\]\(([^)]+)\)", lambda m: adapt(doc, m), text)
+        text = re.sub(r"\[([^\[\]\n]+)\]\((<[^>\n]+>|[^)]+)\)", lambda m: adapt(doc, m), text)
         if re.search(r"/Users/|/private/tmp/|/var/folders/|[\w.+-]+@dcgschools\.com", text):
             raise ValueError(f"Local path or direct staff email in {doc.name}")
         dest = out / doc.relative_to(ROOT)
@@ -171,10 +192,10 @@ def build(out):
     for doc in out.rglob("*.md"):
         # Extracted policy blocks contain source text, including Markdown-like characters.
         content = re.sub(r"(?ms)^~~~text\n.*?^~~~$", "", doc.read_text())
-        for target in re.findall(r"\]\(([^)]+)\)", content):
+        for target in re.findall(r"\]\((<[^>\n]+>|[^)]+)\)", content):
             if re.match(r"\w+:", target):
                 continue
-            file, _, anchor = target.partition("#")
+            file, _, anchor = target.removeprefix("<").removesuffix(">").partition("#")
             resolved = (doc.parent / unquote(file)).resolve() if file else doc
             if not resolved.is_relative_to(out) or not resolved.exists():
                 raise ValueError(f"Broken public link in {doc.relative_to(out)}: {target}")

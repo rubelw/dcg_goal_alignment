@@ -14907,6 +14907,26 @@
             "oral_report_to_state": true,
             "also_notify_local_law_enforcement": true
           }
+        },
+        {
+          "when": {
+            "case": "new mandatory reporter has no evidence of training completed in the previous three years"
+          },
+          "outcome": {
+            "initial_training_within_months_of_employment": 6,
+            "repeat_training_every_years": 3,
+            "renew_before_certificate_expires": true
+          }
+        },
+        {
+          "when": {
+            "case": "mandatory reporter makes the required oral child abuse report and later receives the written Iowa HHS Notice of Intake Decision"
+          },
+          "outcome": {
+            "written_intake_notice_sender": "Iowa HHS",
+            "separate_written_report_required_by_current_hhs_guidance": false,
+            "district_internal_documentation_verified": false
+          }
         }
       ],
       "scenarios": [
@@ -14937,6 +14957,28 @@
           "expected": {
             "oral_report_to_state": true,
             "also_notify_local_law_enforcement": true
+          }
+        },
+        {
+          "id": "new-reporter-has-no-recent-training",
+          "facts": {
+            "case": "new mandatory reporter has no evidence of training completed in the previous three years"
+          },
+          "expected": {
+            "initial_training_within_months_of_employment": 6,
+            "repeat_training_every_years": 3,
+            "renew_before_certificate_expires": true
+          }
+        },
+        {
+          "id": "hhs-written-intake-decision-is-agency-notice",
+          "facts": {
+            "case": "mandatory reporter makes the required oral child abuse report and later receives the written Iowa HHS Notice of Intake Decision"
+          },
+          "expected": {
+            "written_intake_notice_sender": "Iowa HHS",
+            "separate_written_report_required_by_current_hhs_guidance": false,
+            "district_internal_documentation_verified": false
           }
         }
       ]
@@ -15122,6 +15164,24 @@
           "outcome": {
             "charge_is_waivable_student_fee": false
           }
+        },
+        {
+          "when": {
+            "case": "student in foster care submits the district application for a waiver of covered school fees"
+          },
+          "outcome": {
+            "waiver": "full",
+            "treat_application_as_confidential_student_record": true
+          }
+        },
+        {
+          "when": {
+            "case": "family meets the reduced-price meal criteria and no full-waiver criterion applies"
+          },
+          "outcome": {
+            "waiver": "partial",
+            "may_apply_during_school_year": true
+          }
         }
       ],
       "scenarios": [
@@ -15152,6 +15212,26 @@
           },
           "expected": {
             "charge_is_waivable_student_fee": false
+          }
+        },
+        {
+          "id": "eligible-student-in-foster-care-applies",
+          "facts": {
+            "case": "student in foster care submits the district application for a waiver of covered school fees"
+          },
+          "expected": {
+            "waiver": "full",
+            "treat_application_as_confidential_student_record": true
+          }
+        },
+        {
+          "id": "reduced-price-meal-eligibility-only",
+          "facts": {
+            "case": "family meets the reduced-price meal criteria and no full-waiver criterion applies"
+          },
+          "expected": {
+            "waiver": "partial",
+            "may_apply_during_school_year": true
           }
         }
       ]
@@ -15222,6 +15302,15 @@
           "outcome": {
             "state_appeal_period_days": 30,
             "state_appeal_period_starts_on": "April 5 receipt of the final decision"
+          }
+        },
+        {
+          "when": {
+            "case": "staff offers the designated school-meal hearing route from the DCG 2026–27 lunch and breakfast public release to a family appealing a final instructional fee-waiver denial"
+          },
+          "outcome": {
+            "meal_notice_establishes_fee_waiver_appeal_instructions": false,
+            "final_fee_waiver_denial_needs_separate_written_state_appeal_notice": true
           }
         }
       ],
@@ -15296,6 +15385,16 @@
           "expected": {
             "state_appeal_period_days": 30,
             "state_appeal_period_starts_on": "April 5 receipt of the final decision"
+          }
+        },
+        {
+          "id": "meal-benefit-hearing-does-not-replace-fee-waiver-appeal-notice",
+          "facts": {
+            "case": "staff offers the designated school-meal hearing route from the DCG 2026–27 lunch and breakfast public release to a family appealing a final instructional fee-waiver denial"
+          },
+          "expected": {
+            "meal_notice_establishes_fee_waiver_appeal_instructions": false,
+            "final_fee_waiver_denial_needs_separate_written_state_appeal_notice": true
           }
         }
       ]
@@ -15559,6 +15658,14 @@
             "principal_approval_required_before_enrollment": true,
             "recommendation_satisfies_approval": false
           }
+        },
+        {
+          "when": {
+            "case": "principal proposes the differentiated learning route, teachers agree, parent agreement is missing, and no other qualifying circumstance applies"
+          },
+          "outcome": {
+            "differentiated_learning_route_supported": false
+          }
         }
       ],
       "scenarios": [
@@ -15598,6 +15705,15 @@
           "expected": {
             "principal_approval_required_before_enrollment": true,
             "recommendation_satisfies_approval": false
+          }
+        },
+        {
+          "id": "online-differentiated-route-missing-parent-agreement",
+          "facts": {
+            "case": "principal proposes the differentiated learning route, teachers agree, parent agreement is missing, and no other qualifying circumstance applies"
+          },
+          "expected": {
+            "differentiated_learning_route_supported": false
           }
         }
       ]
@@ -15685,6 +15801,15 @@
             "planning_entry_documents_course_choice": true,
             "parent_permission_verified": false,
             "express_enrollment_approval_verified": false
+          }
+        },
+        {
+          "when": {
+            "case": "course is offered at the high school, a virtual setting better meets the student’s individual learning needs, and neither principal nor counselor has expressly approved enrollment"
+          },
+          "outcome": {
+            "meets_stated_learning_needs_circumstance": true,
+            "may_enroll_under_policy": false
           }
         }
       ],
@@ -15779,6 +15904,46 @@
             "parent_permission_verified": false,
             "express_enrollment_approval_verified": false
           }
+        },
+        {
+          "id": "virtual-course-meets-need-but-approval-pending",
+          "facts": {
+            "case": "course is offered at the high school, a virtual setting better meets the student’s individual learning needs, and neither principal nor counselor has expressly approved enrollment"
+          },
+          "expected": {
+            "meets_stated_learning_needs_circumstance": true,
+            "may_enroll_under_policy": false
+          }
+        }
+      ]
+    },
+    "series-2026-disclosure-agent-approval": {
+      "source": "sources/dcg/board_meetings/public_packets/2026-07-16/regular meeting/attachment (1).pdf",
+      "current_rules": [
+        {
+          "when": {
+            "evidence": "June 22 consent minutes and April 23 Series 2026 addendum packet copy only"
+          },
+          "outcome": {
+            "board_approved_piper_agreement": true,
+            "issuer_execution_verified": false,
+            "filing_receipt_verified": false,
+            "district_records_custody_transferred_verified": false
+          }
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "piper-approval-leaves-execution-filing-and-custody-open",
+          "facts": {
+            "evidence": "June 22 consent minutes and April 23 Series 2026 addendum packet copy only"
+          },
+          "expected": {
+            "board_approved_piper_agreement": true,
+            "issuer_execution_verified": false,
+            "filing_receipt_verified": false,
+            "district_records_custody_transferred_verified": false
+          }
         }
       ]
     },
@@ -15811,6 +15976,18 @@
             "responsible_role": "Board Secretary/Treasurer",
             "report_promptly": true,
             "latest_business_days_after_event": 10
+          }
+        },
+        {
+          "when": {
+            "case": "Board Secretary/Treasurer identifies that an issue will miss the required tax-certificate spending date"
+          },
+          "outcome": {
+            "confer_with": [
+              "bond counsel",
+              "rebate consultant"
+            ],
+            "minimum_days_before_required_expenditure_date": 60
           }
         }
       ],
@@ -15845,6 +16022,19 @@
             "report_promptly": true,
             "latest_business_days_after_event": 10
           }
+        },
+        {
+          "id": "project-will-miss-tax-certificate-spending-date",
+          "facts": {
+            "case": "Board Secretary/Treasurer identifies that an issue will miss the required tax-certificate spending date"
+          },
+          "expected": {
+            "confer_with": [
+              "bond counsel",
+              "rebate consultant"
+            ],
+            "minimum_days_before_required_expenditure_date": 60
+          }
         }
       ]
     },
@@ -15878,6 +16068,15 @@
             "report_promptly": true,
             "latest_business_days_after_event": 10
           }
+        },
+        {
+          "when": {
+            "case": "Board Treasurer reviews the financing transcript and finds the underwriter issue-price certification missing"
+          },
+          "outcome": {
+            "transcript_contains_required_certificate": false,
+            "must_confirm_8038_series_filing": true
+          }
         }
       ],
       "scenarios": [
@@ -15910,6 +16109,16 @@
             "responsible_role": "Board Treasurer",
             "report_promptly": true,
             "latest_business_days_after_event": 10
+          }
+        },
+        {
+          "id": "filing-review-missing-issue-price-certificate",
+          "facts": {
+            "case": "Board Treasurer reviews the financing transcript and finds the underwriter issue-price certification missing"
+          },
+          "expected": {
+            "transcript_contains_required_certificate": false,
+            "must_confirm_8038_series_filing": true
           }
         }
       ]
@@ -16014,6 +16223,16 @@
           "outcome": {
             "establishes_signed_consent": false
           }
+        },
+        {
+          "when": {
+            "case": "annual limited Clearinghouse query shows information exists and 24 hours elapse without a full query"
+          },
+          "outcome": {
+            "full_query_due_within_hours_of_limited_query": 24,
+            "may_continue_safety_sensitive_work": false,
+            "resume_only_after_full_query_confirms_no_prohibition": true
+          }
         }
       ],
       "scenarios": [
@@ -16056,6 +16275,88 @@
           "expected": {
             "establishes_signed_consent": false
           }
+        },
+        {
+          "id": "annual-limited-query-match-needs-timely-full-query",
+          "facts": {
+            "case": "annual limited Clearinghouse query shows information exists and 24 hours elapse without a full query"
+          },
+          "expected": {
+            "full_query_due_within_hours_of_limited_query": 24,
+            "may_continue_safety_sensitive_work": false,
+            "resume_only_after_full_query_confirms_no_prohibition": true
+          }
+        }
+      ]
+    },
+    "transportation-handbook-driver-clearance": {
+      "source": "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-08-12/special meeting/2026-2027 Transportation Handbook_595756l3gopba1re3sblvzndz4z2gl.pdf#page=15",
+      "current_rules": [
+        {
+          "when": {
+            "case": "bus driver refuses consent to a required Clearinghouse query"
+          },
+          "outcome": {
+            "may_perform_safety_sensitive_duties": false
+          }
+        },
+        {
+          "when": {
+            "case": "new bus driver has a CDL and completed training but pre-employment drug and alcohol testing is pending"
+          },
+          "outcome": {
+            "may_begin_driving_duties": false
+          }
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "driver-refuses-clearinghouse-consent",
+          "facts": {
+            "case": "bus driver refuses consent to a required Clearinghouse query"
+          },
+          "expected": {
+            "may_perform_safety_sensitive_duties": false
+          }
+        },
+        {
+          "id": "bus-driver-testing-before-first-driving-duty",
+          "facts": {
+            "case": "new bus driver has a CDL and completed training but pre-employment drug and alcohol testing is pending"
+          },
+          "expected": {
+            "may_begin_driving_duties": false
+          }
+        }
+      ]
+    },
+    "handbook-absence-notice-routing": {
+      "source": "sources/dcg/board_meetings/public_packets/2026-08-12/special meeting/Final DCG Student Handbook 2026-27_600998l3gopba1re3sblvzndz4z2gl.pdf#page=4",
+      "current_rules": [
+        {
+          "when": {
+            "case": "family uses the handbook Parent Portal absence request to report a full-day absence and asks whether that proves intake of its separate emergency remote-learning form"
+          },
+          "outcome": {
+            "ordinary_absence_notice_recipient": "building front office",
+            "excused_status_determined_by": "school",
+            "emergency_form_submission_verified": false,
+            "emergency_attendance_code_verified": false
+          }
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "ordinary-portal-absence-leaves-emergency-intake-open",
+          "facts": {
+            "case": "family uses the handbook Parent Portal absence request to report a full-day absence and asks whether that proves intake of its separate emergency remote-learning form"
+          },
+          "expected": {
+            "ordinary_absence_notice_recipient": "building front office",
+            "excused_status_determined_by": "school",
+            "emergency_form_submission_verified": false,
+            "emergency_attendance_code_verified": false
+          }
         }
       ]
     },
@@ -16093,6 +16394,15 @@
           },
           "outcome": {
             "school_approval_documented": false
+          }
+        },
+        {
+          "when": {
+            "case": "approved declared-emergency remote learning request involves a student with an individualized education program or Section 504 plan"
+          },
+          "outcome": {
+            "accommodations_determined_by": "applicable IEP or Section 504 team",
+            "remote_attendance_taken": true
           }
         }
       ],
@@ -16132,6 +16442,16 @@
           },
           "expected": {
             "school_approval_documented": false
+          }
+        },
+        {
+          "id": "remote-accommodation-needs-plan-team-decision",
+          "facts": {
+            "case": "approved declared-emergency remote learning request involves a student with an individualized education program or Section 504 plan"
+          },
+          "expected": {
+            "accommodations_determined_by": "applicable IEP or Section 504 team",
+            "remote_attendance_taken": true
           }
         }
       ]
@@ -16330,6 +16650,40 @@
             "chair_instructs": "secretary to convey recommendation to superintendent office",
             "include": "rationale",
             "written_outcome_to": "complainant"
+          }
+        }
+      ]
+    },
+    "school-nurse-medication-administration-record": {
+      "source": "sources/dcg/job-descriptions/2026-12-12/school-nurse.pdf",
+      "current_rules": [
+        {
+          "when": {
+            "case": "school nurse records a routine medication administration and a reviewer asks whether that entry establishes that stock-specific consent was filed"
+          },
+          "outcome": {
+            "records_administration_role": "school nurse",
+            "administration_records": [
+              "district student information system",
+              "medication log book"
+            ],
+            "stock_specific_consent_filing_verified": false
+          }
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "routine-medication-log-leaves-stock-consent-filing-open",
+          "facts": {
+            "case": "school nurse records a routine medication administration and a reviewer asks whether that entry establishes that stock-specific consent was filed"
+          },
+          "expected": {
+            "records_administration_role": "school nurse",
+            "administration_records": [
+              "district student information system",
+              "medication log book"
+            ],
+            "stock_specific_consent_filing_verified": false
           }
         }
       ]
@@ -16614,6 +16968,82 @@
         }
       ]
     },
+    "class-size-may-2026-board-exception": {
+      "source": "sources/dcg/board_meetings/public_packets/2026-06-22/regular meeting/attachment (1).pdf",
+      "current_rules": [
+        {
+          "when": {
+            "decision": "May 18, 2026 third-grade exception for 27 students",
+            "school": "Dallas Center Elementary",
+            "school_year": "2026-27"
+          },
+          "outcome": {
+            "printed_maximum": 26,
+            "may_18_2026_exception_applies": true
+          }
+        },
+        {
+          "when": {
+            "decision": "May 18, 2026 third-grade exception for 27 students",
+            "school": "another elementary school",
+            "school_year": "2026-27"
+          },
+          "outcome": {
+            "printed_maximum": 26,
+            "may_18_2026_exception_applies": false
+          }
+        },
+        {
+          "when": {
+            "decision": "May 18, 2026 third-grade exception for 27 students",
+            "school": "Dallas Center Elementary",
+            "school_year": "2027-28"
+          },
+          "outcome": {
+            "printed_maximum": 26,
+            "may_18_2026_exception_applies": false
+          }
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "may-2026-class-size-approved-scope",
+          "facts": {
+            "decision": "May 18, 2026 third-grade exception for 27 students",
+            "school": "Dallas Center Elementary",
+            "school_year": "2026-27"
+          },
+          "expected": {
+            "printed_maximum": 26,
+            "may_18_2026_exception_applies": true
+          }
+        },
+        {
+          "id": "may-2026-class-size-other-school",
+          "facts": {
+            "decision": "May 18, 2026 third-grade exception for 27 students",
+            "school": "another elementary school",
+            "school_year": "2026-27"
+          },
+          "expected": {
+            "printed_maximum": 26,
+            "may_18_2026_exception_applies": false
+          }
+        },
+        {
+          "id": "may-2026-class-size-later-year",
+          "facts": {
+            "decision": "May 18, 2026 third-grade exception for 27 students",
+            "school": "Dallas Center Elementary",
+            "school_year": "2027-28"
+          },
+          "expected": {
+            "printed_maximum": 26,
+            "may_18_2026_exception_applies": false
+          }
+        }
+      ]
+    },
     "student-disclosure-registration-option": {
       "source": "policies/verified/manual-2026-12-04/503-07.md",
       "current_rules": [
@@ -16641,6 +17071,16 @@
           "outcome": {
             "name_request_covered_by_iowa_281_12_3_notice_rule": false,
             "district_local_routing_verified": false
+          }
+        },
+        {
+          "when": {
+            "case": "in a fictional review of the written Iowa rule, an enrolled student explicitly asks a licensed district practitioner for a different pronoun to affirm gender identity and the practitioner plans to bypass the administrator"
+          },
+          "outcome": {
+            "printed_state_rule_requires_practitioner_to_report_to_district_administrator": true,
+            "printed_state_rule_assigns_parent_or_guardian_notification_to_administrator": true,
+            "district_form_and_routing_verified": false
           }
         }
       ],
@@ -16672,6 +17112,17 @@
           "expected": {
             "name_request_covered_by_iowa_281_12_3_notice_rule": false,
             "district_local_routing_verified": false
+          }
+        },
+        {
+          "id": "printed-state-rule-does-not-skip-administrator-handoff",
+          "facts": {
+            "case": "in a fictional review of the written Iowa rule, an enrolled student explicitly asks a licensed district practitioner for a different pronoun to affirm gender identity and the practitioner plans to bypass the administrator"
+          },
+          "expected": {
+            "printed_state_rule_requires_practitioner_to_report_to_district_administrator": true,
+            "printed_state_rule_assigns_parent_or_guardian_notification_to_administrator": true,
+            "district_form_and_routing_verified": false
           }
         }
       ]
@@ -16806,6 +17257,53 @@
           "expected": {
             "documents_signed_request": false,
             "verifies_registration_change": false
+          }
+        }
+      ]
+    },
+    "volunteer-handbook-school-clearance-and-supervision": {
+      "source": "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-07-16/regular meeting/Volunteer Handbook 26-27_594437l3gopba1re3sblvzndz4z2gl.pdf#page=4",
+      "current_rules": [
+        {
+          "when": {
+            "stage": "school has a volunteer application but has not received the administration clearance notice"
+          },
+          "outcome": {
+            "wait_for_administration_clearance": true,
+            "school_enters_volunteer_in_database_after_clearance": true
+          }
+        },
+        {
+          "when": {
+            "stage": "a cleared classroom volunteer is asked to supervise students alone and handle discipline while the teacher is away"
+          },
+          "outcome": {
+            "direct_supervision_by_professional_staff_required": true,
+            "volunteer_may_discipline_students": false,
+            "alert_teacher_to_discipline_problem": true
+          }
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "school-waits-for-admin-clearance-before-volunteer-starts",
+          "facts": {
+            "stage": "school has a volunteer application but has not received the administration clearance notice"
+          },
+          "expected": {
+            "wait_for_administration_clearance": true,
+            "school_enters_volunteer_in_database_after_clearance": true
+          }
+        },
+        {
+          "id": "cleared-volunteer-still-needs-direct-supervision",
+          "facts": {
+            "stage": "a cleared classroom volunteer is asked to supervise students alone and handle discipline while the teacher is away"
+          },
+          "expected": {
+            "direct_supervision_by_professional_staff_required": true,
+            "volunteer_may_discipline_students": false,
+            "alert_teacher_to_discipline_problem": true
           }
         }
       ]
@@ -17079,6 +17577,22 @@
           "outcome": {
             "notify": "front office or building administrator"
           }
+        },
+        {
+          "when": {
+            "case": "reviewer checks the saved packet cutoff for cancelling an accepted assignment in Absence Management"
+          },
+          "outcome": {
+            "self_service_cutoff_hours_before_start": 12
+          }
+        },
+        {
+          "when": {
+            "case": "substitute attempts a nonurgent cancellation a day before the assignment but Absence Management will not let them cancel"
+          },
+          "outcome": {
+            "notify_school": true
+          }
         }
       ],
       "scenarios": [
@@ -17129,6 +17643,100 @@
           },
           "expected": {
             "notify": "front office or building administrator"
+          }
+        },
+        {
+          "id": "substitute-packet-self-service-cutoff",
+          "facts": {
+            "case": "reviewer checks the saved packet cutoff for cancelling an accepted assignment in Absence Management"
+          },
+          "expected": {
+            "self_service_cutoff_hours_before_start": 12
+          }
+        },
+        {
+          "id": "substitute-notifies-school-if-system-fails-before-cutoff",
+          "facts": {
+            "case": "substitute attempts a nonurgent cancellation a day before the assignment but Absence Management will not let them cancel"
+          },
+          "expected": {
+            "notify_school": true
+          }
+        }
+      ]
+    },
+    "custodial-handbook-building-check-and-escalation": {
+      "source": "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-07-16/regular meeting/2026-27 Custodial Handbook_463949xwyrrbgkk55fsmgr5r0jnndi_594790l3gopba1re3sblvzndz4z2gl.pdf#page=14",
+      "current_rules": [
+        {
+          "when": {
+            "case": "assigned weekend building check at South Prairie during air-conditioning season"
+          },
+          "outcome": {
+            "complete_building_checklist": true,
+            "check_exterior_doors_and_windows": true,
+            "check_cooling_tower_for_water_on_ground": true
+          }
+        },
+        {
+          "when": {
+            "case": "assigned weekend building check at a school other than the High School or South Prairie during air-conditioning season"
+          },
+          "outcome": {
+            "complete_building_checklist": true,
+            "check_exterior_doors_and_windows": true,
+            "check_cooling_tower_for_water_on_ground": false
+          }
+        },
+        {
+          "when": {
+            "case": "evening custodian finds an emergency maintenance problem during the building check"
+          },
+          "outcome": {
+            "notify_one_of": [
+              "Head Custodian",
+              "Director of Custodial Services & Buildings"
+            ],
+            "confirm_corrective_steps_underway_before_leaving": true,
+            "maintenance_work_order_role": "Head Custodian"
+          }
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "south-prairie-cooling-season-building-check",
+          "facts": {
+            "case": "assigned weekend building check at South Prairie during air-conditioning season"
+          },
+          "expected": {
+            "complete_building_checklist": true,
+            "check_exterior_doors_and_windows": true,
+            "check_cooling_tower_for_water_on_ground": true
+          }
+        },
+        {
+          "id": "other-building-has-no-listed-cooling-tower-check",
+          "facts": {
+            "case": "assigned weekend building check at a school other than the High School or South Prairie during air-conditioning season"
+          },
+          "expected": {
+            "complete_building_checklist": true,
+            "check_exterior_doors_and_windows": true,
+            "check_cooling_tower_for_water_on_ground": false
+          }
+        },
+        {
+          "id": "evening-custodian-escalates-urgent-maintenance",
+          "facts": {
+            "case": "evening custodian finds an emergency maintenance problem during the building check"
+          },
+          "expected": {
+            "notify_one_of": [
+              "Head Custodian",
+              "Director of Custodial Services & Buildings"
+            ],
+            "confirm_corrective_steps_underway_before_leaving": true,
+            "maintenance_work_order_role": "Head Custodian"
           }
         }
       ]
@@ -17202,31 +17810,183 @@
           }
         }
       ]
+    },
+    "employee-handbook-packet-reimbursement": {
+      "source": "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-07-16/regular meeting/District Wide Employee Handbook (26-27)_594450l3gopba1re3sblvzndz4z2gl.pdf#page=20",
+      "current_rules": [
+        {
+          "when": {
+            "case": "employee seeks reimbursement for an expense in the current month under the saved July packet instructions"
+          },
+          "outcome": {
+            "submit_to": "Payroll and Benefits Specialist",
+            "submit_by_day_of_month": 9
+          }
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "same-month-expense-has-recipient-and-ninth-day-cutoff",
+          "facts": {
+            "case": "employee seeks reimbursement for an expense in the current month under the saved July packet instructions"
+          },
+          "expected": {
+            "submit_to": "Payroll and Benefits Specialist",
+            "submit_by_day_of_month": 9
+          }
+        }
+      ]
+    },
+    "employee-handbook-packet-computer-shutdown": {
+      "source": "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-07-16/regular meeting/District Wide Employee Handbook (26-27)_594450l3gopba1re3sblvzndz4z2gl.pdf#page=5",
+      "current_rules": [
+        {
+          "when": {
+            "case": "employee with an assigned laptop leaves the work area with applications still open and the laptop powered on"
+          },
+          "outcome": {
+            "log_out_of_applications": true,
+            "turn_off_assigned_computer": true
+          }
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "leaving-assigned-device-requires-logout-and-shutdown",
+          "facts": {
+            "case": "employee with an assigned laptop leaves the work area with applications still open and the laptop powered on"
+          },
+          "expected": {
+            "log_out_of_applications": true,
+            "turn_off_assigned_computer": true
+          }
+        }
+      ]
+    },
+    "employee-handbook-packet-safeguard": {
+      "source": "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-07-16/regular meeting/District Wide Employee Handbook (26-27)_594450l3gopba1re3sblvzndz4z2gl.pdf#page=22",
+      "current_rules": [
+        {
+          "when": {
+            "case": "unrelated community member asks an individual staff member to release a student record"
+          },
+          "outcome": {
+            "staff_member_may_release_under_packet_instruction": false
+          }
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "employee-asked-by-unrelated-adult-for-student-record",
+          "facts": {
+            "case": "unrelated community member asks an individual staff member to release a student record"
+          },
+          "expected": {
+            "staff_member_may_release_under_packet_instruction": false
+          }
+        }
+      ]
+    },
+    "substitute-handbook-packet-safeguard": {
+      "source": "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-07-16/regular meeting/Substitute Handbook 2026-27_594436l3gopba1re3sblvzndz4z2gl.pdf#page=9",
+      "current_rules": [
+        {
+          "when": {
+            "case": "substitute learns about a student situation and is asked to discuss it with a person outside school with no role in the matter"
+          },
+          "outcome": {
+            "keep_information_confidential": true
+          }
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "substitute-keeps-student-information-confidential",
+          "facts": {
+            "case": "substitute learns about a student situation and is asked to discuss it with a person outside school with no role in the matter"
+          },
+          "expected": {
+            "keep_information_confidential": true
+          }
+        }
+      ]
+    },
+    "volunteer-handbook-packet-safeguard": {
+      "source": "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-07-16/regular meeting/Volunteer Handbook 26-27_594437l3gopba1re3sblvzndz4z2gl.pdf#page=5",
+      "current_rules": [
+        {
+          "when": {
+            "case": "parent asks a volunteer to discuss the child’s school progress and difficulties"
+          },
+          "outcome": {
+            "volunteer_discusses_progress": false,
+            "responsibility": "teacher"
+          }
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "volunteer-refers-student-progress-question-to-teacher",
+          "facts": {
+            "case": "parent asks a volunteer to discuss the child’s school progress and difficulties"
+          },
+          "expected": {
+            "volunteer_discusses_progress": false,
+            "responsibility": "teacher"
+          }
+        }
+      ]
+    },
+    "custodial-handbook-packet-safeguard": {
+      "source": "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-07-16/regular meeting/2026-27 Custodial Handbook_463949xwyrrbgkk55fsmgr5r0jnndi_594790l3gopba1re3sblvzndz4z2gl.pdf#page=15",
+      "current_rules": [
+        {
+          "when": {
+            "case": "custodian discovers a building key is lost"
+          },
+          "outcome": {
+            "report_to": "Director of Custodial Services & Buildings",
+            "report_timing": "immediately"
+          }
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "custodian-reports-lost-building-key",
+          "facts": {
+            "case": "custodian discovers a building key is lost"
+          },
+          "expected": {
+            "report_to": "Director of Custodial Services & Buildings",
+            "report_timing": "immediately"
+          }
+        }
+      ]
     }
   },
   "coverage_notes": {
-    "policies/verified/manual-2026-12-04/602-29-r-1.md": "Express principal approval precedes enrollment when this regulation governs. A recommendation does not satisfy that approval. Still needed: DCG routing identifying which online courses fall under this regulation and who signs the approval.",
-    "policies/verified/manual-2026-12-04/602-30.md": "The live DCG 2026–27 Course Information book lists DMACC online options and requires a parent permission form after counselor contact. The book lists options without course-specific approval roles. Still needed: the current blank permission form and DCG routing instructions identifying which courses require express principal approval under Regulation 602.29-R(1).",
-    "policies/verified/manual-2026-12-04/503-03-r-1.md": "The local appeal clause contains a template placeholder. The state rule establishes reconsideration and written notice if the denial stands. Still needed: The current initial denial notice or fee-waiver instructions showing who reconsiders a denial when the family uses this regulation.",
-    "policies/verified/manual-2026-12-04/704-06-r-1.md": "The local regulation directs appeals to the Superintendent. Iowa rule 281—18.3 calls for confidential review by a Board designee and written state-appeal notice from the decision maker if denial stands. Still needed: DCG’s blank notice or routing instructions identifying the local reviewer and sender, how the regulations work together, and how the district records receipt to document the 30-day state deadline.",
-    "policies/verified/manual-2026-12-04/704-02-r-1.md": "Regulation names the Board Secretary/Treasurer. The May 18 appointment and final official statement establish UMB as paying agent and registrar. The June 3 tax exemption packet form is unsigned. Still needed: the executed tax exemption certificate or dated issue-specific record showing who carried out the tax and proceeds review.",
-    "policies/verified/manual-2026-12-04/704-03-r-1.md": "Regulation names the Board Treasurer. The May 18 vote and June 22 Piper Sandler addendum establish Board approval and identify the final transcript as the location of the June 3 undertaking. Still needed: the signed certificate or transcript pages, any operative agent designation, and EMMA postings or receipts showing what was filed and when. The signed terms and filing status remain unverified.",
-    "policies/verified/manual-2026-12-04/pdf/403-06-e-3.pdf": "The saved and December first-reading PDFs still have a blank district name. The federal guide distinguishes limited and full consent. Still needed: The current blank district-issued limited-query consent form and onboarding instructions for documenting general consent and obtaining separate electronic consent for a full query.",
-    "policies/verified/manual-2026-12-04/506-04.md": "The teacher-librarian approves access under the policy, which allows emergency access for appropriate authorities and limits parent access when the student is an adult or attends a postsecondary institution. The regulation assigns intake and appropriateness review to the principal. Still needed: The issued instructions or blank decision form showing how both reviews are recorded and who sends the final response.",
-    "policies/verified/manual-2026-12-04/506-04-r-1.md": "The named intake role is the building principal. The district has seven business days to respond. Still needed: The current request form or routing instructions showing how the principal logs receipt and refers it to the teacher-librarian.",
-    "policies/verified/manual-2026-12-04/pdf/501-09-e-1.pdf": "The saved exhibit is tied to a declared emergency. Proposed credit recovery language covers a different program. Still needed: A dated enrollment or attendance instruction confirming whether the exhibit is still accepted, the approving role, and the applicable attendance coding.",
-    "policies/verified/manual-2026-12-04/pdf/503-07e1-e-1.pdf": "The exhibit shows the administrator signature and return route for a guardian amendment request. Still needed: The current approved notice template and the instruction identifying who decides whether to send it, when to send it, and what exceptions apply.",
-    "policies/verified/manual-2026-12-04/pdf/503-07e2-e-1.pdf": "The exhibit lists the requested changes and guardian signature fields. Still needed: The current registration procedure specifying recipient, authorization check, approval role, and how the system records the approved change.",
-    "policies/verified/manual-2026-12-04/pdf/506-01-e-7.pdf": "The November 23 minutes confirm second reading of the unchanged template. The annual notice refers to interagency sharing. Iowa filing M519082 verifies execution of the separate Polk County school resource officer agreement. Still needed: The signed juvenile records-sharing agreement, the parties and effective dates it covers, the permitted uses in the signed terms, and amendments or termination records, if any. No student records are needed.",
-    "policies/verified/manual-2026-12-04/pdf/804-05e1-e-1.pdf": "The saved exhibit addresses voluntary stock medication. Policy 804.05 separately gives the emergency handoff, reporting deadline and competency checks. Health Services posts a general authorization form. Still needed: The issued stock-specific blank form and current instructions showing how the voluntary form and emergency procedure interact.",
-    "policies/verified/manual-2026-12-04/407-06.md": "October 26 item j sets the 2026–27 cap. The policy has separate December 12 and December 15 clauses. Still needed: The issued 2026–27 application directions showing what was due on each date and how late or incomplete submissions were handled.",
-    "policies/verified/manual-2026-12-04/402-02.md": "The state code specifies oral reporting and bars employer interference. The district copy adds a 48-hour written report to the state. Still needed: A dated district reporting instruction or revised policy identifying any written follow-up, who receives it, and its deadline.",
-    "policies/verified/manual-2026-12-04/503-07.md": "The state rule narrows the different-name trigger to a request intended to affirm gender identity. The saved district wording refers to all nicknames. Still needed: A current district instruction or adopted revision reconciling those clauses, with the decision step for ordinary nicknames and ambiguous requests.",
-    "policies/verified/manual-2026-12-04/802-07.md": "The policy identifies basic conservation practices and assigns guideline development to the Superintendent. Still needed: The dated employee or building energy instructions giving actual schedules, settings, exceptions and the role accountable for them.",
-    "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-07-16/regular meeting/Volunteer Handbook 26-27_594437l3gopba1re3sblvzndz4z2gl.pdf": "The July packet copy retains the old mission and District Model. The district volunteer page routes visit coordination to the building principal, and its public background-check form requires approved results before volunteering. Still needed: A revised distributed copy or dated change record for both July edits and instructions reconciling the scope of screening with the student handbook and Policy 903.02.",
-    "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-07-16/regular meeting/District Wide Employee Handbook (26-27)_594450l3gopba1re3sblvzndz4z2gl.pdf": "Use the July packet PDF locally. Attachment 594450 matches the archive. Its July 17 cover date differs from the July 16 minutes. Still needed: A dated distributed copy or published correction tying the cover date and edition to the July 16 vote.",
-    "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-07-16/regular meeting/Substitute Handbook 2026-27_594436l3gopba1re3sblvzndz4z2gl.pdf": "The July public file matches the archive and states the cancellation window and escalation roles. Still needed: Current Absence Management instructions or distributed handbook confirming whether the July window and urgent contacts are still used.",
-    "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-07-16/regular meeting/2026-27 Custodial Handbook_463949xwyrrbgkk55fsmgr5r0jnndi_594790l3gopba1re3sblvzndz4z2gl.pdf": "The July public file matches the archive and supplies an assigned closing checklist. Still needed: The distributed edition and a building-specific closing checklist identifying the shift, assigned role, and any exceptions."
+    "policies/verified/manual-2026-12-04/602-29-r-1.md": "Express principal approval precedes enrollment when this regulation governs. A recommendation does not satisfy that approval. Still needed: A current DCG routing instruction or approval matrix identifying which courses or routes fall under the regulation and how express principal approval is recorded before enrollment.",
+    "policies/verified/manual-2026-12-04/602-30.md": "The live DCG 2026–27 Course Information book lists DMACC online options and requires a parent permission form after counselor contact. The book lists options without course-specific approval roles. Still needed: The issued parent permission form and course-level approval instructions showing where express counselor approval alone is sufficient and where principal approval or a principal determination is needed.",
+    "policies/verified/manual-2026-12-04/503-03-r-1.md": "The local appeal clause contains a template placeholder. The state rule establishes reconsideration and written notice if the denial stands. Still needed: The initial DCG denial notice and family instructions identifying the intake contact, the Board-designated reconsideration role, and how families request confidential review.",
+    "policies/verified/manual-2026-12-04/704-06-r-1.md": "The local regulation directs appeals to the Superintendent. Iowa rule 281—18.3 calls for confidential review by a Board designee and written state-appeal notice from the decision maker if denial stands. Still needed: The blank or de-identified final DCG denial notice and routing instructions identifying the reviewer and sender, the state appeal destination and notarized statement, and how the date of receipt is recorded for the 30-day deadline.",
+    "policies/verified/manual-2026-12-04/704-02-r-1.md": "Regulation names the Board Secretary/Treasurer. The May 18 appointment and final official statement establish UMB as paying agent and registrar. The June 3 tax exemption packet form is unsigned. Still needed: The executed Series 2026 tax exemption certificate, IRS 8038-series filing evidence, and a dated record identifying who confirms filing, performs the tax and proceeds review, and retains the transcript.",
+    "policies/verified/manual-2026-12-04/704-03-r-1.md": "Regulation names the Board Treasurer. The May 18 vote and June 22 Piper Sandler addendum establish Board approval and identify the final transcript as the location of the June 3 undertaking. Still needed: The signed June 3 undertaking and executed Piper addendum, an issue-specific handoff identifying who prepares and sends filings and keeps the closing file, and dated EMMA postings or receipts tied to Series 2026.",
+    "policies/verified/manual-2026-12-04/pdf/403-06-e-3.pdf": "The saved and December first-reading PDFs still have a blank district name. The saved 2026–27 Transportation Handbook documents consent for pre-employment and annual queries and bars safety-sensitive duties if consent is refused. Federal rules distinguish limited and full consent and require a full query within 24 hours after a limited query flags information. Still needed: The DCG-issued limited-query consent form with the district field filled in and onboarding instructions showing who obtains and retains general consent, requests separate electronic consent for a full query, and confirms completion before assigning safety-sensitive work.",
+    "policies/verified/manual-2026-12-04/506-04.md": "The teacher-librarian approves access under the policy, which allows emergency access for appropriate authorities and limits parent access when the student is an adult or attends a postsecondary institution. The regulation assigns intake and appropriateness review to the principal. Still needed: A circulation-specific decision form or routing instruction showing how the principal and teacher-librarian record their reviews and who sends the final response.",
+    "policies/verified/manual-2026-12-04/506-04-r-1.md": "The named intake role is the building principal. The district has seven business days to respond. Still needed: A circulation-specific intake form or staff procedure identifying who logs receipt, starts the seven-business-day clock, and refers the request from the principal to the teacher-librarian.",
+    "policies/verified/manual-2026-12-04/pdf/501-09-e-1.pdf": "The saved exhibit is tied to a declared emergency. Proposed credit recovery language covers a different program. Still needed: A dated instruction confirming the exhibit is accepted, who receives the form and medical documentation, who signs as school official, and the Infinite Campus codes for participation and missed time.",
+    "policies/verified/manual-2026-12-04/pdf/503-07e1-e-1.pdf": "The exhibit shows the administrator signature and return route for a guardian amendment request. Still needed: The currently issued notice template and staff instructions identifying which administrator sends it, when and under which exceptions, and where the notice decision is recorded.",
+    "policies/verified/manual-2026-12-04/pdf/503-07e2-e-1.pdf": "The exhibit lists the requested changes and guardian signature fields. Still needed: The currently issued update form and Infinite Campus procedure identifying who receives it, verifies the signer’s authority, approves the request, and enters and records the change.",
+    "policies/verified/manual-2026-12-04/pdf/506-01-e-7.pdf": "The November 23 minutes confirm second reading of the unchanged template. The annual notice refers to interagency sharing. Iowa filing M519082 verifies execution of the separate Polk County school resource officer agreement. Still needed: The executed juvenile records-sharing agreement or official executed copy showing the parties, effective dates, permitted disclosures and uses, and any amendments or termination. No student records are needed.",
+    "policies/verified/manual-2026-12-04/pdf/804-05e1-e-1.pdf": "The saved exhibit addresses voluntary stock medication. Policy 804.05 separately gives the emergency handoff, reporting deadline and competency checks. Health Services posts a general authorization form. Still needed: The issued blank stock-specific consent form and health office instructions identifying who receives, files and verifies it, and how voluntary authorization relates to the emergency opioid-antagonist procedure.",
+    "policies/verified/manual-2026-12-04/407-06.md": "October 26 item j sets the 2026–27 cap. The policy has separate December 12 and December 15 clauses. Still needed: Issued 2026–27 application instructions and forms specifying what counts as notice or application by December 12 at 4 p.m., what the Superintendent must receive by December 15 at 4 p.m., and how late or incomplete submissions are handled.",
+    "policies/verified/manual-2026-12-04/402-02.md": "The state code specifies oral reporting and bars employer interference. The district copy adds a 48-hour written report to the state. Still needed: A dated staff job aid, issued blank form, or adopted revision identifying any separate written report, its recipient, and whether the 48-hour clause is still applied.",
+    "policies/verified/manual-2026-12-04/503-07.md": "The state rule narrows the different-name trigger to a request intended to affirm gender identity. The saved district wording refers to all nicknames. Still needed: Current staff instructions or an adopted revision resolving the all-nicknames clause and showing how to assess ordinary or ambiguous requests, applicable exceptions, and who decides whether to notify.",
+    "policies/verified/manual-2026-12-04/802-07.md": "The policy identifies basic conservation practices and assigns guideline development to the Superintendent. Still needed: Dated staff and student energy instructions showing occupied and unoccupied schedules and temperature settings where specified, who controls them, and who approves exceptions.",
+    "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-07-16/regular meeting/Volunteer Handbook 26-27_594437l3gopba1re3sblvzndz4z2gl.pdf": "The July packet copy retains the old mission and District Model. The district volunteer page routes visit coordination to the building principal, and its public background-check form requires approved results before volunteering. Still needed: The distributed handbook or revision record showing both July 16 edits, screening instructions that reconcile the student handbook with Policy 903.02, and assignments for clearance notices, database entry and direct supervision.",
+    "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-07-16/regular meeting/District Wide Employee Handbook (26-27)_594450l3gopba1re3sblvzndz4z2gl.pdf": "Use the July packet PDF locally. Attachment 594450 matches the archive. Its July 17 cover date differs from the July 16 minutes. Still needed: The dated handbook distributed to staff or a dated correction tying the July 17 cover date and edited packet copy to the July 16 approval and identifying which version staff received.",
+    "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-07-16/regular meeting/Substitute Handbook 2026-27_594436l3gopba1re3sblvzndz4z2gl.pdf": "The July public file matches the archive and states the cancellation window and escalation roles. Still needed: The final distributed edition tied to item 8(g) and current Frontline or building instructions confirming the configured cutoff, building contact route, and who removes and reopens an assignment after escalation.",
+    "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-07-16/regular meeting/2026-27 Custodial Handbook_463949xwyrrbgkk55fsmgr5r0jnndi_594790l3gopba1re3sblvzndz4z2gl.pdf": "The July public file matches the archive and supplies an assigned closing checklist. Still needed: The final edition tied to item 8(g), current site checklists and day and night assignments, and the backup contact or escalation route when named roles cannot be reached."
   },
   "no_standalone_scenario": [
     "policies/verified/manual-2026-12-04/100.md",
