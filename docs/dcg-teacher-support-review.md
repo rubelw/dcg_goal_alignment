@@ -19,14 +19,30 @@ Start at the top. This proposed order gives priority to recurring classroom need
 
 Across all eight pilots, the estimates add up to **62–110 staff hours** for setup, training, and the first check. The individual pilots take **3–7 weeks** from setup through the first review, assuming staff are available and the district has authorized the pilot. The proposed first-review target is April 30, 2027. Staff availability remains unverified. Several pilots need the same staff, so confirm who can work in parallel before booking time. [See the proposed pilot schedule]({{ '/dcg-case-study/teacher-support/pilot-schedule/' | relative_url }}). Paid coverage, recurring work, and any policy or agreement amendment require separate estimates.
 
-- [1. Use licensed administrators for substitute coverage](#1-use-licensed-administrators-for-substitute-coverage) · **10–18 staff hours over 6–7 weeks**. Human Resources 2–4 hours, principals and school offices 5–8, Business Office 2–4, superintendent’s office 1–2.
-- [2. Protect time to plan lessons](#2-protect-time-to-plan-lessons) · **7–12 staff hours over 6 regular-schedule weeks**. Principal 2–3 hours, school office 3–5, Human Resources 1–2, participating teachers 1–2.
-- [3. Improve substitute and classroom coverage](#3-improve-substitute-and-classroom-coverage) · **7–12 staff hours over 4–5 weeks**. Human Resources and substitute coordinator 3–5 hours, principal and school office 3–5, Business Office 1–2.
-- [4. Give teachers a clear path to student support](#4-give-teachers-a-clear-path-to-student-support) · **8–16 staff hours over 4–5 weeks**. Student Services 4–7 hours, principal and school office 2–4, records or Technology staff 1–3, participating teachers 1–2.
-- [5. Reduce repeated paperwork](#5-reduce-repeated-paperwork) · **8–14 staff hours over 3–4 weeks**. Human Resources or leave staff 4–6 hours, principal or supervisor 1–2, school office 1–2, records or Technology staff 2–4.
-- [6. Match training and coaching to classroom needs](#6-match-training-and-coaching-to-classroom-needs) · **9–15 staff hours over 4–6 weeks**. Teaching and Learning 3–5 hours, principal and school office 2–3, Human Resources and Business Office 1–2, teacher and coach 3–5.
-- [7. Make materials and tech help easier to get](#7-make-materials-and-tech-help-easier-to-get) · **7–12 staff hours over 3–4 weeks**. Technology 3–5 hours, Teaching and Learning 2–3, school office 1–2, Business Office 1–2.
-- [8. Set a follow-up on support requests raised during reviews](#8-set-a-follow-up-on-support-requests-raised-during-reviews) · **6–11 staff hours over 4–6 weeks**. Human Resources 2–4 hours, principals and approved evaluators 3–5, participating teachers 1–2.
+- [1. Use licensed administrators for substitute coverage](#1-use-licensed-administrators-for-substitute-coverage)
+
+  **10–18 staff hours over 6–7 weeks**. Human Resources 2–4 hours, principals and school offices 5–8, Business Office 2–4, superintendent’s office 1–2.
+- [2. Protect time to plan lessons](#2-protect-time-to-plan-lessons)
+
+  **7–12 staff hours over 6 regular-schedule weeks**. Principal 2–3 hours, school office 3–5, Human Resources 1–2, participating teachers 1–2.
+- [3. Improve substitute and classroom coverage](#3-improve-substitute-and-classroom-coverage)
+
+  **7–12 staff hours over 4–5 weeks**. Human Resources and substitute coordinator 3–5 hours, principal and school office 3–5, Business Office 1–2.
+- [4. Give teachers a clear path to student support](#4-give-teachers-a-clear-path-to-student-support)
+
+  **8–16 staff hours over 4–5 weeks**. Student Services 4–7 hours, principal and school office 2–4, records or Technology staff 1–3, participating teachers 1–2.
+- [5. Reduce repeated paperwork](#5-reduce-repeated-paperwork)
+
+  **8–14 staff hours over 3–4 weeks**. Human Resources or leave staff 4–6 hours, principal or supervisor 1–2, school office 1–2, records or Technology staff 2–4.
+- [6. Match training and coaching to classroom needs](#6-match-training-and-coaching-to-classroom-needs)
+
+  **9–15 staff hours over 4–6 weeks**. Teaching and Learning 3–5 hours, principal and school office 2–3, Human Resources and Business Office 1–2, teacher and coach 3–5.
+- [7. Make materials and tech help easier to get](#7-make-materials-and-tech-help-easier-to-get)
+
+  **7–12 staff hours over 3–4 weeks**. Technology 3–5 hours, Teaching and Learning 2–3, school office 1–2, Business Office 1–2.
+- [8. Set a follow-up on support requests raised during reviews](#8-set-a-follow-up-on-support-requests-raised-during-reviews)
+
+  **6–11 staff hours over 4–6 weeks**. Human Resources 2–4 hours, principals and approved evaluators 3–5, participating teachers 1–2.
 
 <details class="teacher-support-priority" markdown="1">
 <summary><h3 id="1-use-licensed-administrators-for-substitute-coverage">1. Use licensed administrators for substitute coverage</h3></summary>
