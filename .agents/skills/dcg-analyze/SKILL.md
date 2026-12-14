@@ -71,6 +71,14 @@ After each new or revised packet or delayed set of minutes, use the [monthly gui
 - **School plans.** Match school, plan version, target, measure, and reporting period. Keep the starting number and latest comparable result, and label partial evidence and changes in measures. A progress report or a superintendent goal vote does not establish adoption of a building plan.
 - **Update once.** Reuse the existing series and dated meeting review. Extend the current series or use its linked successor when needed. Revise the matching row with provenance, carry unresolved gaps forward, and retain earlier evidence if a report is corrected or superseded. Add a row only for a new observation or target as appropriate. A rerun with identical sources adds no rows or links. Keep approved goals and the live tracker unchanged.
 
+## Review teacher support and pay planning
+
+Check the [teacher support guide](https://rubelw.github.io/dcg_goal_alignment/dcg-case-study/teacher-support/) when new records affect teacher workload, coverage, support, working procedures, or pay planning. Review the list before annual budget and bargaining preparation. Use the teacher agreement, adopted policies, applicable handbooks, forms, schedules, and public aggregate staff input. Record the version, date, and source for each finding. Keep individual evaluations and personnel details private.
+
+- Identify the step that could work better and who can change it. Record the proposal, who it would help, the starting number or missing evidence, the estimated time and cost, and how to check the result. Keep proposed improvements separate from verified district decisions and practice.
+- Update the matching priority in `docs/dcg-teacher-support-review.md` when evidence changes. Rank by expected benefit and reach, confirm the ranking with teacher input when available, and keep gaps visible. Reuse the existing entry when a later packet adds evidence.
+- Use the priorities for staff discussions and budget planning. Check the applicable agreement, reopening terms, and Iowa bargaining rules before treating any item as a bargaining proposal. Review pay and benefits with matching paid staffing and General Fund inputs. Leave unsupported amounts blank. Keep approved goals and the live tracker unchanged.
+
 ## Update the smallest set of documents
 
 - In a new-record review, update the same dated meeting review for agenda, packet, minutes, and later evidence. Keep earlier findings visible and use a stable key such as meeting ID and agenda item. In a full audit, reuse or create one dated crosswalk for the scoped comparison.
