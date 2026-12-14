@@ -15,6 +15,12 @@ Use the [Simbli sync skill](../.agents/skills/dcg-simbli-sync/SKILL.md#check-tra
 
 **Local fallback rehearsal.** On December 11, 2026, a scratch run withheld captions and transcribed the saved September 17, 2026 special meeting recording (YouTube ID `K7Cy_RWE_Y8`). The generated WebVTT had 68 timestamped cues, a machine-transcript label, and the recording source. A repeat attempt protected the existing output. The saved catalog copy stayed in place. The October 26 question and response sample on the community page uses the saved captions and existing speaker checks.
 
+## Check superintendent evaluation guidance
+
+Use the [SAI superintendent evaluation pilot](../analysis/research/dcg-sai-superintendent-evaluation-pilot.md) when a packet adds a review form, criteria, schedule, or goal progress report. Compare Iowa requirements, optional School Administrators of Iowa tools, and DCG’s adopted procedure. Record what the public evidence verifies and what still needs confirmation. Keep individual evaluation records private.
+
+Use the [SAI handbook guidance pilot](../analysis/research/dcg-sai-handbook-guidance-pilot.md) when a packet changes employee, substitute, volunteer, or custodial instructions. Check the last verified edition, local roles and handoffs, and any new training or safety steps.
+
 ## Before you finish the meeting update
 
 - [ ] Open the matching [Board portal meeting page](https://rubelw.github.io/dcg_goal_alignment/board-portal/) and the dated record review. Check the date **inside** every new PDF. A later packet can contain earlier minutes. Save a cleared copy with the meeting it records.
