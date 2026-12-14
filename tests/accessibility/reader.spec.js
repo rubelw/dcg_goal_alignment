@@ -165,3 +165,37 @@ for (const width of [320, 390]) {
     }
   });
 }
+
+test('the DCG case summary exposes audit evidence by keyboard at desktop and phone widths', async ({ page }) => {
+  test.skip(!process.env.PLAYBOOK_SITE_DIR, 'Requires a rendered Pages build');
+  await page.route('/dcg_goal_alignment/**', route => {
+    const url = new URL(route.request().url());
+    url.pathname = url.pathname.replace(/^\/dcg_goal_alignment/, '');
+    return route.continue({ url: url.href });
+  });
+  for (const width of [1280, 390]) {
+    await page.setViewportSize({ width, height: 844 });
+    await page.goto('/dcg-case-study/');
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+    const { violations } = await new AxeBuilder({ page })
+      .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])
+      .analyze();
+    expect(violations, `DCG case summary axe violations at ${width}px`).toEqual([]);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+    const audit = page.getByRole('link', { name: 'Full audit and prioritized recommendations · December 14', exact: true });
+    let reached = false;
+    for (let count = 0; count < 150; count++) {
+      await page.keyboard.press('Tab');
+      if (await audit.evaluate(element => element === document.activeElement)) {
+        reached = true;
+        break;
+      }
+    }
+    expect(reached, 'Audit must be reachable without a pointer').toBe(true);
+    await expect(audit).toHaveAttribute('href', /2026-12-14-dcg-full-audit[.]md$/);
+    await expect(page.getByRole('link', { name: 'Use the audit implementation and evidence return packet', exact: true }))
+      .toHaveAttribute('href', /dcg-current\/audit-implementation[.]md$/);
+    await expect(page.getByRole('link', { name: 'Dated evidence check', exact: true }))
+      .toHaveAttribute('href', /2026-12-14-record-check[.]md#december-14-audit-update/);
+  }
+});

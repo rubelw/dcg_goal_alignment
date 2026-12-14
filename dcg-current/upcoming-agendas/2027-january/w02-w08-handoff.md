@@ -1,5 +1,8 @@
 # January handoff · Math, attendance, and readiness
 
+[Comparable-results return fields](../../audit-implementation.md#w02w07w08--comparable-results-and-classroom-response) show counts, comparability, classroom response and coverage to include in this handoff.
+
+
 [District goal reference](../../district-goals.md). Use W01 to confirm which May 2029 targets still apply or were revised. Use W02 and W08 to match evidence to the confirmed targets and leave unsupported fields open.
 
 **Proposed Board review · January 25, 2027.** Staff preparation is proposed for January 22. Reports go through the superintendent. The Iowa figures below are verified historical results. Staff can fill the blank cells with local group results and dated sources. [December evidence brief](../2026-december/iowa-profile-evidence-brief.md) · [Saved Iowa comparison](../../../analysis/research/dcg-iowa-performance-profile-audit.md)

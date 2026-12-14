@@ -13,3 +13,9 @@
 **Where to check next.** Use [W01](../../open-follow-ups.md#w01) for plan status and [W02](../../open-follow-ups.md#w02) for results, both proposed for January 25. Use [W04](../../open-follow-ups.md#w04) for budget options and effects on student services, proposed for **January 25 if ready, otherwise February 22**. Add dated evidence here as it comes in.
 
 [Back to the monthly progress log](../../2026-27-monthly-log.md)
+
+## December 14, 2026 · Saved-packet audit update
+
+The [December packet review](../../agenda-history/2026-december/2026-12-14-record-check.md) now verifies the posted agenda and supporting documents. It supplies no comparable new result for the 31 school-plan targets and no verified district response to the proposed school-plan/budget exercise. The at-risk proposal offers a concrete plan-to-budget example, but its application year/version and displayed funding arithmetic need reconciliation. The handbook shows expenditures $68 above its displayed revenue, and its revenue components sum to $1 more than that displayed total. The cause remains unverified.
+
+**Revised recommendation:** First establish the intended document, year and funding schedule; then connect program measures to starting counts and later results. Business Office and the program lead, through the superintendent, are proposed reporting roles. Close the document question with a corrected or explained schedule and the exact decision record; close the outcome question only with matching results. December Board action remains unverified. W01, W02 and W04 retain their existing proposed dates and open statuses. [Full audit](../../../analysis/research/2026-12-14-dcg-full-audit.md).

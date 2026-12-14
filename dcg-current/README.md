@@ -1,5 +1,8 @@
 # Current DCG goals and progress
 
+[Audit implementation and evidence return packet](audit-implementation.md) · Use the proposed reporting fields and closure evidence for the January review.
+
+
 [Read the DCG case study and dated AI analysis](https://rubelw.github.io/dcg_goal_alignment/dcg-case-study/) to see suggested improvements and documented district actions.
 
 [Start with the district goals](district-goals.md) to see the approved Roadmap, the four May 2029 targets, and the evidence still needed.
