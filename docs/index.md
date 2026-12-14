@@ -92,6 +92,7 @@ last_modified: 2026-12-10
     <li><a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/district-staff.md">I’m on district staff</a><span>Check the numbers and explain what changed.</span></li>
     <li><a href="{{ '/principal-and-teacher-goals/' | relative_url }}#principal">I’m a principal</a><span>Make a school plan and help teachers.</span></li>
     <li><a href="{{ '/principal-and-teacher-goals/' | relative_url }}#teacher">I’m a teacher</a><span>Try a lesson and check what students learned.</span></li>
+    <li><a href="{{ '/dcg-case-study/teacher-support/' | relative_url }}">Teacher support and pay planning</a><span>Find requests to discuss during evaluations and see when to check the budget.</span></li>
     <li><a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/roles/community.md">I’m a family or community member</a><span>Read a Board update and see how to share an idea.</span></li>
   </ul>
 </section>
