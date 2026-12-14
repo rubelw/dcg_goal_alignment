@@ -184,6 +184,23 @@ nav { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; }
   .hero { padding-block: 1rem; }
 }
 
+
+.teacher-support-priority {
+  border-top: 1px solid var(--line);
+  margin-block: 0 .75rem;
+}
+
+.teacher-support-priority > summary {
+  cursor: pointer;
+  padding-block: .75rem;
+}
+
+.teacher-support-priority > summary h3 { display: inline; }
+.teacher-support-priority > summary:focus-visible {
+  outline: 3px solid #be5900;
+  outline-offset: 3px;
+}
+
 .board-question-filters:not([hidden]) {
   display: flex;
   flex-wrap: wrap;
