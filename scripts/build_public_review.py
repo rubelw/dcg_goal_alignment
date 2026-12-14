@@ -4,7 +4,7 @@ import argparse
 import json
 import posixpath
 import re
-from urllib.parse import unquote
+from urllib.parse import unquote, urlsplit
 
 from update_follow_up_views import OWNER_VIEW, TRACKER, render_owner_view
 
@@ -13,6 +13,50 @@ OMIT = {
     "analysis/guides/codex-goal-alignment-guide.md",
     "analysis/guides/document-change-tests-proposal.md",
 }
+
+PRIVATE_PATH = re.compile(
+    r"/Users/|/private/tmp/|/var/folders/|\bfile:/|"
+    r"sources/(?:external|dcg/board_meetings/archive)/|\.local-voice-analysis/",
+    re.IGNORECASE,
+)
+
+
+def load_archive_sources(register):
+    if not register.is_file():
+        return {}
+    sources = {}
+    for url, item in json.loads(register.read_text())["sources"].items():
+        path = item.get("path")
+        if not isinstance(path, str) or not path.startswith("sources/external/"):
+            continue
+        try:
+            parsed = urlsplit(url)
+        except ValueError:
+            continue
+        if (parsed.scheme == "https" and parsed.hostname and parsed.username is None
+                and parsed.password is None and not re.search(r"[\s<>()\\]|[\x00-\x1f\x7f]", url)):
+            sources[path] = parsed
+    return sources
+
+
+def check_public_text(text, doc):
+    if PRIVATE_PATH.search(unquote(text)) or re.search(r"[\w.+-]+@dcgschools\.com", text, re.I):
+        raise ValueError(f"Private path or direct staff email in {doc.name}")
+
+
+def public_archive_url(source, anchor):
+    if anchor is not None:
+        source = source._replace(fragment=anchor)
+    return source.geturl()
+
+
+def redact_archive_code_refs(text):
+    return re.sub(
+        r"`([^`\n]+)`",
+        lambda match: "the local source archive" if PRIVATE_PATH.search(unquote(match[1])) else match[0],
+        text,
+    )
+
 
 def slug(heading):
     return re.sub(r"[^\w\s-]", "", heading.lower()).replace(" ", "-")
@@ -132,6 +176,7 @@ def build(out):
     assets.append(ROOT / "docs/board-portal/fictional-winter-reading.pdf")
     assets.extend(ROOT / "docs/dcg-map" / name for name in ("preview.svg", "workflow.svg"))
     included = set(docs + assets + policy_copies)
+    archive_sources = load_archive_sources(ROOT / "sources/external/register.json")
 
     def adapt(doc, match):
         label, target = match.groups()
@@ -149,6 +194,9 @@ def build(out):
                 return f"[{label} (verified exhibit)]({guide_link})"
         if relative in {".agents/skills/dcg-meeting-brief/SKILL.md", "scripts/review_dcg_speakers.py"}:
             return label
+        if relative in archive_sources:
+            url = public_archive_url(archive_sources[relative], anchor if sep else None)
+            return f"[{label}]({url})"
         if relative.startswith("sources/") or relative in OMIT or relative in {"AGENTS.md", "PUBLIC-REVIEW.md"}:
             if "/dcg_school_board_policies/" in relative:
                 return f"[{label} (district policy index)](https://dcgschools.com/school-board/)"
@@ -169,8 +217,8 @@ def build(out):
         if doc.name == "README.md" and doc.parent == ROOT:
             text = text.replace("# DCG school goals\n", "# DCG school goals\n\n**Community review draft.** The DCG goal-alignment project maintains this guide. It is separate from official district publications. The meetings, votes and future results are practice examples.\n", 1)
         text = re.sub(r"\[([^\[\]\n]+)\]\((<[^>\n]+>|[^)]+)\)", lambda m: adapt(doc, m), text)
-        if re.search(r"/Users/|/private/tmp/|/var/folders/|[\w.+-]+@dcgschools\.com", text):
-            raise ValueError(f"Local path or direct staff email in {doc.name}")
+        text = redact_archive_code_refs(text)
+        check_public_text(text, doc)
         dest = out / doc.relative_to(ROOT)
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(text)
