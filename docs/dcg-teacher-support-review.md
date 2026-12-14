@@ -19,35 +19,21 @@ Start at the top. This proposed order gives priority to recurring classroom need
 
 Across all eight pilots, the estimates add up to **62–110 staff hours** for setup, training, and the first check. The individual pilots take **3–7 weeks** from setup through the first review, assuming staff are available and the district has authorized the pilot. The proposed first-review target is April 30, 2027. Staff availability remains unverified. Several pilots need the same staff, so confirm who can work in parallel before booking time. [See the proposed pilot schedule]({{ '/dcg-case-study/teacher-support/pilot-schedule/' | relative_url }}). Paid coverage, recurring work, and any policy or agreement amendment require separate estimates.
 
-- [1. Use licensed administrators for substitute coverage](#1-use-licensed-administrators-for-substitute-coverage)
-
-  **10–18 staff hours over 6–7 weeks**. Human Resources 2–4 hours, principals and school offices 5–8, Business Office 2–4, superintendent’s office 1–2.
-- [2. Protect time to plan lessons](#2-protect-time-to-plan-lessons)
-
-  **7–12 staff hours over 6 regular-schedule weeks**. Principal 2–3 hours, school office 3–5, Human Resources 1–2, participating teachers 1–2.
-- [3. Improve substitute and classroom coverage](#3-improve-substitute-and-classroom-coverage)
-
-  **7–12 staff hours over 4–5 weeks**. Human Resources and substitute coordinator 3–5 hours, principal and school office 3–5, Business Office 1–2.
-- [4. Give teachers a clear path to student support](#4-give-teachers-a-clear-path-to-student-support)
-
-  **8–16 staff hours over 4–5 weeks**. Student Services 4–7 hours, principal and school office 2–4, records or Technology staff 1–3, participating teachers 1–2.
-- [5. Reduce repeated paperwork](#5-reduce-repeated-paperwork)
-
-  **8–14 staff hours over 3–4 weeks**. Human Resources or leave staff 4–6 hours, principal or supervisor 1–2, school office 1–2, records or Technology staff 2–4.
-- [6. Match training and coaching to classroom needs](#6-match-training-and-coaching-to-classroom-needs)
-
-  **9–15 staff hours over 4–6 weeks**. Teaching and Learning 3–5 hours, principal and school office 2–3, Human Resources and Business Office 1–2, teacher and coach 3–5.
-- [7. Make materials and tech help easier to get](#7-make-materials-and-tech-help-easier-to-get)
-
-  **7–12 staff hours over 3–4 weeks**. Technology 3–5 hours, Teaching and Learning 2–3, school office 1–2, Business Office 1–2.
-- [8. Set a follow-up on support requests raised during reviews](#8-set-a-follow-up-on-support-requests-raised-during-reviews)
-
-  **6–11 staff hours over 4–6 weeks**. Human Resources 2–4 hours, principals and approved evaluators 3–5, participating teachers 1–2.
+Open a priority to see its time estimate and staff breakdown.
 
 <details class="teacher-support-priority" markdown="1">
 <summary><h3 id="1-use-licensed-administrators-for-substitute-coverage">1. Use licensed administrators for substitute coverage</h3></summary>
 
 Consider having administrators with teaching certificates cover classes to help protect teacher planning time and reduce paid substitute costs. This example uses **at least 16 hours per month per participating administrator** as the proposed target. Confirm the unit and which roles would take part before adopting a target. Start with a small pilot in schools that have coverage gaps. Protect time for student safety, supervision, and other required work.
+
+**Proposed rollout estimate.** **10–18 staff hours over 6–7 weeks**.
+
+- **Human Resources (2–4 hours).** Credentials and terms.
+- **Participating principals and school offices (5–8 hours).** Scheduling and logging.
+- **Business Office (2–4 hours).** Payroll setup and first check.
+- **Superintendent’s office (1–2 hours).** Scope and review.
+
+Allow 1–2 weeks to confirm terms and coverage, then four school weeks for a pilot and one week to check the results. Overall estimate **6–7 weeks**. The 48 fictional classroom coverage hours are separate from these setup and review hours.
 
 **How many could take part?** The 2026–27 student handbook packet lists **10 district leadership positions** on page 2. The list includes the superintendent, associate superintendent, business manager, and directors of Human Resources, Student Services, Teaching and Learning, Transportation, Communications, Technology, and Activities. This count uses district-level leadership as a starting point for the district-office estimate. It excludes building principals and office support staff. Confirm which positions are currently filled and in scope. Assuming **50% hold teaching certificates** gives **5 potential participants** for planning. Human Resources would need to verify active Iowa licensure, assignment eligibility, and availability. [DCG student handbook packet, PDF p. 2](https://dcgschools.com/wp-content/uploads/2025/12/DCGStudentHandbook12.17.25.pdf#page=2)
 
@@ -68,15 +54,6 @@ Consider having administrators with teaching certificates cover classes to help 
 - **Pay and contracts.** Policy 410.01 sets the Board’s role in substitute rates. Policy 303.04 requires Board approval and a Board record for administrator compensation beyond the contract. The teacher agreement’s Article 7, section 5 identifies the account for regular-staff substitute pay. Article 1, section 2 excludes roles including the superintendent and principals. Before scheduling, Human Resources should check the applicable contract and bargaining-unit status. The Business Office should document any required pay, employer costs, payroll code, and approvals. **Open:** Does each role’s contract cover these assignments, and what pay or contract change would be required? Confirm the answer before using any zero added-pay assumption. [DCG Policy 303.04](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/303-04.md) · [Teacher agreement, unit coverage, PDF p. 4](https://cdn.jsdelivr.net/gh/rubelw/dcg_goal_alignment@03b152747b4b3a7cb62fc1c46b1291aabf042c80/sources/dcg/board_meetings/public_packets/2026-04-27/regular_meeting/DCG-teacher-master-agreement-552192.pdf#page=4) · [Substitute pay account, PDF p. 17](https://cdn.jsdelivr.net/gh/rubelw/dcg_goal_alignment@03b152747b4b3a7cb62fc1c46b1291aabf042c80/sources/dcg/board_meetings/public_packets/2026-04-27/regular_meeting/DCG-teacher-master-agreement-552192.pdf#page=17)
 - **Supervision and safety.** Policy 303.05 makes the principal responsible for the building and its students. The saved substitute handbook expects the substitute to cover the absent teacher’s assigned supervision. Policy 804.02 requires classroom emergency plans to account for people who need assistance. Before assigning coverage, the principal should check classroom and duty coverage, brief the administrator on the emergency plan and applicable student supports, and name an authorized backup for urgent administrative work. Use the district’s approved channels for student information. **Open:** Who can cover each building duty, and how will staff reach that person? Skip the assignment when required supervision, emergency response, or student supports cannot be covered. [DCG Policy 303.05](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/303-05.md) · [Substitute handbook, Supervisory Duties, PDF p. 10](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=594436&MID=31376#page=10) · [DCG Policy 804.02](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/804-02.md)
 - **Approval authority.** Policy 302.01 assigns district operations to the superintendent within Board and legal authority. Policy 410.01 gives principals responsibility for filling absences. The Board approves policy amendments under Policy 209.02 and reviews implementing administrative regulations before use under Policy 209.07. Have the superintendent confirm the pilot’s written scope, exceptions, and approval route before assignments begin. Send any policy or contract change through the applicable Board process. **Open:** Can a limited pilot proceed within current delegation and contract terms? Would a districtwide minimum need a policy, regulation, or contract change? Ask district counsel to review unresolved authority or contract questions before launch. Pause if any required approval, credential, pay treatment, or safety coverage is unresolved. [DCG Policy 302.01](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/302-01.md) · [Policy 209.02](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/209-02.md) · [Policy 209.07](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/209-07.md)
-
-**Proposed rollout estimate.** **10–18 staff hours** for the pilot.
-
-- **Human Resources (2–4 hours).** Credentials and terms.
-- **Participating principals and school offices (5–8 hours).** Scheduling and logging.
-- **Business Office (2–4 hours).** Payroll setup and first check.
-- **Superintendent’s office (1–2 hours).** Scope and review.
-
-Allow 1–2 weeks to confirm terms and coverage, then four school weeks for a pilot and one week to check the results. Overall estimate **6–7 weeks**. The 48 fictional classroom coverage hours are separate from these setup and review hours.
 
 **Hours and cost to prove.** The saved substitute handbook lists **$80 per half day** and **$160 per full day** on PDF page 7. Confirm the current Board-set and actual payroll rates. For example, one administrator covers four 4-hour shifts in a month. If all four would have been paid at $80, that is **$320 in gross wages avoided per month**, or **$2,880 over nine comparable months**. The example uses **144 administrator hours** over those nine months. If replacement administrative coverage or added pay costs $120 per month, the example nets **$200 per month** or **$1,800 over nine months** before other payroll costs. Include any employer payroll costs avoided or added and any setup cost. If only two shifts would have been paid, gross wages avoided drop to **$160 per month**. Track reassigned administrator time separately from cash spending.
 
@@ -112,6 +89,15 @@ Allow 1–2 weeks to confirm terms and coverage, then four school weeks for a pi
 
 Ask principals to track planning periods displaced by coverage on regular schedule days and test a way to restore that time. Review bell schedules and coverage instructions together. Regular time to prepare lessons, review student work, and coordinate support can reduce work teachers take home.
 
+**Proposed rollout estimate.** **7–12 staff hours over 6 regular-schedule weeks**.
+
+- **Principal (2–3 hours).** Backup and schedule review.
+- **School office (3–5 hours).** Tracker setup and weekly checks.
+- **Human Resources (1–2 hours).** Agreement check.
+- **Participating teachers (1–2 hours).** Test and feedback combined.
+
+Allow one week to set up, four regular-schedule weeks to test, and one week to compare minutes and decide next steps. Overall estimate **6 regular-schedule weeks**. Count any paid backup coverage separately.
+
 **Check the result.** Compare planning minutes lost and restored each week. Record schedule exceptions separately. The agreement provides for planning time during contract hours on regular schedule days. [Teacher agreement, Article 8, section 8, PDF p. 18](https://cdn.jsdelivr.net/gh/rubelw/dcg_goal_alignment@03b152747b4b3a7cb62fc1c46b1291aabf042c80/sources/dcg/board_meetings/public_packets/2026-04-27/regular_meeting/DCG-teacher-master-agreement-552192.pdf#page=18)
 
 **What would change.** Start with the building’s daily coverage instructions and bell schedule. Mark the scheduled planning blocks and add a short procedure for displaced planning time. Ask Human Resources to check the pilot against the planning-time rule and its exceptions. Keep the principal’s duty to fill absences immediately with substitutes under Policy 410.01. The records reviewed leave each building’s issued coverage instructions and exact handbook page unverified.
@@ -129,15 +115,6 @@ Ask principals to track planning periods displaced by coverage on regular schedu
 - **Approval route.** The principal manages coverage. Human Resources checks the pilot against the agreement, and the superintendent confirms who can authorize the building instructions. Board action is required for a Board policy amendment. Before adding a binding make-up rule, have Human Resources and district counsel check agreement authority, the bargaining scope, and the Association’s role. [Policy 209.02](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/209-02.md) · [Iowa Code §20.9](https://www.legis.iowa.gov/docs/code/2026/20.9.pdf)
 - **Open before rollout.** Which building schedules and backup lists apply? Who covers each displaced duty, and when could planning time be restored during contract hours? Pause an assignment change that leaves required coverage or planning time unresolved.
 
-**Proposed rollout estimate.** **7–12 staff hours** for the pilot.
-
-- **Principal (2–3 hours).** Backup and schedule review.
-- **School office (3–5 hours).** Tracker setup and weekly checks.
-- **Human Resources (1–2 hours).** Agreement check.
-- **Participating teachers (1–2 hours).** Test and feedback combined.
-
-Allow one week to set up, four regular-schedule weeks to test, and one week to compare minutes and decide next steps. Overall estimate **6 regular-schedule weeks**. Count any paid backup coverage separately.
-
 **Fictional rehearsal.** A class needs coverage during a planning block on a regular schedule day. **Pass:** The office checks the backup list and the principal assigns an eligible substitute, so the planning block stays available. **Approval:** The principal owns the assignment. Human Resources checks agreement fit, and the superintendent confirms who can approve the building procedure. **Block:** If the backup is unavailable and the pilot cannot preserve planning time and student supervision, pause the proposed assignment change. A binding make-up rule needs a separate authority and agreement review.
 
 **Hours and cost to prove.** Count restored teacher minutes, added office and principal time, and paid coverage separately. For example, restoring one 30-minute period for each of 10 teachers returns 5 teacher-hours. If the office spends 1 hour coordinating and the school buys 5 coverage hours at an assumed $30 per hour, the example adds $150 in cash spending. Those are pilot assumptions. Verify the number of periods, hours billed, actual rate, and whether payroll spending changes.
@@ -148,6 +125,14 @@ Allow one week to set up, four regular-schedule weeks to test, and one week to c
 <summary><h3 id="3-improve-substitute-and-classroom-coverage">3. Improve substitute and classroom coverage</h3></summary>
 
 Ask principals and Human Resources to test a shared backup plan for unfilled assignments. Confirm how school offices learn that an assignment is open or canceled and who arranges the backup. Reliable coverage helps teachers keep planning time and helps students get the support already on their schedules.
+
+**Proposed rollout estimate.** **7–12 staff hours over 4–5 weeks**.
+
+- **Human Resources and substitute coordinator (3–5 hours).** Alert setup and briefing.
+- **Principal and school office (3–5 hours).** Backup and escalation test.
+- **Business Office (1–2 hours).** Payroll code and first check.
+
+Allow 1–2 weeks to confirm the issued instructions and set up alerts, two school weeks to test, and one week to review gaps. Overall estimate **4–5 weeks**.
 
 **Check the result.** Count unfilled assignments, internal coverage minutes, and student support periods displaced. Adopted Policy 410.01 assigns responsibility for filling absences to building principals. Confirm which substitute handbook edition staff use before changing its instructions. [Adopted Policy 410.01](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/410-01.md) · [Substitute handbook review](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/2026-12-12-handbook-workflow-review.md#substitute)
 
@@ -164,14 +149,6 @@ Ask principals and Human Resources to test a shared backup plan for unfilled ass
 - **Approval route.** The superintendent confirms who can approve the office checklist and handbook revision. The Board sets substitute rates and approves any policy amendment. The Business Office checks the payroll code and charges, including the agreement’s substitute account provision where it applies. [Policy 209.02](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/209-02.md) · [Teacher agreement, Article 7, section 5, PDF p. 17](https://cdn.jsdelivr.net/gh/rubelw/dcg_goal_alignment@03b152747b4b3a7cb62fc1c46b1291aabf042c80/sources/dcg/board_meetings/public_packets/2026-04-27/regular_meeting/DCG-teacher-master-agreement-552192.pdf#page=17)
 - **Open before rollout.** Which handbook is in use, who monitors alerts before school, and what backup preserves student supports without displacing teacher planning time? Use the existing escalation route when an alert has no confirmed recipient or a qualified backup is unavailable.
 
-**Proposed rollout estimate.** **7–12 staff hours** for the pilot.
-
-- **Human Resources and substitute coordinator (3–5 hours).** Alert setup and briefing.
-- **Principal and school office (3–5 hours).** Backup and escalation test.
-- **Business Office (1–2 hours).** Payroll code and first check.
-
-Allow 1–2 weeks to confirm the issued instructions and set up alerts, two school weeks to test, and one week to review gaps. Overall estimate **4–5 weeks**.
-
 **Fictional rehearsal.** A substitute cancels before school. **Pass:** The office confirms the notice, the principal assigns an eligible backup, and staff confirm the scheduled student supports and the correct payroll code. **Approval:** The principal assigns coverage. The superintendent confirms who can approve the checklist and handbook wording, and the Board sets substitute rates. **Block:** Use normal escalation if the alert has no recipient or the backup cannot cover the required supports.
 
 **Hours and cost to prove.** Multiply unfilled assignments by internal coverage minutes per assignment before and after the pilot. Add time for monitoring and for any extra paid coverage. Use actual substitute shifts and rates to check the change in spending. Report teacher-hours restored alongside office hours added.
@@ -182,6 +159,15 @@ Allow 1–2 weeks to confirm the issued instructions and set up alerts, two scho
 <summary><h3 id="4-give-teachers-a-clear-path-to-student-support">4. Give teachers a clear path to student support</h3></summary>
 
 Ask Student Services and school leaders to map where teachers send a referral, who confirms receipt, and when staff can expect a follow-up. Test the handoff with a fictional case and protect student records. A clear route reduces repeat requests and helps teachers put supports in place.
+
+**Proposed rollout estimate.** **8–16 staff hours over 4–5 weeks**.
+
+- **Student Services (4–7 hours).** Intake map and fictional routing tests.
+- **Principal and school office (2–4 hours).** Backup and handoff check.
+- **Records or Technology staff (1–3 hours).** Access check.
+- **Participating teachers (1–2 hours).** Briefing and feedback combined.
+
+Allow 1–2 weeks to agree on routes and access, one week to rehearse and brief staff, then two school weeks to test routine acknowledgments and review the first results. Overall estimate **4–5 weeks**. Formal requests continue on their own timelines.
 
 **Check the result.** Track the time from referral to acknowledgment and the share that receive a follow-up. Review Section 504 and special education routes with the staff who manage them. [Student Services duties crosswalk](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/job-descriptions/2026-12-12/duties-crosswalk.md) · [Section 504 draft review and open handoff](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/agenda-history/2026-december/2026-12-14-sai-iasb-draft-check.md#handbook-and-procedure-drafts--sai-comparison)
 
@@ -198,15 +184,6 @@ Ask Student Services and school leaders to map where teachers send a referral, w
 - **Approval route.** Student Services and the principal verify the intake and backup roles. The superintendent confirms who may approve the internal instructions and any revised exhibit. If the change requires a Board policy amendment or an administrative regulation, follow the Board adoption or review route. [Policy 209.02](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/209-02.md) · [Policy 209.07](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/209-07.md)
 - **Open before rollout.** Which issued form and secure channel apply to each route, who receives requests when the lead is away, and where is the official record kept? Pause the new routing if a formal request could be delayed or sent to the wrong person.
 
-**Proposed rollout estimate.** **8–16 staff hours** for the pilot.
-
-- **Student Services (4–7 hours).** Intake map and fictional routing tests.
-- **Principal and school office (2–4 hours).** Backup and handoff check.
-- **Records or Technology staff (1–3 hours).** Access check.
-- **Participating teachers (1–2 hours).** Briefing and feedback combined.
-
-Allow 1–2 weeks to agree on routes and access, one week to rehearse and brief staff, then two school weeks to test routine acknowledgments and review the first results. Overall estimate **4–5 weeks**. Formal requests continue on their own timelines.
-
 **Fictional rehearsal.** A teacher sends a routine referral and a parent separately requests a disability evaluation. **Pass:** Staff acknowledge the routine referral through the secure channel and route the parent request promptly through the formal intake process. **Approval:** Student Services and the principal verify the routes. The superintendent confirms the approver for the internal instructions. **Block:** Keep the new intake on hold if staff cannot identify the formal recipient, protect records, or avoid delaying a formal request.
 
 **Hours and cost to prove.** Multiply referrals by minutes spent on repeat contacts before and after. Count added intake time, setup and training hours, and any new form or system costs. Check whether a faster acknowledgment also leads to faster support.
@@ -217,6 +194,15 @@ Allow 1–2 weeks to agree on routes and access, one week to rehearse and brief 
 <summary><h3 id="5-reduce-repeated-paperwork">5. Reduce repeated paperwork</h3></summary>
 
 Ask Human Resources and Teaching and Learning to review forms and reports teachers complete often. Start with one process where teachers enter the same information twice or have to ask where a request goes. Test a shorter route while keeping required records. Fewer repeated steps can return time to classroom work.
+
+**Proposed rollout estimate.** **8–14 staff hours over 3–4 weeks**.
+
+- **Human Resources or leave staff (4–6 hours).** Form mapping and privacy check.
+- **Principal or supervisor (1–2 hours).** Injury-route test.
+- **School office (1–2 hours).** Handoff and briefing.
+- **Records or Technology staff (2–4 hours).** Access and storage checks.
+
+Allow 1–2 weeks to confirm forms and access, one week to run the fictional tests and brief staff, and one week for the first check. Overall estimate **3–4 weeks**. The 24-hour injury-report deadline still runs from the time of each accident.
 
 **Check the result.** Compare the time and steps needed to finish the same request before and after. The saved employee-leave review identifies an open routing question to test with a fictional case. [Employee-leave review](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/monthly-record-review.md#saved-packet-test--employee-leave)
 
@@ -233,15 +219,6 @@ Ask Human Resources and Teaching and Learning to review forms and reports teache
 - **Approval route.** Human Resources checks the applicable leave terms and forms. The superintendent confirms who approves changes to the instructions. Route any proposed policy amendment to the Board and verify the applicable agreement and approval route before changing eligibility or pay. Keep the insurer’s coverage decision under Policy 403.02. [Policy 209.02](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/209-02.md) · [Teacher agreement, Article 3 contents, PDF p. 2](https://cdn.jsdelivr.net/gh/rubelw/dcg_goal_alignment@03b152747b4b3a7cb62fc1c46b1291aabf042c80/sources/dcg/board_meetings/public_packets/2026-04-27/regular_meeting/DCG-teacher-master-agreement-552192.pdf#page=2)
 - **Open before rollout.** Which issued form, secure system, and recipient apply to each leave type? Who can authorize reuse of each field? Pause the form change if it could expose medical details or leave either report incomplete.
 
-**Proposed rollout estimate.** **8–14 staff hours** for the pilot.
-
-- **Human Resources or leave staff (4–6 hours).** Form mapping and privacy check.
-- **Principal or supervisor (1–2 hours).** Injury-route test.
-- **School office (1–2 hours).** Handoff and briefing.
-- **Records or Technology staff (2–4 hours).** Access and storage checks.
-
-Allow 1–2 weeks to confirm forms and access, one week to run the fictional tests and brief staff, and one week for the first check. Overall estimate **3–4 weeks**. The 24-hour injury-report deadline still runs from the time of each accident.
-
 **Fictional rehearsal.** An employee is injured and may need leave. **Pass:** The supervisor follows the injury route and the report is completed within 24 hours. Human Resources receives the separate leave referral and keeps any protected medical records in the appropriate confidential file. **Approval:** The superintendent confirms who may approve the routing instructions after Human Resources checks the forms and agreement. **Block:** Pause the revised form if it merges confidential leave records into the injury packet, drops the injury report, or changes pay or eligibility without the required approval.
 
 **Hours and cost to prove.** Time comparable requests by teacher, office staff, and Human Resources. Multiply the minutes saved per request by the verified volume. Subtract recurring review time and show one-time form or system setup separately. Claim a cash saving only if a paid cost actually goes down.
@@ -252,6 +229,15 @@ Allow 1–2 weeks to confirm forms and access, one week to run the fictional tes
 <summary><h3 id="6-match-training-and-coaching-to-classroom-needs">6. Match training and coaching to classroom needs</h3></summary>
 
 Ask Teaching and Learning and principals to offer coaching, peer observation, mentoring, or a short course tied to a teacher’s growth goal. Agree on time, coverage, and a follow-up. A chance to try a new practice in class helps teachers use what they learn.
+
+**Proposed rollout estimate.** **9–15 staff hours over 4–6 weeks**.
+
+- **Teaching and Learning (3–5 hours).** Plan and coach preparation.
+- **Principal and school office (2–3 hours).** Schedule and coverage.
+- **Human Resources and Business Office (1–2 hours).** Pay and expense check.
+- **Teacher and coach (3–5 hours).** Session and follow-up combined.
+
+Allow 1–2 weeks to check the calendar and prepare a request, two weeks to submit the request on time, confirm advance approvals, and hold the session, and 1–2 weeks to follow up. Overall estimate **4–6 weeks** for one coaching or training request if staff time is available.
 
 **Check the result.** Track how many requests receive support and whether teachers can use it in class. Review the approval route for outside training and check the school calendar before reserving staff time. [Adopted Policy 408.01](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/408-01.md)
 
@@ -268,15 +254,6 @@ Ask Teaching and Learning and principals to offer coaching, peer observation, me
 - **Approval route.** The superintendent or designee approves outside training in advance under Policy 408.01. The superintendent approves Board-paid professional-leave expenses in advance under the agreement. Teaching and Learning can draft request fields. Confirm who can approve the form and submit any proposed Board policy amendment through Policy 209.02. [Policy 408.01](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/408-01.md) · [Policy 209.02](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/209-02.md)
 - **Open before rollout.** What protected time, coverage, and funds are available for each staff group? Which sessions fall within contract hours, and which trigger pay? Leave dates proposed until the required approvals and staffing are confirmed.
 
-**Proposed rollout estimate.** **9–15 staff hours** for the pilot.
-
-- **Teaching and Learning (3–5 hours).** Plan and coach preparation.
-- **Principal and school office (2–3 hours).** Schedule and coverage.
-- **Human Resources and Business Office (1–2 hours).** Pay and expense check.
-- **Teacher and coach (3–5 hours).** Session and follow-up combined.
-
-Allow 1–2 weeks to check the calendar and prepare a request, two weeks to submit the request on time, confirm advance approvals, and hold the session, and 1–2 weeks to follow up. Overall estimate **4–6 weeks** for one coaching or training request if staff time is available.
-
 **Fictional rehearsal.** A teacher requests an outside workshop during the school day. **Pass:** The employee and principal sign the professional-leave request and file it eight calendar days in advance, coverage is confirmed, and the applicable advance approvals are recorded. **Approval:** The superintendent or designee approves outside training and professional leave. The superintendent approves Board-paid leave expenses. **Block:** Leave the workshop date proposed when coverage, the timely request, approval, or required funding is missing.
 
 **Hours and cost to prove.** Estimate teacher and coach hours, prep time, and paid substitute hours separately. Add any fee or travel cost. Compare the proposed sessions with training they would replace and verify calendar time before assuming a schedule or a saving.
@@ -287,6 +264,15 @@ Allow 1–2 weeks to check the calendar and prepare a request, two weeks to subm
 <summary><h3 id="7-make-materials-and-tech-help-easier-to-get">7. Make materials and tech help easier to get</h3></summary>
 
 Ask school offices, Technology, and Teaching and Learning to check how teachers request missing materials, accessibility tools, or urgent classroom tech help. Give each request an owner and a way to check its progress. Faster help can prevent a lesson from being delayed or redesigned at the last minute.
+
+**Proposed rollout estimate.** **7–12 staff hours over 3–4 weeks**.
+
+- **Technology (3–5 hours).** Ticket routing and access check.
+- **Teaching and Learning (2–3 hours).** Materials route.
+- **School office (1–2 hours).** Request and handoff test.
+- **Business Office (1–2 hours).** Purchasing route check.
+
+Allow one week to map requests, 1–2 weeks to test routing, and one week to review repeat contacts. Overall estimate **3–4 weeks** for routing changes. Any new purchase or vendor review follows its own timetable.
 
 **Check the result.** Track time to resolve urgent requests and recurring problems by type. Review the applicable materials and technology rules before changing access or purchasing steps. [Instructional materials policy](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/605-01.md) · [Technology and instructional materials policy](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/605-04.md)
 
@@ -303,15 +289,6 @@ Ask school offices, Technology, and Teaching and Learning to check how teachers 
 - **Approval route.** The superintendent confirms who can approve changes to the help instructions. Policy 605.01 gives the Board materials approval authority and delegates selection of materials other than textbooks to certified staff. Policy 705.01 gives the superintendent purchase approval except where direct Board action applies. Verify the purchase and privacy route before buying or enabling a new tool. [Policy 605.01](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/605-01.md) · [Policy 705.01](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/705-01.md)
 - **Open before rollout.** Which approved Help Desk categories, escalation contacts, and accessible alternatives are available? Who can approve a new tool, license, or student-data use? Hold those requests for review and promptly route existing accommodations to the staff who can provide them.
 
-**Proposed rollout estimate.** **7–12 staff hours** for the pilot.
-
-- **Technology (3–5 hours).** Ticket routing and access check.
-- **Teaching and Learning (2–3 hours).** Materials route.
-- **School office (1–2 hours).** Request and handoff test.
-- **Business Office (1–2 hours).** Purchasing route check.
-
-Allow one week to map requests, 1–2 weeks to test routing, and one week to review repeat contacts. Overall estimate **3–4 weeks** for routing changes. Any new purchase or vendor review follows its own timetable.
-
 **Fictional rehearsal.** An accessible classroom tool stops working and a teacher proposes a new app. **Pass:** Technology routes the urgent ticket and Student Services helps maintain the existing accommodation through an approved route. Staff send the app request through materials, purchasing, and student-data review. **Approval:** The superintendent confirms the Help Desk instruction approver. The superintendent or Board handles the purchase as Policy 705.01 requires. **Block:** Hold app activation while student-data access, accessibility, or purchase approval is unresolved.
 
 **Hours and cost to prove.** Multiply recurring requests by teacher minutes spent on repeat contacts or lesson rework before and after. Count help desk time, setup, equipment, and licenses separately. Price new purchases only when there is a verified quote or rate.
@@ -322,6 +299,14 @@ Allow one week to map requests, 1–2 weeks to test routing, and one week to rev
 <summary><h3 id="8-set-a-follow-up-on-support-requests-raised-during-reviews">8. Set a follow-up on support requests raised during reviews</h3></summary>
 
 Ask principals and approved evaluators to agree with the teacher on one support request, who will follow up, and when. A clear follow-up can turn a growth discussion into help a teacher can use. Keep individual requests and evaluation records private.
+
+**Proposed rollout estimate.** **6–11 staff hours over 4–6 weeks**.
+
+- **Human Resources (2–4 hours).** Access and record rules.
+- **Principals and approved evaluators (3–5 hours).** Worksheet and briefing.
+- **Participating teachers (1–2 hours).** Feedback combined.
+
+Allow 1–2 weeks to confirm the form and record rules, one week to brief staff, and 2–3 weeks for a small set of follow-ups during an existing review cycle. Overall estimate **4–6 weeks** once meetings are scheduled.
 
 **Check the result.** Report the share of requests that received a response by the agreed date. Retain the required evaluation steps and Board-approved criteria. [Adopted Policy 405.08](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/405-08.md) · [Iowa Code §284.8](https://www.legis.iowa.gov/docs/code/2026/284.8.pdf)
 
@@ -337,14 +322,6 @@ Ask principals and approved evaluators to agree with the teacher on one support 
 - **Safeguard.** Human Resources and principals keep the support note private and separate from rating decisions. Preserve the required review steps, approved criteria, signatures, and personnel filing. Under Iowa Code §284.8, peer reviews are formative and have limits on use in employment decisions. Use aggregate results that protect staff identity. [Policy 405.08](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/405-08.md) · [Iowa Code §284.8](https://www.legis.iowa.gov/docs/code/2026/284.8.pdf)
 - **Approval route.** Principals supervise evaluation and approved evaluators conduct formal reviews. Confirm who can approve a support-only worksheet. The superintendent recommends any change to formal criteria to the Board. Ask district counsel to review any proposed change to formal evaluation procedures, including the bargaining limits in Iowa Code §20.9. [Policy 405.08](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/405-08.md) · [Iowa Code §20.9](https://www.legis.iowa.gov/docs/code/2026/20.9.pdf)
 - **Open before rollout.** Where is the support note stored, who can see it, and what retention and follow-up instructions apply? Pause the worksheet change if staff cannot keep the support note within approved access and record rules or if it could alter an evaluation decision.
-
-**Proposed rollout estimate.** **6–11 staff hours** for the pilot.
-
-- **Human Resources (2–4 hours).** Access and record rules.
-- **Principals and approved evaluators (3–5 hours).** Worksheet and briefing.
-- **Participating teachers (1–2 hours).** Feedback combined.
-
-Allow 1–2 weeks to confirm the form and record rules, one week to brief staff, and 2–3 weeks for a small set of follow-ups during an existing review cycle. Overall estimate **4–6 weeks** once meetings are scheduled.
 
 **Fictional rehearsal.** A teacher asks for coaching during a growth discussion. **Pass:** After local approval of the worksheet, the evaluator records the support owner and follow-up date in a private channel. The pilot leaves formal criteria, signatures, and filing in place. **Approval:** Human Resources and the principal confirm who approves the support-only worksheet. The superintendent brings any formal criteria revision to the Board. **Block:** Pause if access or retention is unresolved, or if support notes could alter ratings or turn formative peer feedback into an employment decision.
 
