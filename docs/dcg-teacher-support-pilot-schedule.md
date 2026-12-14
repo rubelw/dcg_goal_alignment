@@ -71,3 +71,11 @@ The upper estimates for pilots 1–8 are **18, 12, 12, 16, 14, 15, 12, and 11 st
 In the revised example, the principal and school-office group uses all **3 available hours** in every working week from January 19 through March 22, aside from spring break. Human Resources uses all **3 hours** in the first five working weeks and again April 5. Technology uses all **2.5 hours** in the weeks of January 25 and February 1. Teacher and coaching time reaches its **2-hour limit** in each week from April 5 through April 26. The week of April 12 also uses all **2.5 available building staff hours**.
 
 **April 30 still fits in the revised fictional schedule**, with the later reviews and split work shown above. The dates have little room for missed approvals, unavailable coverage, or work that takes longer. Grouped hours still need to be assigned to the specific people qualified to do the work. Actual DCG availability and savings remain unverified.
+
+## Weekly staffing worksheet rehearsal
+
+[Download the blank weekly staffing workbook](https://raw.githubusercontent.com/rubelw/dcg_goal_alignment/main/outputs/dcg-teacher-support/DCG-teacher-support-weekly-confirmation.xlsx)
+
+Both fictional worksheet copies supported the **April 30, 2027** first-review target after the schedule moves, with coverage and approvals entered for the eight pilots. At **62 staff hours**, 8 of 44 role-week entries reached their weekly limits. At **110 staff hours**, 32 of 56 reached their limits.
+
+The worksheet withheld the target result when a role went over its weekly hours, coverage was unconfirmed, an approval was dated after launch, or a first review moved past April 30. Actual staff availability remains unverified.
