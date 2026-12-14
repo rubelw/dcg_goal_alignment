@@ -14,7 +14,7 @@ permalink: /dcg-case-study/workflows/policy-impacts/
 
 [Browse rollout tasks by department]({{ '/dcg-case-study/workflows/policy-impacts/tasks/' | relative_url }})
 
-Training dates are candidates from the district calendar. Staff availability and professional development minutes remain unverified. [Calendar sources and feasibility check]({{ source_base }}dcg-current/2026-12-12-policy-rollout-calendar.md)
+Training dates are candidates from the district calendar. Early dismissal does not confirm staff availability. Confirm the roles, time needed, free minutes and coverage before scheduling. [Calendar sources and feasibility check]({{ source_base }}dcg-current/2026-12-12-policy-rollout-calendar.md)
 
 Staff hours count the time of everyone involved, including people who attend training. Labor examples show the value of that time. Added spending, such as paid coverage or a vendor bill, needs its own estimate. A new draft starts with cost review open. A changed draft or rollout plan puts the previous estimate back into review.
 
@@ -45,6 +45,9 @@ Staff hours count the time of everyone involved, including people who attend tra
     <dt>Training</dt><dd>{{ review.training | escape }}</dd>
     <dt>Candidate calendar window</dt><dd>{{ review.calendar_window | escape }}</dd>
     <dt>Feasibility</dt><dd>{{ review.calendar_feasibility | escape }}</dd>
+    {% if review.training_confirmation %}
+    <dt>Confirm before scheduling</dt><dd>{{ review.training_confirmation | escape }}</dd>
+    {% endif %}
     <dt>Implementation and first check</dt><dd>{{ review.implementation | escape }}</dd>
     <dt>Individual evaluations</dt><dd>{{ review.evaluation | escape }}</dd>
   </dl>
