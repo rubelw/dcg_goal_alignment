@@ -63,6 +63,7 @@ nav { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; }
 .guide-page h1 { font-size: clamp(2.2rem, 5vw, 3.3rem); }
 .guide-page h2 { margin-top: 2rem; }
 .guide-page li + li { margin-top: .5rem; }
+.guide-page pre { white-space: pre-wrap; overflow-wrap: anywhere; }
 .guide-page:has(.dcg-record-status) { padding-block-start: clamp(1.5rem, 4vw, 3rem); }
 .dcg-evidence-date { color: var(--muted); font-size: .925rem; margin-block-end: .75rem; }
 .dcg-record-status { margin: 0; border-block-start: 1px solid var(--line); }
@@ -444,4 +445,21 @@ nav { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; }
   position: absolute;
   height: 100%;
   border-inline-start: 2px solid #172438;
+}
+
+@media (max-width: 36rem) {
+  #map-roles > li,
+  #weekly-sample-roles > li,
+  #recurring-chart > li {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  #map-roles .dcg-load-chart { order: -1; }
+  #map-roles h3 { order: -2; }
+  #recurring-chart button { align-self: flex-start; }
+  .dcg-load-scale { margin-inline: .65rem; }
+  #weekly-sample-axis,
+  #recurring-axis { margin-inline-start: 0; }
 }

@@ -10,12 +10,21 @@ permalink: /dcg-case-study/workflows/workload-map/
 
 ## Teacher workload pilot
 
-| Work | What the saved records support |
-| --- | --- |
-| Scheduled teaching and regular work | The Board approved the negotiated master agreement on April 27. The saved agreement lists 193 contract days, including in-service days and holidays (PDF p. 11). It describes a workday of up to eight consecutive hours under Article 8, with at least 24 minutes of duty-free lunch, and planning during contract hours on regular days (PDF pp. 17–18). These figures leave annual classroom hours unverified. |
-| Duties within that time | Daily attendance, curriculum delivery, planning, assessment and student supports can take time already in the schedule. Use the actual school timetable to assign minutes once. The Teacher row lists all mapped entries and their starting timing categories. |
-| Extra or after-hours work | The agreement allows up to four required evening meetings of up to three hours each. That is a ceiling of 12 meeting hours before any early departures or schedule adjustments. The agreement also specifies pay for curriculum or staff development outside the regular contract. Actual hours need meeting records or additional assignments. |
-| Event-triggered and assignment-specific work | Threat reports, classroom removals, field trips, performances and similar duties depend on what happens and who is assigned. Annual counts, time per event and overlap with the scheduled day still need evidence. |
+### Scheduled teaching and regular work
+
+The Board approved the negotiated master agreement on April 27. The saved agreement lists 193 contract days, including in-service days and holidays (PDF p. 11). It describes a workday of up to eight consecutive hours under Article 8, with at least 24 minutes of duty-free lunch, and planning during contract hours on regular days (PDF pp. 17–18). These figures leave annual classroom hours unverified.
+
+### Duties within that time
+
+Daily attendance, curriculum delivery, planning, assessment and student supports can take time already in the schedule. Use the actual school timetable to assign minutes once. The Teacher row lists all mapped entries and their starting timing categories.
+
+### Extra or after-hours work
+
+The agreement allows up to four required evening meetings of up to three hours each. That is a ceiling of 12 meeting hours before any early departures or schedule adjustments. The agreement also specifies pay for curriculum or staff development outside the regular contract. Actual hours need meeting records or additional assignments.
+
+### Event-triggered and assignment-specific work
+
+Threat reports, classroom removals, field trips, performances and similar duties depend on what happens and who is assigned. Annual counts, time per event and overlap with the scheduled day still need evidence.
 
 The Board approved the 2026–27 district calendar in January. The December packet contains a proposed amendment. The saved employee handbook gives building attendance windows and refers conflicts to the applicable contract or policy. Its exact approved edition remains unresolved. Policy 601.02 describes the student day. A teacher’s classroom assignment still needs their building timetable and assignment. [April 27 agreement vote]({{ '/board-portal/2026-04-27.html' | relative_url }}) · [January 26 calendar vote]({{ '/board-portal/2026-01-26.html' | relative_url }}) · [December packet]({{ '/board-portal/2026-12-14.html' | relative_url }}) · [Saved handbook review](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/2026-12-12-handbook-workflow-review.md#employee) · [Policy 601.02](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/601-02.md).
 
