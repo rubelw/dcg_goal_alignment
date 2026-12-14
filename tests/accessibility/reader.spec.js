@@ -123,3 +123,45 @@ test('weekly planning examples stay opt-in for every role', async ({ page }) => 
   await expect(available).toHaveValue('0.25');
   await expect(scheduled).toHaveValue('0.25');
 });
+
+for (const width of [320, 390]) {
+  test(`phone layouts fit at ${width} px`, async ({ page }) => {
+    test.skip(!process.env.PLAYBOOK_SITE_DIR, 'Requires a rendered Pages build');
+    await page.setViewportSize({ width, height: 844 });
+    await page.route('/dcg_goal_alignment/**', route => {
+      const url = new URL(route.request().url());
+      url.pathname = url.pathname.replace(/^\/dcg_goal_alignment/, '');
+      return route.continue({ url: url.href });
+    });
+
+    for (const path of ['/dcg-case-study/workflows/workload-map/', '/forms/', '/codex-goal-helper/']) {
+      await test.step(path, async () => {
+        const response = await page.goto(path);
+        expect(response?.ok()).toBe(true);
+        if (path.includes('workload-map')) {
+          for (const chart of ['#map-roles', '#weekly-sample-roles', '#recurring-chart']) {
+            const rows = page.locator(`${chart} > li`);
+            await expect(rows).toHaveCount(75);
+            await expect(rows.first()).toBeVisible();
+          }
+        } else {
+          await expect(page.locator('main pre').first()).toBeVisible();
+        }
+
+        const layout = await page.evaluate(async () => {
+          await document.fonts.ready;
+          return {
+            width: window.innerWidth,
+            pageOverflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
+            overflowingExamples: [...document.querySelectorAll('main pre')]
+              .filter(example => example.scrollWidth > example.clientWidth + 1)
+              .map(example => example.textContent.trim().split('\n')[0]),
+          };
+        });
+        expect(layout.width).toBe(width);
+        expect(layout.pageOverflow, 'Page must fit the viewport').toBeLessThanOrEqual(1);
+        expect(layout.overflowingExamples, 'Examples must fit without sideways scrolling').toEqual([]);
+      });
+    }
+  });
+}
