@@ -448,6 +448,21 @@ nav { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; }
 }
 
 @media (max-width: 36rem) {
+  #dcg-workload-map fieldset,
+  #weekly-workload .dcg-load-inputs > label,
+  #recurring-workload .dcg-load-inputs > label {
+    min-inline-size: 0;
+    max-inline-size: 100%;
+  }
+
+  #weekly-workload select,
+  #recurring-workload select {
+    display: block;
+    max-inline-size: 100%;
+  }
+
+  #weekly-sample-weeks { inline-size: 5ch; }
+
   #map-roles > li,
   #weekly-sample-roles > li,
   #recurring-chart > li {
