@@ -27,6 +27,14 @@ Save policy drafts in the meeting's `Simbli-MID-attachment-index.md` using the P
 
 For each new or revised packet, inventory the saved meeting folder and matching local archive for enrollment and open-enrollment reports, budget comparisons and financial statements, and school plans and progress reports. Include minutes when they arrive. Give the analysis skill the meeting ID, agenda item, report date and period, attachment ID or fingerprint, source link, saved path and page, and any missing, blocked or conflicting record. Reuse earlier sources and carry forward unresolved gaps. After saving the packet, run the [monthly table refresh](../dcg-analyze/SKILL.md#refresh-enrollment-budget-and-school-plan-tables) as part of the full sync workflow. A saved-only or review-only run reports the proposed updates within that scope. A packet without minutes supplies staff evidence while votes stay pending.
 
+## Hand off drafts for outside guidance comparison
+
+When an agenda, packet, replacement attachment, or minutes introduce a new draft or version, record the meeting and item, document type, attachment ID, saved path, edition, and evidence of reading or approval. Include related procedures and forms that a draft changes.
+
+- For handbooks and administrative procedures, look for applicable public [School Administrators of Iowa (SAI) guidance](https://www.sai-iowa.org/resources).
+- For Board policy drafts and their policy-series regulations and exhibits, look for the matching [Iowa Association of School Boards (IASB) model or Policy Primer](https://www.ia-sb.org/toolbox/policy-legal-corner). A packet with both document types needs both comparisons.
+- Start with saved references. Record the official URL, edition or date, relevant section, and availability. Flag an unavailable exact model or guidance and keep restricted copies out of shared files. Hand off the draft, current DCG text, and references to [DCG analysis](../dcg-analyze/SKILL.md#compare-drafts-with-sai-guidance-and-iasb-models).
+
 ## Find public personnel actions
 
 Check the agenda, consent items, public personnel summary and other attachments, and minutes for hires, departures, and contract changes. Check individual public motions outside consent too. Record meeting ID, item, source version, page and link in the same dated review. Flag missing lists and keep public proposals pending until the minutes arrive. Match later minutes and revised lists to the same item and action, and preserve older versions as evidence. Keep confidential personnel details out of shared records. Send the matched records to the [workforce review](../../../dcg-current/monthly-record-review.md#check-public-personnel-actions) for aggregate counts.
