@@ -79,3 +79,54 @@ In the revised example, the principal and school-office group uses all **3 avail
 Both fictional worksheet copies supported the **April 30, 2027** first-review target after the schedule moves, with coverage and approvals entered for the eight pilots. At **62 staff hours**, 8 of 44 role-week entries reached their weekly limits. At **110 staff hours**, 32 of 56 reached their limits.
 
 The worksheet withheld the target result when a role went over its weekly hours, coverage was unconfirmed, an approval was dated after launch, or a first review moved past April 30. Actual staff availability remains unverified.
+
+## What each role must confirm before April 30
+
+In **Weekly staffing**, use one row per role or team, school or team scope, and Monday. Enter hours left after regular work and leave. Add that week's hours for all eight pilots in the same row so shared staff time counts once. Enter the last day of pilot work that week. Name the backup role or record why no backup is needed. Note who confirmed the hours and coverage and where to find that record. Leave unknown hours blank. Enter zero only when confirmed.
+
+### Superintendent’s office
+
+- **Hours and backup.** Set aside time for decisions before each launch. Confirm who can act if the superintendent is away and what that person can approve.
+- **Approval evidence.** Record the dated decision on the pilot scope, any delegation, and who may approve changes to building instructions, forms, or exhibits. Record advance training or leave approvals where required. Cite the Board action when a change requires it.
+
+### Building principals and school offices
+
+- **Hours and backup.** Confirm time for coverage checks, planning logs, referral handoffs, and pilot reviews. Name who will cover classrooms, the office, student supervision, and urgent building duties during each release or substitute assignment. Check regular school days and conference conflicts.
+- **Approval evidence.** Save the approved coverage schedule or assignment record. For administrator coverage, confirm backup for the administrator’s building duties. For coaching, confirm student coverage and release time before booking.
+
+### Human Resources and substitute coordination
+
+- **Hours and backup.** Confirm time for license, eligibility, contract, cancellation, and leave checks. Identify who handles urgent cancellations or time-sensitive injury and leave reports if the usual contact is away.
+- **Approval evidence.** Record the dated checks for assignment eligibility, agreement terms, and issued cancellation steps. For injury and leave work, confirm the approved forms, access, and reporting route. For review follow-up, confirm the worksheet approver, access, and retention with the principal.
+
+### Business Office
+
+- **Hours and backup.** Confirm time to check rates, payroll, coverage costs, funds, and purchases. Identify who can handle each review if the usual staff member is unavailable before launch or payroll close.
+- **Approval evidence.** Record the applicable rate, pay decision, and funding or purchase approval. Include superintendent approval for Board-paid professional leave expenses when required.
+
+### Student Services
+
+- **Hours and backup.** Confirm time to check and test student referrals. Name the backup for routine intake and the contact for urgent cases. Verify that each can receive the information securely.
+- **Approval evidence.** Record the dated check with the principal for intake, formal referrals, emergencies, and backup routing. Link the approved instructions or exhibit when applicable.
+
+### Technology and records staff
+
+- **Hours and backup.** Reserve time for Help Desk routing, access checks, and records handling. Identify who can cover urgent tickets or secure access changes while the pilot work is underway.
+- **Approval evidence.** Record who checked access and privacy and when. Confirm approved access and retention with the responsible office before using live student or personnel records.
+
+### Teaching and Learning
+
+- **Hours and backup.** Confirm time for planning coaching, checking materials and accommodations, and reviewing results. Identify who can take over a briefing or materials review if schedules change.
+- **Approval evidence.** Record the dated check for materials selection and accommodations. Confirm any outside training or leave approval with the superintendent or designee where required.
+
+### Participating teachers and coaches
+
+- **Hours and backup.** Confirm time for briefings, coaching, and first reviews against teaching, preparation, and conference schedules. Check who will cover students or other assigned duties during release time.
+- **Approval evidence.** Record the principal’s coverage or release confirmation. For professional leave, verify timely filing and the required advance approval.
+
+### Approved evaluators
+
+- **Hours and backup.** Confirm that eligible reviewers and existing meetings have room for the briefing and follow-up by April 30. Identify another approved evaluator or move the work if there is no eligible backup.
+- **Approval evidence.** Record who confirmed the evaluator assignment and that formal evaluation steps stay in place. Confirm the approval route for any change to formal criteria with the superintendent’s office.
+
+In **Approvals**, record the decision, date, and evidence for each applicable row. Use **Not applicable** only with a reason from the responsible role. In **April 30 review**, confirm each pilot’s scope and record its launch and first-review dates. Check that every planned role-week appears in the worksheet. The workbook checks the rows entered, so an omitted assignment can escape the hours and coverage checks. Resolve any weekly shortfall or coverage gap. Record approvals by launch and finish the listed pilot work by its first review. Each first review must fall on or before April 30, 2027. Move the affected work and check the target again if any of those checks stays open. Staff availability remains unverified.
