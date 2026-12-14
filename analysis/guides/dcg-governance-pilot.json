@@ -1,0 +1,292 @@
+{
+  "review_date": "2026-12-13",
+  "checks": [
+    {
+      "id": "GOV-103-001",
+      "title": "Needs assessment and community input",
+      "type": "requirement",
+      "authority": [
+        "policies/verified/policy-103-long-range-needs-assessment.md"
+      ],
+      "owner": "Board and administration",
+      "period": "2026–27 record review",
+      "cadence": "Ongoing",
+      "criteria": [
+        {
+          "expected": "A dated assessment records the evidence and input from the groups listed in Policy 103.",
+          "evidence_state": "missing",
+          "citations": []
+        },
+        {
+          "expected": "Board records show committee authorization and the committee’s recommendations.",
+          "evidence_state": "missing",
+          "citations": []
+        }
+      ],
+      "follow_up": "Identify the dated assessment, committee record, and input summary tied to district priorities."
+    },
+    {
+      "id": "GOV-103-002",
+      "title": "Board ranks the district’s educational needs",
+      "type": "requirement",
+      "authority": [
+        "policies/verified/policy-103-long-range-needs-assessment.md"
+      ],
+      "owner": "Board",
+      "period": "2026–27 record review",
+      "cadence": "After needs assessment",
+      "criteria": [
+        {
+          "expected": "A dated Board record identifies and ranks major educational needs.",
+          "evidence_state": "missing",
+          "citations": []
+        }
+      ],
+      "follow_up": "Locate the ordered needs and the Board record connecting them to the assessment."
+    },
+    {
+      "id": "GOV-103-003",
+      "title": "Long-range district goals and plans",
+      "type": "requirement",
+      "authority": [
+        "policies/verified/policy-103-long-range-needs-assessment.md"
+      ],
+      "owner": "Board",
+      "period": "2026–27 record review",
+      "cadence": "After needs are ranked",
+      "criteria": [
+        {
+          "expected": "Board records document long-term improvement targets.",
+          "evidence_state": "met",
+          "citations": [
+            "dcg-current/district-goals.md#four-may-2029-targets"
+          ]
+        },
+        {
+          "expected": "A long-range plan links those goals to the Board’s ranked needs.",
+          "evidence_state": "missing",
+          "citations": []
+        }
+      ],
+      "follow_up": "Trace the approved targets to ranked needs and the long-range implementation plan."
+    },
+    {
+      "id": "GOV-103-004",
+      "title": "Short- and intermediate-range plans",
+      "type": "requirement",
+      "authority": [
+        "policies/verified/policy-103-long-range-needs-assessment.md"
+      ],
+      "owner": "Board and administration",
+      "period": "2026–27 record review",
+      "cadence": "During the applicable plan periods",
+      "criteria": [
+        {
+          "expected": "Approved or otherwise authorized plans identify short- and intermediate-range steps and periods.",
+          "evidence_state": "missing",
+          "citations": []
+        },
+        {
+          "expected": "Dated implementation evidence shows those steps were carried out.",
+          "evidence_state": "missing",
+          "citations": []
+        }
+      ],
+      "follow_up": "Identify the current plans and dated records showing steps in use."
+    },
+    {
+      "id": "GOV-103-005",
+      "title": "Progress records under the plan",
+      "type": "requirement",
+      "authority": [
+        "policies/verified/policy-103-long-range-needs-assessment.md"
+      ],
+      "owner": "Board and administration",
+      "period": "2026–27 record review",
+      "cadence": "During plan review",
+      "criteria": [
+        {
+          "expected": "A saved progress record contains student performance and school improvement project results for the applicable plan.",
+          "evidence_state": "missing",
+          "citations": []
+        },
+        {
+          "expected": "Available results can be compared to the starting numbers using the same definition.",
+          "evidence_state": "missing",
+          "citations": []
+        }
+      ],
+      "follow_up": "Match each result to the goal period, measure, group counted and starting number."
+    },
+    {
+      "id": "GOV-103-006",
+      "title": "Annual progress report and recipients",
+      "type": "requirement",
+      "authority": [
+        "policies/verified/policy-103-long-range-needs-assessment.md"
+      ],
+      "owner": "Board and superintendent",
+      "period": "2026–27 record review",
+      "cadence": "Annual",
+      "criteria": [
+        {
+          "expected": "A dated annual report covers progress under the plan.",
+          "evidence_state": "missing",
+          "citations": []
+        },
+        {
+          "expected": "Distribution reaches the committee, community and Iowa Department of Education.",
+          "evidence_state": "missing",
+          "citations": []
+        },
+        {
+          "expected": "Superintendent reports annually to the Board on how the community is informed.",
+          "evidence_state": "missing",
+          "citations": []
+        }
+      ],
+      "follow_up": "Locate the annual report and evidence it reached the committee, community and Iowa Department of Education. Locate the superintendent’s annual account of how the community was informed."
+    },
+    {
+      "id": "GOV-INT-001",
+      "title": "Roadmap to superintendent goals and written evaluation criteria",
+      "type": "integration",
+      "authority": [
+        "policies/verified/policy-103-long-range-needs-assessment.md",
+        "policies/verified/policy-302-05-superintendent-evaluation.md"
+      ],
+      "owner": "Board and superintendent",
+      "period": "2026–27 record review",
+      "cadence": "When goals or criteria change",
+      "criteria": [
+        {
+          "expected": "The Board-approved Roadmap and three superintendent goals are identifiable.",
+          "evidence_state": "met",
+          "citations": [
+            "dcg-current/district-goals.md"
+          ]
+        },
+        {
+          "expected": "The case-study crosswalk identifies possible links from district direction to the three goals.",
+          "evidence_state": "met",
+          "citations": [
+            "dcg-current/district-goals.md#five-roadmap-directions"
+          ]
+        },
+        {
+          "expected": "Written criteria for the applicable evaluation cycle show the district goals and are mutually agreed.",
+          "evidence_state": "missing",
+          "citations": []
+        }
+      ],
+      "follow_up": "Bring the mutually agreed written criteria and show the links from district goals to those criteria."
+    },
+    {
+      "id": "GOV-INT-002",
+      "title": "Goals and criteria in time for the evaluation period",
+      "type": "integration",
+      "authority": [
+        "policies/verified/policy-302-05-superintendent-evaluation.md"
+      ],
+      "owner": "Board and superintendent",
+      "period": "2026–27 record review",
+      "cadence": "At the beginning and end of the cycle",
+      "criteria": [
+        {
+          "expected": "The November 23 approval date of the three goals is recorded.",
+          "evidence_state": "met",
+          "citations": [
+            "dcg-current/district-goals.md"
+          ]
+        },
+        {
+          "expected": "The review period and dated agreement on criteria establish whether expectations preceded the period.",
+          "evidence_state": "missing",
+          "citations": []
+        }
+      ],
+      "follow_up": "Compare the verified start of the cycle, goal approval date, and date of agreement on written criteria."
+    },
+    {
+      "id": "GOV-INT-003",
+      "title": "Portrait of a Graduate, Policy 600 and reporting",
+      "type": "integration",
+      "authority": [
+        "policies/verified/policy-103-long-range-needs-assessment.md"
+      ],
+      "owner": "Teaching and Learning and Board",
+      "period": "2026–27 record review",
+      "cadence": "Upon adoption and annual reporting",
+      "criteria": [
+        {
+          "expected": "Final adopted educational objectives and graduate competencies can be identified.",
+          "evidence_state": "missing",
+          "citations": []
+        },
+        {
+          "expected": "A dated progress report applies the same adopted measures and reporting period.",
+          "evidence_state": "missing",
+          "citations": []
+        }
+      ],
+      "follow_up": "Verify the final adopted records, then connect the competencies to measures and reports."
+    },
+    {
+      "id": "GOV-INT-004",
+      "title": "District priorities and resources",
+      "type": "integration",
+      "authority": [
+        "policies/verified/policy-103-long-range-needs-assessment.md"
+      ],
+      "owner": "Superintendent and Business Office",
+      "period": "2026–27 record review",
+      "cadence": "Budget and progress review",
+      "criteria": [
+        {
+          "expected": "An approved resource allocation names the priority or the initiative it supports.",
+          "evidence_state": "missing",
+          "citations": []
+        },
+        {
+          "expected": "A progress report ties spending or staffing to the same initiative and period.",
+          "evidence_state": "missing",
+          "citations": []
+        }
+      ],
+      "follow_up": "Cross-reference approved budget allocations, district priorities, and delivery evidence."
+    },
+    {
+      "id": "GOV-REG-40901",
+      "title": "Vacation proposal replaces existing instructions without a gap",
+      "type": "regression",
+      "authority": [
+        "policies/verified/manual-2026-12-04/409-01.md"
+      ],
+      "owner": "Human Resources and Payroll",
+      "period": "December 14 proposal review",
+      "cadence": "Before implementation and after any revision",
+      "criteria": [
+        {
+          "expected": "Proposed shift to an annual Board decision is documented in the draft review.",
+          "evidence_state": "met",
+          "citations": [
+            "dcg-current/agenda-history/2026-december/2026-12-14-policy-draft-tests.md"
+          ]
+        },
+        {
+          "expected": "Replacement provisions cover affected staff groups, contracts, balances and dates.",
+          "evidence_state": "missing",
+          "citations": []
+        },
+        {
+          "expected": "A verified decision and updated staff instructions identify when to switch.",
+          "evidence_state": "missing",
+          "citations": [
+            "dcg-current/2026-12-12-handbook-workflow-review.md#employee"
+          ]
+        }
+      ],
+      "follow_up": "Match the Board determination, employee groups, agreements, forms and dates. Obtain qualified review for questions of authority or interpretation."
+    }
+  ]
+}
