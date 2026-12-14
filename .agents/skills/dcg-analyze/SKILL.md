@@ -19,6 +19,15 @@ Use the [monthly record review guide](../../../dcg-current/monthly-record-review
 3. Compare like measures and periods. Record the starting number, definition, who counted, latest result, and next check if supported. When tests, measures, or versions changed, show the difference and leave unsupported comparisons open. Separate a policy requirement, a practice suggestion, and evidence missing from the records reviewed.
 4. Match each finding to an approved goal or existing follow-up when applicable. Record what changed or stayed open, what evidence would settle it, who brings it, and the next proposed or confirmed date. Cite later evidence that shows what the district did, even when it took a different approach that serves the same purpose. Credit approval, implementation, and results at the level the record supports.
 
+## Compare drafts with SAI guidance and IASB models
+
+Review new or revised handbooks and administrative procedures against applicable public [School Administrators of Iowa (SAI) guidance](https://www.sai-iowa.org/resources). Review Board policy drafts and their policy-series regulations and exhibits against the matching [Iowa Association of School Boards (IASB) model or Policy Primer](https://www.ia-sb.org/toolbox/policy-legal-corner). Check both document types when a proposal spans them. Recheck changed attachments and later minutes at any reading stage.
+
+1. Identify the draft, agenda item, edition and last verified DCG rule or distributed handbook. Check applicable Iowa requirements separately. Inspect rendered redlines where text extraction loses marked deletions or additions.
+2. Cite the outside source by title, publisher, edition or date, URL, and section. Flag guidance that is too broad or a model that is unavailable publicly. Label another district's adaptation as a peer example.
+3. Compare specific steps, owners, deadlines, handoffs, exceptions, and records. Mark matches, differences, and unverified items, with the evidence needed to resolve gaps. Keep model guidance, binding requirements, adopted DCG text, and verified practice distinct.
+4. Record findings in the dated review. Keep verified Board actions visible while edition, distribution, and rollout questions remain open. Add scenarios only for verified steps. Use the [SAI handbook pilot](../../../analysis/research/dcg-sai-handbook-guidance-pilot.md#july-16-packet-replay) as the replay example.
+
 ## Review first-reading policy changes
 
 For each rollout, maintain tasks in the impact review data with a stable ID, department, proposed owner role, action, timing, and evidence needed to close. Keep proposed roles visible after adoption unless the public record confirms a district assignment. Rebuild the task register when minutes change the outcome or effective date. A first reading keeps tasks proposed. Verified adoption activates follow-up in the case study, while a changed draft needs recheck. A deferral puts tasks on hold, and a decision declining adoption closes the proposed rollout. Cite public completion evidence before closing an active task. Keep this register separate from the live follow-up tracker.
