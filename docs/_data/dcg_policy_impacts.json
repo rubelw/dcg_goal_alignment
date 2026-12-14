@@ -71,6 +71,7 @@
           "evidence": "De-identified test result showing the route and any correction."
         }
       ],
+      "training_confirmation": "Confirm required and available minutes for school offices, Human Resources and Section 504 staff. Verify front-office and student-service coverage while staff attend.",
       "stale": false,
       "cost": {
         "status": "Illustrative planning estimate",
@@ -168,6 +169,7 @@
           "evidence": "Aggregate check with any guidance corrections."
         }
       ],
+      "training_confirmation": "Confirm required and available minutes for the activities office, coaches and school offices. Check practice, event and front-office coverage.",
       "stale": false,
       "cost": {
         "status": "Illustrative planning estimate",
@@ -266,6 +268,7 @@
           "evidence": "De-identified or aggregate review results."
         }
       ],
+      "training_confirmation": "Confirm required and available minutes for teachers, building principals and special education staff. Verify classroom, student-support and building coverage during the briefing.",
       "stale": false,
       "cost": {
         "status": "Illustrative planning estimate",
@@ -363,6 +366,7 @@
           "evidence": "De-identified sample or aggregate review."
         }
       ],
+      "training_confirmation": "Confirm required and available minutes for Business Office staff and purchasing requesters and approvers. Verify purchasing and payment coverage and check for competing deadlines.",
       "stale": false,
       "cost": {
         "status": "Illustrative planning estimate",
@@ -453,6 +457,7 @@
           "evidence": "Aggregate or de-identified payroll check."
         }
       ],
+      "training_confirmation": "Confirm required and available minutes for school offices, the substitute coordinator, payroll and any substitutes who need a briefing. Verify office and payroll coverage and paid or scheduled time for substitutes.",
       "stale": false,
       "cost": {
         "status": "Illustrative planning estimate",
@@ -543,6 +548,7 @@
           "evidence": "Aggregate check and any documented corrections."
         }
       ],
+      "training_confirmation": "Confirm required and available minutes for supervisors, Human Resources and payroll. Verify who covers leave intake and payroll deadlines while they attend.",
       "stale": false,
       "cost": {
         "status": "Illustrative planning estimate",
@@ -627,6 +633,7 @@
           "evidence": "Dated briefing and link to the public record of the required steps."
         }
       ],
+      "training_confirmation": "Confirm required and available briefing minutes for the Board president and secretary before agenda posting. Confirm who covers agenda preparation and meeting-record duties if their schedules conflict.",
       "stale": false,
       "cost": {
         "status": "Illustrative planning estimate",
@@ -658,6 +665,124 @@
         "direct": "Ask whether template review needs outside legal support or changes to recording or storage.",
         "recurring": "Ask whether future meetings will require extra staff time, training, or storage.",
         "amounts": {}
+      },
+      "outcome_label": "Board action unverified.",
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "religion-instruction",
+      "title": "Teaching about religion",
+      "drafts": [
+        "34087:10a:Policy 603.08"
+      ],
+      "change": "The draft retains academic study of religion, bars use of district authority to advance or impose belief, and removes three prior activity guidelines.",
+      "affected": [
+        "Instructional guidance",
+        "Lesson review examples"
+      ],
+      "before_use": "Verify the Board decision, final text and effective date before changing staff instructions.",
+      "source": "dcg-current/agenda-history/2026-december/2026-12-14-sai-iasb-draft-check.md",
+      "reviewed_drafts": {
+        "34087:10a:Policy 603.08": "a07f808f4f1b80129144c8028c8afb0058bde5389636813b91c27215cdfacad0"
+      },
+      "training": "If adopted, brief staff who carry out the affected steps before the first use.",
+      "implementation": "Review instructional guidance and prepare examples of academic study that follow the final wording. Test the steps with a sample case before first use.",
+      "evaluation": "Review the affected procedure. The redline identifies no required change to individual evaluation criteria.",
+      "calendar_window": "Confirm a staff briefing window after the decision and before the first affected use.",
+      "calendar_feasibility": "Pending confirmation of staff time and the effective date.",
+      "tasks": [
+        {
+          "id": "check-rollout",
+          "department": "Teaching and Learning",
+          "owner": "Director of Teaching and Learning",
+          "task": "Review instructional guidance and prepare examples of academic study that follow the final wording.",
+          "when": "Prepare for review. Use only after adoption and the effective date are verified.",
+          "evidence": "Dated guidance and a reviewed lesson example."
+        }
+      ],
+      "training_confirmation": "Confirm required and available minutes for Teaching and Learning, building principals and affected teachers. Verify classroom and building coverage if the session overlaps assigned work.",
+      "stale": false,
+      "cost": {
+        "status": "Cost review open"
+      },
+      "outcome_label": "Board action unverified.",
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "licensed-probation",
+      "title": "Licensed employee probation",
+      "drafts": [
+        "34087:11f:Policy 405.09"
+      ],
+      "change": "The draft replaces one year with two years for staff who successfully completed probation in another Iowa district. Article 1, section 1(d) of the saved 2026–28 teacher agreement limits probation to one year for a covered teacher in that situation.",
+      "affected": [
+        "New-hire instructions",
+        "Probation and evaluation schedules",
+        "Applicable teacher agreement and any amendment"
+      ],
+      "before_use": "Verify the Board decision, final policy and effective date. Confirm which agreement covers the hire and verify any amendment that resolves the one-year limit before changing hiring or evaluation schedules.",
+      "source": "dcg-current/agenda-history/2026-december/2026-12-14-proposed-rollout-rehearsal.md",
+      "reviewed_drafts": {
+        "34087:11f:Policy 405.09": "3e73626c7bb23e9fe416752a4c8250619a3ad1bcbda9333340533ca24c9194db"
+      },
+      "training": "If adopted, brief staff who carry out the affected steps before the first use.",
+      "implementation": "Resolve the conflict between the proposed two-year period and the saved agreement’s one-year limit for covered hires. Once the applicable terms are verified, test the hiring checklist and evaluation schedule with a fictional hire before first use.",
+      "evaluation": "Review the affected procedure. The redline identifies no required change to individual evaluation criteria.",
+      "calendar_window": "Confirm a staff briefing window after the decision and before the first affected use.",
+      "calendar_feasibility": "Pending confirmation of staff time, the effective date and the applicable agreement terms.",
+      "tasks": [
+        {
+          "id": "check-rollout",
+          "department": "Human Resources",
+          "owner": "Director of Human Resources",
+          "task": "Verify the applicable teacher agreement and any amendment that resolves the one-year limit before changing hiring or evaluation schedules for affected hires.",
+          "when": "Prepare for review. Change schedules only after adoption, the effective date and applicable agreement terms are verified.",
+          "evidence": "Board decision and final policy, applicable agreement and any amendment, plus a dated checklist and fictional hire example showing the verified period and review dates."
+        }
+      ],
+      "training_confirmation": "Confirm required and available minutes for Human Resources, affected building principals and approved evaluators. Verify coverage for hiring, school supervision and scheduled evaluations.",
+      "stale": false,
+      "cost": {
+        "status": "Cost review open"
+      },
+      "outcome_label": "Board action unverified.",
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "classified-reduction",
+      "title": "Classified staff reduction in force",
+      "drafts": [
+        "34087:11f:Policy 413.05"
+      ],
+      "change": "The draft removes the preference for normal attrition, retains two weeks’ notice for termination in a reduction, and adds due process and a superintendent recommendation based on qualifications, skills, ability and evaluated performance.",
+      "affected": [
+        "Reduction-in-force workflow",
+        "Recommendation and notice templates"
+      ],
+      "before_use": "Verify the Board decision, final text and effective date before changing staff instructions.",
+      "source": "dcg-current/agenda-history/2026-december/2026-12-14-sai-iasb-draft-check.md",
+      "reviewed_drafts": {
+        "34087:11f:Policy 413.05": "25e1daba82be3a45b8defc04031e36f201b42c11e4a115ea01c260d827041f8e"
+      },
+      "training": "If adopted, brief staff who carry out the affected steps before the first use.",
+      "implementation": "Check the applicable agreement and prepare a reduction checklist covering the superintendent recommendation, Board decision, notice and due process. Test the steps with a sample case before first use.",
+      "evaluation": "Review the affected procedure. The redline identifies no required change to individual evaluation criteria.",
+      "calendar_window": "Confirm a staff briefing window after the decision and before the first affected use.",
+      "calendar_feasibility": "Pending confirmation of staff time and the effective date.",
+      "tasks": [
+        {
+          "id": "check-rollout",
+          "department": "Human Resources",
+          "owner": "Director of Human Resources",
+          "task": "Check the applicable agreement and prepare a reduction checklist covering the superintendent recommendation, Board decision, notice and due process.",
+          "when": "Prepare for review. Use only after adoption and the effective date are verified.",
+          "evidence": "Dated checklist and a fictional reduction example showing how each step is documented."
+        }
+      ],
+      "training_confirmation": "Confirm required and available minutes for Human Resources and the superintendent’s office. Verify coverage for employee intake and regular duties, and confirm Board scheduling separately.",
+      "stale": false,
+      "cost": {
+        "status": "Cost review open"
       },
       "outcome_label": "Board action unverified.",
       "effective_date_label": "Effective date unverified"
@@ -900,7 +1025,9 @@
       "stage": "Second reading",
       "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
       "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 603.08 Teaching About Religion.pdf",
-      "sha256": "a07f808f4f1b80129144c8028c8afb0058bde5389636813b91c27215cdfacad0"
+      "sha256": "a07f808f4f1b80129144c8028c8afb0058bde5389636813b91c27215cdfacad0",
+      "review": "religion-instruction",
+      "review_stale": false
     },
     {
       "meeting": "34087",
@@ -1148,7 +1275,9 @@
       "stage": "First reading",
       "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
       "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Policy 405.09 Certified Employee Probationary Status.pdf",
-      "sha256": "3e73626c7bb23e9fe416752a4c8250619a3ad1bcbda9333340533ca24c9194db"
+      "sha256": "3e73626c7bb23e9fe416752a4c8250619a3ad1bcbda9333340533ca24c9194db",
+      "review": "licensed-probation",
+      "review_stale": false
     },
     {
       "meeting": "34087",
@@ -1302,7 +1431,9 @@
       "stage": "First reading",
       "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
       "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Policy 413.05 Reduction in Force of Classified Staff.pdf",
-      "sha256": "25e1daba82be3a45b8defc04031e36f201b42c11e4a115ea01c260d827041f8e"
+      "sha256": "25e1daba82be3a45b8defc04031e36f201b42c11e4a115ea01c260d827041f8e",
+      "review": "classified-reduction",
+      "review_stale": false
     },
     {
       "meeting": "34087",
@@ -1818,6 +1949,57 @@
         ],
         "assumption": "Allow 1–2 hours to prepare and review a record plus two to four participants for 30 minutes each."
       },
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "religion-instruction-check-rollout",
+      "department": "Teaching and Learning",
+      "owner": "Director of Teaching and Learning",
+      "task": "Review instructional guidance and prepare examples of academic study that follow the final wording.",
+      "when": "Prepare for review. Use only after adoption and the effective date are verified.",
+      "evidence": "Dated guidance and a reviewed lesson example.",
+      "review": "religion-instruction",
+      "policy": "Teaching about religion",
+      "roles": [
+        "Director of Teaching and Learning"
+      ],
+      "cost": null,
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "licensed-probation-check-rollout",
+      "department": "Human Resources",
+      "owner": "Director of Human Resources",
+      "task": "Verify the applicable teacher agreement and any amendment that resolves the one-year limit before changing hiring or evaluation schedules for affected hires.",
+      "when": "Prepare for review. Change schedules only after adoption, the effective date and applicable agreement terms are verified.",
+      "evidence": "Board decision and final policy, applicable agreement and any amendment, plus a dated checklist and fictional hire example showing the verified period and review dates.",
+      "review": "licensed-probation",
+      "policy": "Licensed employee probation",
+      "roles": [
+        "Director of Human Resources"
+      ],
+      "cost": null,
+      "status": "Proposed · adoption unverified",
+      "decision": null,
+      "effective_date_label": "Effective date unverified"
+    },
+    {
+      "id": "classified-reduction-check-rollout",
+      "department": "Human Resources",
+      "owner": "Director of Human Resources",
+      "task": "Check the applicable agreement and prepare a reduction checklist covering the superintendent recommendation, Board decision, notice and due process.",
+      "when": "Prepare for review. Use only after adoption and the effective date are verified.",
+      "evidence": "Dated checklist and a fictional reduction example showing how each step is documented.",
+      "review": "classified-reduction",
+      "policy": "Classified staff reduction in force",
+      "roles": [
+        "Director of Human Resources"
+      ],
+      "cost": null,
       "status": "Proposed · adoption unverified",
       "decision": null,
       "effective_date_label": "Effective date unverified"
@@ -8313,19 +8495,6 @@
       "meeting": "34087",
       "date": "2026-12-14",
       "item": "10a",
-      "title": "Policy 603.08: Teaching About Religion",
-      "stage": "Second reading",
-      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
-      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/10a - Policy 603.08 Teaching About Religion.pdf",
-      "sha256": "a07f808f4f1b80129144c8028c8afb0058bde5389636813b91c27215cdfacad0",
-      "roles": [
-        "Case-study maintainer"
-      ]
-    },
-    {
-      "meeting": "34087",
-      "date": "2026-12-14",
-      "item": "10a",
       "title": "Policy 605.04: Technology and Instructional Materials",
       "stage": "Second reading",
       "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
@@ -8495,19 +8664,6 @@
       "meeting": "34087",
       "date": "2026-12-14",
       "item": "11f",
-      "title": "Policy 405.09: Certified Employee Probationary Status",
-      "stage": "First reading",
-      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
-      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Policy 405.09 Certified Employee Probationary Status.pdf",
-      "sha256": "3e73626c7bb23e9fe416752a4c8250619a3ad1bcbda9333340533ca24c9194db",
-      "roles": [
-        "Case-study maintainer"
-      ]
-    },
-    {
-      "meeting": "34087",
-      "date": "2026-12-14",
-      "item": "11f",
       "title": "Policy 406.04: Certified Employee Compensation for Extra Duty",
       "stage": "First reading",
       "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
@@ -8656,19 +8812,6 @@
       "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
       "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Policy 413.01 Resignation of Classified Personnel.pdf",
       "sha256": "9f9e60761898e2095b5fa5a89136547843a42b0ba9549c8ad82b41efee10be7d",
-      "roles": [
-        "Case-study maintainer"
-      ]
-    },
-    {
-      "meeting": "34087",
-      "date": "2026-12-14",
-      "item": "11f",
-      "title": "Policy 413.05: Reduction in Force of Classified Staff",
-      "stage": "First reading",
-      "index": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md",
-      "pdf": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/policy_drafts/11f - Policy 413.05 Reduction in Force of Classified Staff.pdf",
-      "sha256": "25e1daba82be3a45b8defc04031e36f201b42c11e4a115ea01c260d827041f8e",
       "roles": [
         "Case-study maintainer"
       ]
