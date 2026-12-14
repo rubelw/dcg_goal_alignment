@@ -13,7 +13,8 @@ Start at the top. This proposed order gives priority to recurring classroom need
 
 **How to read the examples.** The sample wording, staff assignments, and response times are proposals. Before a pilot, ask the responsible district leader to confirm who can approve it. Before editing a handbook, confirm the issued copy and who can approve the revision. The July 16 vote covered district handbooks as a group. The saved employee and substitute editions still need confirmation. The School Board approves changes to Board policy under Policy 209.02. [Handbook edition review](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/2026-12-12-handbook-workflow-review.md) · [Policy 209.02](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/209-02.md)
 
-### 1. Use licensed administrators for substitute coverage
+<details class="teacher-support-priority" markdown="1">
+<summary><h3 id="1-use-licensed-administrators-for-substitute-coverage">1. Use licensed administrators for substitute coverage</h3></summary>
 
 Consider having administrators with teaching certificates cover classes to help protect teacher planning time and reduce paid substitute costs. This example uses **at least 16 hours per month per participating administrator** as the proposed target. Confirm the unit and which roles would take part before adopting a target. Start with a small pilot in schools that have coverage gaps. Protect time for student safety, supervision, and other required work.
 
@@ -64,7 +65,10 @@ Consider having administrators with teaching certificates cover classes to help 
 
 **Fictional correction and missing-ID checks passed.** A $20 correction paid in October raised September wages from $80 to $100 for the same shift. A separate full-reversal test reduced September to zero paid shifts and $0 in wages. October’s totals stayed blank until a fictional time record linked the payroll line with no assignment ID to a specific shift. The verified match brought October to two paid shifts, $155 in wages, and $0 in confirmed added costs. Leave the match open if the records cannot identify the shift.
 
-### 2. Protect time to plan lessons
+</details>
+
+<details class="teacher-support-priority" markdown="1">
+<summary><h3 id="2-protect-time-to-plan-lessons">2. Protect time to plan lessons</h3></summary>
 
 Ask principals to track planning periods displaced by coverage on regular schedule days and test a way to restore that time. Review bell schedules and coverage instructions together. Regular time to prepare lessons, review student work, and coordinate support can reduce work teachers take home.
 
@@ -81,7 +85,10 @@ Ask principals to track planning periods displaced by coverage on regular schedu
 
 **Hours and cost to prove.** Count restored teacher minutes, added office and principal time, and paid coverage separately. For example, restoring one 30-minute period for each of 10 teachers returns 5 teacher-hours. If the office spends 1 hour coordinating and the school buys 5 coverage hours at an assumed $30 per hour, the example adds $150 in cash spending. Those are pilot assumptions. Verify the number of periods, hours billed, actual rate, and whether payroll spending changes.
 
-### 3. Improve substitute and classroom coverage
+</details>
+
+<details class="teacher-support-priority" markdown="1">
+<summary><h3 id="3-improve-substitute-and-classroom-coverage">3. Improve substitute and classroom coverage</h3></summary>
 
 Ask principals and Human Resources to test a shared backup plan for unfilled assignments. Confirm how school offices learn that an assignment is open or canceled and who arranges the backup. Reliable coverage helps teachers keep planning time and helps students get the support already on their schedules.
 
@@ -96,7 +103,10 @@ Ask principals and Human Resources to test a shared backup plan for unfilled ass
 
 **Hours and cost to prove.** Multiply unfilled assignments by internal coverage minutes per assignment before and after the pilot. Add time for monitoring and for any extra paid coverage. Use actual substitute shifts and rates to check the change in spending. Report teacher-hours restored alongside office hours added.
 
-### 4. Give teachers a clear path to student support
+</details>
+
+<details class="teacher-support-priority" markdown="1">
+<summary><h3 id="4-give-teachers-a-clear-path-to-student-support">4. Give teachers a clear path to student support</h3></summary>
 
 Ask Student Services and school leaders to map where teachers send a referral, who confirms receipt, and when staff can expect a follow-up. Test the handoff with a fictional case and protect student records. A clear route reduces repeat requests and helps teachers put supports in place.
 
@@ -111,7 +121,10 @@ Ask Student Services and school leaders to map where teachers send a referral, w
 
 **Hours and cost to prove.** Multiply referrals by minutes spent on repeat contacts before and after. Count added intake time, setup and training hours, and any new form or system costs. Check whether a faster acknowledgment also leads to faster support.
 
-### 5. Reduce repeated paperwork
+</details>
+
+<details class="teacher-support-priority" markdown="1">
+<summary><h3 id="5-reduce-repeated-paperwork">5. Reduce repeated paperwork</h3></summary>
 
 Ask Human Resources and Teaching and Learning to review forms and reports teachers complete often. Start with one process where teachers enter the same information twice or have to ask where a request goes. Test a shorter route while keeping required records. Fewer repeated steps can return time to classroom work.
 
@@ -126,7 +139,10 @@ Ask Human Resources and Teaching and Learning to review forms and reports teache
 
 **Hours and cost to prove.** Time comparable requests by teacher, office staff, and Human Resources. Multiply the minutes saved per request by the verified volume. Subtract recurring review time and show one-time form or system setup separately. Claim a cash saving only if a paid cost actually goes down.
 
-### 6. Match training and coaching to classroom needs
+</details>
+
+<details class="teacher-support-priority" markdown="1">
+<summary><h3 id="6-match-training-and-coaching-to-classroom-needs">6. Match training and coaching to classroom needs</h3></summary>
 
 Ask Teaching and Learning and principals to offer coaching, peer observation, mentoring, or a short course tied to a teacher’s growth goal. Agree on time, coverage, and a follow-up. A chance to try a new practice in class helps teachers use what they learn.
 
@@ -141,7 +157,10 @@ Ask Teaching and Learning and principals to offer coaching, peer observation, me
 
 **Hours and cost to prove.** Estimate teacher and coach hours, prep time, and paid substitute hours separately. Add any fee or travel cost. Compare the proposed sessions with training they would replace and verify calendar time before assuming a schedule or a saving.
 
-### 7. Make materials and tech help easier to get
+</details>
+
+<details class="teacher-support-priority" markdown="1">
+<summary><h3 id="7-make-materials-and-tech-help-easier-to-get">7. Make materials and tech help easier to get</h3></summary>
 
 Ask school offices, Technology, and Teaching and Learning to check how teachers request missing materials, accessibility tools, or urgent classroom tech help. Give each request an owner and a way to check its progress. Faster help can prevent a lesson from being delayed or redesigned at the last minute.
 
@@ -156,7 +175,10 @@ Ask school offices, Technology, and Teaching and Learning to check how teachers 
 
 **Hours and cost to prove.** Multiply recurring requests by teacher minutes spent on repeat contacts or lesson rework before and after. Count help desk time, setup, equipment, and licenses separately. Price new purchases only when there is a verified quote or rate.
 
-### 8. Set a follow-up on support requests raised during reviews
+</details>
+
+<details class="teacher-support-priority" markdown="1">
+<summary><h3 id="8-set-a-follow-up-on-support-requests-raised-during-reviews">8. Set a follow-up on support requests raised during reviews</h3></summary>
 
 Ask principals and approved evaluators to agree with the teacher on one support request, who will follow up, and when. A clear follow-up can turn a growth discussion into help a teacher can use. Keep individual requests and evaluation records private.
 
@@ -170,6 +192,8 @@ Ask principals and approved evaluators to agree with the teacher on one support 
 **Who does the work.** Principals and approved evaluators agree on a next step with the teacher. The assigned staff member follows up. Human Resources checks that the support note stays in the proper channel and only aggregate results are reported.
 
 **Hours and cost to prove.** Multiply the number of meetings by added recording and follow-up minutes for teachers and evaluators. Compare with time spent chasing unanswered requests. Price any coaching, release time, or coverage promised through the process separately.
+
+</details>
 
 ## How to make the case for a change
 
