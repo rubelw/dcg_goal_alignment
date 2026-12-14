@@ -7,6 +7,8 @@ last_modified: 2026-12-10
 
 **Independent, AI-assisted analysis · December 10, 2026.** This playbook has no affiliation with Dallas Center–Grimes Community School District.
 
+[Teacher support and pay planning]({{ '/dcg-case-study/teacher-support/' | relative_url }}) covers requests teachers can raise during evaluations and when to review the budget for salary talks.
+
 ## What the records show now
 
 <p class="dcg-evidence-date">Minutes reviewed through November 23, 2026 · Latest packet is for the December 14 meeting</p>
