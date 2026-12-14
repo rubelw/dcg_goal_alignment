@@ -5,7 +5,7 @@ permalink: /dcg-case-study/board-questions/
 last_modified: 2026-12-11
 ---
 
-This independent case study summarizes public Dallas Center–Grimes Board discussion. Each timestamp opens the recording. Speaker labels show how the name was checked. Use the minutes to verify Board decisions. [Board meeting records]({{ '/board-portal/' | relative_url }})
+This independent case study summarizes substantive questions from Dallas Center–Grimes Board members and the responses discussed in public meetings. Questions with an unclear speaker may be included when the discussion supports their relevance. Each timestamp opens the recording. Speaker labels show how the name was checked. Use the minutes to verify Board decisions. [Board meeting records]({{ '/board-portal/' | relative_url }})
 
 [See questions by topic and person](#question-topics) · [Find a meeting in the review index](#review-coverage)
 
@@ -22,7 +22,7 @@ This independent case study summarizes public Dallas Center–Grimes Board discu
   <div id="board-question-chart" hidden>
     <p id="board-question-chart-summary" role="status"></p>
     <ol id="board-question-chart-topics" class="board-question-chart-topics" role="list" aria-label="Topics ranked by number of questions"></ol>
-    <p>The chart counts questions in this index. It includes tentative speaker labels and counts questions with no verified speaker in the overall view.</p>
+    <p>The chart counts questions in this index. Questions with no verified speaker count in the overall view.</p>
   </div>
   <noscript><p>The topic chart and filters need JavaScript. You can still read the questions and their topic labels below.</p></noscript>
 </section>
@@ -32,11 +32,11 @@ This independent case study summarizes public Dallas Center–Grimes Board discu
 
 ## November 23, 2026 {#november-23-2026}
 
-Seven exchanges from item 13(l). The minutes record unanimous approval of the goals. The response summaries describe the discussion around the vote. [Detailed speaker review](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/2026-11-board-meeting/goal-discussion-question-index.md) · [Meeting record]({{ '/board-portal/2026-11-23.html' | relative_url }})
+These questions cover personnel, facilities, school policies, courses, and superintendent goals. The minutes record unanimous approval of the superintendent goals under item 13(l). [Detailed speaker review](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/2026-11-board-meeting/goal-discussion-question-index.md) · [Meeting record]({{ '/board-portal/2026-11-23.html' | relative_url }})
 
 ### What determines which personnel changes appear on the personnel summary?
 
-**Meg Dickinson (minutes and recording)** · [Question at 7:30](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=450s)
+**Meg Dickinson (minutes and recording)** · [Question at 7:30](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=450s) · [Minutes, PDF page 2](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/minutes_and_transcripts/DCG-2026-11-23-Simbli-minutes.pdf#page=2)
 
 **AI response summary.** Employees with more than 15 years of service receive a separate new-business motion instead of appearing on the summary. [Response at 7:56](https://www.youtube.com/watch?v=NpTzeJqjMAM&t=476s)
 
@@ -1516,7 +1516,7 @@ See the meeting record above for the hearing proceedings.
 
 ### Is projected growth across the metro similar to DCG’s, or does it vary?
 
-**Nick Fiala (addressed by name in recording)** · [Question at 39:56](https://www.youtube.com/watch?v=XPwDCsq9evk&t=2396s)
+**Nick Fiala (addressed by name in recording)** · [Question at 39:56](https://www.youtube.com/watch?v=XPwDCsq9evk&t=2396s) · [Chair calls on Nick at 39:52](https://www.youtube.com/watch?v=XPwDCsq9evk&t=2392s)
 
 **AI response summary.** It varies considerably. Growth is strong on the western side of the metro, and Grimes appears to be growing faster than some other areas, supported by builders and infrastructure investment. [Response at 40:03](https://www.youtube.com/watch?v=XPwDCsq9evk&t=2403s)
 
@@ -2153,14 +2153,6 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 **AI response summary.** The response acknowledged the accessibility concern and said it would need further consideration. Staff are also considering survey delivery methods and alternatives; no specific change was committed to. [Response at 1:27:09](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=5229s)
 
 <span class="board-question-topic">Topic · Community input and communication</span>
-
-### Does the roughly 50% who were not opted in include people who did not respond, rather than only those who declined?
-
-**Scott Blum (user-confirmed)** · [Question at 1:28:34](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=5314s)
-
-**AI response summary.** Yes. Students are treated as not opted in until someone selects yes, so the remainder includes nonresponses. [Response at 1:28:41](https://www.youtube.com/watch?v=DjzNdBXqSpU&t=5321s)
-
-<span class="board-question-topic">Topic · Board policy and governance</span>
 
 ### Has disruptive behavior been defined in the proposed legislation?
 
@@ -5158,7 +5150,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is the added architects' professional-services bill for work already performed?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 28:42](https://www.youtube.com/watch?v=mMaF0fB1x20&t=1722s) · Approximate time recovered from audio
 
 **AI response summary.** Yes. It is their regular updated bill, and their work continues. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5166,7 +5158,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is the HVAC technician a new position?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 29:23](https://www.youtube.com/watch?v=mMaF0fB1x20&t=1763s) · Approximate time recovered from audio
 
 **AI response summary.** No. It replaces someone who resigned; the job description is being refined. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5174,7 +5166,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is the Bookshare agreement for a certain number of students?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 29:39](https://www.youtube.com/watch?v=mMaF0fB1x20&t=1779s) · Approximate time recovered from audio
 
 **AI response summary.** The reply did not give a number. It said the agreement provides a 12-month audiobook license for students who need access. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5182,7 +5174,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### How are families of children with identified special education needs informed about transitional kindergarten as an option?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 48:27](https://www.youtube.com/watch?v=mMaF0fB1x20&t=2907s) · Approximate time recovered from audio
 
 **AI response summary.** Preschool families have transition meetings before the end of the year. Staff are also contacting interested families and working to explain their options more fully. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5190,7 +5182,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Why is transitional kindergarten half-day?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 50:37](https://www.youtube.com/watch?v=mMaF0fB1x20&t=3037s) · Approximate time recovered from audio
 
 **AI response summary.** The district plans to keep it half-day next year while studying family needs and other programs. A full-day option was previously considered but was not pursued for financial reasons. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5198,7 +5190,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What changes are being considered to make professional development more effective for classified staff?
 
-**Ryan Carpenter (user-confirmed)** · Question timestamp unavailable
+**Ryan Carpenter (user-confirmed)** · [Question at 1:09:31](https://www.youtube.com/watch?v=mMaF0fB1x20&t=4171s) · Approximate time recovered from audio
 
 **AI response summary.** Plans include involving classified staff in planning, exploring more choice of content, and considering different schedules or course formats. These options are still being studied. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5206,7 +5198,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What is the plan to address inconsistent behavior language across schools and increased behavioral incidents?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 1:20:08](https://www.youtube.com/watch?v=mMaF0fB1x20&t=4808s) · Approximate time recovered from audio
 
 **AI response summary.** The district plans to establish common expectations, use a rubric for schools to assess their practices, and provide coaching while allowing schools to progress from different starting points. The work is expected to continue for another year or more. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5214,7 +5206,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### How will restorative practices and other discipline practices address recurring physical aggression?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 1:24:15](https://www.youtube.com/watch?v=mMaF0fB1x20&t=5055s) · Approximate time recovered from audio
 
 **AI response summary.** The response emphasized teaching behavior proactively alongside consequences and said restorative conversations and other supports may be used at different intervention levels. Specific practices and timing remain under development; some teams might progress by summer. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5222,7 +5214,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### How long has Dallas Center Elementary had one kindergarten section?
 
-**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · [Question at 1:38:31](https://www.youtube.com/watch?v=mMaF0fB1x20&t=5911s) · Approximate time recovered from audio
 
 **AI response summary.** The school is in its second year with one section. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5230,7 +5222,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What is the staff retention rate at Dallas Center Elementary?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 1:44:36](https://www.youtube.com/watch?v=mMaF0fB1x20&t=6276s) · Approximate time recovered from audio
 
 **AI response summary.** A precise school-level rate was not given. The response identified four teacher departures over the prior two years, including one retirement and three moves; one departing teacher had also expressed concern about the section situation. Districtwide teacher retention estimates were also provided. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5238,7 +5230,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### When will the board discuss the emailed proposal for keeping classroom sections, and what are the next steps?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 1:50:18](https://www.youtube.com/watch?v=mMaF0fB1x20&t=6618s) · Approximate time recovered from audio
 
 **AI response summary.** The proposal contains useful information but some cost estimates are inaccurate. Staffing, state funding, enrollment and compensation need further review before decisions about August; committee work may help guide longer-term decisions. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5246,7 +5238,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Was the Senate's proposed 2% state supplemental aid below inflation, and was the House recommendation 2.25%?
 
-**Nancy Curtis Baker (user-confirmed)** · Question timestamp unavailable
+**Nancy Curtis Baker (user-confirmed)** · [Question at 1:52:46](https://www.youtube.com/watch?v=mMaF0fB1x20&t=6766s) · Approximate time recovered from audio
 
 **AI response summary.** The figures and characterization were affirmed. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5254,7 +5246,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What should parents ask their legislators for?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 1:53:09](https://www.youtube.com/watch?v=mMaF0fB1x20&t=6789s) · Approximate time recovered from audio
 
 **AI response summary.** They were encouraged to contact legislators and advocate for higher state supplemental aid; 3% or more was suggested. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5262,7 +5254,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Has state supplemental aid decreased over the past three years?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 1:55:03](https://www.youtube.com/watch?v=mMaF0fB1x20&t=6903s) · Approximate time recovered from audio
 
 **AI response summary.** Yes; the exchange cited rates of 3%, 2.5% and a proposed 2.5%. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5270,7 +5262,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What is the current state budget surplus?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 1:55:53](https://www.youtube.com/watch?v=mMaF0fB1x20&t=6953s) · Approximate time recovered from audio
 
 **AI response summary.** The person asked did not know; the questioner stated it was $6 billion. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5278,7 +5270,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Can voters request a ballot for the levy and revenue purpose statement election, or must they vote in person?
 
-**Nancy Curtis Baker (user-confirmed)** · Question timestamp unavailable
+**Nancy Curtis Baker (user-confirmed)** · [Question at 2:10:14](https://www.youtube.com/watch?v=mMaF0fB1x20&t=7814s) · Approximate time recovered from audio
 
 **AI response summary.** The response was uncertain: the speaker believed voting had to be in person and absentee ballots were unavailable. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5286,7 +5278,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### How did the proposed student health services regulation come about?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 2:19:41](https://www.youtube.com/watch?v=mMaF0fB1x20&t=8381s) · Approximate time recovered from audio
 
 **AI response summary.** It was included because guidance identified it as mandatory and the existing policy calls for superintendent regulations. Further clarification and review were proposed. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5294,7 +5286,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Why is the new middle school principal's salary $123,000 when the interim principal earns $100,000?
 
-**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · [Question at 2:23:26](https://www.youtube.com/watch?v=mMaF0fB1x20&t=8606s) · Approximate time recovered from audio
 
 **AI response summary.** The interim salary reflects retirement considerations and a roughly ten-month contract, while the new position has a twelve-month contract. The new salary was also placed between elementary principal and director-level salaries. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5302,7 +5294,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Were rebates considered for both Northridge lighting bids, including the bid that did not show one?
 
-**Shaylee Vander Velden (user-confirmed)** · Question timestamp unavailable
+**Shaylee Vander Velden (user-confirmed)** · [Question at 2:25:28](https://www.youtube.com/watch?v=mMaF0fB1x20&t=8728s) · Approximate time recovered from audio
 
 **AI response summary.** Both bids included a rebate; one simply did not show it on the invoice. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5310,7 +5302,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### At what state supplemental aid rate would the district no longer qualify for the budget guarantee?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 2:28:28](https://www.youtube.com/watch?v=mMaF0fB1x20&t=8908s) · Approximate time recovered from audio
 
 **AI response summary.** Approximately 2.6%. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5318,7 +5310,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Can the proposer provide more information about the proposed ad hoc committee?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 2:29:10](https://www.youtube.com/watch?v=mMaF0fB1x20&t=8950s) · Approximate time recovered from audio
 
 **AI response summary.** The committee would research and recommend ways to address enrollment, resources and retention, with community participation and attention to Dallas Center Elementary and districtwide needs. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5326,7 +5318,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Will the proposer use the sample motion or offer a different one?
 
-**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · [Question at 2:34:22](https://www.youtube.com/watch?v=mMaF0fB1x20&t=9262s) · Approximate time recovered from audio
 
 **AI response summary.** The proposer said the sample wording worked. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5334,7 +5326,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is anything preventing community members from meeting and developing ideas without a board-created committee?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 2:35:50](https://www.youtube.com/watch?v=mMaF0fB1x20&t=9350s) · Approximate time recovered from audio
 
 **AI response summary.** No, but the response argued that a board-created committee would have greater standing and access. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5342,7 +5334,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Without a board-approved committee, would community members have only five minutes to present?
 
-**Brandon McNace (user-confirmed)** · Question timestamp unavailable
+**Brandon McNace (user-confirmed)** · [Question at 2:36:27](https://www.youtube.com/watch?v=mMaF0fB1x20&t=9387s) · Approximate time recovered from audio
 
 **AI response summary.** The response said that was the speaker's understanding unless the group got onto the agenda. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5350,7 +5342,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Would the suggested population-based committee representation be 90% from Grimes and 10% from Dallas Center?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 2:39:36](https://www.youtube.com/watch?v=mMaF0fB1x20&t=9576s) · Approximate time recovered from audio
 
 **AI response summary.** The response said the population data showed that distribution and called for all elementary schools to be represented. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5358,7 +5350,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### How many Dallas Center parents served on the facilities committee?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 2:41:27](https://www.youtube.com/watch?v=mMaF0fB1x20&t=9687s) · Approximate time recovered from audio
 
 **AI response summary.** The response did not believe any Dallas Center Elementary families attended, and said they had been invited. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5366,7 +5358,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Would changing the committee's charge to attract and retain teachers and students across Dallas Center–Grimes suit the board better?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 2:44:18](https://www.youtube.com/watch?v=mMaF0fB1x20&t=9858s) · Approximate time recovered from audio
 
 **AI response summary.** The immediate response characterized that as a marketing committee; no collective answer was given at that point. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5374,7 +5366,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Would the board approve the committee's makeup separately, or would this motion approve it?
 
-**Brandon McNace (user-confirmed)** · Question timestamp unavailable
+**Brandon McNace (user-confirmed)** · [Question at 2:49:22](https://www.youtube.com/watch?v=mMaF0fB1x20&t=10162s) · Approximate time recovered from audio
 
 **AI response summary.** A resolution defining the committee would need to be developed and voted on, either at the meeting or at another board meeting. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5382,7 +5374,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Can the committee resolution be added to the March 3 meeting?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 2:49:57](https://www.youtube.com/watch?v=mMaF0fB1x20&t=10197s) · Approximate time recovered from audio
 
 **AI response summary.** Possible work-session and special-meeting options on March 3 or March 10 were discussed; the board later planned discussion on March 3 and action on March 10 or another later date. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5390,7 +5382,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Can the motion be tabled and brought back with a resolution for review?
 
-**Monica Malmberg (user-confirmed)** · Question timestamp unavailable
+**Monica Malmberg (user-confirmed)** · [Question at 2:50:21](https://www.youtube.com/watch?v=mMaF0fB1x20&t=10221s) · Approximate time recovered from audio
 
 **AI response summary.** The response described several procedural options, including letting the motion fail and taking up the resolution later. The active motion still needed action. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5398,7 +5390,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Should the proposer rewrite the resolution, or should the board work on it together?
 
-**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · [Question at 2:53:14](https://www.youtube.com/watch?v=mMaF0fB1x20&t=10394s) · Approximate time recovered from audio
 
 **AI response summary.** The proposer could prepare a starting draft, and the board should collaborate on its contents. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-2-24/regular_meeting/minutes_and_transcripts/transcript-20250224.txt)
 
@@ -5410,7 +5402,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Which buildings will the seven incoming kindergarten students attend?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 10:38](https://www.youtube.com/watch?v=N0W7lni1IYc&t=638s) · Approximate time recovered from audio
 
 **AI response summary.** Incoming kindergarteners are placed at South Prairie when other buildings are full; staff confirmed there was room for seven in its five sections. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5418,7 +5410,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Does the district pay when students move to online schooling?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 11:23](https://www.youtube.com/watch?v=N0W7lni1IYc&t=683s) · Approximate time recovered from audio
 
 **AI response summary.** The district pays for its own online arrangement within a set enrollment range. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5426,7 +5418,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### How does payment work for students attending Iowa Connections?
 
-**Shaylee Vander Velden (user-confirmed)** · Question timestamp unavailable
+**Shaylee Vander Velden (user-confirmed)** · [Question at 11:42](https://www.youtube.com/watch?v=N0W7lni1IYc&t=702s) · Approximate time recovered from audio
 
 **AI response summary.** Those students are treated as open-enrolled out, like students attending another district; their funding is sent on. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5434,7 +5426,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### How much revenue are the revised logo fees expected to raise?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 12:05](https://www.youtube.com/watch?v=N0W7lni1IYc&t=725s) · Approximate time recovered from audio
 
 **AI response summary.** No revenue estimate was provided. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5442,7 +5434,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What is the difference between affiliated and non-affiliated logo users?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 12:09](https://www.youtube.com/watch?v=N0W7lni1IYc&t=729s) · Approximate time recovered from audio
 
 **AI response summary.** Affiliated users were described as organizations making team uniforms; non-affiliated users might make merchandise such as T-shirts for families. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5450,7 +5442,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Will organizations using different uniform suppliers each pay the fee?
 
-**Shaylee Vander Velden (user-confirmed)** · Question timestamp unavailable
+**Shaylee Vander Velden (user-confirmed)** · [Question at 13:04](https://www.youtube.com/watch?v=N0W7lni1IYc&t=784s) · Approximate time recovered from audio
 
 **AI response summary.** Yes. Contracts and their renewal dates will be tracked, and current groups have been notified of the change. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5458,7 +5450,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What is the therapeutic classroom arrangement, and what will it cost?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 13:35](https://www.youtube.com/watch?v=N0W7lni1IYc&t=815s) · Approximate time recovered from audio
 
 **AI response summary.** The district is paying for one student who moved into DCG to continue attending a therapeutic classroom in Winterset. The cost was not available and staff said they could track it down. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5466,7 +5458,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### How soon might DCG develop its own therapeutic classroom?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 14:37](https://www.youtube.com/watch?v=N0W7lni1IYc&t=877s) · Approximate time recovered from audio
 
 **AI response summary.** District leaders have discussed it and support the concept, but have no timeline; staffing and budget considerations remain. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5474,7 +5466,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Could the district seek feedback from special education families about interest in a therapeutic classroom?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 15:32](https://www.youtube.com/watch?v=N0W7lni1IYc&t=932s) · Approximate time recovered from audio
 
 **AI response summary.** Staff acknowledged the request. No specific feedback plan was given. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5482,7 +5474,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is last year's ESSA plan still in progress, or has the district moved on to new work?
 
-**Ryan Carpenter (user-confirmed)** · Question timestamp unavailable
+**Ryan Carpenter (user-confirmed)** · [Question at 37:13](https://www.youtube.com/watch?v=N0W7lni1IYc&t=2233s) · Approximate time recovered from audio
 
 **AI response summary.** Staff described the work as a reset: prior goals and resource data remain relevant and will inform the current work alongside additional data. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5490,7 +5482,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Will the MTSS consultant's report be ready by February 11, or does work begin then?
 
-**Nancy Curtis Baker (user-confirmed)** · Question timestamp unavailable
+**Nancy Curtis Baker (user-confirmed)** · [Question at 48:57](https://www.youtube.com/watch?v=N0W7lni1IYc&t=2937s) · Approximate time recovered from audio
 
 **AI response summary.** February 11 is the first meeting of an administrative and teacher group to begin the district process; the consultant had already evaluated practices and provided feedback. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5498,7 +5490,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### When will the board see the MTSS consultant's report?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 51:02](https://www.youtube.com/watch?v=N0W7lni1IYc&t=3062s) · Approximate time recovered from audio
 
 **AI response summary.** Staff offered to walk the board through a summary at the next meeting. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5506,7 +5498,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Will the MTSS work create a more systematic approach to positive behavior supports across the district?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 52:07](https://www.youtube.com/watch?v=N0W7lni1IYc&t=3127s) · Approximate time recovered from audio
 
 **AI response summary.** The district intends to reduce variation and establish shared expectations while allowing buildings to retain effective, evidence-based approaches; no single mandated system was promised. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5514,7 +5506,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### The audit document appears truncated; can the complete document be provided?
 
-**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · [Question at 1:13:56](https://www.youtube.com/watch?v=N0W7lni1IYc&t=4436s) · Approximate time recovered from audio
 
 **AI response summary.** Staff said the complete document would be emailed. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5522,7 +5514,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Would waiting a month to approve the calendar allow parents to give input before a change might need to be made?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 1:31:15](https://www.youtube.com/watch?v=N0W7lni1IYc&t=5475s) · Approximate time recovered from audio
 
 **AI response summary.** Staff said a delay would pause professional development and partnership planning. If the split work dates were the only concern, they suggested changing those dates would be an easier fix than waiting a month. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5530,7 +5522,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### When might an earlier school start be approved, and why might it apply for only one year?
 
-**Ryan Carpenter (user-confirmed)** · Question timestamp unavailable
+**Ryan Carpenter (user-confirmed)** · [Question at 1:32:16](https://www.youtube.com/watch?v=N0W7lni1IYc&t=5536s) · Approximate time recovered from audio
 
 **AI response summary.** The timing was uncertain. A legislator expected a proposal and thought a one-year change might address that year's fair calendar; the outcome was uncertain. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5538,7 +5530,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is the board voting on the calendar as written, with possible changes considered at a later meeting?
 
-**Nick Fiala (user-confirmed)** · Question timestamp unavailable
+**Nick Fiala (user-confirmed)** · [Question at 1:34:16](https://www.youtube.com/watch?v=N0W7lni1IYc&t=5656s) · Approximate time recovered from audio
 
 **AI response summary.** Yes. The vote was on the calendar as presented, with changes potentially returning later. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5546,7 +5538,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Can the board receive the director's full contract before considering it?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 1:37:01](https://www.youtube.com/watch?v=N0W7lni1IYc&t=5821s) · Approximate time recovered from audio
 
 **AI response summary.** Staff apologized that the standard administrative contract was omitted and said they would provide it. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5554,7 +5546,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Why is the proposed director's salary $10,000 below the retiring director's salary?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 1:37:17](https://www.youtube.com/watch?v=N0W7lni1IYc&t=5837s) · Approximate time recovered from audio
 
 **AI response summary.** The plan is to start the incoming director at $125,000 and increase it to $135,000 after two years; the retiring director's starting level reflected prior experience. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5562,7 +5554,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is the Baker Group agreement an engineering study or preventive maintenance?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 1:38:38](https://www.youtube.com/watch?v=N0W7lni1IYc&t=5918s) · Approximate time recovered from audio
 
 **AI response summary.** It is an engineering study; preventive maintenance is a separate agreement. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5570,7 +5562,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What will the HVAC study examine?
 
-**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · [Question at 1:39:01](https://www.youtube.com/watch?v=N0W7lni1IYc&t=5941s) · Approximate time recovered from audio
 
 **AI response summary.** The administration building's system has had persistent problems. The work would examine its original design and operation and could include calibration, fixes and enhancements. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5578,7 +5570,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Are commercial HVAC coils normally cleaned twice a year?
 
-**Nick Fiala (user-confirmed)** · Question timestamp unavailable
+**Nick Fiala (user-confirmed)** · [Question at 1:41:10](https://www.youtube.com/watch?v=N0W7lni1IYc&t=6070s) · Approximate time recovered from audio
 
 **AI response summary.** It depends on the system. The subsequent explanation was that these internal heat-pump coils do not carry the same outdoor dirt load, so annual cleaning should suffice. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5586,7 +5578,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What has the district done previously, and would a fall coil cleaning cost extra under this agreement?
 
-**Nick Fiala (user-confirmed)** · Question timestamp unavailable
+**Nick Fiala (user-confirmed)** · [Question at 1:41:14](https://www.youtube.com/watch?v=N0W7lni1IYc&t=6074s) · Approximate time recovered from audio
 
 **AI response summary.** The prior practice and any extra charge were not established. The agreement was described as providing two visits but one cleaning per building. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5594,7 +5586,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Why are Heritage and North Ridge crossed out, and are they covered by another maintenance contract?
 
-**Shaylee Vander Velden (user-confirmed)** · Question timestamp unavailable
+**Shaylee Vander Velden (user-confirmed)** · [Question at 1:42:09](https://www.youtube.com/watch?v=N0W7lni1IYc&t=6129s) · Approximate time recovered from audio
 
 **AI response summary.** The initial response was uncertain. Staff later said those buildings had an existing preventive maintenance contract with another company. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5602,7 +5594,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is the existing maintenance contract with the same company or a different one?
 
-**Shaylee Vander Velden (user-confirmed)** · Question timestamp unavailable
+**Shaylee Vander Velden (user-confirmed)** · [Question at 1:43:42](https://www.youtube.com/watch?v=N0W7lni1IYc&t=6222s) · Approximate time recovered from audio
 
 **AI response summary.** It is with a different company. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5610,7 +5602,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Why not combine the buildings under one contract for a possible discount?
 
-**Shaylee Vander Velden (user-confirmed)** · Question timestamp unavailable
+**Shaylee Vander Velden (user-confirmed)** · [Question at 1:43:54](https://www.youtube.com/watch?v=N0W7lni1IYc&t=6234s) · Approximate time recovered from audio
 
 **AI response summary.** Staff said an existing contract needed to be maintained and the new agreement covers the other buildings; the excluded buildings might be brought under it later. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5618,7 +5610,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Should questions be asked before or after the motion is seconded?
 
-**Nancy Curtis Baker (user-confirmed)** · Question timestamp unavailable
+**Nancy Curtis Baker (user-confirmed)** · [Question at 1:57:27](https://www.youtube.com/watch?v=N0W7lni1IYc&t=7047s) · Approximate time recovered from audio
 
 **AI response summary.** The motion must be seconded before discussion. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5626,7 +5618,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Could the board discuss receiving meeting materials earlier, including for reconsideration committees and future board meetings?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 1:58:04](https://www.youtube.com/watch?v=N0W7lni1IYc&t=7084s) · Approximate time recovered from audio
 
 **AI response summary.** No direct response is given. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5634,7 +5626,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### At which school level do most material challenges occur?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 1:59:26](https://www.youtube.com/watch?v=N0W7lni1IYc&t=7166s) · Approximate time recovered from audio
 
 **AI response summary.** During the speaker’s 18 months in the district, there had been one challenge, at the high school level. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5642,7 +5634,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What is the teacher librarian’s role on the committee?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 2:01:04](https://www.youtube.com/watch?v=N0W7lni1IYc&t=7264s) · Approximate time recovered from audio
 
 **AI response summary.** Board policy requires one librarian; the librarian contributes expertise and has one of six votes. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5650,7 +5642,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What school level does the proposed committee’s librarian serve?
 
-**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · [Question at 2:01:27](https://www.youtube.com/watch?v=N0W7lni1IYc&t=7287s) · Approximate time recovered from audio
 
 **AI response summary.** Elementary. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5658,7 +5650,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### How many elementary books have been challenged?
 
-**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · [Question at 2:01:37](https://www.youtube.com/watch?v=N0W7lni1IYc&t=7297s) · Approximate time recovered from audio
 
 **AI response summary.** No direct answer is given. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5666,7 +5658,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Would it be prudent to include expertise from the age group affected by the challenge?
 
-**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · [Question at 2:01:44](https://www.youtube.com/watch?v=N0W7lni1IYc&t=7304s) · Approximate time recovered from audio
 
 **AI response summary.** The proposed staff members represent elementary, middle and high school levels. Committee members can also request information through the facilitator. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5674,7 +5666,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Should committee members direct research questions through the facilitator or conduct their own research?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 2:03:05](https://www.youtube.com/watch?v=N0W7lni1IYc&t=7385s) · Approximate time recovered from audio
 
 **AI response summary.** They should request research through the facilitator so the information can be shared with all six members. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5682,7 +5674,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Does routing information through the facilitator make members’ individual expertise irrelevant?
 
-**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · [Question at 2:03:43](https://www.youtube.com/watch?v=N0W7lni1IYc&t=7423s) · Approximate time recovered from audio
 
 **AI response summary.** Members bring and share their existing knowledge; requested research is distributed to the whole committee. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5690,7 +5682,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### How were the proposed committee members selected?
 
-**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · [Question at 2:05:35](https://www.youtube.com/watch?v=N0W7lni1IYc&t=7535s) · Approximate time recovered from audio
 
 **AI response summary.** Administrators discussed staff and family candidates and sought a group they considered unbiased. People who had expressed a position on the challenge were excluded. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5698,7 +5690,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Why was the previous committee disbanded?
 
-**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · [Question at 2:06:53](https://www.youtube.com/watch?v=N0W7lni1IYc&t=7613s) · Approximate time recovered from audio
 
 **AI response summary.** The initial response referred ambiguously to impropriety; the explanation was expanded in the following exchange. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5706,7 +5698,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Can the reason for disbanding the previous committee be explained further, including what policy was not followed?
 
-**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · [Question at 2:07:14](https://www.youtube.com/watch?v=N0W7lni1IYc&t=7634s) · Approximate time recovered from audio
 
 **AI response summary.** The response said internal expectations for how the committee would operate were not followed and offered a private discussion. It did not identify a specific policy violation. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5714,7 +5706,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Why were the challenged book titles initially withheld?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 2:07:51](https://www.youtube.com/watch?v=N0W7lni1IYc&t=7671s) · Approximate time recovered from audio
 
 **AI response summary.** The titles were kept confidential until the public meeting to protect the complainant’s anonymity and avoid affecting the process. The committee could consider whether to disclose titles going forward. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5722,7 +5714,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What is the timeline after a challenge is received?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 2:11:44](https://www.youtube.com/watch?v=N0W7lni1IYc&t=7904s) · Approximate time recovered from audio
 
 **AI response summary.** The principal has five days to forward the form; the committee typically has roughly two weeks to make a recommendation. The superintendent then responds, and the complainant has a period to appeal. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5730,7 +5722,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Are challenges typically limited to one book?
 
-**Shaylee Vander Velden (user-confirmed)** · Question timestamp unavailable
+**Shaylee Vander Velden (user-confirmed)** · [Question at 2:12:36](https://www.youtube.com/watch?v=N0W7lni1IYc&t=7956s) · Approximate time recovered from audio
 
 **AI response summary.** The response said challenges had typically involved one book historically; these two similar materials were grouped for timing. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5738,7 +5730,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Are other committees similarly insulated from public contact?
 
-**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · [Question at 2:12:54](https://www.youtube.com/watch?v=N0W7lni1IYc&t=7974s) · Approximate time recovered from audio
 
 **AI response summary.** The response did not identify another example. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5746,7 +5738,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Was the challenger’s child offered an alternative text and assignment?
 
-**Nancy Curtis Baker (user-confirmed)** · Question timestamp unavailable
+**Nancy Curtis Baker (user-confirmed)** · [Question at 2:19:26](https://www.youtube.com/watch?v=N0W7lni1IYc&t=8366s) · Approximate time recovered from audio
 
 **AI response summary.** Yes. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5754,7 +5746,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Did the parent choose the alternative selection?
 
-**Nancy Curtis Baker (user-confirmed)** · Question timestamp unavailable
+**Nancy Curtis Baker (user-confirmed)** · [Question at 2:19:49](https://www.youtube.com/watch?v=N0W7lni1IYc&t=8389s) · Approximate time recovered from audio
 
 **AI response summary.** Yes. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5762,7 +5754,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is the challenge therefore about limiting the options available to other parents?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 2:19:57](https://www.youtube.com/watch?v=N0W7lni1IYc&t=8397s) · Approximate time recovered from audio
 
 **AI response summary.** The response declined to infer the complainant’s intent and said the family had been offered an alternative but retained the right to challenge. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5770,7 +5762,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Can any community member challenge material, or only a parent?
 
-**Brandon McNace (user-confirmed)** · Question timestamp unavailable
+**Brandon McNace (user-confirmed)** · [Question at 2:20:19](https://www.youtube.com/watch?v=N0W7lni1IYc&t=8419s) · Approximate time recovered from audio
 
 **AI response summary.** The policy was described as allowing a parent or guardian of a district student to challenge. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5778,7 +5770,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Does the policy prevent a challenge when an alternative has been offered?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 2:20:42](https://www.youtube.com/watch?v=N0W7lni1IYc&t=8442s) · Approximate time recovered from audio
 
 **AI response summary.** No. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5786,7 +5778,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Why was an elementary representative included on the new committee when the prior committee had none?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 2:21:14](https://www.youtube.com/watch?v=N0W7lni1IYc&t=8474s) · Approximate time recovered from audio
 
 **AI response summary.** The selection sought new members and different representation. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5794,7 +5786,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What happens if the board does not approve the committee?
 
-**Nick Fiala (user-confirmed)** · Question timestamp unavailable
+**Nick Fiala (user-confirmed)** · [Question at 2:21:38](https://www.youtube.com/watch?v=N0W7lni1IYc&t=8498s) · Approximate time recovered from audio
 
 **AI response summary.** The immediate response explained that the committee was being approved for the school year and must be approved annually; a later response clarified that it cannot act until approved. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5802,7 +5794,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Could the board discuss and develop a clearer process for how members are selected for district committees?
 
-**Nancy Curtis Baker (user-confirmed)** · Question timestamp unavailable
+**Nancy Curtis Baker (user-confirmed)** · [Question at 2:22:17](https://www.youtube.com/watch?v=N0W7lni1IYc&t=8537s) · Approximate time recovered from audio
 
 **AI response summary.** The response described several existing selection methods and offered to help compile information on how committees are chosen and approved. It did not commit to a work session or a new policy. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5810,7 +5802,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### If the board rejects the proposed members, can the superintendent appoint them anyway?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 2:27:55](https://www.youtube.com/watch?v=N0W7lni1IYc&t=8875s) · Approximate time recovered from audio
 
 **AI response summary.** No. District policy requires board approval before this committee can act. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5818,7 +5810,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Was the earlier complaint withdrawn or otherwise resolved?
 
-**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · [Question at 2:28:28](https://www.youtube.com/watch?v=N0W7lni1IYc&t=8908s) · Approximate time recovered from audio
 
 **AI response summary.** There was no active complaint; the parent could refile after the new committee is formed. The response did not specify whether it was withdrawn or otherwise resolved. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5826,7 +5818,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### How often are policies reviewed?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 2:32:09](https://www.youtube.com/watch?v=N0W7lni1IYc&t=9129s) · Approximate time recovered from audio
 
 **AI response summary.** Some require annual review; the speaker said a review at least every five years is best practice and offered to check the requirement for this policy. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5834,7 +5826,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### How can the board revisit the policy sooner?
 
-**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · [Question at 2:32:53](https://www.youtube.com/watch?v=N0W7lni1IYc&t=9173s) · Approximate time recovered from audio
 
 **AI response summary.** The board can direct administration to bring it forward for discussion and readings at any time. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5842,7 +5834,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Would explaining the committee process to families establish new policy?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 2:33:51](https://www.youtube.com/watch?v=N0W7lni1IYc&t=9231s) · Approximate time recovered from audio
 
 **AI response summary.** No. Providing that explanation was described as sharing information rather than adopting policy. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5850,7 +5842,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Would discussing the process publicly be the board’s responsibility?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 2:34:23](https://www.youtube.com/watch?v=N0W7lni1IYc&t=9263s) · Approximate time recovered from audio
 
 **AI response summary.** The response agreed. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5858,7 +5850,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Does state law differ from board policy by giving the superintendent authority to appoint the committee?
 
-**Nick Fiala (user-confirmed)** · Question timestamp unavailable
+**Nick Fiala (user-confirmed)** · [Question at 2:34:39](https://www.youtube.com/watch?v=N0W7lni1IYc&t=9279s) · Approximate time recovered from audio
 
 **AI response summary.** The response said no and indicated that the approval approach came from a recommended policy draft. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5866,7 +5858,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Please send the full fiscal audit.
 
-**Ryan Carpenter (user-confirmed)** · Question timestamp unavailable
+**Ryan Carpenter (user-confirmed)** · [Question at 2:38:14](https://www.youtube.com/watch?v=N0W7lni1IYc&t=9494s) · Approximate time recovered from audio
 
 **AI response summary.** The request was accepted. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2025-1-27/regular_meeting/minutes_and_transcripts/transcript-20250127.txt)
 
@@ -5878,7 +5870,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Is there an update on scheduling the proposed board work sessions?
 
-**Nancy Curtis Baker (minutes and recording)** · Question timestamp unavailable
+**Nancy Curtis Baker (minutes and recording)** · [Question at 1:35](https://www.youtube.com/watch?v=GBd4NEAA57k&t=95s) · [Minutes, PDF page 2](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/Regular%20Meeting%20-%2012-16-2024%20-%20Meeting%20Minutes.pdf#page=2)
 
 **AI response summary.** An update could be given during the superintendent’s report. Later, tentative dates and topics were proposed for an email to the board. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -5886,7 +5878,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Could the work sessions be discussed under board member reports?
 
-**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · [Question at 2:53](https://www.youtube.com/watch?v=GBd4NEAA57k&t=173s) · Approximate time recovered from audio
 
 **AI response summary.** The agenda was amended to include work sessions in the superintendent’s update. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -5894,7 +5886,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What are phishing attackers seeking from schools?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 16:42](https://www.youtube.com/watch?v=GBd4NEAA57k&t=1002s) · Approximate time recovered from audio
 
 **AI response summary.** They may seek confidential data or access they can use to intimidate communities and demand ransom. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -5902,7 +5894,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Would technology projects be funded through PPEL or a separate bond?
 
-**Nancy Curtis Baker (user-confirmed)** · Question timestamp unavailable
+**Nancy Curtis Baker (user-confirmed)** · [Question at 17:36](https://www.youtube.com/watch?v=GBd4NEAA57k&t=1056s) · Approximate time recovered from audio
 
 **AI response summary.** Technology and security are being considered in discussions about a possible future bond; PPEL also supports technology. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -5910,7 +5902,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Would that bond be separate from the two measures being discussed for the ballot?
 
-**Nancy Curtis Baker (user-confirmed)** · Question timestamp unavailable
+**Nancy Curtis Baker (user-confirmed)** · [Question at 18:22](https://www.youtube.com/watch?v=GBd4NEAA57k&t=1102s) · Approximate time recovered from audio
 
 **AI response summary.** The ballot measures are renewals of the revenue purpose statement and the voted PPEL, not bonds. A future bond was discussed separately. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -5918,7 +5910,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Should the district retain devices offered for sale in case replacement prices rise?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 19:53](https://www.youtube.com/watch?v=GBd4NEAA57k&t=1193s) · Approximate time recovered from audio
 
 **AI response summary.** The district already retains about 300 devices for parts. Those offered for sale are damaged and unsupported, though usable parts may be salvaged and unsold devices retained. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -5926,7 +5918,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Do the companies buying the devices refurbish and resell them?
 
-**Ryan Carpenter (user-confirmed)** · Question timestamp unavailable
+**Ryan Carpenter (user-confirmed)** · [Question at 21:09](https://www.youtube.com/watch?v=GBd4NEAA57k&t=1269s) · Approximate time recovered from audio
 
 **AI response summary.** Yes. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -5934,7 +5926,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### How are students selected for the wellness committee?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 26:10](https://www.youtube.com/watch?v=GBd4NEAA57k&t=1570s) · Approximate time recovered from audio
 
 **AI response summary.** Leadership team members suggested or contacted students. Any interested student is welcome; participation has generally focused on seventh grade and above. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -5942,7 +5934,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What is the SAMI assessment?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 28:11](https://www.youtube.com/watch?v=GBd4NEAA57k&t=1691s) · Approximate time recovered from audio
 
 **AI response summary.** It is a self-assessment of a building’s multi-tiered system of supports, covering areas including leadership and instruction. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -5950,23 +5942,15 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### How will the district ensure students with specialized learning needs can access high-quality general education curriculum?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 28:11](https://www.youtube.com/watch?v=GBd4NEAA57k&t=1691s) · Approximate time recovered from audio
 
 **AI response summary.** Teams plan to review student data, instruction, accommodations and supports, then develop specific action steps and professional development. The work is planned, and details remain to be determined. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
 <span class="board-question-topic">Topic · Teaching and student learning</span>
 
-### Are students responsible for requesting classroom accommodations, or are staff responsible for providing them?
-
-**Greg Corenza (user-confirmed)** · Question timestamp unavailable
-
-**AI response summary.** Students are not responsible for advocating for accommodations, although they may provide input. Staff communication and awareness of accommodations may be reviewed. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
-
-<span class="board-question-topic">Topic · Student support and safety</span>
-
 ### Are the strategic planning surveys provided by the consultant or written in-house?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 50:27](https://www.youtube.com/watch?v=GBd4NEAA57k&t=3027s) · Approximate time recovered from audio
 
 **AI response summary.** The consultant provides them using a consistent template. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -5974,7 +5958,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Are the surveys anonymous?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 50:50](https://www.youtube.com/watch?v=GBd4NEAA57k&t=3050s) · Approximate time recovered from audio
 
 **AI response summary.** They were described as anonymous. Respondents identify their department or building, and results go to the consultant for analysis. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -5982,7 +5966,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Please send the proposed work session dates and topics by the end of the week so board members can respond.
 
-**Monica Malmberg (user-confirmed)** · Question timestamp unavailable
+**Monica Malmberg (user-confirmed)** · [Question at 54:51](https://www.youtube.com/watch?v=GBd4NEAA57k&t=3291s) · Approximate time recovered from audio
 
 **AI response summary.** The superintendent agreed to send them. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -5990,7 +5974,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What would the board or administration like to learn or discuss in the offered workshop?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 1:00:23](https://www.youtube.com/watch?v=GBd4NEAA57k&t=3623s) · Approximate time recovered from audio
 
 **AI response summary.** Participants expressed interest in AI, including its use in schools, privacy, legal issues and policy. A final topic was not selected. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -5998,7 +5982,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Does the district have other sources of AI training, legal advice or experience for staff?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 1:02:00](https://www.youtube.com/watch?v=GBd4NEAA57k&t=3720s) · Approximate time recovered from audio
 
 **AI response summary.** The district is still learning. An outside presenter met with administrators about staff uses, and staff are asked to keep district leaders informed when trying new tools. No specific legal consultation was identified. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -6006,7 +5990,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Could the technology director provide input on the workshop?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 1:08:43](https://www.youtube.com/watch?v=GBd4NEAA57k&t=4123s) · Approximate time recovered from audio
 
 **AI response summary.** A board member agreed to reach out. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -6014,7 +5998,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Could parents attend an open AI presentation, or is it limited to staff and board members?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 1:10:42](https://www.youtube.com/watch?v=GBd4NEAA57k&t=4242s) · Approximate time recovered from audio
 
 **AI response summary.** The offer listed several district groups and said participants could be chosen. Opening it to parents or streaming it was suggested, but the presenter’s agreement and logistics were not confirmed. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -6022,7 +6006,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Would many parents be interested if the presentation focuses on legal parameters for district AI use and student privacy?
 
-**Meg Dickinson (user-confirmed)** · Question timestamp unavailable
+**Meg Dickinson (user-confirmed)** · [Question at 1:11:55](https://www.youtube.com/watch?v=GBd4NEAA57k&t=4315s) · Approximate time recovered from audio
 
 **AI response summary.** The response agreed that the scope appeared focused on legal issues, but did not establish likely parent interest. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -6030,7 +6014,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### What would the workshop cover, and would AI policy ordinarily come from the state school boards association for local review?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 1:13:09](https://www.youtube.com/watch?v=GBd4NEAA57k&t=4389s) · Approximate time recovered from audio
 
 **AI response summary.** Members described the session as information gathering that could inform a later policy review. They said the association is also learning and that districts can influence its policies. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -6038,7 +6022,7 @@ Selected exchanges from the special meeting. [Meeting record]({{ '/board-portal/
 
 ### Would that purpose favor an informational presentation instead of a board workshop?
 
-**Speaker unverified** · Question timestamp unavailable
+**Speaker unverified** · [Question at 1:15:39](https://www.youtube.com/watch?v=GBd4NEAA57k&t=4539s) · Approximate time recovered from audio
 
 **AI response summary.** Members suggested first scheduling other work session topics, then deciding whether to use a workshop or another format for the AI session. Response timestamp unavailable · [Saved transcript](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2024-12-16/regular_meeting/minutes_and_transcripts/transcript-20241216.txt)
 
@@ -7479,7 +7463,7 @@ The transcript catalog lists **54 meeting entries with 55 saved transcript or ca
 | [2026-06-04 · special]({{ '/board-portal/2026-06-04.html' | relative_url }}) | [18 questions](#june-4-2026) |  |
 | [2026-05-18 · regular]({{ '/board-portal/2026-05-18.html' | relative_url }}) | [14 questions](#may-18-2026) |  |
 | [2026-05-06 · special]({{ '/board-portal/2026-05-06-special.html' | relative_url }}) | [3 questions](#may-6-2026) |  |
-| [2026-04-27 · regular]({{ '/board-portal/2026-04-27.html' | relative_url }}) | [34 questions](#april-27-2026) |  |
+| [2026-04-27 · regular]({{ '/board-portal/2026-04-27.html' | relative_url }}) | [33 questions](#april-27-2026) |  |
 | [2026-03-30 · special]({{ '/board-portal/2026-03-30-special.html' | relative_url }}) | No substantive Board question found in the saved transcript. | Shares a recording with the other meeting on this date. |
 | [2026-03-30 · regular]({{ '/board-portal/2026-03-30.html' | relative_url }}) | [11 questions](#march-30-2026) | Shares a recording with the other meeting on this date. |
 | [2026-03-23 · special]({{ '/board-portal/2026-03-23-special.html' | relative_url }}) | [9 questions](#march-23-2026) |  |
@@ -7504,9 +7488,9 @@ The transcript catalog lists **54 meeting entries with 55 saved transcript or ca
 | [2025-03-31 · regular]({{ '/board-portal/2025-03-31.html' | relative_url }}) | [38 questions](#march-31-2025) | Part 2 starts after a closed session. Earlier part 2 coverage is unverified. Shares a recording with the other meeting on this date. |
 | [2025-03-10 · special]({{ '/board-portal/2025-03-10-special.html' | relative_url }}) | No substantive Board question found in the saved transcript. |  |
 | [2025-03-03 · special]({{ '/board-portal/2025-03-03-special.html' | relative_url }}) | [32 questions](#march-3-2025) |  |
-| [2025-02-24 · regular]({{ '/board-portal/2025-02-24.html' | relative_url }}) | [31 questions](#february-24-2025) | Saved text has no timestamps. |
-| [2025-01-27 · regular]({{ '/board-portal/2025-01-27.html' | relative_url }}) | [58 questions](#january-27-2025) | Saved text has no timestamps. |
-| [2024-12-16 · regular]({{ '/board-portal/2024-12-16.html' | relative_url }}) | [21 questions](#december-16-2024) | Saved text has no timestamps. |
+| [2025-02-24 · regular]({{ '/board-portal/2025-02-24.html' | relative_url }}) | [31 questions](#february-24-2025) | Original transcript is untimed. Question times were recovered from the recording. |
+| [2025-01-27 · regular]({{ '/board-portal/2025-01-27.html' | relative_url }}) | [58 questions](#january-27-2025) | Original transcript is untimed. Question times were recovered from the recording. |
+| [2024-12-16 · regular]({{ '/board-portal/2024-12-16.html' | relative_url }}) | [20 questions](#december-16-2024) | Original transcript is untimed. Question times were recovered from the recording. |
 | [2024-11-25 · regular]({{ '/board-portal/2024-11-25.html' | relative_url }}) | [27 questions](#november-25-2024) |  |
 | [2024-11-12 · special]({{ '/board-portal/2024-11-12-special.html' | relative_url }}) | [3 questions](#november-12-2024) |  |
 | [2024-10-28 · regular]({{ '/board-portal/2024-10-28.html' | relative_url }}) | [24 questions](#october-28-2024) |  |
