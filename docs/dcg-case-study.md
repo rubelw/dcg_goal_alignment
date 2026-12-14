@@ -2,10 +2,10 @@
 title: Dallas Center–Grimes Goal-Setting Case Study
 description: See what Dallas Center–Grimes approved, what the public records verify, and which goal-setting improvements the independent case study suggests.
 permalink: /dcg-case-study/
-last_modified: 2026-12-10
+last_modified: 2026-12-14
 ---
 
-**Independent, AI-assisted analysis · December 10, 2026.** This playbook has no affiliation with Dallas Center–Grimes Community School District.
+**Independent, AI-assisted analysis · December 14, 2026.** This playbook has no affiliation with Dallas Center–Grimes Community School District.
 
 [Teacher support and pay planning]({{ '/dcg-case-study/teacher-support/' | relative_url }}) covers requests teachers can raise during evaluations and when to review the budget for salary talks.
 
@@ -27,6 +27,10 @@ last_modified: 2026-12-10
     <dd>December Board action remains pending in the records reviewed. <a href="{{ '/board-portal/2026-12-14.html' | relative_url }}">Posted December 14 agenda</a> · <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-december/workshop-brief.md">December workshop brief</a></dd>
   </div>
 </dl>
+
+[Full audit and prioritized recommendations · December 14](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/2026-12-14-dcg-full-audit.md) traces goals through plans, results, resources and Board follow-through. A direct check of the proposed at-risk handbook found a $68 difference between displayed expenditures and revenue, plus a $1 difference between revenue components and their displayed total. The cause and December Board action remain unverified. [Dated evidence check](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/agenda-history/2026-december/2026-12-14-record-check.md#december-14-audit-update--at-risk-funding-arithmetic).
+
+[Use the audit implementation and evidence return packet](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/audit-implementation.md) for plan versions, comparable results, project and finance controls, evaluation dates and capacity checks. These remain proposed district reporting requests.
 
 ## Find what you need
 
@@ -137,5 +141,6 @@ The records reviewed do not establish a missed payment or misuse of bond proceed
 
 The suggestions come from the case study. Each district action needs a public source. A gap means the review has yet to verify a needed record or result.
 
+- **December 14, 2026 · Full audit.** Added the proposed at-risk funding arithmetic check and prioritized evidence requests. No new district decision or response was verified. Approved goals and live follow-up statuses remain unchanged.
 - **December 10, 2026 · First AI-assisted summary.** Recorded prior district actions above as starting evidence. The records reviewed do not yet show a district response to the proposed December school-plan and budget exercise.
 - When new public records arrive, add a dated entry showing the suggestion, the district’s response, the action or work verified, and any result still due. A motion can show approval. A later plan, report, or result can show what changed in practice. Credit a district action when it addresses the issue even if it began before the case-study suggestion. [How this review is updated](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/monthly-record-review.md#refresh-the-case-study-summary)

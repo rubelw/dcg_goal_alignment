@@ -24,3 +24,7 @@ npm --prefix tests/accessibility test
 ## Report a barrier
 
 [Open an accessibility issue](https://github.com/rubelw/dcg_goal_alignment/issues/new) with the page, what you tried, and what got in the way. Include your browser or assistive technology if useful. Share only information suitable for a public issue.
+
+## Actual DCG case-summary regression check
+
+The rendered-site Playwright suite now also scans the actual DCG case summary at 1280px and 390px, checks for horizontal overflow, reaches the full audit link by keyboard, and verifies the evidence and implementation destinations. It runs in the existing Pages CI build. This check covers the summary and its link destinations, not the accessibility of external GitHub pages or source PDFs. Manual screen-reader review and the complete source-to-follow-up route remain open.
