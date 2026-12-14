@@ -40,3 +40,34 @@ All dates below are in **2027**. Review a pilot on the last listed week or earli
 | **Mar 30–Apr 30 · Principals, teachers, Teaching and Learning, Human Resources.** Priorities 6 and 8 can run in parallel with different owners, but can draw on the same teachers and school leaders. | Schedule coaching and evaluator briefs at different times. Use existing evaluation meetings for priority 8. Reserve classroom coverage separately before agreeing to an outside session. Move the evaluation worksheet pilot if those meetings are already full. |
 
 Ask each owner for the minutes available that week, the duties already booked, and the person covering any work they must leave. Record that check before scheduling a briefing or adding pilot tasks. If a shared role has no verified time, finish the work with the earlier approved deadline or safety dependency first and move the other pilot. Review the April 30 target after staffing and approvals are confirmed. Actual DCG savings remain unverified.
+
+## Fictional staffing rehearsal
+
+Tested the **62-hour low end** of the eight pilot estimates. Each hour was assigned once to a pilot, a week, and a staff group. The example assumes weekly time available after regular duties and leave. It uses 3 hours for Human Resources and substitute coordination, 3 for principals and school offices, 2 for the Business Office, 2.5 for Technology and records, 2 for participating teachers and coaching, 2 each for Student Services and Teaching and Learning, and 1 for the superintendent’s office. It reduces Technology and records to 1.5 hours the week of February 22 and principals and school offices to 2.5 hours the week of April 12. Group hours are a first check. Each task still needs a specific available person and any necessary coverage.
+
+| Week starting | Fictional demand and time available before moving work | Proposed change and result |
+| --- | --- | --- |
+| Jan 25 | Human Resources and substitute coordination had **4 of 3 hours**. Principals and school offices had **6 of 3 hours**. | Keep substitute and planning-time work moving. Shift 1 Human Resources hour and 2 principal or office hours for administrator coverage setup to Feb 1. Move the Help Desk office handoff (1 hour) to Feb 8 while Technology starts its own setup. Jan 25 lands at 3 of 3 hours in each shared group. Feb 1 reaches 3 of 3 principal and office hours and 2 of 2 Business Office hours. Feb 8 reaches 2.75 of 3 principal and office hours. |
+| Feb 22 | Principals and school offices had **3.25 of 3 hours**. Technology and records had **2 of 1.5 hours**. | Move 30 minutes of leave handoff preparation and 1 hour of leave access setup to Feb 15. Keep the leave rehearsal and student-referral setup separate. Feb 22 drops to 2.75 of 3 principal and office hours and 1 of 1.5 Technology and records hours. |
+| Apr 12 | Principals, school offices and approved evaluators had **3 of 2.5 hours** in the shared building staff group. Teachers and coaching had **3 of 2 hours**. | Keep the candidate coaching session if it is approved and move the evaluation worksheet briefing and teacher orientation to Apr 19. The Apr 12 loads drop to 1 of 2.5 building staff hours and 2 of 2 teacher and coaching hours. Apr 19 takes 2 of 3 building staff hours and 1 of 2 teacher and coaching hours. |
+
+With those moves, all eight pilots fit the fictional weekly limits. The April 30 first-review target still fits if evaluations can use the remaining April meetings and all approval and coverage checks pass. The rehearsal does **not** establish that the 110-hour upper estimate fits. Administrator classroom coverage and ongoing duties need separate checks. Actual staff availability remains unverified.
+
+## Fictional staffing rehearsal at 110 hours
+
+The upper estimates for pilots 1–8 are **18, 12, 12, 16, 14, 15, 12, and 11 staff hours**. This rehearsal keeps the same fictional weekly limits and assumes no pilot work during spring break. The original dates cannot all hold. Pilots 1–5 and 7 need **31 principal and school-office hours by March 25**, and their original windows offer at most **27 hours** across nine working weeks. At least four of those hours need to move past March 25, even before checking when each task can occur.
+
+| Pilot | What changes in the 110-hour rehearsal |
+| --- | --- |
+| **1. Administrator coverage** | Keep the March 11 first-review window. Finish the last credential and pay check in the week of February 8 before assigning coverage. |
+| **2. Planning time** | Keep the regular-day observations. Move the final building review from March 1–5 to the week of March 22. |
+| **3. Substitute coverage** | Keep setup and alert testing in January and early February. Use February 8 for payroll verification and move the final building check to the week of March 8, outside conference commitments. |
+| **4. Student support referrals** | Move setup to the weeks of March 22 and March 29. Avoid March 29 for shared building work. Run routine trials April 5–16 once routing and access are approved. Formal referrals continue on the existing route. |
+| **5. Injury and leave paperwork** | Keep February form and privacy work. Move the remaining building handoff check to the week of March 22. The existing injury and leave procedures continue throughout. |
+| **6. Training and coaching** | Keep the April 15–16 candidate session. Divide teacher and coach time among preparation, the session, and two follow-up weeks. The session still depends on timely filing, advance approval, staffing, and available work time. |
+| **7. Materials and tech help** | Start Technology mapping January 25. Stagger the office handoff into February and move the last office check to the week of March 22. |
+| **8. Evaluation follow-up** | Keep the spring review window. Split building and evaluator work across April 12, 19, and 26, and use different teacher blocks from the coaching pilot. |
+
+In the revised example, the principal and school-office group uses all **3 available hours** in every working week from January 19 through March 22, aside from spring break. Human Resources uses all **3 hours** in the first five working weeks and again April 5. Technology uses all **2.5 hours** in the weeks of January 25 and February 1. Teacher and coaching time reaches its **2-hour limit** in each week from April 5 through April 26. The week of April 12 also uses all **2.5 available building staff hours**.
+
+**April 30 still fits in the revised fictional schedule**, with the later reviews and split work shown above. The dates have little room for missed approvals, unavailable coverage, or work that takes longer. Grouped hours still need to be assigned to the specific people qualified to do the work. Actual DCG availability and savings remain unverified.
