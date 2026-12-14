@@ -43,6 +43,8 @@ Item 7(b) lists **10 proposed rows** in attachment 638088, comprising four new c
 
 ## Policy reading check
 
+[SAI and IASB draft check](2026-12-14-sai-iasb-draft-check.md) compares the three handbook drafts and records the available model comparisons and missing sources for all 62 policy-series files.
+
 The Agenda tab lists 28 second-reading drafts under 10(a), eight first-reading drafts under 11(e) with a proposed waiver, and 26 first-reading drafts under 11(f). The minutes will show any action and the version in effect. [Policy draft links and archive status](../../../sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md#policy-readings).
 
 - **Section 504 notices and procedures.** Item 11(e) includes draft Exhibit 102-E(3). Its attached notice describes an impartial hearing and review rights. The proposed handbook at 11(k) also includes a rights notice and a complaint process. Ask staff which notice families will receive and where they can find the adopted procedure and its timelines. The proposed handbook’s approval date is blank. [Existing Exhibit 102-E(3)](../../../policies/verified/manual-2026-12-04/102-e-3.md) · [December packet review](#su-01--the-roadmap-student-support-and-school-plans).
