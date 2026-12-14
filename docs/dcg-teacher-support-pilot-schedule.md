@@ -82,50 +82,61 @@ The worksheet withheld the target result when a role went over its weekly hours,
 
 ## What each role must confirm before April 30
 
+**April 30 remains a proposed first-review date.** The saved records show calendar windows, regular duties, and who can approve certain work. The review found no confirmed pilot hours, dated backup assignments, or pilot-specific approvals for the nine roles. The 62- and 110-hour rehearsals used fictional staffing. Use the checks below to fill those gaps before relying on the date.
+
 In **Weekly staffing**, use one row per role or team, school or team scope, and Monday. Enter hours left after regular work and leave. Add that week's hours for all eight pilots in the same row so shared staff time counts once. Enter the last day of pilot work that week. Name the backup role or record why no backup is needed. Note who confirmed the hours and coverage and where to find that record. Leave unknown hours blank. Enter zero only when confirmed.
 
 ### Superintendent’s office
 
+- **Saved evidence.** Policy 408.01 calls for advance approval from the superintendent or designee for outside training for certified staff. [Policy 408.01](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/408-01.md)
 - **Hours and backup.** Set aside time for decisions before each launch. Confirm who can act if the superintendent is away and what that person can approve.
 - **Approval evidence.** Record the dated decision on the pilot scope, any delegation, and who may approve changes to building instructions, forms, or exhibits. Record advance training or leave approvals where required. Cite the Board action when a change requires it.
 
 ### Building principals and school offices
 
+- **Saved evidence.** Principals fill teacher absences under Policy 410.01. The school calendar shows conferences and early dismissals to plan around. [Policy 410.01](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/410-01.md) · [Adopted calendar, p. 1](https://dcgschools.com/wp-content/uploads/2026/01/DCG-FINAL-2026-2027-Calendar.pdf#page=1)
 - **Hours and backup.** Confirm time for coverage checks, planning logs, referral handoffs, and pilot reviews. Name who will cover classrooms, the office, student supervision, and urgent building duties during each release or substitute assignment. Check regular school days and conference conflicts.
 - **Approval evidence.** Save the approved coverage schedule or assignment record. For administrator coverage, confirm backup for the administrator’s building duties. For coaching, confirm student coverage and release time before booking.
 
 ### Human Resources and substitute coordination
 
+- **Saved evidence.** The Substitute Coordinator job description includes payroll verification. Policy 403.02 requires an injury report within 24 hours of the accident. [Substitute Coordinator job description](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/job-descriptions/2026-12-12/free-reduced-eligibility-substitute-coordinator.pdf) · [Policy 403.02](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/403-02.md)
 - **Hours and backup.** Confirm time for license, eligibility, contract, cancellation, and leave checks. Identify who handles urgent cancellations or time-sensitive injury and leave reports if the usual contact is away.
 - **Approval evidence.** Record the dated checks for assignment eligibility, agreement terms, and issued cancellation steps. For injury and leave work, confirm the approved forms, access, and reporting route. For review follow-up, confirm the worksheet approver, access, and retention with the principal.
 
 ### Business Office
 
+- **Saved evidence.** The Board approved substitute rates of $80 per half day and $160 per full day for 2026–27 and continued the incentive plan. Policy 303.04 requires Board approval for administrator pay beyond the contract. [June 22 minutes, item 11(c), PDF p. 7](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-07-16/regular%20meeting/attachment%20%281%29.pdf#page=7) · [Policy 303.04](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/303-04.md)
 - **Hours and backup.** Confirm time to check rates, payroll, coverage costs, funds, and purchases. Identify who can handle each review if the usual staff member is unavailable before launch or payroll close.
 - **Approval evidence.** Record the applicable rate, pay decision, and funding or purchase approval. Include superintendent approval for Board-paid professional leave expenses when required.
 
 ### Student Services
 
+- **Saved evidence.** The referral review identifies formal routes that the pilot must preserve, including special education and Section 504 referrals. [Student referral safeguards]({{ '/dcg-case-study/teacher-support/' | relative_url }}#risk-and-approval-checks-for-student-support-referrals)
 - **Hours and backup.** Confirm time to check and test student referrals. Name the backup for routine intake and the contact for urgent cases. Verify that each can receive the information securely.
 - **Approval evidence.** Record the dated check with the principal for intake, formal referrals, emergencies, and backup routing. Link the approved instructions or exhibit when applicable.
 
 ### Technology and records staff
 
+- **Saved evidence.** The materials and tech review identifies privacy controls and exceptions for individualized education programs and Section 504 plans. [Materials and technology safeguards]({{ '/dcg-case-study/teacher-support/' | relative_url }}#risk-and-approval-checks-for-materials-and-technology)
 - **Hours and backup.** Reserve time for Help Desk routing, access checks, and records handling. Identify who can cover urgent tickets or secure access changes while the pilot work is underway.
 - **Approval evidence.** Record who checked access and privacy and when. Confirm approved access and retention with the responsible office before using live student or personnel records.
 
 ### Teaching and Learning
 
+- **Saved evidence.** The calendar marks staff development windows. Policy 605.01 gives the Board approval authority and delegates selection of materials other than textbooks to certified staff. [Calendar evidence review](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/2026-12-12-policy-rollout-calendar.md) · [Policy 605.01](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/605-01.md)
 - **Hours and backup.** Confirm time for planning coaching, checking materials and accommodations, and reviewing results. Identify who can take over a briefing or materials review if schedules change.
 - **Approval evidence.** Record the dated check for materials selection and accommodations. Confirm any outside training or leave approval with the superintendent or designee where required.
 
 ### Participating teachers and coaches
 
+- **Saved evidence.** The teacher agreement provides planning time during contract hours on regular schedule days. The calendar shows staff development and conference windows. [Teacher agreement, Article 8, section 8, PDF p. 18](https://cdn.jsdelivr.net/gh/rubelw/dcg_goal_alignment@03b152747b4b3a7cb62fc1c46b1291aabf042c80/sources/dcg/board_meetings/public_packets/2026-04-27/regular_meeting/DCG-teacher-master-agreement-552192.pdf#page=18) · [Adopted calendar, p. 1](https://dcgschools.com/wp-content/uploads/2026/01/DCG-FINAL-2026-2027-Calendar.pdf#page=1)
 - **Hours and backup.** Confirm time for briefings, coaching, and first reviews against teaching, preparation, and conference schedules. Check who will cover students or other assigned duties during release time.
 - **Approval evidence.** Record the principal’s coverage or release confirmation. For professional leave, verify timely filing and the required advance approval.
 
 ### Approved evaluators
 
+- **Saved evidence.** Policy 405.08 assigns formal reviews to approved evaluators under principal supervision and requires written criteria approved by the Board. [Policy 405.08](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/405-08.md)
 - **Hours and backup.** Confirm that eligible reviewers and existing meetings have room for the briefing and follow-up by April 30. Identify another approved evaluator or move the work if there is no eligible backup.
 - **Approval evidence.** Record who confirmed the evaluator assignment and that formal evaluation steps stay in place. Confirm the approval route for any change to formal criteria with the superintendent’s office.
 
