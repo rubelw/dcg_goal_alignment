@@ -20,16 +20,53 @@ Sources. [DCG adopted 2026–27 calendar, PDF p. 1](https://dcgschools.com/wp-co
 
 All dates below are in **2027**. Review a pilot on the last listed week or earlier if a safeguard fails. Use the linked priority to check its specific stop conditions.
 
-| Priority | Proposed dates and work | Approvals or decisions before starting |
-| --- | --- | --- |
-| [3. Substitute and classroom coverage]({{ '/dcg-case-study/teacher-support/' | relative_url }}#3-improve-substitute-and-classroom-coverage) | **Jan 19–Feb 12.** Set up alerts and backup contacts Jan 19–22. Test Jan 25–Feb 5 and check results Feb 8–12. | Principal confirms assignments and backup coverage. Human Resources checks eligibility and issued handbook steps. The superintendent confirms who can authorize the checklist. The Business Office verifies payroll treatment under the applicable rates. |
-| [1. Administrator substitute coverage]({{ '/dcg-case-study/teacher-support/' | relative_url }}#1-use-licensed-administrators-for-substitute-coverage) | **Jan 25–Mar 11.** Check licenses, duties, and pay Jan 25–Feb 5. Test Feb 8–Mar 5, skipping Feb 26. Review Mar 8–11 around conferences. | Superintendent confirms delegated scope. Human Resources verifies assignment eligibility and contracts. Principal names backup supervision. Business Office verifies pay and costs. Send any policy, contract, or extra compensation change through the applicable Board process before it takes effect. |
-| [2. Planning time]({{ '/dcg-case-study/teacher-support/' | relative_url }}#2-protect-time-to-plan-lessons) | **Jan 25–Mar 5.** Set up the planning log Jan 25–29. Observe regular schedule days Feb 1–26, skipping Feb 26. Review Mar 1–5. | Principal approves coverage within assigned authority. Human Resources checks the teacher agreement. Superintendent confirms the building procedure approver. A binding replacement rule needs its own agreement and approval review. |
-| [7. Materials and tech help]({{ '/dcg-case-study/teacher-support/' | relative_url }}#7-make-materials-and-tech-help-easier-to-get) | **Jan 25–Feb 19.** Map request routes Jan 25–29. Test the queue Feb 1–12. Check repeat contacts Feb 15–19. | Superintendent confirms the Help Desk instructions approver. Technology checks privacy and access. Teaching and Learning and the Business Office preserve materials selection and purchasing approvals. Hold any new product until its own review is complete. |
-| [5. Repeated paperwork]({{ '/dcg-case-study/teacher-support/' | relative_url }}#5-reduce-repeated-paperwork) | **Feb 8–Mar 5.** Map injury and leave forms Feb 8–19. Run fictional cases and brief staff Feb 22–25. Review Mar 1–5. | Human Resources verifies forms, access, and leave terms. Superintendent confirms who approves revisions. Keep the 24-hour injury reporting requirement and insurer decision in place. Route any policy or agreement change through its applicable approval process. |
-| [4. Student support referrals]({{ '/dcg-case-study/teacher-support/' | relative_url }}#4-give-teachers-a-clear-path-to-student-support) | **Feb 22–Mar 25.** Confirm routes and access Feb 22–Mar 4, avoiding Feb 26. Rehearse and brief staff Mar 5. Test routine acknowledgments Mar 8–11 and Mar 22–25, avoiding conference commitments. If there is too little trial time, extend into the week of Mar 30. | Student Services and principal confirm the intake, emergency and backup routes. Superintendent confirms who approves instructions or exhibits. Follow Board adoption or review for any policy amendment or administrative regulation. Formal referrals continue through their established routes. |
-| [6. Training and coaching]({{ '/dcg-case-study/teacher-support/' | relative_url }}#6-match-training-and-coaching-to-classroom-needs) | **Mar 22–Apr 30.** Plan and check coverage Mar 22–Apr 2, skipping Mar 29. For a possible Apr 15–16 session, file any professional-leave request Apr 5–8. Check approval and staffing before the session, then check results Apr 19–30. Avoid Apr 29 for high school staff involved in conferences. | Principal checks coverage. Superintendent or designee approves outside training or professional leave in advance where applicable. Keep the agreement's seven-calendar-day filing requirement and superintendent approval for Board-paid leave expenses. Business Office confirms funding and any applicable pay. |
-| [8. Follow-up on support requests]({{ '/dcg-case-study/teacher-support/' | relative_url }}#8-set-a-follow-up-on-support-requests-raised-during-reviews) | **Mar 30–Apr 30.** Confirm the private worksheet route Mar 30–Apr 9. Brief reviewers Apr 12–16. Use existing meetings and check follow-ups Apr 19–30. Move the pilot if meetings or approved evaluators are unavailable. | Human Resources and principal confirm the worksheet approver and record access. Approved evaluators keep current evaluation steps. The superintendent brings any formal criteria changes to the Board. |
+### [3. Substitute and classroom coverage]({{ '/dcg-case-study/teacher-support/' | relative_url }}#3-improve-substitute-and-classroom-coverage)
+
+**Jan 19–Feb 12.** Set up alerts and backup contacts Jan 19–22. Test Jan 25–Feb 5 and check results Feb 8–12.
+
+**Before starting.** Principal confirms assignments and backup coverage. Human Resources checks eligibility and issued handbook steps. The superintendent confirms who can authorize the checklist. The Business Office verifies payroll treatment under the applicable rates.
+
+### [1. Administrator substitute coverage]({{ '/dcg-case-study/teacher-support/' | relative_url }}#1-use-licensed-administrators-for-substitute-coverage)
+
+**Jan 25–Mar 11.** Check licenses, duties, and pay Jan 25–Feb 5. Test Feb 8–Mar 5, skipping Feb 26. Review Mar 8–11 around conferences.
+
+**Before starting.** Superintendent confirms delegated scope. Human Resources verifies assignment eligibility and contracts. Principal names backup supervision. Business Office verifies pay and costs. Send any policy, contract, or extra compensation change through the applicable Board process before it takes effect.
+
+### [2. Planning time]({{ '/dcg-case-study/teacher-support/' | relative_url }}#2-protect-time-to-plan-lessons)
+
+**Jan 25–Mar 5.** Set up the planning log Jan 25–29. Observe regular schedule days Feb 1–26, skipping Feb 26. Review Mar 1–5.
+
+**Before starting.** Principal approves coverage within assigned authority. Human Resources checks the teacher agreement. Superintendent confirms the building procedure approver. A binding replacement rule needs its own agreement and approval review.
+
+### [7. Materials and tech help]({{ '/dcg-case-study/teacher-support/' | relative_url }}#7-make-materials-and-tech-help-easier-to-get)
+
+**Jan 25–Feb 19.** Map request routes Jan 25–29. Test the queue Feb 1–12. Check repeat contacts Feb 15–19.
+
+**Before starting.** Superintendent confirms the Help Desk instructions approver. Technology checks privacy and access. Teaching and Learning and the Business Office preserve materials selection and purchasing approvals. Hold any new product until its own review is complete.
+
+### [5. Repeated paperwork]({{ '/dcg-case-study/teacher-support/' | relative_url }}#5-reduce-repeated-paperwork)
+
+**Feb 8–Mar 5.** Map injury and leave forms Feb 8–19. Run fictional cases and brief staff Feb 22–25. Review Mar 1–5.
+
+**Before starting.** Human Resources verifies forms, access, and leave terms. Superintendent confirms who approves revisions. Keep the 24-hour injury reporting requirement and insurer decision in place. Route any policy or agreement change through its applicable approval process.
+
+### [4. Student support referrals]({{ '/dcg-case-study/teacher-support/' | relative_url }}#4-give-teachers-a-clear-path-to-student-support)
+
+**Feb 22–Mar 25.** Confirm routes and access Feb 22–Mar 4, avoiding Feb 26. Rehearse and brief staff Mar 5. Test routine acknowledgments Mar 8–11 and Mar 22–25, avoiding conference commitments. If there is too little trial time, extend into the week of Mar 30.
+
+**Before starting.** Student Services and principal confirm the intake, emergency and backup routes. Superintendent confirms who approves instructions or exhibits. Follow Board adoption or review for any policy amendment or administrative regulation. Formal referrals continue through their established routes.
+
+### [6. Training and coaching]({{ '/dcg-case-study/teacher-support/' | relative_url }}#6-match-training-and-coaching-to-classroom-needs)
+
+**Mar 22–Apr 30.** Plan and check coverage Mar 22–Apr 2, skipping Mar 29. For a possible Apr 15–16 session, file any professional-leave request Apr 5–8. Check approval and staffing before the session, then check results Apr 19–30. Avoid Apr 29 for high school staff involved in conferences.
+
+**Before starting.** Principal checks coverage. Superintendent or designee approves outside training or professional leave in advance where applicable. Keep the agreement's seven-calendar-day filing requirement and superintendent approval for Board-paid leave expenses. Business Office confirms funding and any applicable pay.
+
+### [8. Follow-up on support requests]({{ '/dcg-case-study/teacher-support/' | relative_url }}#8-set-a-follow-up-on-support-requests-raised-during-reviews)
+
+**Mar 30–Apr 30.** Confirm the private worksheet route Mar 30–Apr 9. Brief reviewers Apr 12–16. Use existing meetings and check follow-ups Apr 19–30. Move the pilot if meetings or approved evaluators are unavailable.
+
+**Before starting.** Human Resources and principal confirm the worksheet approver and record access. Approved evaluators keep current evaluation steps. The superintendent brings any formal criteria changes to the Board.
 
 ## Which work can run together
 
