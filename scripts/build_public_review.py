@@ -64,6 +64,7 @@ def build(out):
     tracker_dir = ROOT / "analysis/examples/goal-tracker"
     tracker = [tracker_dir / "index.html", tracker_dir / "tracker.js"]
     assets = [ROOT / "reference/iowa-standards-for-school-leaders.pdf", ROOT / "sources/dcg/board_meetings/public_packets/2026-05-18/regular meeting/Regular Meeting agenda 20260518.pdf", *diagram_files, assistant, ROOT / "scripts/update_follow_up_views.py", *simulation_files, *curriculum_maps, *tracker]
+    assets.append(ROOT / "scripts/cache_dcg_packet_ocr.py")
     assets.extend(sorted((ROOT / "sources/iowa-law").glob("*.pdf")))
     assets.extend([simbli_skill / "scripts/local_records.py", simbli_skill / "scripts/transcribe_local.py",
                    ROOT / "scripts/review_simbli_sync.py"])
