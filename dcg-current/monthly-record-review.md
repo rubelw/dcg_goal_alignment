@@ -9,6 +9,10 @@ In Codex, use [`$dcg-simbli-sync`](../.agents/skills/dcg-simbli-sync/SKILL.md) t
 3. **Run the prompt below.** Review the draft comparison. A posted agenda shows what was planned. An attachment shows what was presented or proposed. Use the minutes or another official decision record to confirm action.
 4. **Save one comparison in the matching month folder.** Use the name `YYYY-MM-DD-record-check.md` with the meeting date. Link to the comparison from that month’s index. If minutes come later, add a dated update and keep the earlier finding visible. Keep sensitive files out of shared uploads and public drafts.
 
+## Make a meeting summary and infographic
+
+Use [`$dcg-meeting-brief`](../.agents/skills/dcg-meeting-brief/SKILL.md) in Codex. Give the meeting date or let Codex ask which meeting to use. It saves a packet analysis and a one-page infographic in the matching month’s agenda-history folder. The analysis compares the new packet with earlier DCG records and explains each listed policy change and who it could affect. When minutes are pending, Board decisions stay pending in both files.
+
 ## Review Board questions and responses
 
 Use the [Simbli sync skill](../.agents/skills/dcg-simbli-sync/SKILL.md#check-transcripts-for-regular-and-special-board-meetings) to reuse saved captions or generate a labeled transcript from matching local media when captions are missing. Use [Board questions](../.agents/skills/dcg-board-questions/SKILL.md) to pair questions with AI-summarized responses and document who asked each question. Update the [community questions and responses page](https://rubelw.github.io/dcg_goal_alignment/dcg-case-study/board-questions/) as meetings are reviewed.
@@ -41,6 +45,16 @@ The May 18, 2026 packet preserves a copy of Policy 409.02 labeled **Draft – 1s
 
 - **What changed.** The adopted copy dated August 12, 2026 lists physical recovery leave for teachers injured by a student’s violent disruption at work. That provision is absent from the archived adopted copy dated June 1, 2021 and was not located in the saved first-reading draft. The available copies leave open when that wording first entered the proposal. [Earlier adopted wording](../policies/snapshot/policy-409-02-employee-leaves-of-absence-a4adeeadc7.md) · [Current adopted wording](../policies/verified/manual-2026-12-04/409-02.md).
 - **What staff should check.** Policy 403.02 covers reporting an injury at work. Regulation 409.03-R(1) and Exhibit 409.03-E(2) cover family and medical leave. The reviewed records leave open how an employee requests physical recovery leave and how staff route that request when more than one rule may apply. Ask Human Resources for the current handbook steps, the request form or system, and the exact text approved at the later reading. [Injury policy](../policies/verified/manual-2026-12-04/403-02.md) · [Leave regulation](../policies/verified/manual-2026-12-04/409-03-r-1.md) · [Leave request form](../policies/verified/manual-2026-12-04/409-03-e-2.md).
+
+## Reuse text from scanned packets
+
+When a saved PDF has scanned pages, run the [packet OCR helper](../scripts/cache_dcg_packet_ocr.py) from the repository root. It uses Poppler and Tesseract. Pass the PDF or its meeting folder.
+
+```sh
+python3 scripts/cache_dcg_packet_ocr.py "/path/to/saved/meeting-folder"
+```
+
+Use the text path printed by the helper for later searches. The cache keeps searchable page text and adds OCR text for pages without it, in the original page order. The cache stays in the ignored local archive. The page-aware cache uses a new version folder. Repeat runs reuse its text for unchanged PDFs, including copies with a different filename. The original PDFs stay intact. Check any finding against the original page before citing it.
 
 ## Check public personnel actions
 
