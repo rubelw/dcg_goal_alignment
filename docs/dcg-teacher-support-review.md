@@ -13,7 +13,24 @@ Start at the top. This proposed order gives priority to recurring classroom need
 
 **How to read the examples.** The sample wording, staff assignments, and response times are proposals. Before a pilot, ask the responsible district leader to confirm who can approve it. Before editing a handbook, confirm the issued copy and who can approve the revision. The July 16 vote covered district handbooks as a group. The saved employee and substitute editions still need confirmation. The School Board approves changes to Board policy under Policy 209.02. [Handbook edition review](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/2026-12-12-handbook-workflow-review.md) · [Policy 209.02](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/209-02.md)
 
-### 1. Protect time to plan lessons
+### 1. Use licensed administrators for substitute coverage
+
+Teachers have raised an idea to have administrators with teaching certificates cover classes to help protect teacher planning time and reduce paid substitute costs. This example uses **at least 16 hours per month per participating administrator** as the proposed target. Confirm the unit and which roles would take part before adopting a target. Start with a small pilot in schools that have coverage gaps. Protect time for student safety, supervision, and other required work.
+
+**Check the result.** Compare similar weeks before and during the pilot. Count classes covered, teacher planning minutes restored, paid substitute shifts avoided, and administrator hours moved. Record unfilled classes covered separately. Those shifts improve coverage but produce no cash saving when the district would have paid no substitute. Check whether other staff had to take on the administrator’s work.
+
+**What would change.** Add an administrator coverage step to the building’s assignment checklist and the substitute system. Start with assignments that fit existing job duties and contract terms. Human Resources checks each participant’s active Iowa license and whether it covers the assignment. The principal remains responsible for filling absences promptly under Policy 410.01. [Adopted Policy 410.01 · Substitutes](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/410-01.md) · [Iowa Department of Education licensure guide](https://educate.iowa.gov/media/9520/download#page=1)
+
+- **Building coverage checklist · draft pilot wording.** “When the principal assigns an eligible administrator to cover a class, the school office records the class, hours, and what coverage would otherwise have been used. The principal names who will handle urgent building work during the assignment. The office tracks progress toward 16 hours each month and logs any shortfall and why.”
+- **Substitute handbook · proposed change.** After **Substitute Assignment Procedures** in the saved 2026–27 copy, add: “Enter administrator coverage in Absence Management and use the payroll code approved by the Business Office. Follow the current notice and cancellation steps if the assignment changes.” Confirm the issued handbook and approval route before editing it. In the employee handbook’s **Substitute Teachers** section, add a cross-reference to the building checklist and keep the existing substitute-folder instructions. [Substitute handbook, PDF pp. 7–8](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=594436&MID=31376#page=7) · [Employee handbook, PDF p. 31](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=594450&MID=31376#page=31) · [Handbook edition review](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/2026-12-12-handbook-workflow-review.md)
+- **Board policy and administrator contracts · decision before a permanent change.** If the Board wants to make the monthly target a districtwide requirement, consider adding it after the principal’s coverage duty in **Policy 410.01**: “The superintendent shall establish a monthly substitute coverage target for eligible administrators and allow exceptions when required duties need coverage.” Review **Policy 303.05** and the affected job descriptions for who takes over building duties. Send amendments to Board policy to the Board. If the target changes contract duties or pay, have the superintendent and Human Resources review the affected contracts under **Policy 303.03** and bring any needed amendment to the Board. [Policy 303.05 · Administrator Duties](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/303-05.md) · [Policy 303.03 · Administrator Contract and Contract Nonrenewal](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/303-03.md)
+- **Teacher master agreement · check pay and planning time.** Article 7, section 5 directs where substitute pay for regular staff is charged. Human Resources and the Business Office should verify whether and how it applies to each role and confirm any payment before counting savings. Keep Article 8, section 8 planning time and its exceptions in place. The draft assumes no change to teacher agreement terms. If the district proposes changing either clause, identify the new wording and confirm the permitted approval route with the Association. [Teacher agreement, PDF pp. 17–18](https://cdn.jsdelivr.net/gh/rubelw/dcg_goal_alignment@03b152747b4b3a7cb62fc1c46b1291aabf042c80/sources/dcg/board_meetings/public_packets/2026-04-27/regular_meeting/DCG-teacher-master-agreement-552192.pdf#page=17)
+
+**Who does the work.** The superintendent sets the pilot scope after checking administrative workload. Human Resources verifies licenses and employment terms. Principals assign coverage and name a backup for urgent duties. School offices log actual hours and exceptions. The Business Office checks paid shifts avoided, added pay or coverage, and net spending.
+
+**Hours and cost to prove.** The saved substitute handbook lists **$80 per half day** and **$160 per full day** on PDF page 7. Confirm the current Board-set and actual payroll rates. For example, one administrator covers four 4-hour shifts in a month. If all four would have been paid at $80, that is **$320 in gross wages avoided per month**, or **$2,880 over nine comparable months**. The example uses **144 administrator hours** over those nine months. If replacement administrative coverage or added pay costs $120 per month, the example nets **$200 per month** or **$1,800 over nine months** before other payroll costs. Include any employer payroll costs avoided or added and any setup cost. If only two shifts would have been paid, gross wages avoided drop to **$160 per month**. Track reassigned administrator time separately from cash spending. Actual DCG savings remain unverified.
+
+### 2. Protect time to plan lessons
 
 Ask principals to track planning periods displaced by coverage on regular schedule days and test a way to restore that time. Review bell schedules and coverage instructions together. Regular time to prepare lessons, review student work, and coordinate support can reduce work teachers take home.
 
@@ -30,7 +47,7 @@ Ask principals to track planning periods displaced by coverage on regular schedu
 
 **Hours and cost to prove.** Count restored teacher minutes, added office and principal time, and paid coverage separately. For example, restoring one 30-minute period for each of 10 teachers returns 5 teacher-hours. If the office spends 1 hour coordinating and the school buys 5 coverage hours at an assumed $30 per hour, the example adds $150 in cash spending. Those are pilot assumptions. Verify the number of periods, hours billed, actual rate, and whether payroll spending changes.
 
-### 2. Improve substitute and classroom coverage
+### 3. Improve substitute and classroom coverage
 
 Ask principals and Human Resources to test a shared backup plan for unfilled assignments. Confirm how school offices learn that an assignment is open or canceled and who arranges the backup. Reliable coverage helps teachers keep planning time and helps students get the support already on their schedules.
 
@@ -45,7 +62,7 @@ Ask principals and Human Resources to test a shared backup plan for unfilled ass
 
 **Hours and cost to prove.** Multiply unfilled assignments by internal coverage minutes per assignment before and after the pilot. Add time for monitoring and for any extra paid coverage. Use actual substitute shifts and rates to check the change in spending. Report teacher-hours restored alongside office hours added.
 
-### 3. Give teachers a clear path to student support
+### 4. Give teachers a clear path to student support
 
 Ask Student Services and school leaders to map where teachers send a referral, who confirms receipt, and when staff can expect a follow-up. Test the handoff with a fictional case and protect student records. A clear route reduces repeat requests and helps teachers put supports in place.
 
@@ -60,7 +77,7 @@ Ask Student Services and school leaders to map where teachers send a referral, w
 
 **Hours and cost to prove.** Multiply referrals by minutes spent on repeat contacts before and after. Count added intake time, setup and training hours, and any new form or system costs. Check whether a faster acknowledgment also leads to faster support.
 
-### 4. Reduce repeated paperwork
+### 5. Reduce repeated paperwork
 
 Ask Human Resources and Teaching and Learning to review forms and reports teachers complete often. Start with one process where teachers enter the same information twice or have to ask where a request goes. Test a shorter route while keeping required records. Fewer repeated steps can return time to classroom work.
 
@@ -75,7 +92,7 @@ Ask Human Resources and Teaching and Learning to review forms and reports teache
 
 **Hours and cost to prove.** Time comparable requests by teacher, office staff, and Human Resources. Multiply the minutes saved per request by the verified volume. Subtract recurring review time and show one-time form or system setup separately. Claim a cash saving only if a paid cost actually goes down.
 
-### 5. Match training and coaching to classroom needs
+### 6. Match training and coaching to classroom needs
 
 Ask Teaching and Learning and principals to offer coaching, peer observation, mentoring, or a short course tied to a teacher’s growth goal. Agree on time, coverage, and a follow-up. A chance to try a new practice in class helps teachers use what they learn.
 
@@ -90,7 +107,7 @@ Ask Teaching and Learning and principals to offer coaching, peer observation, me
 
 **Hours and cost to prove.** Estimate teacher and coach hours, prep time, and paid substitute hours separately. Add any fee or travel cost. Compare the proposed sessions with training they would replace and verify calendar time before assuming a schedule or a saving.
 
-### 6. Make materials and tech help easier to get
+### 7. Make materials and tech help easier to get
 
 Ask school offices, Technology, and Teaching and Learning to check how teachers request missing materials, accessibility tools, or urgent classroom tech help. Give each request an owner and a way to check its progress. Faster help can prevent a lesson from being delayed or redesigned at the last minute.
 
@@ -105,7 +122,7 @@ Ask school offices, Technology, and Teaching and Learning to check how teachers 
 
 **Hours and cost to prove.** Multiply recurring requests by teacher minutes spent on repeat contacts or lesson rework before and after. Count help desk time, setup, equipment, and licenses separately. Price new purchases only when there is a verified quote or rate.
 
-### 7. Set a follow-up on support requests raised during reviews
+### 8. Set a follow-up on support requests raised during reviews
 
 Ask principals and approved evaluators to agree with the teacher on one support request, who will follow up, and when. A clear follow-up can turn a growth discussion into help a teacher can use. Keep individual requests and evaluation records private.
 
