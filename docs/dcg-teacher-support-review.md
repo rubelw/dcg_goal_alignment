@@ -17,7 +17,7 @@ Start at the top. This proposed order gives priority to recurring classroom need
 
 ### Estimated time by role and priority
 
-Across all eight pilots, the estimates add up to **62–110 staff hours** for setup, training, and the first check. The individual pilots take **3–7 weeks** from setup through the first review, assuming staff are available and the district has authorized the pilot. The guide has no combined completion date yet. Several pilots need the same staff, so confirm who can work in parallel before setting a schedule. Paid coverage, recurring work, and any policy or agreement amendment require separate estimates.
+Across all eight pilots, the estimates add up to **62–110 staff hours** for setup, training, and the first check. The individual pilots take **3–7 weeks** from setup through the first review, assuming staff are available and the district has authorized the pilot. The proposed first-review target is April 30, 2027. Staff availability remains unverified. Several pilots need the same staff, so confirm who can work in parallel before booking time. [See the proposed pilot schedule]({{ '/dcg-case-study/teacher-support/pilot-schedule/' | relative_url }}). Paid coverage, recurring work, and any policy or agreement amendment require separate estimates.
 
 - [1. Use licensed administrators for substitute coverage](#1-use-licensed-administrators-for-substitute-coverage) · **10–18 staff hours over 6–7 weeks**. Human Resources 2–4 hours, principals and school offices 5–8, Business Office 2–4, superintendent’s office 1–2.
 - [2. Protect time to plan lessons](#2-protect-time-to-plan-lessons) · **7–12 staff hours over 6 regular-schedule weeks**. Principal 2–3 hours, school office 3–5, Human Resources 1–2, participating teachers 1–2.
