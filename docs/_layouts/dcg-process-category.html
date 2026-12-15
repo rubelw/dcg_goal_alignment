@@ -2,6 +2,8 @@
 layout: guide
 ---
 {% assign evaluations = site.data.dcg_process_evaluations %}
+{% assign tabletop = site.data.dcg_process_tabletop %}
+{% assign category_run = tabletop.categories[page.workflow_category] %}
 {% assign workflows = site.data.dcg_workflows | where: "category", page.workflow_category | sort: "title" %}
 {% assign gap_items = site.data.dcg_workflow_gaps.items %}
 {% assign source_base = 'https://github.com/rubelw/dcg_goal_alignment/blob/main/' %}
@@ -9,6 +11,10 @@ layout: guide
 <p><a href="{{ '/dcg-case-study/process-evaluations/' | relative_url }}">Back to process evaluation categories</a></p>
 
 <p>Use each checklist to review a fictional case or a record you are authorized to see. Record the role, date, decision, and evidence for each step. Mark <strong>Pass</strong> when the evidence shows the required step, <strong>Fail</strong> when it shows a missed requirement, or <strong>Open</strong> when a record or rule is unclear. The workflow shows the saved procedure. Actual district practice still needs evidence.</p>
+
+{% if category_run %}
+<p><strong>Fictional tabletop:</strong> {{ category_run.workflows }} workflows and {{ category_run.steps }} steps reviewed on December 15. <a href="{{ '/dcg-case-study/process-evaluations/tabletop/' | relative_url }}">Read the full replay and findings</a>.</p>
+{% endif %}
 
 {% assign related_cases = evaluations.related[page.workflow_category] %}
 {% if related_cases %}
@@ -43,15 +49,17 @@ layout: guide
     {% endfor %}
   </ol>
 
-  {% assign first_step = workflow.steps | first %}
-  <h3>Practice the first step</h3>
-  <p>In a fictional case where this procedure applies, the record moves past the first step with no evidence that it was completed. Ask what record would show that the <strong>{{ first_step.role | escape }}</strong> carried out this step:</p>
-  <blockquote>{{ first_step.text | escape }}</blockquote>
+  {% assign replay_steps = tabletop.steps_by_workflow[workflow.id] %}
+  <h3>Fictional tabletop</h3>
+  {% if replay_steps == workflow.steps.size %}
   <ul>
-    <li><strong>Pass:</strong> The record shows the step was completed by the appropriate role, within any applicable deadline, or shows a documented exception that applies.</li>
-    <li><strong>Fail:</strong> The record shows the required step was skipped or a deadline was missed.</li>
-    <li><strong>Open:</strong> The record is missing or unclear. Record which form, governing edition, or decision would resolve the question.</li>
+    <li><strong>Pass:</strong> The fictional record supplied evidence for all {{ replay_steps }} mapped steps.</li>
+    <li><strong>Fail:</strong> In {{ replay_steps }} separate cases, the record showed one required step was skipped.</li>
+    <li><strong>Open:</strong> In {{ replay_steps }} separate cases, evidence for one step was missing. A real case would need the record, governing edition, or decision that resolves it.</li>
   </ul>
+  {% else %}
+  <p><strong>Open:</strong> Replay needed for the current step list.</p>
+  {% endif %}
 
   {% if gaps.size > 0 %}
   <h3>Open evidence from the workflow audit</h3>

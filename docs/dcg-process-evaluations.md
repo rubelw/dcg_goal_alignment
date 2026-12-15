@@ -7,7 +7,7 @@ permalink: /dcg-case-study/process-evaluations/
 {% assign workflows = site.data.dcg_workflows %}
 {% assign categories = workflows | map: "category" | uniq | sort %}
 
-[Process gaps and what to fix first]({{ '/dcg-case-study/process-evaluations/gaps/' | relative_url }})
+[Process gaps and what to fix first]({{ '/dcg-case-study/process-evaluations/gaps/' | relative_url }}) · [Full tabletop results]({{ '/dcg-case-study/process-evaluations/tabletop/' | relative_url }})
 
 Choose a category to find a checklist for any of the {{ workflows.size }} procedures in the DCG workflow catalog. Each checklist shows who acts, what evidence to look for, and how to mark a fictional case **Pass**, **Fail**, or **Open**. Some procedures also have a detailed tabletop.
 
