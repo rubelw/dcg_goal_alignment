@@ -43,7 +43,7 @@ permalink: /dcg-case-study/workflows/
     {% endfor %}
   </ol>
   {% if workflow.id == "student-threat-response" %}
-  <p><a href="{{ '/dcg-case-study/' | relative_url }}#three-fictional-student-threat-checks">Try three fictional student-threat checks</a></p>
+  <p><a href="{{ '/dcg-case-study/process-evaluations/student-threat-response/' | relative_url }}#three-fictional-student-threat-checks">Try three fictional student-threat checks</a></p>
   {% endif %}
   <p>Sources</p>
   <ul>

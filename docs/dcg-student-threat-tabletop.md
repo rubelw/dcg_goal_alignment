@@ -6,7 +6,7 @@ permalink: /dcg-case-study/student-threat-tabletop/
 
 **Fictional practice only.** Use role titles and made-up times. Leave out student and family names, case files, and identifying details.
 
-[Back to the three checks]({{ '/dcg-case-study/' | relative_url }}#three-fictional-student-threat-checks)
+[Back to the three checks]({{ '/dcg-case-study/process-evaluations/student-threat-response/' | relative_url }}#three-fictional-student-threat-checks)
 
 **Exercise date** ____________________  
 **Facilitator role** ____________________  

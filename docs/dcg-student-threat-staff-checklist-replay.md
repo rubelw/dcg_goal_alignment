@@ -13,4 +13,4 @@ Used the [draft checklist]({{ '/dcg-case-study/student-threat-staff-checklist/' 
 
 The draft gives a clear next step in all three cases. The open items need district instructions or approval before the practice steps are used as staff procedures.
 
-[Back to the student-threat checks]({{ '/dcg-case-study/' | relative_url }}#three-fictional-student-threat-checks)
+[Back to the student-threat checks]({{ '/dcg-case-study/process-evaluations/student-threat-response/' | relative_url }}#three-fictional-student-threat-checks)
