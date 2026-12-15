@@ -44,6 +44,21 @@ Check that each consequential claim has a dated source and a clear limit. Verify
 
 [Long-term Socratic assistant objective](../analysis/guides/socratic-goal-planning-objective.md) · [Work index](INDEX.md)
 
+### Checks for the objectives
+
+These are proposed checks for the case study. Use the existing records to log the date, evidence, and next check.
+
+| Check | Proposed owner and timing | What counts as done |
+| --- | --- | --- |
+| Public decisions, reuse, and access | Playbook maintainer, before a release | A new reader can find a decision, open its source, name the next owner and date, and find a blank form. Test the same route by keyboard and on a phone. Record screen-reader results and any gaps. |
+| City, county, and 25-year direction | Case-study reviewer, each year and when a partner plan changes | Check the Grimes, Dallas Center, and Dallas County inventories. Each shared issue names the body with authority and the next evidence to check. Each proposed 2051 outcome has a nearer milestone or a reason to wait. |
+| Results and access to services | Case-study reviewer, at each annual results review | For each reviewed student or family measure, show who was eligible, who was reached, and what changed where comparable group counts are available. Record what is missing and protect small groups and individuals. |
+| Cost, capacity, and rollout | Case-study reviewer, before recommending a pilot | Record the expected benefit, staff hours, cash cost, backup coverage, work displaced, and what would stop or change the pilot. Keep estimates labeled. |
+| Map, meeting updates, and procedures | Playbook maintainer, when a source changes | Trace one changed record to its dated review and affected public views. Verify that pending decisions stay pending and a repeat run adds no duplicate entries. Use the [shared evidence handoff](../.agents/skills/dcg-simbli-sync/SKILL.md#shared-evidence-handoff). |
+| Book and optional AI guide | Playbook maintainer, at each edition or starter-kit review | A reader can find a cited decision and its next step. Check sources and corrections for the book. Rehearse one AI handoff and one forms-only handoff. Keep release approval visible. |
+
+Use the [current document test suite](../analysis/guides/dcg-document-checks.md#before-requesting-approval) to check proposed changes against dated governing records. Record the result and any missing archive evidence.
+
 ## Long-term objective · Keep policy workflows current
 
 Help families and staff see who acts, when, and what happens next. Maintain the [public workflows](https://rubelw.github.io/dcg_goal_alignment/dcg-case-study/workflows/) by category and job role. Start with student threat response and superintendent evaluation. Cite the adopted policies and relevant handbook editions, and show when each workflow was reviewed.
