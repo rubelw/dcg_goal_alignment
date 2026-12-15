@@ -69,6 +69,27 @@ Trace who acts after Board direction and what record can show progress. The gove
 
 </details>
 
+<details markdown="1">
+<summary><h2 id="teacher-practice-and-support">Teacher practice and support</h2></summary>
+
+### Staffing and professional support
+
+- [Teacher planning time and classroom coverage]({{ '/dcg-case-study/process-evaluations/teacher-planning-time/' | relative_url }})
+- [Substitute assignment and cancellation]({{ '/dcg-case-study/process-evaluations/teacher-substitute-coverage/' | relative_url }})
+- [Teacher evaluation and signed record]({{ '/dcg-case-study/process-evaluations/teacher-evaluation/' | relative_url }})
+- [Approval for outside professional learning]({{ '/dcg-case-study/process-evaluations/teacher-outside-training/' | relative_url }})
+- [Mentor Teacher contact hours]({{ '/dcg-case-study/process-evaluations/teacher-mentoring/' | relative_url }})
+
+### Classroom instruction and student support
+
+- [Classroom removal and immediate IEP follow-up]({{ '/dcg-case-study/process-evaluations/teacher-classroom-removal/' | relative_url }})
+- [Teacher handoff for IEP services]({{ '/dcg-case-study/process-evaluations/teacher-iep-handoff/' | relative_url }})
+- [Secure test preparation and handling]({{ '/dcg-case-study/process-evaluations/teacher-assessment-security/' | relative_url }})
+- [Instructional field trip approval]({{ '/dcg-case-study/process-evaluations/teacher-field-trip/' | relative_url }})
+- [Family inspection of instructional materials]({{ '/dcg-case-study/process-evaluations/teacher-materials-inspection/' | relative_url }})
+
+</details>
+
 </div>
 
 <style>
