@@ -45,6 +45,30 @@ Trace who acts after Board direction and what record can show progress. The gove
 
 </details>
 
+<details markdown="1">
+<summary><h2 id="more-process-checklists">More process checklists</h2></summary>
+
+### Student safety
+
+- [Employee-abuse report handoff]({{ '/dcg-case-study/process-evaluations/employee-abuse-response/' | relative_url }})
+- [Bullying and harassment intake]({{ '/dcg-case-study/process-evaluations/bullying-report/' | relative_url }})
+- [Suspension and expulsion decisions]({{ '/dcg-case-study/process-evaluations/suspension-expulsion/' | relative_url }})
+- [Building emergency plan readiness]({{ '/dcg-case-study/process-evaluations/emergency-plans/' | relative_url }})
+- [Routine medication authorization]({{ '/dcg-case-study/process-evaluations/medication-and-health-plans/' | relative_url }})
+
+### Family access and student rights
+
+- [Chronic absence and school engagement]({{ '/dcg-case-study/process-evaluations/attendance/' | relative_url }})
+- [School fee waiver and denial review]({{ '/dcg-case-study/process-evaluations/student-fee-waiver/' | relative_url }})
+- [Education record access and correction]({{ '/dcg-case-study/process-evaluations/student-records/' | relative_url }})
+
+### Public accountability and finance
+
+- [Public records request and review]({{ '/dcg-case-study/process-evaluations/district-public-records/' | relative_url }})
+- [Purchase approval and payment match]({{ '/dcg-case-study/process-evaluations/purchase-to-payment/' | relative_url }})
+
+</details>
+
 </div>
 
 <style>
