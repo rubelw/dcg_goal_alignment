@@ -8,7 +8,10 @@ permalink: /dcg-case-study/process-evaluations/
 
 Use these checklists and practice cases to see who acts, when they act, and what record shows the work was done. Start with the current policy, handbook, or issued instructions. Record each result as **Pass**, **Fail**, or **Open** and name the record needed to close an open step. Use fictional details when testing a process.
 
-## Student safety and support
+<div class="dcg-process-groups" markdown="1">
+
+<details markdown="1">
+<summary><h2 id="student-safety-and-support">Student safety and support</h2></summary>
 
 ### Student-threat response
 
@@ -18,13 +21,19 @@ Check who takes a direct tip, how staff follow up when a guardian can’t be rea
 
 Check that families can find the applicable notice and the steps for requesting a hearing or review. The document test pilot uses a fictional draft to check whether an earlier review still applies after the text changes. [Section 504 fictional case](https://github.com/rubelw/dcg_goal_alignment/blob/main/tests/fixtures/document-change-pilot.json#L27)
 
-## Employee support
+</details>
+
+<details markdown="1">
+<summary><h2 id="employee-support">Employee support</h2></summary>
 
 ### Workplace injury and leave handoff
 
-Check how an injury report reaches the right staff and how an employee gets to the applicable leave process. The saved-packet test records which steps the policies verify and which intake details still need evidence. [Employee leave check](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/monthly-record-review.md#saved-packet-test--employee-leave)
+Check who reports an injury, how staff route a leave request, and what payroll needs before posting hours. Includes a practice checklist, three fictional cases, and open handoffs. [Employee leave process evaluation]({{ '/dcg-case-study/process-evaluations/employee-leave/' | relative_url }})
 
-## School improvement and Board oversight
+</details>
+
+<details markdown="1">
+<summary><h2 id="school-improvement-and-board-oversight">School improvement and Board oversight</h2></summary>
 
 ### Compare school improvement results
 
@@ -33,3 +42,33 @@ Check that the starting number and later result use comparable students, measure
 ### Follow a Board goal through reporting
 
 Trace who acts after Board direction and what record can show progress. The governance pilot uses Policy 103 to check the handoff from district needs to Board goals and progress reports. [Governance pilot and practice cases](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/dcg-test-driven-governance.md)
+
+</details>
+
+</div>
+
+<style>
+.dcg-process-groups details {
+  margin-block: .75rem;
+  padding: .65rem .85rem;
+  border: 1px solid #a8b6c2;
+  border-radius: .4rem;
+}
+.dcg-process-groups summary { cursor: pointer; }
+.dcg-process-groups summary h2 { display: inline; font-size: 1.15em; }
+.dcg-process-groups details h3 { font-size: 1.05em; }
+</style>
+
+<script>
+  function openEvaluationGroup() {
+    const id = location.hash.slice(1);
+    const target = id && document.getElementById(id);
+    const group = target && target.closest('.dcg-process-groups details');
+    if (group && !group.open) {
+      group.open = true;
+      target.scrollIntoView();
+    }
+  }
+  openEvaluationGroup();
+  window.addEventListener('hashchange', openEvaluationGroup);
+</script>
