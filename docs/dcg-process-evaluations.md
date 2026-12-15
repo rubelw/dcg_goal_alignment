@@ -90,6 +90,30 @@ Trace who acts after Board direction and what record can show progress. The gove
 
 </details>
 
+<details markdown="1">
+<summary><h2 id="parent-and-family-processes">Parent and family processes</h2></summary>
+
+### Enrollment and family support
+
+- [Transfer enrollment and prior school records]({{ '/dcg-case-study/process-evaluations/student-enrollment/' | relative_url }})
+- [Open enrollment decision notices]({{ '/dcg-case-study/process-evaluations/open-enrollment/' | relative_url }})
+- [Enrollment during housing instability]({{ '/dcg-case-study/process-evaluations/enrollment-housing/' | relative_url }})
+- [School meal benefit applications during the year]({{ '/dcg-case-study/process-evaluations/meal-benefit-application/' | relative_url }})
+
+### Family rights and school communication
+
+- [Custody orders and school instructions]({{ '/dcg-case-study/process-evaluations/parental-rights/' | relative_url }})
+- [Student complaint and escalation]({{ '/dcg-case-study/process-evaluations/student-complaint/' | relative_url }})
+- [Student progress reports and early notice]({{ '/dcg-case-study/process-evaluations/student-progress/' | relative_url }})
+- [Directory information opt-out]({{ '/dcg-case-study/process-evaluations/directory-and-library-records/' | relative_url }})
+
+### Participation and activities
+
+- [Parent volunteer screening and check-in]({{ '/dcg-case-study/process-evaluations/volunteer-clearance/' | relative_url }})
+- [Activities eligibility notice and appeal]({{ '/dcg-case-study/process-evaluations/activities-eligibility-appeal/' | relative_url }})
+
+</details>
+
 </div>
 
 <style>
