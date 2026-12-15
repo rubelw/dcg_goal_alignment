@@ -12,6 +12,8 @@ Use the [transcript catalog](../../../sources/dcg/board_meetings/transcript-inde
 3. Keep existing **user-confirmed** labels and use **audio and video** only when both support the name. Record the supporting timestamps. Use **speaker unverified** when the evidence is weak, overlapping, or contradictory. Keep media, clips, voice profiles, model files, and private paths outside Git.
 4. Refresh the [public questions list](https://rubelw.github.io/dcg_goal_alignment/dcg-case-study/board-questions/) when the meeting review supplies a new or changed exchange. Group by meeting and link the detailed index and timestamped recording. Label partial coverage. Keep only public discussion in the community summaries. Keep approved goals and the live tracker unchanged.
 
+Use the [shared evidence handoff](../dcg-simbli-sync/SKILL.md#shared-evidence-handoff) and link the detailed question index from the dated review. Number clips sent for confirmation and give each a public timestamp. Apply replies only to the named or numbered clips. If a reply contains a placeholder or the clip is ambiguous, leave that label open. Record staff questions in the detailed review when relevant and exclude them from the Board-member list. After edits, compare the detailed index, public count, and meeting filter. December 14 is a replay example with ten confirmed Board questions and one staff question kept in the detailed index.
+
 ## Batch review of questioners
 
 Run the [local speaker-review helper](../../../scripts/review_dcg_speakers.py) from the checkout with Python, NumPy, Sherpa-ONNX, FFmpeg, and a local Sherpa-ONNX speaker embedding model.

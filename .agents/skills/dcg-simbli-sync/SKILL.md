@@ -19,6 +19,15 @@ Check the district’s [public Simbli listing](https://simbli.eboardsolutions.co
 
 Save cleared public copies in the existing dated folder under `sources/dcg/board_meetings/public_packets/`. Preserve original filenames. Reuse existing `committee_meeting` and `teacher_quality_meeting` folders. For new text captures, name the file `Simbli-MID-agenda.md` or `Simbli-MID-minutes.md`, with the official URL and check date. Distinguish an original minutes PDF, a Minutes tab that shows only an outline, and an absent or inaccessible Minutes tab. Preserve the official cancelled label. File new minutes in `minutes_and_transcripts/` for the meeting they record, even if released later. Link matching copies already saved elsewhere. Record official URLs, checked dates, saved paths, attachment IDs where available, and which files were reused. Keep sensitive records out of the public case study.
 
+## Shared evidence handoff
+
+Use the same dated meeting review across sync, analysis, Board Questions, and the meeting brief. Match meeting ID, date, and session first. Key a finding by agenda item, document version, or recording timestamp.
+
+- Record the check date, source ID and edition, public link or repository path, and exact item, page, or time. Protect private paths and files.
+- Write what the source establishes, what remains open, and which record or role could settle it. Keep proposals, discussion, votes, effective dates, implementation, and results distinct.
+- Reuse existing entries and link to the detailed evidence. Update only fields supported by new evidence. Use a review-only handoff when the user asks for an audit. Publish only when authorized.
+- For Simbli 34087 on December 14, the Minutes tab showed attendance only and Print Options offered the agenda. Record minutes pending, with no verified motion, vote, or effective date from that panel. Use the separately matched transcript for discussion.
+
 ## Hand off packet evidence for the three monthly tables
 
 When a packet or later minutes introduce a policy or handbook version, record its document ID, saved path, and whether the public record shows adoption. Pass the changed document to DCG analyze to check the workflows that cite the same policy or handbook, including replacements saved under new names.
@@ -53,7 +62,7 @@ python3 .agents/skills/dcg-simbli-sync/scripts/transcribe_local.py \
   --video-id VIDEO_ID --output "path/to/DCG-MEETING-YouTube-VIDEO_ID.machine.en.vtt"
 ```
 
-Check the output against the opening and closing of the recording and note partial or shared-session coverage. Update the same catalog row with the source and generated transcript link. Use the [Board questions skill](../dcg-board-questions/SKILL.md) to review the discussion and update the community list.
+Check the first and last substantive cues against the recording and note partial or shared-session coverage. The helper uses CPU processing. If using a supported local accelerated transcription tool or voice activity detection, record the method and check that timestamps still match the original recording. Update the same catalog row with the source and generated transcript link. Use the [Board questions skill](../dcg-board-questions/SKILL.md) to review the discussion and update the community list.
 
 Use captions to locate discussion and staff reports. Verify decisions against the official minutes. Keep bargaining transcripts marked not expected where already documented, and look for recordings of other meeting types only when the evidence points to one.
 
