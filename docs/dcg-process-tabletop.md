@@ -10,7 +10,7 @@ permalink: /dcg-case-study/process-evaluations/tabletop/
 
 ## What the full replay checked
 
-The December 15 replay covered **{{ run.total.workflows }} workflows and all {{ run.total.steps }} mapped steps**. Each workflow had a fictional record with evidence for every applicable step. The replay then changed one step at a time: first the record showed it had been skipped, then the record gave no evidence about it. The other steps stayed complete in each variant.
+The December 15 replay and duty-register refresh cover **{{ run.total.workflows }} workflows and {{ run.total.steps }} mapped steps**. Each workflow had a fictional record with evidence for every applicable step. The replay then changed one step at a time. First the record showed the step had been skipped. Then the record gave no evidence about it. The other steps stayed complete in each variant. A change to the wording, role, or order of a step requires a new replay.
 
 - **{{ run.total.pass }} passed** with evidence supplied for every applicable step.
 - **{{ run.total.fail }} failed** when the fictional record confirmed a missed step.
@@ -19,6 +19,16 @@ The December 15 replay covered **{{ run.total.workflows }} workflows and all {{ 
 These counts describe the fictional evidence checks. The full replay uses the catalog’s mapped steps. It does not decide whether a different role is authorized, whether an exception applies, or whether staff performed the procedure in an actual case. The cases below test specific rules and handoffs from the cited records.
 
 ## Focused cases and findings
+
+### Duty-register refresh
+
+- **Chronic absence notices.** A student exceeds the chronic absence threshold and no exception applies. **Pass** when the school official records notice to both the county attorney and the family. **Fail** when a required later meeting is missed and the record shows no follow-up notice to the county attorney was sent. **Open** when delivery evidence is missing. [Attendance checklist]({{ '/dcg-case-study/workflows/' | relative_url }}#attendance)
+- **Daily attendance and checkout.** A family submits an early departure through the Parent Portal. An adult checks the student out at the front desk and the office checks them back in on return. **Pass** for those recorded steps. **Fail** if a grade 6 student is released to a different adult without parent or guardian permission. **Open** on the building’s current instructions for portal and phone reporting. [Daily attendance checklist]({{ '/dcg-case-study/workflows/' | relative_url }}#attendance-records)
+- **Library circulation records.** On the seventh business day, the district responds after the principal reviews the request and works with the teacher-librarian on access. **Pass** for that route and timing. **Fail** when a complete delivery record shows the response went out on the eighth business day. **Open** on the local routing form and response log. [Library records checklist]({{ '/dcg-case-study/workflows/' | relative_url }}#directory-and-library-records)
+- **Medication training.** A delegated employee has completed the required course within five years and has a current annual skills check. **Pass** when both are documented. **Fail** when the record confirms the annual check was missed. **Open** on who keeps the school’s course completion record. [Medication checklist]({{ '/dcg-case-study/workflows/' | relative_url }}#medication-and-health-plans)
+- **Emergency planning.** A licensed teacher teaches students the emergency steps once. Classroom and office staff maintain their assistance plans, and the building records the annual plan review, posting, and response team training. **Pass** for the logged steps. **Fail** when a classroom door lacks its required plan. **Open** when the training record is unavailable. Count student instruction once. [Emergency planning checklist]({{ '/dcg-case-study/workflows/' | relative_url }}#emergency-plans)
+- **Activity return ride.** A family seeking a qualifying ride home with another adult contacts the coach and provides written permission before departure for the event. **Pass** for the two documented family steps. **Fail** when the first contact is after departure. **Open** if the record leaves it unclear whether staff arranged the ride and needed advance approval. [Activity transportation checklist]({{ '/dcg-case-study/workflows/' | relative_url }}#activity-transportation)
+- **Staff-arranged private ride.** An employee obtains express superintendent approval before coordinating a ride, and the superintendent checks the applicable district requirements. **Pass** for the recorded decision and timing. **Fail** when approval comes after coordination begins. **Open** on the district’s approval record. Count the superintendent’s decision once across both transportation checklists. [Private ride checklist]({{ '/dcg-case-study/workflows/' | relative_url }}#school-private-transport)
 
 ### Bullying notice over a weekend
 

@@ -2227,6 +2227,17 @@
       "workflow": "attendance",
       "title": "Review chronic absences and truancy",
       "category": "Attendance and enrollment",
+      "role": "School official",
+      "roles": [
+        "School official"
+      ],
+      "task": "When the chronic absence threshold is met and no exception applies, notify the county attorney by mail or email. Also notify the student or, for a minor, their parent, guardian or custodian of the absences and the rules for additional absences.",
+      "stale": false
+    },
+    {
+      "workflow": "attendance",
+      "title": "Review chronic absences and truancy",
+      "category": "Attendance and enrollment",
       "role": "School, student, and family",
       "roles": [
         "School staff",
@@ -2243,7 +2254,7 @@
       "roles": [
         "School official"
       ],
-      "task": "When a plan is in place, check in at least weekly for the rest of the school year and follow the regulation if the meeting or plan requirements are missed.",
+      "task": "When a plan is in place, contact the student and parent or guardian at least weekly for the rest of the school year. Notify the county attorney if they miss the required meeting, do not enter into a plan, or violate its terms.",
       "stale": false
     },
     {
@@ -2387,7 +2398,7 @@
         "Classroom staff",
         "School office staff"
       ],
-      "task": "Maintain a plan to assist people who need help reaching safety. Teach students what to do.",
+      "task": "Maintain a classroom or office plan to help people who need assistance reach safety during an emergency.",
       "stale": false
     },
     {
@@ -2420,7 +2431,7 @@
       "roles": [
         "Teacher"
       ],
-      "task": "Teach students what to do in an emergency and practice required drills.",
+      "task": "As a licensed employee, teach students how to respond to an emergency and practice the required drills.",
       "stale": false
     },
     {
@@ -2431,7 +2442,7 @@
       "roles": [
         "Building principal"
       ],
-      "task": "Use the approved building plan templates. Review plans with staff at the start of each school year and arrange yearly response team training.",
+      "task": "Use the approved building plan templates and review and update their content annually. Post plans beside each classroom and office door and in public gathering areas. Review plans with staff at the start of each school year and as needed, and arrange annual response team training.",
       "stale": false
     },
     {
@@ -3263,6 +3274,28 @@
       "workflow": "attendance-records",
       "title": "Record and follow up on attendance",
       "category": "Attendance and enrollment",
+      "role": "Student or family",
+      "roles": [
+        "Student or family"
+      ],
+      "task": "Follow the final 2026–27 student handbook: submit absences, early departures and late arrivals through the Infinite Campus Parent Portal, which sends requests to the building front office. The saved attendance regulation also calls for phoning the school before 7:15 a.m. and using Infinite Campus where available. Confirm the current building instructions.",
+      "stale": false
+    },
+    {
+      "workflow": "attendance-records",
+      "title": "Record and follow up on attendance",
+      "category": "Attendance and enrollment",
+      "role": "School office staff",
+      "roles": [
+        "School office staff"
+      ],
+      "task": "Use the handbook’s front-desk checkout and return check-in steps. An adult must check the student out. For grades K–8, confirm parent or guardian permission by note or phone before release to another adult.",
+      "stale": false
+    },
+    {
+      "workflow": "attendance-records",
+      "title": "Record and follow up on attendance",
+      "category": "Attendance and enrollment",
       "role": "Teacher",
       "roles": [
         "Teacher"
@@ -3769,11 +3802,33 @@
       "workflow": "directory-and-library-records",
       "title": "Check release of directory or library information",
       "category": "Student records and privacy",
+      "role": "Building principal",
+      "roles": [
+        "Building principal"
+      ],
+      "task": "Receive student library circulation record requests and decide whether access is appropriate under the policy. Work with the teacher-librarian on requests that qualify.",
+      "stale": false
+    },
+    {
+      "workflow": "directory-and-library-records",
+      "title": "Check release of directory or library information",
+      "category": "Student records and privacy",
       "role": "Teacher-librarian",
       "roles": [
         "Teacher-librarian"
       ],
-      "task": "Review requests for student library circulation records under the separate policy and regulation.",
+      "task": "Work with the principal to provide access to student library circulation records when appropriate.",
+      "stale": false
+    },
+    {
+      "workflow": "directory-and-library-records",
+      "title": "Check release of directory or library information",
+      "category": "Student records and privacy",
+      "role": "District",
+      "roles": [
+        "District staff"
+      ],
+      "task": "Respond to student library circulation record requests within seven business days. Confirm the local routing form and where staff record the response.",
       "stale": false
     },
     {
@@ -3818,6 +3873,28 @@
         "School nurse"
       ],
       "task": "For routine medication at school, check the signed and dated request and original labeled container. Ensure authorization and required administration details are recorded. The final student handbook directs families to the Medication Authorization Form in Infinite Campus or the Health Office.",
+      "stale": false
+    },
+    {
+      "workflow": "medication-and-health-plans",
+      "title": "Arrange medicine or health support at school",
+      "category": "Student health",
+      "role": "Employee",
+      "roles": [
+        "Employee"
+      ],
+      "task": "If an authorized practitioner delegates medication administration to you, complete the required course taught by a registered nurse or pharmacist every five years. Complete a procedural skills check each year with a registered nurse or pharmacist.",
+      "stale": false
+    },
+    {
+      "workflow": "medication-and-health-plans",
+      "title": "Arrange medicine or health support at school",
+      "category": "Student health",
+      "role": "School",
+      "roles": [
+        "School staff"
+      ],
+      "task": "Keep the medication course completion record. Confirm who maintains that record locally.",
       "stale": false
     },
     {
@@ -4786,17 +4863,6 @@
         "Student or family"
       ],
       "task": "For a qualifying return-ride exception, make personal contact with the coach and give written permission. For a ride home with anyone other than a parent, do both before departure for the event.",
-      "stale": false
-    },
-    {
-      "workflow": "activity-transportation",
-      "title": "Arrange rides for approved school activities",
-      "category": "Transportation",
-      "role": "Superintendent",
-      "roles": [
-        "Superintendent"
-      ],
-      "task": "Give express advance approval before employees coordinate, facilitate, or encourage private rides for a school activity. Policy 904.01 allows parents or guardians to arrange private transportation independently for their own child. Confirm the record used for staff-coordinated rides.",
       "stale": false
     },
     {
@@ -6457,7 +6523,7 @@
       "roles": [
         "Superintendent"
       ],
-      "task": "Decide when private transportation is appropriate. Check any district requirements for the driver, vehicle and proposed trip.",
+      "task": "Decide when private transportation is appropriate and check any district requirements for the driver, vehicle and trip. Give express approval before employees coordinate, facilitate or encourage private rides to or from school activities. Confirm the record used for that approval.",
       "stale": false
     },
     {

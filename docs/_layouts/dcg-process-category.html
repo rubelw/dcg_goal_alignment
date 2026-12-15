@@ -50,8 +50,10 @@ layout: guide
   </ol>
 
   {% assign replay_steps = tabletop.steps_by_workflow[workflow.id] %}
+  {% assign reviewed_steps = tabletop.reviewed_steps[workflow.id] | jsonify %}
+  {% assign current_steps = workflow.steps | jsonify %}
   <h3>Fictional tabletop</h3>
-  {% if replay_steps == workflow.steps.size %}
+  {% if replay_steps == workflow.steps.size and reviewed_steps == current_steps %}
   <ul>
     <li><strong>Pass:</strong> The fictional record supplied evidence for all {{ replay_steps }} mapped steps.</li>
     <li><strong>Fail:</strong> In {{ replay_steps }} separate cases, the record showed one required step was skipped.</li>

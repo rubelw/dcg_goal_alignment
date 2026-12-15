@@ -1207,7 +1207,8 @@
         "title": "Regulation 501.09-R(1) · Chronic Absenteeism and Truancy",
         "path": "policies/verified/manual-2026-12-04/501-09-r-1.md",
         "workflows": [
-          "attendance"
+          "attendance",
+          "attendance-records"
         ]
       },
       {
