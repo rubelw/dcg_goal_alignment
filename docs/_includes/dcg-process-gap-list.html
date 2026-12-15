@@ -1,0 +1,12 @@
+<details class="dcg-process-gap-list">
+  <summary>Related workflow gaps ({{ include.items.size }})</summary>
+  <ol>
+    {% for gap in include.items %}
+    <li>
+      <strong>{{ gap.title | escape }}</strong>
+      <p>{{ gap.next | escape }}</p>
+      {% if gap.workflow %}<a href="{{ '/dcg-case-study/workflows/' | relative_url }}#{{ gap.workflow | escape }}">Related workflow</a>{% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+</details>

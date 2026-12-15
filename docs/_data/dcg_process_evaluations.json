@@ -1,0 +1,212 @@
+{
+  "cases": {
+    "activities-eligibility-appeal": [
+      {
+        "title": "Activities eligibility notice and appeal",
+        "url": "/dcg-case-study/process-evaluations/activities-eligibility-appeal/"
+      }
+    ],
+    "assessment-security": [
+      {
+        "title": "Secure test preparation and handling",
+        "url": "/dcg-case-study/process-evaluations/teacher-assessment-security/"
+      }
+    ],
+    "attendance": [
+      {
+        "title": "Chronic absence and school engagement",
+        "url": "/dcg-case-study/process-evaluations/attendance/"
+      }
+    ],
+    "bullying-report": [
+      {
+        "title": "Bullying and harassment intake",
+        "url": "/dcg-case-study/process-evaluations/bullying-report/"
+      }
+    ],
+    "classroom-removal": [
+      {
+        "title": "Classroom removal and immediate IEP follow-up",
+        "url": "/dcg-case-study/process-evaluations/teacher-classroom-removal/"
+      }
+    ],
+    "directory-and-library-records": [
+      {
+        "title": "Directory information opt-out",
+        "url": "/dcg-case-study/process-evaluations/directory-and-library-records/"
+      }
+    ],
+    "district-public-records": [
+      {
+        "title": "Public records request and review",
+        "url": "/dcg-case-study/process-evaluations/district-public-records/"
+      }
+    ],
+    "emergency-plans": [
+      {
+        "title": "Building emergency plan readiness",
+        "url": "/dcg-case-study/process-evaluations/emergency-plans/"
+      }
+    ],
+    "employee-abuse-response": [
+      {
+        "title": "Employee-abuse report handoff",
+        "url": "/dcg-case-study/process-evaluations/employee-abuse-response/"
+      }
+    ],
+    "employee-injury": [
+      {
+        "title": "Workplace injury and employee leave",
+        "url": "/dcg-case-study/process-evaluations/employee-leave/"
+      }
+    ],
+    "enrollment-housing": [
+      {
+        "title": "Enrollment during housing instability",
+        "url": "/dcg-case-study/process-evaluations/enrollment-housing/"
+      }
+    ],
+    "iep-implementation-and-graduation": [
+      {
+        "title": "Teacher handoff for IEP services",
+        "url": "/dcg-case-study/process-evaluations/teacher-iep-handoff/"
+      }
+    ],
+    "instructional-field-trip": [
+      {
+        "title": "Instructional field trip approval",
+        "url": "/dcg-case-study/process-evaluations/teacher-field-trip/"
+      }
+    ],
+    "licensed-staff-evaluation": [
+      {
+        "title": "Teacher evaluation and signed record",
+        "url": "/dcg-case-study/process-evaluations/teacher-evaluation/"
+      }
+    ],
+    "meal-benefit-application": [
+      {
+        "title": "School meal benefit applications during the year",
+        "url": "/dcg-case-study/process-evaluations/meal-benefit-application/"
+      }
+    ],
+    "medication-and-health-plans": [
+      {
+        "title": "Routine medication authorization",
+        "url": "/dcg-case-study/process-evaluations/medication-and-health-plans/"
+      }
+    ],
+    "open-enrollment": [
+      {
+        "title": "Open enrollment decision notices",
+        "url": "/dcg-case-study/process-evaluations/open-enrollment/"
+      }
+    ],
+    "parental-rights": [
+      {
+        "title": "Custody orders and school instructions",
+        "url": "/dcg-case-study/process-evaluations/parental-rights/"
+      }
+    ],
+    "purchase-to-payment": [
+      {
+        "title": "Purchase approval and payment match",
+        "url": "/dcg-case-study/process-evaluations/purchase-to-payment/"
+      }
+    ],
+    "review-instructional-materials": [
+      {
+        "title": "Family inspection of instructional materials",
+        "url": "/dcg-case-study/process-evaluations/teacher-materials-inspection/"
+      }
+    ],
+    "section-504-rights": [
+      {
+        "title": "Section 504 notice and hearing · fictional case",
+        "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/tests/fixtures/document-change-pilot.json#L27"
+      }
+    ],
+    "staff-learning": [
+      {
+        "title": "Mentor Teacher contact hours",
+        "url": "/dcg-case-study/process-evaluations/teacher-mentoring/"
+      },
+      {
+        "title": "Approval for outside professional learning",
+        "url": "/dcg-case-study/process-evaluations/teacher-outside-training/"
+      }
+    ],
+    "student-complaint": [
+      {
+        "title": "Student complaint and escalation",
+        "url": "/dcg-case-study/process-evaluations/student-complaint/"
+      }
+    ],
+    "student-enrollment": [
+      {
+        "title": "Transfer enrollment and prior school records",
+        "url": "/dcg-case-study/process-evaluations/student-enrollment/"
+      }
+    ],
+    "student-fee-waiver": [
+      {
+        "title": "School fee waiver and denial review",
+        "url": "/dcg-case-study/process-evaluations/student-fee-waiver/"
+      }
+    ],
+    "student-progress": [
+      {
+        "title": "Student progress reports and early notice",
+        "url": "/dcg-case-study/process-evaluations/student-progress/"
+      }
+    ],
+    "student-records": [
+      {
+        "title": "Education record access and correction",
+        "url": "/dcg-case-study/process-evaluations/student-records/"
+      }
+    ],
+    "student-threat-response": [
+      {
+        "title": "Student-threat response and fictional tabletop",
+        "url": "/dcg-case-study/process-evaluations/student-threat-response/"
+      }
+    ],
+    "substitute-assignment": [
+      {
+        "title": "Teacher planning time and classroom coverage",
+        "url": "/dcg-case-study/process-evaluations/teacher-planning-time/"
+      },
+      {
+        "title": "Substitute assignment and cancellation",
+        "url": "/dcg-case-study/process-evaluations/teacher-substitute-coverage/"
+      }
+    ],
+    "suspension-expulsion": [
+      {
+        "title": "Suspension and expulsion decisions",
+        "url": "/dcg-case-study/process-evaluations/suspension-expulsion/"
+      }
+    ],
+    "volunteer-clearance": [
+      {
+        "title": "Parent volunteer screening and check-in",
+        "url": "/dcg-case-study/process-evaluations/volunteer-clearance/"
+      }
+    ]
+  },
+  "related": {
+    "Board governance": [
+      {
+        "title": "Follow a Board goal through reporting",
+        "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/guides/dcg-test-driven-governance.md"
+      }
+    ],
+    "Instruction and curriculum": [
+      {
+        "title": "Compare school improvement results",
+        "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/tests/fixtures/document-change-pilot.json#L43"
+      }
+    ]
+  }
+}

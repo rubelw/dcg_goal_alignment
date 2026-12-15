@@ -1,0 +1,91 @@
+---
+layout: guide
+---
+{% assign evaluations = site.data.dcg_process_evaluations %}
+{% assign workflows = site.data.dcg_workflows | where: "category", page.workflow_category | sort: "title" %}
+{% assign gap_items = site.data.dcg_workflow_gaps.items %}
+{% assign source_base = 'https://github.com/rubelw/dcg_goal_alignment/blob/main/' %}
+
+<p><a href="{{ '/dcg-case-study/process-evaluations/' | relative_url }}">Back to process evaluation categories</a></p>
+
+<p>Use each checklist to review a fictional case or a record you are authorized to see. Record the role, date, decision, and evidence for each step. Mark <strong>Pass</strong> when the evidence shows the required step, <strong>Fail</strong> when it shows a missed requirement, or <strong>Open</strong> when a record or rule is unclear. The workflow shows the saved procedure. Actual district practice still needs evidence.</p>
+
+{% assign related_cases = evaluations.related[page.workflow_category] %}
+{% if related_cases %}
+<h2>Related practice cases</h2>
+<ul>
+  {% for item in related_cases %}
+  <li><a href="{{ item.url }}">{{ item.title | escape }}</a></li>
+  {% endfor %}
+</ul>
+{% endif %}
+
+{% for workflow in workflows %}
+{% assign cases = evaluations.cases[workflow.id] %}
+{% assign gaps = gap_items | where: "workflow", workflow.id %}
+<details class="dcg-process-check">
+  <summary><h2 id="{{ workflow.id | escape }}">{{ workflow.title | escape }}</h2></summary>
+  <p><a href="{{ '/dcg-case-study/workflows/' | relative_url }}#{{ workflow.id | escape }}">Workflow diagram and sources</a></p>
+  {% if workflow.edition %}<p>{{ workflow.edition | escape }}</p>{% endif %}
+  {% if cases %}
+  <ul aria-label="Practice cases">
+    {% for item in cases %}
+    {% assign first = item.url | slice: 0 %}
+    <li><a href="{% if first == '/' %}{{ item.url | relative_url }}{% else %}{{ item.url }}{% endif %}">{{ item.title | escape }}</a></li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+
+  <h3>Check the steps</h3>
+  <ol>
+    {% for step in workflow.steps %}
+    <li><strong>{{ step.role | escape }}</strong> · {{ step.text | escape }}</li>
+    {% endfor %}
+  </ol>
+
+  {% assign first_step = workflow.steps | first %}
+  <h3>Practice the first step</h3>
+  <p>In a fictional case where this procedure applies, the record moves past the first step with no evidence that it was completed. Ask what record would show that the <strong>{{ first_step.role | escape }}</strong> carried out this step:</p>
+  <blockquote>{{ first_step.text | escape }}</blockquote>
+  <ul>
+    <li><strong>Pass:</strong> The record shows the step was completed by the appropriate role, within any applicable deadline, or shows a documented exception that applies.</li>
+    <li><strong>Fail:</strong> The record shows the required step was skipped or a deadline was missed.</li>
+    <li><strong>Open:</strong> The record is missing or unclear. Record which form, governing edition, or decision would resolve the question.</li>
+  </ul>
+
+  {% if gaps.size > 0 %}
+  <h3>Open evidence from the workflow audit</h3>
+  <ul>
+    {% for gap in gaps %}
+    <li><strong>{{ gap.title | escape }}</strong> · {{ gap.next | escape }}</li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+
+  <h3>Saved sources</h3>
+  <ul>
+    {% for source in workflow.sources %}
+    <li><a href="{{ source_base }}{{ source.path | uri_escape }}{% if source.anchor %}#{{ source.anchor | escape }}{% endif %}">{{ source.label | escape }}</a></li>
+    {% endfor %}
+  </ul>
+</details>
+{% endfor %}
+
+<style>
+.dcg-process-check { margin-block: .75rem; padding: .7rem .9rem; border: 1px solid #a8b6c2; border-radius: .4rem; }
+.dcg-process-check summary { cursor: pointer; }
+.dcg-process-check summary h2 { display: inline; font-size: 1.15em; }
+.dcg-process-check h3 { font-size: 1.05em; }
+</style>
+<script>
+  function openProcessCheck() {
+    const target = document.getElementById(location.hash.slice(1));
+    const section = target && target.closest('.dcg-process-check');
+    if (section) {
+      section.open = true;
+      target.scrollIntoView();
+    }
+  }
+  openProcessCheck();
+  window.addEventListener('hashchange', openProcessCheck);
+</script>
