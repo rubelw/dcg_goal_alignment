@@ -2026,7 +2026,7 @@
         "Building principal",
         "Lead administrator"
       ],
-      "task": "Start an investigation when a credible report comes in. Notify the parents or guardians of the student who made the reported threat and the students it was directed against within 24 hours of receiving the teacher’s report.",
+      "task": "Start an investigation when you learn of a credible report, including a direct tip. After receiving a teacher’s report, notify the parents or guardians of the student who reportedly made the threat and of the students it targeted within 24 hours. Confirm office routing, backup notice, and the steps for a guardian who cannot be reached.",
       "stale": false
     },
     {
@@ -2186,7 +2186,18 @@
         "Superintendent",
         "School Board"
       ],
-      "task": "The superintendent may recommend expulsion. The Board handles removal longer than 10 consecutive school days and follows the notice, defense, and written findings process. Apply disability safeguards where required.",
+      "task": "The superintendent may recommend expulsion. Only the Board can expel or authorize removal for more than 10 consecutive school days. Follow the written findings process and applicable disability safeguards. Confirm who counts consecutive and cumulative days, flags limits, and records the authorized placement or return.",
+      "stale": false
+    },
+    {
+      "workflow": "suspension-expulsion",
+      "title": "Handle suspension or expulsion",
+      "category": "Student safety and discipline",
+      "role": "Building principal",
+      "roles": [
+        "Building principal"
+      ],
+      "task": "Keep expulsion records alongside the Board’s records under Policy 503.02.",
       "stale": false
     },
     {
@@ -2763,6 +2774,17 @@
       "stale": false
     },
     {
+      "workflow": "volunteer-clearance",
+      "title": "Get cleared and check in as a school volunteer",
+      "category": "Employees and volunteers",
+      "role": "Superintendent",
+      "roles": [
+        "Superintendent"
+      ],
+      "task": "Manage volunteer recruitment, training, and use. Keep volunteer records for insurance or recognition and ensure the required screening happens before contact with students.",
+      "stale": false
+    },
+    {
       "workflow": "activities-registration",
       "title": "Register for athletics or fine arts",
       "category": "Student activities",
@@ -3051,6 +3073,17 @@
       "stale": false
     },
     {
+      "workflow": "instructional-material-review",
+      "title": "Ask the district to review instructional or library material",
+      "category": "Instruction and curriculum",
+      "role": "School staff",
+      "roles": [
+        "School staff"
+      ],
+      "task": "When you receive a completed reconsideration form in the initial complaint process, notify the building principal within two school days under Regulation 605.03-R(1). Confirm the approved filing route.",
+      "stale": false
+    },
+    {
       "workflow": "district-asset-inventory",
       "title": "Check the district asset list each year",
       "category": "Facilities and operations",
@@ -3069,7 +3102,7 @@
       "roles": [
         "Business Office"
       ],
-      "task": "Review the updated list and select areas for physical checks. Use the regulation’s asset categories and accounting thresholds.",
+      "task": "Review the updated asset list. The business manager selects areas for physical verification under the regulation. Confirm the separate coverage of the standard list and annual inventory, and reconcile the exact capitalization threshold with the audit before classifying a boundary item.",
       "stale": false
     },
     {
@@ -3146,7 +3179,7 @@
       "roles": [
         "Student or family"
       ],
-      "task": "Look for the application at registration. The regulation also says the form is available throughout the school year. Ask the district how to apply if your needs change later in the year.",
+      "task": "Apply online or ask the Nutrition Service Department for an application. Families can apply during the school year, including after registration.",
       "stale": false
     },
     {
@@ -3157,7 +3190,7 @@
       "roles": [
         "District office"
       ],
-      "task": "Review the application, decide eligibility, and tell the family the result.",
+      "task": "Review applications throughout the school year, decide eligibility, and notify families. Carry over approved eligibility for up to 30 operating days at the start of the next school year, ending earlier if a new decision is made. Confirm the current notice and secure paper submission route.",
       "stale": false
     },
     {
@@ -3476,7 +3509,7 @@
       "roles": [
         "District office"
       ],
-      "task": "Review eligibility. Regulation 704.06-R(1) names the superintendent for appeals. The parallel Regulation 503.03-R(1) still has a placeholder. Check the current forms and registration notice for the published route.",
+      "task": "Review eligibility and give a written reason if you deny the request. A Board designee reviews a denial confidentially on request. If the denial stands, the reviewer gives written notice of the right to file a notarized state appeal within 30 days of receipt. Regulation 704.06-R(1) names the superintendent for local appeals. Confirm the district’s issued notice, reviewer, and delivery record.",
       "stale": false
     },
     {
@@ -3774,6 +3807,17 @@
         "Superintendent"
       ],
       "task": "Maintain the district allergy emergency plan and establish special health service rules with licensed health staff.",
+      "stale": false
+    },
+    {
+      "workflow": "medication-and-health-plans",
+      "title": "Arrange medicine or health support at school",
+      "category": "Student health",
+      "role": "School nurse",
+      "roles": [
+        "School nurse"
+      ],
+      "task": "For routine medication at school, check the signed and dated request and original labeled container. Ensure authorization and required administration details are recorded. The final student handbook directs families to the Medication Authorization Form in Infinite Campus or the Health Office.",
       "stale": false
     },
     {
@@ -4224,7 +4268,7 @@
       "roles": [
         "Supervisor"
       ],
-      "task": "Get emergency help when needed. Otherwise notify the designated nurse service and report the accident to the superintendent’s office as required by the policy.",
+      "task": "Call 911 for an emergency and contact the superintendent’s office with the necessary information. Otherwise, contact the designated nurse service. Complete the injury report within 24 hours of the accident with the employee if able. Confirm the after-hours backup.",
       "stale": false
     },
     {
@@ -4422,7 +4466,7 @@
       "roles": [
         "Employee"
       ],
-      "task": "Check the applicable vacation or leave eligibility and alert the district about an extended illness under the policy.",
+      "task": "Check the applicable vacation or leave eligibility and alert the district about an extended illness. A teacher injured by a student’s violent disruption at work may qualify for up to three days of physical recovery leave at full pay. For additional time, submit a request supported by a physician’s note for the Board’s decision. Confirm the initial leave form and intake route.",
       "stale": false
     },
     {
@@ -4444,7 +4488,18 @@
       "roles": [
         "Business Office"
       ],
-      "task": "Use the policy and applicable terms to review leave balances and payroll requests.",
+      "task": "Check approved leave against the applicable policy and employment terms. If an employee works part of a day, adjust the leave so work time and leave equal the regular scheduled day. Verify any workers’ compensation decision before applying a sick-leave supplement, and confirm the secure payroll handoff and code.",
+      "stale": false
+    },
+    {
+      "workflow": "staff-leave-and-payroll",
+      "title": "Request regular leave or a payroll deduction",
+      "category": "Staffing and personnel",
+      "role": "School Board",
+      "roles": [
+        "School Board"
+      ],
+      "task": "When a teacher requests additional physical recovery leave with a physician’s note under Policy 503.11, review the request and decide whether to grant it.",
       "stale": false
     },
     {
@@ -4730,7 +4785,7 @@
       "roles": [
         "Student or family"
       ],
-      "task": "Use district transportation unless an approved exception applies. For a qualifying activity ride exception, contact the coach and give written permission.",
+      "task": "For a qualifying return-ride exception, make personal contact with the coach and give written permission. For a ride home with anyone other than a parent, do both before departure for the event.",
       "stale": false
     },
     {
@@ -4741,7 +4796,7 @@
       "roles": [
         "Superintendent"
       ],
-      "task": "Check prior approval for employee-arranged private rides under Policy 904.01. A parent’s written permission to a coach under the activity travel rule is a separate step.",
+      "task": "Give express advance approval before employees coordinate, facilitate, or encourage private rides for a school activity. Policy 904.01 allows parents or guardians to arrange private transportation independently for their own child. Confirm the record used for staff-coordinated rides.",
       "stale": false
     },
     {
@@ -4785,7 +4840,7 @@
       "roles": [
         "Board treasurer"
       ],
-      "task": "Retain the financing record, confirm the applicable tax filing, and review the use of proceeds against the issue documents. Consult bond advisers when needed.",
+      "task": "Confirm the IRS 8038-series filing, and monitor use of proceeds. Check each signed continuing disclosure certificate for annual filings and reportable events. Confirm who files and who verifies receipts for each issue.",
       "stale": false
     },
     {
@@ -4797,6 +4852,17 @@
         "Business Office"
       ],
       "task": "Keep project fund and payment records for the applicable retention period. Use the signed issue documents to confirm the disclosure requirements for that issue.",
+      "stale": false
+    },
+    {
+      "workflow": "bond-compliance-records",
+      "title": "Keep and check the records after bond issuance",
+      "category": "District finance",
+      "role": "Board treasurer",
+      "roles": [
+        "Board treasurer"
+      ],
+      "task": "Keep the financing transcript until 11 years after the tax-exempt obligations are retired under the saved post-issuance regulation. Confirm the record location and retention owner for each issue.",
       "stale": false
     },
     {
@@ -5302,7 +5368,7 @@
       "roles": [
         "Building principal"
       ],
-      "task": "Check which rule applies. Policy 602.30 allows approval by the principal or counselor. Regulation 602.29-R(1) calls for principal approval and has a separate credit limit and petition provision.",
+      "task": "Check which rule applies before enrollment. Policy 602.30 allows express approval by the principal or counselor where it alone governs. Regulation 602.29-R(1) requires principal approval, gives a four-credit graduation limit, and describes a petition to the superintendent for more than four online courses. Verify which courses it covers and how the district counts credits and courses.",
       "stale": false
     },
     {
@@ -5401,7 +5467,7 @@
       "roles": [
         "Teacher"
       ],
-      "task": "Use the services, supports and instructions assigned in the student’s program.",
+      "task": "Carry out your assigned IEP supports and confirm review of updates in writing. For changes to accommodations or modifications, a regular education teacher confirms review to the student’s special education teacher. A date-and-time confirmation in the district student information system can satisfy the written step. Confirm who follows up on missing entries.",
       "stale": false
     },
     {
@@ -6134,11 +6200,11 @@
       "workflow": "stock-opioid-antagonist-oversight",
       "title": "Check stock medication readiness and incident reporting",
       "category": "Student health",
-      "role": "Business Office",
+      "role": "District office",
       "roles": [
-        "Business Office"
+        "District office"
       ],
-      "task": "Arrange the district’s annual prescription and secure stock at every attendance center as the policy directs.",
+      "task": "Arrange the district’s annual prescription and keep secure stock at each attendance center as Policy 804.05 directs. Confirm which staff member handles procurement.",
       "stale": false
     },
     {
@@ -6149,18 +6215,18 @@
       "roles": [
         "School nurse"
       ],
-      "task": "Check the stock and expiration dates each month, log the check, and arrange replacement after use or near expiration.",
+      "task": "Check and log expiration dates monthly and arrange replacement after use or near expiration. Record stock medication administered to students in the student information system and medication log book as applicable under the School Nurse job description.",
       "stale": false
     },
     {
       "workflow": "stock-opioid-antagonist-oversight",
       "title": "Check stock medication readiness and incident reporting",
       "category": "Student health",
-      "role": "Business Office",
+      "role": "District office",
       "roles": [
-        "Business Office"
+        "District office"
       ],
-      "task": "Follow the policy’s emergency response and state reporting steps after administration or a covered incident. Confirm the scope of the family authorization form with the district before publishing instructions about consent.",
+      "task": "After stock opioid antagonist is administered, contact emergency medical services immediately. The nurse or authorized personnel stay until help arrives. The district reports administration and covered incidents or errors to the Iowa Department of Education within 48 hours. Verify who receives and records the separate voluntary authorization.",
       "stale": false
     },
     {
@@ -6447,6 +6513,17 @@
         "Community group"
       ],
       "task": "Follow the written agreement and return the space or equipment in the agreed condition.",
+      "stale": false
+    },
+    {
+      "workflow": "community-facility-use",
+      "title": "Request use of a school facility or equipment",
+      "category": "Facilities and operations",
+      "role": "Board secretary",
+      "roles": [
+        "Board secretary"
+      ],
+      "task": "Keep facility-use request forms, proof of insurance, and the signed use contract on file. Confirm who signs and files any alternate supervision approval.",
       "stale": false
     },
     {
@@ -7304,7 +7381,7 @@
       "roles": [
         "Superintendent"
       ],
-      "task": "Draft a regulation when needed. Consult affected staff and others before use.",
+      "task": "Draft a regulation when needed and consult affected staff and others. Make it available no later than the first regular Board meeting after adoption of the policy unless the Board directs otherwise. Confirm the submission and prior-review record.",
       "stale": false
     },
     {
@@ -7526,6 +7603,17 @@
       ],
       "task": "Direct a concern about religious expression to the district civil rights coordinator.",
       "stale": false
+    },
+    {
+      "workflow": "mandatory-child-abuse-report",
+      "title": "Make a mandatory child-abuse report",
+      "category": "Student safety and discipline",
+      "role": "Employee",
+      "roles": [
+        "Employee"
+      ],
+      "task": "If you are a mandatory reporter and reasonably suspect child abuse, make the oral report to Iowa HHS within 24 hours. Contact law enforcement if the child needs immediate protection. Iowa HHS says a separate written state report is no longer required. Confirm the district’s separate internal record instructions, which remain open.",
+      "stale": false
     }
   ],
   "gap_tasks": [
@@ -7695,7 +7783,7 @@
       "title": "Check the written-report instruction in the saved child abuse policy",
       "evidence": "Saved Policy 402.02 directs mandatory reporters to give an oral report and send a written report. Iowa Health and Human Services says a written report is no longer required.",
       "next": "Use the state reporting route. Check the current district policy and training materials before mapping the saved written-report step.",
-      "workflow": "",
+      "workflow": "mandatory-child-abuse-report",
       "source_url": "https://hhs.iowa.gov/report-abuse-fraud/mandatory-reporters",
       "source_label": "Iowa Health and Human Services reporting guidance",
       "owner": "Superintendent",

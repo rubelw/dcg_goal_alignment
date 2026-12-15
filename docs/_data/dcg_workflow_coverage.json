@@ -624,8 +624,8 @@
   {
     "series": "400",
     "saved": 71,
-    "linked": 68,
-    "screened": 3,
+    "linked": 69,
+    "screened": 2,
     "remaining": 0,
     "files": [
       {
@@ -750,8 +750,9 @@
       {
         "title": "Policy 402.02 · Child Abuse Reporting",
         "path": "policies/verified/manual-2026-12-04/402-02.md",
-        "workflows": [],
-        "screening": "Reviewed. The saved written-report instruction differs from the current Iowa HHS reporting guide. Use the state reporting route while the district wording is checked."
+        "workflows": [
+          "mandatory-child-abuse-report"
+        ]
       },
       {
         "title": "Policy 402.03 · Abuse of Students by School District Employees",
@@ -785,7 +786,8 @@
         "title": "Policy 403.02 · Employee Injury on the Job",
         "path": "policies/verified/manual-2026-12-04/403-02.md",
         "workflows": [
-          "employee-injury"
+          "employee-injury",
+          "staff-leave-and-payroll"
         ]
       },
       {
@@ -1518,7 +1520,9 @@
         "title": "Policy 503.11 · Disruptive Behavior",
         "path": "policies/verified/manual-2026-12-04/503-11.md",
         "workflows": [
-          "classroom-removal"
+          "classroom-removal",
+          "iep-implementation-and-graduation",
+          "staff-leave-and-payroll"
         ]
       },
       {

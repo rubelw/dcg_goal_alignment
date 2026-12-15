@@ -17,7 +17,7 @@
       },
       {
         "role": "Principal or lead administrator",
-        "text": "Start an investigation when a credible report comes in. Notify the parents or guardians of the student who made the reported threat and the students it was directed against within 24 hours of receiving the teacher’s report."
+        "text": "Start an investigation when you learn of a credible report, including a direct tip. After receiving a teacher’s report, notify the parents or guardians of the student who reportedly made the threat and of the students it targeted within 24 hours. Confirm office routing, backup notice, and the steps for a guardian who cannot be reached."
       },
       {
         "role": "Principal or lead administrator",
@@ -195,7 +195,11 @@
       },
       {
         "role": "Superintendent and Board",
-        "text": "The superintendent may recommend expulsion. The Board handles removal longer than 10 consecutive school days and follows the notice, defense, and written findings process. Apply disability safeguards where required."
+        "text": "The superintendent may recommend expulsion. Only the Board can expel or authorize removal for more than 10 consecutive school days. Follow the written findings process and applicable disability safeguards. Confirm who counts consecutive and cumulative days, flags limits, and records the authorized placement or return."
+      },
+      {
+        "role": "Building principal",
+        "text": "Keep expulsion records alongside the Board’s records under Policy 503.02."
       }
     ],
     "sources": [
@@ -964,6 +968,10 @@
       {
         "role": "School staff and volunteer",
         "text": "Work under staff supervision, refer discipline concerns to the teacher, and sign out and return the badge at the end of the visit."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Manage volunteer recruitment, training, and use. Keep volunteer records for insurance or recognition and ensure the required screening happens before contact with students."
       }
     ],
     "sources": [
@@ -1245,7 +1253,8 @@
     "roles": [
       "Student or family",
       "Building principal",
-      "Superintendent"
+      "Superintendent",
+      "School staff"
     ],
     "reviewed": "2026-12-12",
     "steps": [
@@ -1272,6 +1281,10 @@
       {
         "role": "Student or family",
         "text": "Confirm where to send the reconsideration request. The regulation says to file with the principal, who forwards it, while the saved request form says to submit it to the superintendent."
+      },
+      {
+        "role": "School staff",
+        "text": "When you receive a completed reconsideration form in the initial complaint process, notify the building principal within two school days under Regulation 605.03-R(1). Confirm the approved filing route."
       }
     ],
     "sources": [
@@ -1334,7 +1347,7 @@
       },
       {
         "role": "Business Office",
-        "text": "Review the updated list and select areas for physical checks. Use the regulation’s asset categories and accounting thresholds."
+        "text": "Review the updated asset list. The business manager selects areas for physical verification under the regulation. Confirm the separate coverage of the standard list and annual inventory, and reconcile the exact capitalization threshold with the audit before classifying a boundary item."
       },
       {
         "role": "Board secretary",
@@ -1423,11 +1436,11 @@
     "steps": [
       {
         "role": "Student or family",
-        "text": "Look for the application at registration. The regulation also says the form is available throughout the school year. Ask the district how to apply if your needs change later in the year."
+        "text": "Apply online or ask the Nutrition Service Department for an application. Families can apply during the school year, including after registration."
       },
       {
         "role": "District office",
-        "text": "Review the application, decide eligibility, and tell the family the result."
+        "text": "Review applications throughout the school year, decide eligibility, and notify families. Carry over approved eligibility for up to 30 operating days at the start of the next school year, ending earlier if a new decision is made. Confirm the current notice and secure paper submission route."
       }
     ],
     "sources": [
@@ -1440,6 +1453,16 @@
         "label": "Policy 701.04 · Free or Reduced-Costs Meals Eligibility",
         "path": "policies/verified/manual-2026-12-04/701-04.md",
         "sha256": "fcfecc9b6e0cb3da75d96a644684cc14cfeb259a880b87c15f96b8bf4b61c014"
+      },
+      {
+        "label": "Final 2026–27 student handbook · PDF pp. 18–19",
+        "path": "sources/dcg/board_meetings/public_packets/2026-08-12/special meeting/Final DCG Student Handbook 2026-27_600998l3gopba1re3sblvzndz4z2gl.pdf",
+        "sha256": "858bae581ba4215fcc9db68459c1b18dab33e8f555a346af56de2174f5782a31"
+      },
+      {
+        "label": "Meal application evaluation · Federal carryover citation",
+        "path": "docs/dcg-evaluation-meal-benefit-application.md",
+        "sha256": "f3c3ecaf7a5d7cd3234808dc53543e7f04d11577ed36d1bd50e3b25e6a8b9c74"
       }
     ]
   },
@@ -1857,7 +1880,7 @@
       },
       {
         "role": "District office",
-        "text": "Review eligibility. Regulation 704.06-R(1) names the superintendent for appeals. The parallel Regulation 503.03-R(1) still has a placeholder. Check the current forms and registration notice for the published route."
+        "text": "Review eligibility and give a written reason if you deny the request. A Board designee reviews a denial confidentially on request. If the denial stands, the reviewer gives written notice of the right to file a notarized state appeal within 30 days of receipt. Regulation 704.06-R(1) names the superintendent for local appeals. Confirm the district’s issued notice, reviewer, and delivery record."
       }
     ],
     "sources": [
@@ -1885,6 +1908,11 @@
         "label": "Policy 704.07 · Material Fees-Students",
         "path": "policies/verified/manual-2026-12-04/704-07.md",
         "sha256": "3387e9d393bc9e64bb775ef92b269eb9da258f6e1888d26fa2c32a1b1c8aa06c"
+      },
+      {
+        "label": "Fee-waiver evaluation · Iowa appeal rule citation",
+        "path": "docs/dcg-evaluation-student-fee-waiver.md",
+        "sha256": "f0a69179360fb66ee14c93b8713b323090f729bc1820dacf9c7c916ed51b4e40"
       }
     ]
   },
@@ -2283,6 +2311,10 @@
       {
         "role": "Superintendent",
         "text": "Maintain the district allergy emergency plan and establish special health service rules with licensed health staff."
+      },
+      {
+        "role": "School nurse",
+        "text": "For routine medication at school, check the signed and dated request and original labeled container. Ensure authorization and required administration details are recorded. The final student handbook directs families to the Medication Authorization Form in Infinite Campus or the Health Office."
       }
     ],
     "sources": [
@@ -2345,6 +2377,11 @@
         "label": "Exhibit 507.02E4-E(1) · Parental Authorization and Release Form for the Administration of Voluntary School Stock Over-The-Counter Medication to Students - Parental Authorization and Release Form for the Administration of Voluntary School Stock of Over-the-Counter Medication to Students (PDF)",
         "path": "policies/verified/manual-2026-12-04/pdf/507-02e4-e-1.pdf",
         "sha256": "049ba77ed3f5a09c1bd21b12f6e7f2a64cf5626fcb48f48c3c7073c842e1c904"
+      },
+      {
+        "label": "Final 2026–27 student handbook · Medication guidelines, PDF p. 14",
+        "path": "sources/dcg/board_meetings/public_packets/2026-08-12/special meeting/Final DCG Student Handbook 2026-27_600998l3gopba1re3sblvzndz4z2gl.pdf",
+        "sha256": "858bae581ba4215fcc9db68459c1b18dab33e8f555a346af56de2174f5782a31"
       }
     ]
   },
@@ -3026,7 +3063,7 @@
     "steps": [
       {
         "role": "Supervisor",
-        "text": "Get emergency help when needed. Otherwise notify the designated nurse service and report the accident to the superintendent’s office as required by the policy."
+        "text": "Call 911 for an emergency and contact the superintendent’s office with the necessary information. Otherwise, contact the designated nurse service. Complete the injury report within 24 hours of the accident with the employee if able. Confirm the after-hours backup."
       },
       {
         "role": "Employee",
@@ -3368,13 +3405,14 @@
     "category": "Staffing and personnel",
     "roles": [
       "Employee",
-      "Business Office"
+      "Business Office",
+      "School Board"
     ],
     "reviewed": "2026-12-12",
     "steps": [
       {
         "role": "Employee",
-        "text": "Check the applicable vacation or leave eligibility and alert the district about an extended illness under the policy."
+        "text": "Check the applicable vacation or leave eligibility and alert the district about an extended illness. A teacher injured by a student’s violent disruption at work may qualify for up to three days of physical recovery leave at full pay. For additional time, submit a request supported by a physician’s note for the Board’s decision. Confirm the initial leave form and intake route."
       },
       {
         "role": "Employee",
@@ -3382,7 +3420,11 @@
       },
       {
         "role": "Business Office",
-        "text": "Use the policy and applicable terms to review leave balances and payroll requests."
+        "text": "Check approved leave against the applicable policy and employment terms. If an employee works part of a day, adjust the leave so work time and leave equal the regular scheduled day. Verify any workers’ compensation decision before applying a sick-leave supplement, and confirm the secure payroll handoff and code."
+      },
+      {
+        "role": "School Board",
+        "text": "When a teacher requests additional physical recovery leave with a physician’s note under Policy 503.11, review the request and decide whether to grant it."
       }
     ],
     "sources": [
@@ -3405,6 +3447,16 @@
         "label": "Policy 409.06 · Tax Sheltered Annuities",
         "path": "policies/verified/manual-2026-12-04/409-06.md",
         "sha256": "f589423a42cdd3df4027558ad7da806fb43ee6764f90df97b465f0c547d6d6ef"
+      },
+      {
+        "label": "Policy 503.11 · Physical recovery leave",
+        "path": "policies/verified/manual-2026-12-04/503-11.md",
+        "sha256": "5c0be99afb3541ccad1b707ad645027baafa7e17a8e2ede3428f35a9ed439d7e"
+      },
+      {
+        "label": "Policy 403.02 · Workers’ compensation and sick-leave supplement",
+        "path": "policies/verified/manual-2026-12-04/403-02.md",
+        "sha256": "32b9b03f3e2bc319d6f4b9307887ce4cdb3229c1fe66b0705b942e817fe50391"
       }
     ]
   },
@@ -3782,11 +3834,11 @@
       },
       {
         "role": "Student or family",
-        "text": "Use district transportation unless an approved exception applies. For a qualifying activity ride exception, contact the coach and give written permission."
+        "text": "For a qualifying return-ride exception, make personal contact with the coach and give written permission. For a ride home with anyone other than a parent, do both before departure for the event."
       },
       {
         "role": "Superintendent",
-        "text": "Check prior approval for employee-arranged private rides under Policy 904.01. A parent’s written permission to a coach under the activity travel rule is a separate step."
+        "text": "Give express advance approval before employees coordinate, facilitate, or encourage private rides for a school activity. Policy 904.01 allows parents or guardians to arrange private transportation independently for their own child. Confirm the record used for staff-coordinated rides."
       }
     ],
     "sources": [
@@ -3855,11 +3907,15 @@
       },
       {
         "role": "Board treasurer",
-        "text": "Retain the financing record, confirm the applicable tax filing, and review the use of proceeds against the issue documents. Consult bond advisers when needed."
+        "text": "Confirm the IRS 8038-series filing, and monitor use of proceeds. Check each signed continuing disclosure certificate for annual filings and reportable events. Confirm who files and who verifies receipts for each issue."
       },
       {
         "role": "Business Office",
         "text": "Keep project fund and payment records for the applicable retention period. Use the signed issue documents to confirm the disclosure requirements for that issue."
+      },
+      {
+        "role": "Board treasurer",
+        "text": "Keep the financing transcript until 11 years after the tax-exempt obligations are retired under the saved post-issuance regulation. Confirm the record location and retention owner for each issue."
       }
     ],
     "sources": [
@@ -4576,7 +4632,7 @@
       },
       {
         "role": "Building principal",
-        "text": "Check which rule applies. Policy 602.30 allows approval by the principal or counselor. Regulation 602.29-R(1) calls for principal approval and has a separate credit limit and petition provision."
+        "text": "Check which rule applies before enrollment. Policy 602.30 allows express approval by the principal or counselor where it alone governs. Regulation 602.29-R(1) requires principal approval, gives a four-credit graduation limit, and describes a petition to the superintendent for more than four online courses. Verify which courses it covers and how the district counts credits and courses."
       },
       {
         "role": "District office",
@@ -4686,7 +4742,7 @@
       },
       {
         "role": "Teacher",
-        "text": "Use the services, supports and instructions assigned in the student’s program."
+        "text": "Carry out your assigned IEP supports and confirm review of updates in writing. For changes to accommodations or modifications, a regular education teacher confirms review to the student’s special education teacher. A date-and-time confirmation in the district student information system can satisfy the written step. Confirm who follows up on missing entries."
       }
     ],
     "sources": [
@@ -4699,6 +4755,11 @@
         "label": "Regulation 603.03-R(1) · Special Education",
         "path": "policies/verified/manual-2026-12-04/603-03-r-1.md",
         "sha256": "d61e7551752bc3cecc800d213d3be4060525b6fda4fd066e7f99b1b0cc6e76bc"
+      },
+      {
+        "label": "Policy 503.11 · Written confirmation of review",
+        "path": "policies/verified/manual-2026-12-04/503-11.md",
+        "sha256": "5c0be99afb3541ccad1b707ad645027baafa7e17a8e2ede3428f35a9ed439d7e"
       }
     ]
   },
@@ -5655,22 +5716,22 @@
     "title": "Check stock medication readiness and incident reporting",
     "category": "Student health",
     "roles": [
-      "Business Office",
+      "District office",
       "School nurse"
     ],
     "reviewed": "2026-12-12",
     "steps": [
       {
-        "role": "Business Office",
-        "text": "Arrange the district’s annual prescription and secure stock at every attendance center as the policy directs."
+        "role": "District office",
+        "text": "Arrange the district’s annual prescription and keep secure stock at each attendance center as Policy 804.05 directs. Confirm which staff member handles procurement."
       },
       {
         "role": "School nurse",
-        "text": "Check the stock and expiration dates each month, log the check, and arrange replacement after use or near expiration."
+        "text": "Check and log expiration dates monthly and arrange replacement after use or near expiration. Record stock medication administered to students in the student information system and medication log book as applicable under the School Nurse job description."
       },
       {
-        "role": "Business Office",
-        "text": "Follow the policy’s emergency response and state reporting steps after administration or a covered incident. Confirm the scope of the family authorization form with the district before publishing instructions about consent."
+        "role": "District office",
+        "text": "After stock opioid antagonist is administered, contact emergency medical services immediately. The nurse or authorized personnel stay until help arrives. The district reports administration and covered incidents or errors to the Iowa Department of Education within 48 hours. Verify who receives and records the separate voluntary authorization."
       }
     ],
     "sources": [
@@ -5688,6 +5749,11 @@
         "label": "Exhibit 804.05E1-E(1) · Parental Authorization and Release Form for the Administration of a Voluntary School Supply of Stock Medication for the Life Threatening Incidents - Parental Authorization and Release Form for the Administration of a Voluntary School Supply of Stock Medication for Life Threatening Incidents (PDF)",
         "path": "policies/verified/manual-2026-12-04/pdf/804-05e1-e-1.pdf",
         "sha256": "707ebf98096de54a306ba4b889ecfb4958eb0b6157593ccf5a8ef27938bef150"
+      },
+      {
+        "label": "School Nurse job description · Medication records",
+        "path": "sources/dcg/job-descriptions/2026-12-12/school-nurse.pdf",
+        "sha256": "33e5f3118dc34318c420458d3330f0aee4433c8e5804d788c3d5765e6e3b2953"
       }
     ]
   },
@@ -5967,7 +6033,8 @@
     "roles": [
       "Community group",
       "Activities director",
-      "School Board"
+      "School Board",
+      "Board secretary"
     ],
     "reviewed": "2026-12-12",
     "steps": [
@@ -5986,6 +6053,10 @@
       {
         "role": "Community group",
         "text": "Follow the written agreement and return the space or equipment in the agreed condition."
+      },
+      {
+        "role": "Board secretary",
+        "text": "Keep facility-use request forms, proof of insurance, and the signed use contract on file. Confirm who signs and files any alternate supervision approval."
       }
     ],
     "sources": [
@@ -7079,7 +7150,7 @@
     "steps": [
       {
         "role": "Superintendent",
-        "text": "Draft a regulation when needed. Consult affected staff and others before use."
+        "text": "Draft a regulation when needed and consult affected staff and others. Make it available no later than the first regular Board meeting after adoption of the policy unless the Board directs otherwise. Confirm the submission and prior-review record."
       },
       {
         "role": "School Board",
@@ -7310,6 +7381,28 @@
         "label": "Policy 107 · Religious Expression",
         "path": "policies/verified/policy-107-religious-expression.md",
         "sha256": "6c3cec075483a819af85be5a43690361cfdf439a7ccd4f637f4352b7de7b4fd8"
+      }
+    ]
+  },
+  {
+    "id": "mandatory-child-abuse-report",
+    "title": "Make a mandatory child-abuse report",
+    "category": "Student safety and discipline",
+    "roles": [
+      "Employee"
+    ],
+    "reviewed": "2026-12-15",
+    "steps": [
+      {
+        "role": "Employee",
+        "text": "If you are a mandatory reporter and reasonably suspect child abuse, make the oral report to Iowa HHS within 24 hours. Contact law enforcement if the child needs immediate protection. Iowa HHS says a separate written state report is no longer required. Confirm the district’s separate internal record instructions, which remain open."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Policy 402.02 · Saved district reporting policy",
+        "path": "policies/verified/manual-2026-12-04/402-02.md",
+        "sha256": "b3d872cc94e852157912fadf0ac30e28f14b8f0d6ea4164c432e44ccc092d50c"
       }
     ]
   }
