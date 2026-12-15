@@ -110,7 +110,7 @@ For December 14, the packet identifies the scheduled readings. The 504.06 draft 
 
 ## Priority 3 · Instructions and catalog coverage
 
-Use the tabletop’s **Open** result when evidence for a step is missing. The 500 open variants deliberately removed one record each. They are practice results. Use the source-backed findings above and the workflow register to identify actual records to verify.
+Use the tabletop’s **Open** result when evidence for a step is missing. The open variants deliberately removed one record each. They are practice results. Use the source-backed findings above and the workflow register to identify actual records to verify.
 
 **Alternative Learning Center referral recheck.** The Board approved the 2026–27 handbook on August 12 under IX(vii). The saved handbook assigns placement decisions to the Alternative Education Team after a collaborative review of the student’s circumstances. Its 80% attendance expectation applies after placement, for continued eligibility. The blank referral form, intake recipient, family notice, and decision timeline remain open. [August 12 Board action](https://rubelw.github.io/dcg_goal_alignment/board-portal/2026-08-12.html#decision-index) · [Handbook evidence, PDF pp. 2–4](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/2026-12-12-handbook-workflow-review.md#alternative-learning)
 

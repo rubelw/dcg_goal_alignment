@@ -207,7 +207,7 @@
       "title": "Check the written-report instruction in the saved child abuse policy",
       "evidence": "Saved Policy 402.02 directs mandatory reporters to give an oral report and send a written report. Iowa Health and Human Services says a written report is no longer required.",
       "next": "Use the state reporting route. Check the current district policy and training materials before mapping the saved written-report step.",
-      "workflow": "",
+      "workflow": "mandatory-child-abuse-report",
       "source_url": "https://hhs.iowa.gov/report-abuse-fraud/mandatory-reporters",
       "source_label": "Iowa Health and Human Services reporting guidance",
       "owner": "Superintendent",

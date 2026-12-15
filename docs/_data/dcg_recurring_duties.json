@@ -97,10 +97,10 @@
   {
     "role": "Building principal",
     "workflow": "student-threat-response",
-    "task": "Start an investigation when a credible report comes in. Notify the parents or guardians of the student who made the reported threat and the students it was directed against within 24 hours of receiving the teacher’s report.",
+    "task": "Start an investigation when you learn of a credible report, including a direct tip. After receiving a teacher’s report, notify the parents or guardians of the student who reportedly made the threat and of the students it targeted within 24 hours. Confirm office routing, backup notice, and the steps for a guardian who cannot be reached.",
     "cadence": "event",
     "scope": "unknown",
-    "timing": "Within 24 hours of receiving the teacher’s credible-threat report. A deadline does not establish how often a report occurs.",
+    "timing": "Start the inquiry on learning of a credible report. Guardian notice under the teacher-report route is due within 24 hours of receiving that report. Verify notice timing for a direct tip.",
     "ownership": "Building principal starts the inquiry and handles family notice. Record one share per person.",
     "duration": "The workflow does not state effort. Confirm the time and whether it fell within scheduled work.",
     "estimateFor": "Initial review and calls",

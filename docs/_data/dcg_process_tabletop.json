@@ -1,11 +1,11 @@
 {
-  "workflow_sha256": "62f3cc1dc19347a2246e7677655e83b880913647b1431b0e0b87a1c62668d3c7",
+  "workflow_sha256": "c9d86943785287c369550acefebb098b32b5d2ac525a5adecc667a6dfa1fd8fb",
   "total": {
-    "steps": 500,
-    "workflows": 188,
-    "pass": 188,
-    "fail": 500,
-    "open": 500
+    "steps": 508,
+    "workflows": 189,
+    "pass": 189,
+    "fail": 508,
+    "open": 508
   },
   "categories": {
     "Attendance and enrollment": {
@@ -30,11 +30,11 @@
       "open": 16
     },
     "District finance": {
-      "steps": 35,
+      "steps": 36,
       "workflows": 13,
       "pass": 13,
-      "fail": 35,
-      "open": 35
+      "fail": 36,
+      "open": 36
     },
     "District leadership": {
       "steps": 24,
@@ -58,25 +58,25 @@
       "open": 8
     },
     "Employees and volunteers": {
-      "steps": 8,
+      "steps": 9,
       "workflows": 3,
       "pass": 3,
-      "fail": 8,
-      "open": 8
+      "fail": 9,
+      "open": 9
     },
     "Facilities and operations": {
-      "steps": 38,
+      "steps": 39,
       "workflows": 13,
       "pass": 13,
-      "fail": 38,
-      "open": 38
+      "fail": 39,
+      "open": 39
     },
     "Instruction and curriculum": {
-      "steps": 51,
+      "steps": 52,
       "workflows": 19,
       "pass": 19,
-      "fail": 51,
-      "open": 51
+      "fail": 52,
+      "open": 52
     },
     "Purchasing and payments": {
       "steps": 12,
@@ -100,11 +100,11 @@
       "open": 4
     },
     "Staffing and personnel": {
-      "steps": 34,
+      "steps": 35,
       "workflows": 14,
       "pass": 14,
-      "fail": 34,
-      "open": 34
+      "fail": 35,
+      "open": 35
     },
     "Student activities": {
       "steps": 28,
@@ -114,11 +114,11 @@
       "open": 28
     },
     "Student health": {
-      "steps": 24,
+      "steps": 25,
       "workflows": 10,
       "pass": 10,
-      "fail": 24,
-      "open": 24
+      "fail": 25,
+      "open": 25
     },
     "Student records and privacy": {
       "steps": 12,
@@ -128,11 +128,11 @@
       "open": 12
     },
     "Student safety and discipline": {
-      "steps": 47,
-      "workflows": 18,
-      "pass": 18,
-      "fail": 47,
-      "open": 47
+      "steps": 49,
+      "workflows": 19,
+      "pass": 19,
+      "fail": 49,
+      "open": 49
     },
     "Student support and access": {
       "steps": 25,
@@ -160,7 +160,7 @@
     "student-threat-response": 5,
     "superintendent-evaluation": 4,
     "bullying-report": 4,
-    "suspension-expulsion": 3,
+    "suspension-expulsion": 4,
     "attendance": 4,
     "student-records": 4,
     "equity-complaint": 4,
@@ -175,14 +175,14 @@
     "bus-crash-response": 3,
     "professional-leave": 2,
     "substitute-assignment": 3,
-    "volunteer-clearance": 3,
+    "volunteer-clearance": 4,
     "activities-registration": 3,
     "activities-eligibility-appeal": 5,
     "alternative-learning-placement": 3,
     "section-504-rights": 4,
     "board-motion": 3,
     "superintendent-conference": 2,
-    "instructional-material-review": 6,
+    "instructional-material-review": 7,
     "district-asset-inventory": 3,
     "district-gift-approval": 2,
     "employee-outside-work-conflict": 3,
@@ -208,7 +208,7 @@
     "assessment-security": 3,
     "family-engagement": 3,
     "directory-and-library-records": 3,
-    "medication-and-health-plans": 3,
+    "medication-and-health-plans": 4,
     "school-injury-and-illness": 3,
     "student-gifts-and-trips": 2,
     "pregnant-student-access": 2,
@@ -235,7 +235,7 @@
     "extra-duty": 2,
     "staff-separation": 2,
     "staff-reduction": 2,
-    "staff-leave-and-payroll": 3,
+    "staff-leave-and-payroll": 4,
     "family-medical-leave": 2,
     "building-truancy-officer": 3,
     "district-deposits-and-investment": 3,
@@ -247,7 +247,7 @@
     "outside-bus-use": 2,
     "activity-transportation": 3,
     "district-bond-issuance": 2,
-    "bond-compliance-records": 3,
+    "bond-compliance-records": 4,
     "student-activity-money": 2,
     "school-fundraising": 3,
     "federal-purchasing": 2,
@@ -307,7 +307,7 @@
     "school-visitor-check-in": 3,
     "community-materials-and-notices": 2,
     "school-private-transport": 3,
-    "community-facility-use": 4,
+    "community-facility-use": 5,
     "tobacco-free-school-sites": 2,
     "district-weapons-authorization": 2,
     "district-drone-request": 3,
@@ -344,6 +344,7 @@
     "district-service-animal-access": 3,
     "title-ix-report-and-support": 4,
     "long-range-needs-assessment": 3,
-    "religious-expression-guidance": 3
+    "religious-expression-guidance": 3,
+    "mandatory-child-abuse-report": 1
   }
 }

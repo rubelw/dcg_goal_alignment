@@ -9,6 +9,8 @@ permalink: /dcg-case-study/workflows/policy-impacts/tasks/
 
 Roles for rollout work and gap checks are proposed. Verified adoption makes rollout work active for follow-up in the case study. Staff assignments, availability and completion need district evidence.
 
+Use the [process evidence notes]({{ '/dcg-case-study/process-evaluations/gaps/' | relative_url }}) to check pending decisions, missing forms, and the state guidance cited for sensitive handoffs.
+
 [Proposed policy impacts]({{ '/dcg-case-study/workflows/policy-impacts/' | relative_url }}) · [Workflow gaps]({{ '/dcg-case-study/workflows/gaps/' | relative_url }})
 
 {% assign register = site.data.dcg_policy_impacts %}
