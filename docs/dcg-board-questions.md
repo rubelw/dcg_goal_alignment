@@ -2,7 +2,7 @@
 title: DCG Board Questions and Responses
 description: Read timestamped questions and responses from Dallas Center–Grimes Board meetings in the independent DCG case study.
 permalink: /dcg-case-study/board-questions/
-last_modified: 2026-12-11
+last_modified: 2026-12-14
 ---
 
 This independent case study summarizes substantive questions from Dallas Center–Grimes Board members and the responses discussed in public meetings. Questions with an unclear speaker may be included when the discussion supports their relevance. Each timestamp opens the recording. Speaker labels show how the name was checked. Use the minutes to verify Board decisions. [Board meeting records]({{ '/board-portal/' | relative_url }})
@@ -29,6 +29,90 @@ This independent case study summarizes substantive questions from Dallas Center�
 
 <p id="board-question-results" role="status"></p>
 <script src="{{ '/board-question-filters.js' | relative_url }}" defer></script>
+
+## December 14, 2026 {#december-14-2026}
+
+These questions cover outside legal services, teacher workdays, revenue timing, and Policy 102. Official minutes remain pending. [Detailed question review](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/minutes_and_transcripts/board-question-index.md) · [Meeting record]({{ '/board-portal/2026-12-14.html' | relative_url }})
+
+### Were lower-cost or free alternatives to the outside law firm considered?
+
+**Meg Dickinson (user-confirmed)** · [Question at 5:59](https://www.youtube.com/watch?v=4uhvWFDgedA&t=359s)
+
+**AI response summary.** Staff said they were following district counsel’s recommendation for a neutral third party. The reply did not name a free alternative or list the options considered. [Response at 6:31](https://www.youtube.com/watch?v=4uhvWFDgedA&t=391s)
+
+<span class="board-question-topic">Topic · Board policy and governance</span>
+
+### Could a state oversight body handle this investigation?
+
+**Meg Dickinson (user-confirmed)** · [Question at 6:52](https://www.youtube.com/watch?v=4uhvWFDgedA&t=412s)
+
+**AI response summary.** Staff said the matter fell outside the scope of the state body discussed. [Response at 7:16](https://www.youtube.com/watch?v=4uhvWFDgedA&t=436s)
+
+<span class="board-question-topic">Topic · Board policy and governance</span>
+
+### Has DCG hired this firm before for a similar matter?
+
+**Meg Dickinson (user-confirmed)** · [Question at 7:19](https://www.youtube.com/watch?v=4uhvWFDgedA&t=439s)
+
+**AI response summary.** Staff recalled earlier work with the firm and said the prior situation differed. [Response at 7:23](https://www.youtube.com/watch?v=4uhvWFDgedA&t=443s)
+
+<span class="board-question-topic">Topic · Board policy and governance</span>
+
+### What did the earlier engagement cost?
+
+**Meg Dickinson (user-confirmed)** · [Question at 7:40](https://www.youtube.com/watch?v=4uhvWFDgedA&t=460s)
+
+**AI response summary.** No prior cost figure was supplied in the exchange. Staff explained why an independent investigator was recommended. [Response at 8:06](https://www.youtube.com/watch?v=4uhvWFDgedA&t=486s)
+
+<span class="board-question-topic">Topic · Budget, bonds, and spending</span>
+
+### Would the mileage waiver cover travel in Dallas County?
+
+**Meg Dickinson (user-confirmed)** · [Question at 8:37](https://www.youtube.com/watch?v=4uhvWFDgedA&t=517s)
+
+**AI response summary.** Staff said they could check whether the waiver extended beyond Polk County to the rest of the district. [Response at 9:52](https://www.youtube.com/watch?v=4uhvWFDgedA&t=592s)
+
+<span class="board-question-topic">Topic · Budget, bonds, and spending</span>
+
+### Is there a time estimate or spending cap for the outside investigation?
+
+**Meg Dickinson (user-confirmed)** · [Question at 9:11](https://www.youtube.com/watch?v=4uhvWFDgedA&t=551s)
+
+**AI response summary.** Staff expected the work to take less than several weeks and offered to follow up. The exchange gave no firm time estimate or spending cap. [Response at 9:24](https://www.youtube.com/watch?v=4uhvWFDgedA&t=564s)
+
+<span class="board-question-topic">Topic · Budget, bonds, and spending</span>
+
+### How does a teacher workday differ from professional development?
+
+**Meg Dickinson (user-confirmed)** · [Question at 26:49](https://www.youtube.com/watch?v=4uhvWFDgedA&t=1609s)
+
+**AI response summary.** Staff said a workday gives teachers time for tasks such as grading and planning the next semester. Professional development sets aside time to learn and apply a skill. [Response at 26:54](https://www.youtube.com/watch?v=4uhvWFDgedA&t=1614s)
+
+<span class="board-question-topic">Topic · Teaching and student learning</span>
+
+### Why did the proposal call for waiving the second reading of the Policy 102 changes?
+
+**Meg Dickinson (user-confirmed)** · [Question at 38:45](https://www.youtube.com/watch?v=4uhvWFDgedA&t=2325s)
+
+**AI response summary.** Staff tied the corrections to feedback on an earlier civil rights complaint. They said the district needed to provide the policy corrections by December 31. [Response at 38:57](https://www.youtube.com/watch?v=4uhvWFDgedA&t=2337s)
+
+<span class="board-question-topic">Topic · Board policy and governance</span>
+
+### Was the district working through a civil rights complaint?
+
+**Meg Dickinson (user-confirmed)** · [Question at 39:28](https://www.youtube.com/watch?v=4uhvWFDgedA&t=2368s)
+
+**AI response summary.** Staff said the complaint concerned events from earlier years and described the policy changes as part of responding to feedback. [Response at 39:34](https://www.youtube.com/watch?v=4uhvWFDgedA&t=2374s)
+
+<span class="board-question-topic">Topic · Board policy and governance</span>
+
+### Why does the proposed Section 504 rights notice list the Title IX coordinator as the contact?
+
+**Meg Dickinson (user-confirmed)** · [Question at 40:26](https://www.youtube.com/watch?v=4uhvWFDgedA&t=2426s)
+
+**AI response summary.** Staff said the feedback called for listing the Title IX coordinator on discrimination-related Policy 102 documents. They said Student Services could still support that work. [Response at 40:57](https://www.youtube.com/watch?v=4uhvWFDgedA&t=2457s)
+
+<span class="board-question-topic">Topic · Student support and safety</span>
 
 ## November 23, 2026 {#november-23-2026}
 
@@ -7442,12 +7526,13 @@ Selected exchanges from the regular meeting. [Meeting record]({{ '/board-portal/
 
 ## Review coverage
 
-The transcript catalog lists **54 meeting entries with 55 saved transcript or caption files**. Codex CLI reviewed the saved captions or transcript for each meeting entry. Some same-day sessions share a recording. Recording times are approximate. An unavailable time means the saved source or the exchange did not establish it. A meeting with no question found may have a short or incomplete saved recording. Use the official minutes for motions and votes.
+The transcript catalog lists **55 meeting entries with 56 saved transcript or caption files**. Codex CLI reviewed the saved captions or transcript for each meeting entry. Some same-day sessions share a recording. Recording times are approximate. An unavailable time means the saved source or the exchange did not establish it. A meeting with no question found may have a short or incomplete saved recording. Use the official minutes for motions and votes.
 
 <div class="dcg-table-scroll" role="region" aria-label="Meeting review index table" tabindex="0" markdown="1">
 
 | Meeting | Board questions | Source note |
 | --- | --- | --- |
+| [2026-12-14 · regular]({{ '/board-portal/2026-12-14.html' | relative_url }}) | [10 questions](#december-14-2026) | Machine transcript reviewed. One staff question excluded. Minutes pending. |
 | [2026-11-23 · regular]({{ '/board-portal/2026-11-23.html' | relative_url }}) | [41 questions](#november-23-2026) |  |
 | [2026-10-26 · regular]({{ '/board-portal/2026-10-26.html' | relative_url }}) | [43 questions](#october-26-2026) |  |
 | [2026-09-28 · regular]({{ '/board-portal/2026-09-28.html' | relative_url }}) | [15 questions](#september-28-2026) |  |
