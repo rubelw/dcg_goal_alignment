@@ -42,9 +42,9 @@ permalink: /dcg-case-study/workflows/
     <li><strong>{{ step.role | escape }}</strong><br>{{ step.text | escape }}</li>
     {% endfor %}
   </ol>
-  {% if workflow.id == "student-threat-response" %}
-  <p><a href="{{ '/dcg-case-study/process-evaluations/student-threat-response/' | relative_url }}#three-fictional-student-threat-checks">Try three fictional student-threat checks</a></p>
-  {% endif %}
+  {% assign category_slug = workflow.category | slugify %}
+  {% assign evaluation_route = '/dcg-case-study/process-evaluations/categories/' | append: category_slug | append: '/' %}
+  <p><a href="{{ evaluation_route | relative_url }}#{{ workflow.id | escape }}">Open the process evaluation checklist</a></p>
   <p>Sources</p>
   <ul>
     {% for source in workflow.sources %}
