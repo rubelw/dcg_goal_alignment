@@ -28,4 +28,4 @@ Reused the [practice cases]({{ '/dcg-case-study/student-threat-checklist-replay/
 
 The direct-tip intake and direct-tip guardian notice handoffs remain open. The saved bullying incident form is an exhibit under Policy 104. It establishes a separate reporting form and leaves the Policy 503.08 intake form and direct-tip notice instructions unverified. [Exhibit 104-E(1)](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/104-e-1.md)
 
-[Back to the student-threat checks]({{ '/dcg-case-study/' | relative_url }}#three-fictional-student-threat-checks)
+[Back to the student-threat checks]({{ '/dcg-case-study/process-evaluations/student-threat-response/' | relative_url }}#three-fictional-student-threat-checks)

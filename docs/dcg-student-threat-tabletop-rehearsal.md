@@ -38,4 +38,4 @@ Policy 503.08 ties its 24-hour guardian notice clock to receipt of a teacher’s
 
 **Open procedures.** Verify who maintains the day count, flags the approaching limit, reviews cumulative removals and any required disability safeguards, and records the placement or return decision. [Policy 503.02](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/503-02.md) · [Federal special education discipline rules](https://sites.ed.gov/idea/regs/b/e/300.530)
 
-[Back to the student-threat checks]({{ '/dcg-case-study/' | relative_url }}#three-fictional-student-threat-checks)
+[Back to the student-threat checks]({{ '/dcg-case-study/process-evaluations/student-threat-response/' | relative_url }}#three-fictional-student-threat-checks)

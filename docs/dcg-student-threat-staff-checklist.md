@@ -23,4 +23,4 @@ permalink: /dcg-case-study/student-threat-staff-checklist/
 - [ ] **Proposed.** Count consecutive and cumulative school days separately. Flag the case at day nine, route any proposed extension for Board action, and record the authorized return or placement plan.
 - [ ] **Open.** Confirm who owns the day log, verifies disability safeguards, and records the next placement or return decision. [Policy 503.02](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/503-02.md) · [Federal special education discipline rules](https://sites.ed.gov/idea/regs/b/e/300.530)
 
-[Back to the student-threat checks]({{ '/dcg-case-study/' | relative_url }}#three-fictional-student-threat-checks)
+[Back to the student-threat checks]({{ '/dcg-case-study/process-evaluations/student-threat-response/' | relative_url }}#three-fictional-student-threat-checks)
