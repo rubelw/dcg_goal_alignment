@@ -2129,7 +2129,7 @@
       "roles": [
         "District staff"
       ],
-      "task": "When a report says a student may have been bullied or harassed, notify their parent or guardian within 24 business hours as the regulation directs.",
+      "task": "Notify the parent or guardian of the student who may have been bullied or harassed within 24 hours after a school official receives the report under Iowa Code § 280.28(3)(f). The saved DCG regulation says 24 business hours. Confirm who sends notice on weekends and who serves as backup.",
       "stale": false
     },
     {
