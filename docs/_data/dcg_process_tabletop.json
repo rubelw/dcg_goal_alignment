@@ -1,19 +1,19 @@
 {
-  "workflow_sha256": "c9d86943785287c369550acefebb098b32b5d2ac525a5adecc667a6dfa1fd8fb",
+  "workflow_sha256": "b2bdcced33b0e6619c26baa42175d074ad035371f4e4313b40c97041b56900d7",
   "total": {
-    "steps": 508,
+    "steps": 514,
     "workflows": 189,
     "pass": 189,
-    "fail": 508,
-    "open": 508
+    "fail": 514,
+    "open": 514
   },
   "categories": {
     "Attendance and enrollment": {
-      "steps": 31,
+      "steps": 34,
       "workflows": 12,
       "pass": 12,
-      "fail": 31,
-      "open": 31
+      "fail": 34,
+      "open": 34
     },
     "Board governance": {
       "steps": 61,
@@ -114,18 +114,18 @@
       "open": 28
     },
     "Student health": {
-      "steps": 25,
+      "steps": 27,
       "workflows": 10,
       "pass": 10,
-      "fail": 25,
-      "open": 25
+      "fail": 27,
+      "open": 27
     },
     "Student records and privacy": {
-      "steps": 12,
+      "steps": 14,
       "workflows": 4,
       "pass": 4,
-      "fail": 12,
-      "open": 12
+      "fail": 14,
+      "open": 14
     },
     "Student safety and discipline": {
       "steps": 49,
@@ -149,11 +149,11 @@
       "open": 8
     },
     "Transportation": {
-      "steps": 19,
+      "steps": 18,
       "workflows": 7,
       "pass": 7,
-      "fail": 19,
-      "open": 19
+      "fail": 18,
+      "open": 18
     }
   },
   "steps_by_workflow": {
@@ -161,7 +161,7 @@
     "superintendent-evaluation": 4,
     "bullying-report": 4,
     "suspension-expulsion": 4,
-    "attendance": 4,
+    "attendance": 5,
     "student-records": 4,
     "equity-complaint": 4,
     "immunization": 3,
@@ -189,7 +189,7 @@
     "meal-benefit-application": 2,
     "student-enrollment": 3,
     "elementary-placement": 3,
-    "attendance-records": 2,
+    "attendance-records": 4,
     "open-enrollment": 3,
     "enrollment-housing": 2,
     "student-complaint": 3,
@@ -207,8 +207,8 @@
     "graduation-review": 3,
     "assessment-security": 3,
     "family-engagement": 3,
-    "directory-and-library-records": 3,
-    "medication-and-health-plans": 4,
+    "directory-and-library-records": 5,
+    "medication-and-health-plans": 6,
     "school-injury-and-illness": 3,
     "student-gifts-and-trips": 2,
     "pregnant-student-access": 2,
@@ -245,7 +245,7 @@
     "school-bus-access": 2,
     "bus-weather-and-drills": 3,
     "outside-bus-use": 2,
-    "activity-transportation": 3,
+    "activity-transportation": 2,
     "district-bond-issuance": 2,
     "bond-compliance-records": 4,
     "student-activity-money": 2,
@@ -346,5 +346,2441 @@
     "long-range-needs-assessment": 3,
     "religious-expression-guidance": 3,
     "mandatory-child-abuse-report": 1
+  },
+  "reviewed_steps": {
+    "student-threat-response": [
+      {
+        "role": "Teacher",
+        "text": "Report a covered threat to the principal or lead administrator within 24 hours of the incident."
+      },
+      {
+        "role": "Principal or lead administrator",
+        "text": "Start an investigation when you learn of a credible report, including a direct tip. After receiving a teacher’s report, notify the parents or guardians of the student who reportedly made the threat and of the students it targeted within 24 hours. Confirm office routing, backup notice, and the steps for a guardian who cannot be reached."
+      },
+      {
+        "role": "Principal or lead administrator",
+        "text": "Complete the investigation promptly. If a threat occurred, assess its severity and choose the appropriate safety and discipline response. Contact law enforcement when appropriate."
+      },
+      {
+        "role": "Principal",
+        "text": "If a suspension is considered, use the notice and response steps in the separate suspension and expulsion workflow. Apply any disability safeguards."
+      },
+      {
+        "role": "Superintendent and Board",
+        "text": "If expulsion is recommended, the superintendent brings it to the Board. Only the Board may expel or remove a student from the school environment for more than 10 consecutive school days. Follow the hearing and written findings process."
+      }
+    ],
+    "superintendent-evaluation": [
+      {
+        "role": "Board and superintendent",
+        "text": "Agree on written criteria and the time for the annual review. Use the applicable standards, district goals, and professional development goals."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Complete a self-evaluation before discussing the Board’s evaluation."
+      },
+      {
+        "role": "School Board",
+        "text": "Compile Board member feedback into a Board-wide evaluation and discuss it with the superintendent."
+      },
+      {
+        "role": "Board president",
+        "text": "Prepare the written summary and place it in the superintendent’s personnel file for the next review cycle."
+      }
+    ],
+    "bullying-report": [
+      {
+        "role": "Student, family, or staff",
+        "text": "Report what happened to a responsible staff member. Share dates, locations, and witnesses if known."
+      },
+      {
+        "role": "District",
+        "text": "Notify the parent or guardian of the student who may have been bullied or harassed within 24 hours after a school official receives the report under Iowa Code § 280.28(3)(f). The saved DCG regulation says 24 business hours. Confirm who sends notice on weekends and who serves as backup."
+      },
+      {
+        "role": "Investigator and administrator",
+        "text": "Investigate promptly, document the findings, and decide what support, safety steps, or discipline is appropriate."
+      },
+      {
+        "role": "Investigator",
+        "text": "Use the incident report, witness disclosure and disposition forms for the applicable parts of the investigation. Keep completed forms within the district process."
+      }
+    ],
+    "suspension-expulsion": [
+      {
+        "role": "Principal",
+        "text": "Investigate, tell the student what is alleged, and give them a chance to respond before an out-of-school suspension."
+      },
+      {
+        "role": "Principal",
+        "text": "For an out-of-school suspension, mail notice to the parents and superintendent by the end of the following school day. Document efforts to reach the parents personally."
+      },
+      {
+        "role": "Superintendent and Board",
+        "text": "The superintendent may recommend expulsion. Only the Board can expel or authorize removal for more than 10 consecutive school days. Follow the written findings process and applicable disability safeguards. Confirm who counts consecutive and cumulative days, flags limits, and records the authorized placement or return."
+      },
+      {
+        "role": "Building principal",
+        "text": "Keep expulsion records alongside the Board’s records under Policy 503.02."
+      }
+    ],
+    "attendance": [
+      {
+        "role": "School and family",
+        "text": "Check the attendance record and whether an exception applies. Some exceptions involve a disability plan, legitimate medical reasons, or other circumstances listed in the policy."
+      },
+      {
+        "role": "School",
+        "text": "Use the quarter or term hours. The saved policy describes chronic absence as over 10 percent and truancy as at least 20 percent for a child of compulsory attendance age."
+      },
+      {
+        "role": "School official",
+        "text": "When the chronic absence threshold is met and no exception applies, notify the county attorney by mail or email. Also notify the student or, for a minor, their parent, guardian or custodian of the absences and the rules for additional absences."
+      },
+      {
+        "role": "School, student, and family",
+        "text": "At 15 percent in the grading period, check the conditions for a school engagement meeting. If it applies, meet to identify barriers and sign an absence prevention plan."
+      },
+      {
+        "role": "School official",
+        "text": "When a plan is in place, contact the student and parent or guardian at least weekly for the rest of the school year. Notify the county attorney if they miss the required meeting, do not enter into a plan, or violate its terms."
+      }
+    ],
+    "student-records": [
+      {
+        "role": "Parent or eligible student",
+        "text": "Ask to see the education record. If a record is inaccurate, misleading, or violates privacy, ask the district to amend it."
+      },
+      {
+        "role": "District records staff",
+        "text": "Provide access within 45 calendar days. Review amendment requests and explain the hearing option if the district declines to amend the record."
+      },
+      {
+        "role": "Hearing officer",
+        "text": "Hear the evidence and issue a decision. The regulation describes separate appeal routes and deadlines."
+      },
+      {
+        "role": "District records staff",
+        "text": "Use the applicable form and check who may receive information before release, transfer, or responding to a subpoena."
+      }
+    ],
+    "equity-complaint": [
+      {
+        "role": "Complainant",
+        "text": "Use the district grievance procedure. Informal discussion with a principal or supervisor is optional. Confirm the current intake contact before filing."
+      },
+      {
+        "role": "Equity coordinator",
+        "text": "Begin or assign the investigation within 15 working days. Complete the report within 60 working days and notify the parties within five working days of the written report."
+      },
+      {
+        "role": "Either party",
+        "text": "Send a written appeal to the superintendent within 10 working days of receiving the decision if seeking review."
+      },
+      {
+        "role": "Equity coordinator",
+        "text": "Use the discrimination complaint, witness disclosure and disposition forms for their respective steps. The annual and continuous notices name the Associate Superintendent. Verify the current contact for the specific complaint route."
+      }
+    ],
+    "immunization": [
+      {
+        "role": "Parent or guardian",
+        "text": "Provide the required immunization record and applicable screening documents at enrollment."
+      },
+      {
+        "role": "Parent or guardian",
+        "text": "If claiming an exemption recognized by law, provide the Iowa certificate listed in the policy."
+      },
+      {
+        "role": "School health staff",
+        "text": "Check the documents and tell the family which requirements still need to be met."
+      }
+    ],
+    "emergency-plans": [
+      {
+        "role": "Superintendent",
+        "text": "Develop administrative regulations and the district emergency plan."
+      },
+      {
+        "role": "Classroom and office staff",
+        "text": "Maintain a classroom or office plan to help people who need assistance reach safety during an emergency."
+      },
+      {
+        "role": "District",
+        "text": "Identify how families can communicate with students during an emergency."
+      },
+      {
+        "role": "Building principal",
+        "text": "Maintain a written emergency plan for the building and communicate it as the policy specifies."
+      },
+      {
+        "role": "Teacher",
+        "text": "As a licensed employee, teach students how to respond to an emergency and practice the required drills."
+      },
+      {
+        "role": "Building principal",
+        "text": "Use the approved building plan templates and review and update their content annually. Post plans beside each classroom and office door and in public gathering areas. Review plans with staff at the start of each school year and as needed, and arrange annual response team training."
+      },
+      {
+        "role": "Superintendent",
+        "text": "File a district incident report after a reported bomb threat as required by the policy."
+      }
+    ],
+    "bus-conduct": [
+      {
+        "role": "Bus driver",
+        "text": "Maintain order, use reasonable measures, and report misconduct as the policy directs."
+      },
+      {
+        "role": "Building principal and transportation director",
+        "text": "Review the report together. The principal may suspend bus privileges or use other appropriate discipline."
+      },
+      {
+        "role": "Superintendent and principal",
+        "text": "Develop the rules used for student conduct and discipline on district transportation."
+      }
+    ],
+    "student-activities": [
+      {
+        "role": "Superintendent",
+        "text": "Approve student activity events within the authority stated in the policy."
+      },
+      {
+        "role": "Board",
+        "text": "Act on events involving unusual travel and expense."
+      },
+      {
+        "role": "Student, family, and coach",
+        "text": "If a student wants to compete in a non-school event during the school season, sign the required waiver and file it before the event."
+      }
+    ],
+    "public-comment": [
+      {
+        "role": "Community member",
+        "text": "Notify the Board secretary before the meeting if you want to speak. The saved policy limits ordinary public comment to posted agenda items. Use the separate petition route for a proposal."
+      },
+      {
+        "role": "Board president",
+        "text": "Recognize speakers during public comment. Check the meeting agenda for applicable time limits."
+      },
+      {
+        "role": "Board",
+        "text": "Receive comments during the allotted time. The policy includes a separate petition route for putting a proposal on an agenda."
+      }
+    ],
+    "closed-session": [
+      {
+        "role": "Board and secretary",
+        "text": "Identify a lawful basis, list the item with the Iowa Code citation on the agenda, and record the motion and required public roll-call vote."
+      },
+      {
+        "role": "Board and secretary",
+        "text": "Keep the detailed minutes and recording required for the closed session."
+      },
+      {
+        "role": "School Board",
+        "text": "Take any final action in open session and record it in the public minutes."
+      },
+      {
+        "role": "School Board",
+        "text": "Check the meeting type before invoking this procedure. Policy 212 describes a closed session within an open meeting. Policy 212.01 lists separate exempt gatherings."
+      }
+    ],
+    "purchasing": [
+      {
+        "role": "Business Office and superintendent",
+        "text": "Identify what is being purchased, the governing rules, the amount, and whether bids or Board approval are required."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Approve purchases within delegated authority. Route purchases requiring Board action to the Board."
+      },
+      {
+        "role": "District",
+        "text": "For bids, compare responsible bidders and document the selection. Check separate requirements for public improvement contracts."
+      }
+    ],
+    "digital-instruction": [
+      {
+        "role": "Teacher and principal",
+        "text": "Check the time included in the policy’s digital instruction limit for grades K–5. Apply the listed exceptions, including qualifying assistive technology and use required by an IEP or Section 504 plan."
+      },
+      {
+        "role": "School Board",
+        "text": "Complete the technology adoption checklist before adopting or renewing a one-to-one digital device program."
+      }
+    ],
+    "bus-crash-response": [
+      {
+        "role": "Bus driver",
+        "text": "Assess injuries, call 911 and dispatch or the school, and give first aid as needed."
+      },
+      {
+        "role": "Transportation director",
+        "text": "Notify the superintendent. Coordinate family notification as soon as possible."
+      },
+      {
+        "role": "District staff",
+        "text": "Gather witness statements and document family contacts and follow-up. Leave determinations of fault to law enforcement and insurance professionals."
+      }
+    ],
+    "professional-leave": [
+      {
+        "role": "Classified employee",
+        "text": "Apply to the superintendent seven days before a meeting or conference directly related to your assignment."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Decide whether to grant leave. Consider staffing needs and whether the absence would disrupt district work."
+      }
+    ],
+    "substitute-assignment": [
+      {
+        "role": "Building principal",
+        "text": "Arrange a qualified substitute when an employee is absent."
+      },
+      {
+        "role": "Substitute",
+        "text": "Use the district’s Absence Management system to find and accept assignments and check any posted lesson plans."
+      },
+      {
+        "role": "Substitute",
+        "text": "The saved handbook allows online cancellation until 12 hours before the assignment. If the system cannot cancel it, notify the school. For urgent cancellations, also email the substitute coordinator and administrative assistant."
+      }
+    ],
+    "volunteer-clearance": [
+      {
+        "role": "Volunteer and administration office",
+        "text": "Complete the background check before volunteering with students."
+      },
+      {
+        "role": "School office staff",
+        "text": "The saved handbook directs staff to wait for clearance, record the volunteer and issue a badge at check-in."
+      },
+      {
+        "role": "School staff and volunteer",
+        "text": "Work under staff supervision, refer discipline concerns to the teacher, and sign out and return the badge at the end of the visit."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Manage volunteer recruitment, training, and use. Keep volunteer records for insurance or recognition and ensure the required screening happens before contact with students."
+      }
+    ],
+    "activities-registration": [
+      {
+        "role": "Student and family",
+        "text": "Register online before taking part. Fine arts registration provides emergency contact information."
+      },
+      {
+        "role": "Student and family",
+        "text": "For athletics, file the physical, concussion and consent-to-treat forms and emergency contact information. Update the emergency health information each school year."
+      },
+      {
+        "role": "Activities office",
+        "text": "Check the required forms and registration before participation."
+      }
+    ],
+    "activities-eligibility-appeal": [
+      {
+        "role": "Activities director",
+        "text": "Check that the activity and conduct are covered by the Good Conduct Rule. Use the notice and appeal steps when the rule applies."
+      },
+      {
+        "role": "Administrator",
+        "text": "When a student is ineligible for more than one contest, explain why and for how long in a conference and send written notice."
+      },
+      {
+        "role": "Student or family",
+        "text": "Submit a written appeal to the principal within seven business days of the ineligibility decision."
+      },
+      {
+        "role": "Review panel and principal",
+        "text": "The panel hears the appeal and recommends a result. The principal decides and mails the decision."
+      },
+      {
+        "role": "Student and Board",
+        "text": "A further written appeal goes to the superintendent and Board within three business days of receipt. The Board hears it and issues a written decision."
+      }
+    ],
+    "alternative-learning-placement": [
+      {
+        "role": "Alternative Education Team",
+        "text": "Review the student’s credits, attendance and other circumstances against the handbook criteria."
+      },
+      {
+        "role": "Alternative Education Team",
+        "text": "Decide on placement together. A course scheduling conflict by itself does not qualify a student."
+      },
+      {
+        "role": "Program staff",
+        "text": "Monitor attendance. The handbook expects at least 80 percent attendance to stay eligible and allows staff to review placement if that expectation is missed."
+      }
+    ],
+    "section-504-rights": [
+      {
+        "role": "School district staff",
+        "text": "Give the family notice when the district identifies a qualifying disability and before evaluation or placement. The notice lists a right to ask for reevaluation and receive information in the family’s native language."
+      },
+      {
+        "role": "Student or family",
+        "text": "Ask to see or correct education records. If the district refuses to correct a record, the notice describes a hearing and the option to place a letter in the file."
+      },
+      {
+        "role": "Student or family",
+        "text": "If you disagree with evaluation or placement, the notice describes a hearing before an impartial officer, the right to counsel, and review of the hearing decision."
+      },
+      {
+        "role": "Student or family",
+        "text": "Use the contact in the saved notice for questions about that notice. Confirm the current contact and form with the district before filing. The December packet contains proposed revisions."
+      }
+    ],
+    "board-motion": [
+      {
+        "role": "Board secretary",
+        "text": "Confirm that four members are present for Board business under the quorum policy. Apply the policy’s real-time participation rule for remote attendance."
+      },
+      {
+        "role": "School Board",
+        "text": "A motion needs a second before the Board opens discussion."
+      },
+      {
+        "role": "Board president",
+        "text": "If there is no second, the president may declare the motion dead. The president rules on motions and may vote like any other Board member."
+      }
+    ],
+    "superintendent-conference": [
+      {
+        "role": "Superintendent",
+        "text": "Arrange the schedule to attend conferences and events. Tell the Board president before attending if you will be away for more than three days, need overnight travel, or expect an unusual expense."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Report to the Board about each event attended."
+      }
+    ],
+    "instructional-material-review": [
+      {
+        "role": "Student or family",
+        "text": "Start with the appropriate licensed staff member, often the classroom teacher. If the concern continues, use the reconsideration form and confirm where to file it."
+      },
+      {
+        "role": "Building principal",
+        "text": "Under the saved regulation, the building principal sends the objection promptly to the superintendent after receiving it."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Convene the review committee within two weeks of receiving the form. The committee has five school days after it meets to recommend a decision."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Decide within five school days of receiving the recommendation and give the person a copy."
+      },
+      {
+        "role": "Student or family",
+        "text": "To appeal, file with the Board secretary within five days of the superintendent’s decision. The regulation explains how the Board decides whether to hear it."
+      },
+      {
+        "role": "Student or family",
+        "text": "Confirm where to send the reconsideration request. The regulation says to file with the principal, who forwards it, while the saved request form says to submit it to the superintendent."
+      },
+      {
+        "role": "School staff",
+        "text": "When you receive a completed reconsideration form in the initial complaint process, notify the building principal within two school days under Regulation 605.03-R(1). Confirm the approved filing route."
+      }
+    ],
+    "district-asset-inventory": [
+      {
+        "role": "District office",
+        "text": "Produce the annual asset list and record where each asset is assigned. Follow the regulation’s rules for purchase prices, donations, and separate textbook and technology lists."
+      },
+      {
+        "role": "Business Office",
+        "text": "Review the updated asset list. The business manager selects areas for physical verification under the regulation. Confirm the separate coverage of the standard list and annual inventory, and reconcile the exact capitalization threshold with the audit before classifying a boundary item."
+      },
+      {
+        "role": "Board secretary",
+        "text": "Count and reconcile the fixed asset listings on June 30. Check inventory inclusion and financial reporting separately. The regulation gives overlapping inventory thresholds that need clarification."
+      }
+    ],
+    "district-gift-approval": [
+      {
+        "role": "Community member",
+        "text": "Ask for Board approval before presenting a gift, grant, bequest, or memorial. Explain the purpose and any requested limits."
+      },
+      {
+        "role": "School Board",
+        "text": "Decide whether it furthers the district’s educational program. Decide on any permanent named engraving or placard at the same time as the gift."
+      }
+    ],
+    "employee-outside-work-conflict": [
+      {
+        "role": "Employee",
+        "text": "Check whether outside work uses district resources for private gain, pays you or a family member for regular district duties, or comes under your district oversight."
+      },
+      {
+        "role": "Employee",
+        "text": "Stop outside work covered by the first two rules. If you oversee the outside work in your district role, stop that work or disclose the conflict publicly and step away from related official actions."
+      },
+      {
+        "role": "Employee",
+        "text": "For purchases funded by Federal Child Nutrition money, step away from contract selection, award, and administration when there is a real or apparent conflict."
+      }
+    ],
+    "meal-benefit-application": [
+      {
+        "role": "Student or family",
+        "text": "Apply online or ask the Nutrition Service Department for an application. Families can apply during the school year, including after registration."
+      },
+      {
+        "role": "District office",
+        "text": "Review applications throughout the school year, decide eligibility, and notify families. Carry over approved eligibility for up to 30 operating days at the start of the next school year, ending earlier if a new decision is made. Confirm the current notice and secure paper submission route."
+      }
+    ],
+    "student-enrollment": [
+      {
+        "role": "Student or family",
+        "text": "Give the district enrollment and residence information. Check the entry age and health records required for the program. For a withdrawal, tell the school the last day of attendance."
+      },
+      {
+        "role": "District office",
+        "text": "Review age and health records and request records from the previous district for a transfer in. Apply the separate nonresident rules if a family has moved."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Decide questions about residence on the facts of the individual case."
+      }
+    ],
+    "elementary-placement": [
+      {
+        "role": "School Board",
+        "text": "Set neighborhood boundaries and approve class-size guidelines."
+      },
+      {
+        "role": "District office",
+        "text": "Give neighborhood placement first priority and keep siblings together when possible. Use class size, available space and transportation rules for alternate placements."
+      },
+      {
+        "role": "Student or family",
+        "text": "Use spring kindergarten registration for neighborhood priority. The policy describes an option for families with several students waiting to return to their neighborhood school."
+      }
+    ],
+    "attendance-records": [
+      {
+        "role": "Student or family",
+        "text": "Follow the final 2026–27 student handbook: submit absences, early departures and late arrivals through the Infinite Campus Parent Portal, which sends requests to the building front office. The saved attendance regulation also calls for phoning the school before 7:15 a.m. and using Infinite Campus where available. Confirm the current building instructions."
+      },
+      {
+        "role": "School office staff",
+        "text": "Use the handbook’s front-desk checkout and return check-in steps. An adult must check the student out. For grades K–8, confirm parent or guardian permission by note or phone before release to another adult."
+      },
+      {
+        "role": "Teacher",
+        "text": "Record daily attendance and follow up on absences."
+      },
+      {
+        "role": "Building principal",
+        "text": "Make sure the reports are filed with the Board secretary or designee. Use the compulsory attendance policy and the separate chronic absence procedure when needed."
+      }
+    ],
+    "open-enrollment": [
+      {
+        "role": "Student or family",
+        "text": "Notify both the sending and receiving districts. Check the applicable deadline and exceptions, including the separate kindergarten rule, before relying on a date."
+      },
+      {
+        "role": "School Board",
+        "text": "Review the request under the rules for the sending or receiving district as applicable."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Policy 501.15 assigns both notices to the superintendent. It lists five days after Board action for the sending district and fifteen for parents. For an approved request under Iowa Code § 282.18(2)(b), send the form to both within five days and no later than June 1 of the preceding school year. For an approved late good-cause request under § 282.18(4)(a), send the form to both within five days of Board action. Verify where staff record each delivery."
+      }
+    ],
+    "enrollment-housing": [
+      {
+        "role": "District office",
+        "text": "Use the policy’s definition to identify students who lack a fixed, regular and adequate place to live. Connect the family to the district liaison."
+      },
+      {
+        "role": "Student or family",
+        "text": "Ask the liaison about enrollment, school placement, transportation and dispute steps. Use the policy for the protections that apply."
+      }
+    ],
+    "student-complaint": [
+      {
+        "role": "Student or family",
+        "text": "Start with the teacher or other licensed employee. If the issue remains open, bring it to the principal within five school days of the employee’s decision."
+      },
+      {
+        "role": "Building principal",
+        "text": "Try to resolve the complaint. If it remains open, the policy provides a route to the superintendent."
+      },
+      {
+        "role": "Student or family",
+        "text": "If the superintendent does not resolve it, ask to place the matter on a regular Board agenda. The Board decides whether to consider it."
+      }
+    ],
+    "student-expression": [
+      {
+        "role": "Teacher",
+        "text": "Use the regulation to distinguish student expression from an official school publication. Check which limits apply to the material and context."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Use the policy and regulation to address qualifying concerns and protect student expression."
+      }
+    ],
+    "weapon-response": [
+      {
+        "role": "Building principal",
+        "text": "Check the report under the weapon policy and regulation. Notify parents when a student is found with a covered item."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Follow the regulation’s escalation rules and applicable discipline procedures. Use the separate expulsion procedure if expulsion is recommended."
+      }
+    ],
+    "student-search": [
+      {
+        "role": "Building principal",
+        "text": "Identify whether this is a general inspection or a search that needs reasonable and articulated suspicion. Apply the scope limits in the regulation."
+      },
+      {
+        "role": "Building principal",
+        "text": "Follow the policy on seized items and use the district checklist to record the search."
+      }
+    ],
+    "student-interviews": [
+      {
+        "role": "Building principal",
+        "text": "Check who requested the interview and whether the principal or another delegated staff member must attend or a parent gave permission."
+      },
+      {
+        "role": "Building principal",
+        "text": "For police or other official interviews that do not concern child abuse, try to contact a parent or guardian and have one present. Follow the separate rules for child abuse and for removing a student from school."
+      }
+    ],
+    "student-parking": [
+      {
+        "role": "Student or family",
+        "text": "Check the rules for driving to the assigned school and complete the required parking process. Follow the building rules for riding and parking a bicycle."
+      },
+      {
+        "role": "Building principal",
+        "text": "Set building bicycle rules and apply the published rules for vehicle use."
+      }
+    ],
+    "student-fee-waiver": [
+      {
+        "role": "District office",
+        "text": "Tell families about the waiver at registration and protect applications as student records."
+      },
+      {
+        "role": "Student or family",
+        "text": "Submit the district form and renew it each year. The regulation describes full, partial and temporary waivers."
+      },
+      {
+        "role": "District office",
+        "text": "Review eligibility and give a written reason if you deny the request. A Board designee reviews a denial confidentially on request. If the denial stands, the reviewer gives written notice of the right to file a notarized state appeal within 30 days of receipt. Regulation 704.06-R(1) names the superintendent for local appeals. Confirm the district’s issued notice, reviewer, and delivery record."
+      }
+    ],
+    "classroom-removal": [
+      {
+        "role": "Teacher",
+        "text": "Use the building procedure for removal and tell the principal what happened. Follow the safeguards that apply to the student."
+      },
+      {
+        "role": "Building principal",
+        "text": "Check the return procedure for the student’s grade and the reason for removal."
+      },
+      {
+        "role": "Individualized Education Program team",
+        "text": "Meet immediately after a nonviolent removal covered by the regulation. Review the student’s program, supports and placement. Staff who must participate and cannot attend must review the record and confirm it in writing."
+      }
+    ],
+    "student-device-use": [
+      {
+        "role": "Teacher",
+        "text": "Explain classroom storage and use rules. Devices are generally silenced or off and put away during instruction."
+      },
+      {
+        "role": "Building principal",
+        "text": "Use the regulation to handle exceptions and responses. Check student support plans before applying a general rule to an individual student."
+      }
+    ],
+    "student-groups": [
+      {
+        "role": "Student or family",
+        "text": "Ask the building principal to use school space for a student-led group unrelated to the curriculum."
+      },
+      {
+        "role": "Building principal",
+        "text": "Apply the rules for approved groups, which meet outside instruction and participate voluntarily. Check the facility-use regulation with the district because it has different language about student-led groups unrelated to the curriculum. Use the separate student council election guidelines."
+      }
+    ],
+    "student-performances": [
+      {
+        "role": "Teacher",
+        "text": "For a high school play, review possible scripts before auditions. The drama teacher and two experienced teachers agree on the choice."
+      },
+      {
+        "role": "Activities director",
+        "text": "Review the play synopsis with the principal. Use the requisition process and follow copyright and contract terms."
+      },
+      {
+        "role": "Building principal",
+        "text": "Apply the permission and supervision rules for school performances and events."
+      }
+    ],
+    "student-progress": [
+      {
+        "role": "Teacher",
+        "text": "Use the grading scale and send a report each grading period. Notify families when a student is doing poorly and use conferences to discuss progress."
+      },
+      {
+        "role": "Building principal",
+        "text": "Use the separate grade-level rules to review promotion, retention or acceleration. Check credits for students in grades nine through twelve."
+      }
+    ],
+    "graduation-review": [
+      {
+        "role": "Student or family",
+        "text": "Check credits and diploma requirements with the school. Ask about eligibility before planning an early graduation."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Make sure students meet the applicable graduation requirements. Use the separate honors and awards rules."
+      },
+      {
+        "role": "District office",
+        "text": "Check commencement eligibility. The policy says missing commencement is no reason to withhold the final progress report or diploma."
+      }
+    ],
+    "assessment-security": [
+      {
+        "role": "District office",
+        "text": "Appoint a district assessment coordinator."
+      },
+      {
+        "role": "District assessment coordinator",
+        "text": "Follow the test security regulation for staff responsibilities and test materials."
+      },
+      {
+        "role": "Teacher",
+        "text": "Follow test handling and administration rules. Use the policy’s separate safeguards for covered student surveys."
+      }
+    ],
+    "family-engagement": [
+      {
+        "role": "District office",
+        "text": "Invite families to an annual meeting and explain their rights. Gather input through surveys and direct outreach."
+      },
+      {
+        "role": "Student or family",
+        "text": "Share feedback and take part in school improvement decisions."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Set engagement rules and support schools as they plan and review family involvement."
+      }
+    ],
+    "directory-and-library-records": [
+      {
+        "role": "Student or family",
+        "text": "Check the directory notice and tell the district if you want to limit release under the policy."
+      },
+      {
+        "role": "District office",
+        "text": "Check the notice and restrictions before releasing directory information."
+      },
+      {
+        "role": "Building principal",
+        "text": "Receive student library circulation record requests and decide whether access is appropriate under the policy. Work with the teacher-librarian on requests that qualify."
+      },
+      {
+        "role": "Teacher-librarian",
+        "text": "Work with the principal to provide access to student library circulation records when appropriate."
+      },
+      {
+        "role": "District",
+        "text": "Respond to student library circulation record requests within seven business days. Confirm the local routing form and where staff record the response."
+      }
+    ],
+    "medication-and-health-plans": [
+      {
+        "role": "Student or family",
+        "text": "Give the school a signed and dated request for medication. Ask the school nurse about the correct form for self-carry or stock medicine."
+      },
+      {
+        "role": "School nurse",
+        "text": "Use the medication policy to check when professional judgment is required. Work with the education team on special health services and check the individual health plan for a known life-threatening allergy."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Maintain the district allergy emergency plan and establish special health service rules with licensed health staff."
+      },
+      {
+        "role": "School nurse",
+        "text": "For routine medication at school, check the signed and dated request and original labeled container. Ensure authorization and required administration details are recorded. The final student handbook directs families to the Medication Authorization Form in Infinite Campus or the Health Office."
+      },
+      {
+        "role": "Employee",
+        "text": "If an authorized practitioner delegates medication administration to you, complete the required course taught by a registered nurse or pharmacist every five years. Complete a procedural skills check each year with a registered nurse or pharmacist."
+      },
+      {
+        "role": "School",
+        "text": "Keep the medication course completion record. Confirm who maintains that record locally."
+      }
+    ],
+    "school-injury-and-illness": [
+      {
+        "role": "Student or family",
+        "text": "Students who need to leave because of illness report to the nurse or health associate first."
+      },
+      {
+        "role": "School nurse",
+        "text": "Follow school health procedures and tell parents about illness or injury as soon as practicable. For communicable disease, use the guidance referenced by the regulation."
+      },
+      {
+        "role": "Building principal",
+        "text": "File the accident report as required by the policy."
+      }
+    ],
+    "student-gifts-and-trips": [
+      {
+        "role": "Student or family",
+        "text": "For a student group gift, get the principal’s recommendation and superintendent approval."
+      },
+      {
+        "role": "Teacher",
+        "text": "For a trip covered by the special trips policy, explain its educational value and use the approval and notice steps. Tell parents and students about the rules by the end of the year before the trip."
+      }
+    ],
+    "pregnant-student-access": [
+      {
+        "role": "Student or family",
+        "text": "The policy encourages the student to tell a principal or counselor so the school can help maintain access to district programs."
+      },
+      {
+        "role": "Building principal",
+        "text": "Review access needs with the student and use the policy for any documentation or return-to-school questions."
+      }
+    ],
+    "student-conduct-review": [
+      {
+        "role": "Building principal",
+        "text": "Identify the conduct rule and follow the matching discipline procedure. Property damage may lead to reimbursement as well as discipline."
+      },
+      {
+        "role": "Building principal",
+        "text": "For a substance violation, apply the policy’s reporting rules and check whether a Board-approved assistance program applies."
+      }
+    ],
+    "restraint-follow-up": [
+      {
+        "role": "Teacher",
+        "text": "Follow the policy limits and contact administration under the regulation after the situation is under control."
+      },
+      {
+        "role": "Building principal",
+        "text": "After the situation is under control, the school attempts guardian contact through its emergency contact system as soon as practical. Use the earlier cutoff: one hour after the occurrence or the end of the school day. Log each attempt in Exhibit 503.06-E(1), including who tried, who they contacted, time and method, whether they reached the guardian, and any reason the deadline was missed. Confirm the building’s backup notifier. Follow the regulation for written notice and debriefing."
+      },
+      {
+        "role": "Building principal",
+        "text": "Use the debriefing record to document the review and next steps."
+      }
+    ],
+    "school-screenings": [
+      {
+        "role": "Student or family",
+        "text": "Send vision screening records to the nurse for kindergarten and grade three. Check the regulation for dental screening before kindergarten and grade nine."
+      },
+      {
+        "role": "School nurse",
+        "text": "Check which records are on file and follow the regulation’s referral and screening steps."
+      }
+    ],
+    "parental-rights": [
+      {
+        "role": "Student or family",
+        "text": "Give the district the court order that supports the requested action."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Make sure staff follow court orders and remain neutral in family disagreements."
+      }
+    ],
+    "school-wellness": [
+      {
+        "role": "District office",
+        "text": "Set goals for nutrition education, physical activity and other school wellness activities. Use the regulation to choose activities and check progress."
+      },
+      {
+        "role": "School Board",
+        "text": "Use the wellness policy and regulation when reviewing the district’s work."
+      }
+    ],
+    "staff-position-and-hiring": [
+      {
+        "role": "Superintendent",
+        "text": "Bring a new position to the Board. Follow the separate recruiting rules for licensed and classified jobs."
+      },
+      {
+        "role": "Human Resources",
+        "text": "Check qualifications and any required license. Apply the post-offer screening rules for designated jobs. Check reporting relationships when applicants are related."
+      },
+      {
+        "role": "School Board",
+        "text": "Approve new positions and act on the superintendent’s recommendation for licensed hires."
+      }
+    ],
+    "equal-employment": [
+      {
+        "role": "School Board",
+        "text": "Appoint an affirmative action coordinator."
+      },
+      {
+        "role": "Affirmative action coordinator",
+        "text": "Carry out the employment policy and handle concerns under the district’s applicable complaint procedure."
+      }
+    ],
+    "staff-assignment": [
+      {
+        "role": "Human Resources",
+        "text": "Recommend licensed staff assignments to the Board. Assign classified staff or have the designee assign them, and report assignments as the policy requires."
+      },
+      {
+        "role": "School Board",
+        "text": "Decide licensed staff assignments."
+      },
+      {
+        "role": "Teacher",
+        "text": "Direct the limited teaching support tasks assigned to education associates."
+      }
+    ],
+    "staff-records": [
+      {
+        "role": "Employee",
+        "text": "Arrange a time with the superintendent to see or copy your file."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Keep the file current and protect confidential contents."
+      },
+      {
+        "role": "Board secretary",
+        "text": "Receive records requests. For credit inquiries, use the limited list of information in Policy 402.01."
+      }
+    ],
+    "staff-travel": [
+      {
+        "role": "Employee",
+        "text": "Get advance approval for travel outside the district. Work with the building or transportation director to arrange a district vehicle."
+      },
+      {
+        "role": "Business Office",
+        "text": "Review expenses under the policy and use the mileage rate specified in the regulation."
+      }
+    ],
+    "staff-awards-and-passes": [
+      {
+        "role": "Superintendent",
+        "text": "Consider recognition for employees who retire or resign. Bring unusual expense to the Board."
+      },
+      {
+        "role": "Human Resources",
+        "text": "Use the separate pass rules for staff, guests and conference events."
+      }
+    ],
+    "staff-use-of-resources": [
+      {
+        "role": "Employee",
+        "text": "Review the correct policy before using district property for political activity, accepting gifts, creating materials with school resources, or offering paid tutoring."
+      },
+      {
+        "role": "Employee",
+        "text": "Use phones without disrupting instruction or transmitting confidential information. Follow the employee expression policy when speaking in a work setting."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Decide when employee use of a district phone is appropriate."
+      }
+    ],
+    "employee-abuse-response": [
+      {
+        "role": "Employee",
+        "text": "Report the concern promptly through the applicable reporting routes and assist with the response. Protect confidential information."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Follow the employee-abuse reporting requirements and use the district’s implementing procedure. Check limits on employment references before giving a recommendation."
+      }
+    ],
+    "staff-learning": [
+      {
+        "role": "Superintendent",
+        "text": "Use the required-training rules to plan staff learning and communicate how employees will complete it."
+      },
+      {
+        "role": "Employee",
+        "text": "Complete the required training using the instructions provided by the district."
+      }
+    ],
+    "employee-injury": [
+      {
+        "role": "Supervisor",
+        "text": "Call 911 for an emergency and contact the superintendent’s office with the necessary information. Otherwise, contact the designated nurse service. Complete the injury report within 24 hours of the accident with the employee if able. Confirm the after-hours backup."
+      },
+      {
+        "role": "Employee",
+        "text": "Help your supervisor complete the district injury report within 24 hours if you are able."
+      }
+    ],
+    "staff-exposure": [
+      {
+        "role": "Superintendent",
+        "text": "Maintain the bloodborne exposure and chemical communication plans. Make the chemical plan and safety information available to employees."
+      },
+      {
+        "role": "Employee",
+        "text": "Review chemical safety information each year. Use the universal precautions regulation and the district exposure plan."
+      }
+    ],
+    "substance-free-workplace": [
+      {
+        "role": "Employee",
+        "text": "Follow the employee notice for the required report if convicted of a covered workplace drug offense."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Document the concern and follow the regulation’s identification and response procedure."
+      }
+    ],
+    "driver-testing": [
+      {
+        "role": "Human Resources",
+        "text": "Check whether the job requires a commercial driver’s license. Use the notice, acknowledgment and consent forms for covered employees."
+      },
+      {
+        "role": "Supervisor",
+        "text": "Follow the policy for the applicable test category, including pre-employment, random and qualifying incident tests."
+      }
+    ],
+    "staff-conduct-and-leave": [
+      {
+        "role": "Employee",
+        "text": "Follow work duties, conduct rules and the standards that apply to the role."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Apply the policy’s suspension or investigation leave authority as appropriate."
+      }
+    ],
+    "licensed-staff-evaluation": [
+      {
+        "role": "Building principal",
+        "text": "Use the Board-approved written evaluation criteria and provide feedback through the evaluation process."
+      },
+      {
+        "role": "School Board",
+        "text": "Apply the policy if considering a waiver or extension of probation."
+      }
+    ],
+    "extra-duty": [
+      {
+        "role": "Human Resources",
+        "text": "Post vacant extra-duty assignments that carry additional pay."
+      },
+      {
+        "role": "Employee",
+        "text": "Review the extra-duty assignment terms and ask how the work fits alongside regular duties."
+      }
+    ],
+    "staff-separation": [
+      {
+        "role": "Employee",
+        "text": "Send a signed resignation to the superintendent. Licensed staff seeking a contract release give at least 21 days’ notice. Classified staff check their terms and the applicable notice rule."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Process the resignation under the applicable policy. For licensed contract release, check whether a suitable replacement is available."
+      }
+    ],
+    "staff-reduction": [
+      {
+        "role": "School Board",
+        "text": "Determine staffing needs. Use attrition where possible for licensed reductions and apply the separate criteria for classified reductions."
+      },
+      {
+        "role": "Employee",
+        "text": "For early retirement, first check that the Board activated the plan for the year. Then check the eligibility, notice deadline, and application steps in the policy."
+      }
+    ],
+    "staff-leave-and-payroll": [
+      {
+        "role": "Employee",
+        "text": "Check the applicable vacation or leave eligibility and alert the district about an extended illness. A teacher injured by a student’s violent disruption at work may qualify for up to three days of physical recovery leave at full pay. For additional time, submit a request supported by a physician’s note for the Board’s decision. Confirm the initial leave form and intake route."
+      },
+      {
+        "role": "Employee",
+        "text": "Send a written request to the Business Manager for an eligible annuity payroll deduction."
+      },
+      {
+        "role": "Business Office",
+        "text": "Check approved leave against the applicable policy and employment terms. If an employee works part of a day, adjust the leave so work time and leave equal the regular scheduled day. Verify any workers’ compensation decision before applying a sick-leave supplement, and confirm the secure payroll handoff and code."
+      },
+      {
+        "role": "School Board",
+        "text": "When a teacher requests additional physical recovery leave with a physician’s note under Policy 503.11, review the request and decide whether to grant it."
+      }
+    ],
+    "family-medical-leave": [
+      {
+        "role": "Employee",
+        "text": "Use the family and medical leave request form. Follow the district’s instructions for any needed documentation."
+      },
+      {
+        "role": "Human Resources",
+        "text": "Give the employee notice of eligibility and obligations. Explain how the leave will count, paid leave options, and arrangements to keep benefits."
+      }
+    ],
+    "building-truancy-officer": [
+      {
+        "role": "School Board",
+        "text": "Appoint a licensed employee in each building as its truancy officer."
+      },
+      {
+        "role": "Building principal",
+        "text": "Notify the officer when a student is truant."
+      },
+      {
+        "role": "Truancy officer",
+        "text": "Investigate the cause and follow the district attendance procedure."
+      }
+    ],
+    "district-deposits-and-investment": [
+      {
+        "role": "School Board",
+        "text": "Each year, designate the district’s Iowa depositories and deposit limits by resolution."
+      },
+      {
+        "role": "Board secretary",
+        "text": "Record the resolution in the minutes."
+      },
+      {
+        "role": "Business Office",
+        "text": "Use the investment policy for funds above current needs. Check safety and cash needs before investing."
+      }
+    ],
+    "fund-accounting": [
+      {
+        "role": "Board treasurer",
+        "text": "Receive district revenue or designate who receives it. Keep records in the right fund."
+      },
+      {
+        "role": "Business Office",
+        "text": "Use the account classifications and fund balance rules. For a transfer, identify the specific authority, purpose and approvals."
+      },
+      {
+        "role": "School Board",
+        "text": "Act by resolution when a fund has ceased to be needed and the policy allows moving the balance."
+      }
+    ],
+    "budget-and-financial-reporting": [
+      {
+        "role": "Business Office",
+        "text": "Prepare projected revenue and spending with comparisons to the prior two fiscal years."
+      },
+      {
+        "role": "School Board",
+        "text": "Review the projections and make needed changes before budget certification."
+      },
+      {
+        "role": "Board secretary",
+        "text": "Report receipts, disbursements and balances to the Board each month."
+      },
+      {
+        "role": "Superintendent",
+        "text": "After year-end, work with the treasurer to provide the fiscal measures listed in the regulation."
+      }
+    ],
+    "district-cash-and-revenue": [
+      {
+        "role": "Superintendent",
+        "text": "Set cash handling rules for daily school operations."
+      },
+      {
+        "role": "Business Office",
+        "text": "Apply the regulation’s recommended limits by building and its separate nutrition exception."
+      }
+    ],
+    "school-bus-access": [
+      {
+        "role": "Student or family",
+        "text": "Check service to the assigned school. The policy provides transportation beyond two miles and addresses services based on individual plans."
+      },
+      {
+        "role": "Transportation staff",
+        "text": "Review any off-road stop against the safety and road conditions in the policy. Check visibility before approving a stop."
+      }
+    ],
+    "bus-weather-and-drills": [
+      {
+        "role": "Transportation staff",
+        "text": "Teach safe riding and hold emergency drills at least twice each school year. Plan how to help students who need assistance."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Decide when conditions make bus service unsafe."
+      },
+      {
+        "role": "Transportation staff",
+        "text": "If weather worsens during the school day, notify families promptly and use the assigned drop-off process or its weather exception."
+      }
+    ],
+    "outside-bus-use": [
+      {
+        "role": "School Board",
+        "text": "Decide whether to make vehicles available to an eligible local nonprofit. Maintain insurance for district vehicles."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Apply the policy terms when a nonprofit uses a district vehicle."
+      }
+    ],
+    "activity-transportation": [
+      {
+        "role": "Transportation staff",
+        "text": "Arrange a school vehicle and driver for eligible trips under the policy."
+      },
+      {
+        "role": "Student or family",
+        "text": "For a qualifying return-ride exception, make personal contact with the coach and give written permission. For a ride home with anyone other than a parent, do both before departure for the event."
+      }
+    ],
+    "district-bond-issuance": [
+      {
+        "role": "School Board",
+        "text": "Review the financing proposal and conduct an election when seeking voter authority under the sale policy."
+      },
+      {
+        "role": "Business Office",
+        "text": "Deposit proceeds in the capital projects fund and use them for the approved purpose. Follow the issue’s disclosure terms and retain the supporting records."
+      }
+    ],
+    "bond-compliance-records": [
+      {
+        "role": "Board treasurer",
+        "text": "Use both saved rules to check who owns the work. Regulation 704.02-R(1) names the Board Secretary/Treasurer and 704.03-R(1) names the Board Treasurer."
+      },
+      {
+        "role": "Board treasurer",
+        "text": "Confirm the IRS 8038-series filing, and monitor use of proceeds. Check each signed continuing disclosure certificate for annual filings and reportable events. Confirm who files and who verifies receipts for each issue."
+      },
+      {
+        "role": "Business Office",
+        "text": "Keep project fund and payment records for the applicable retention period. Use the signed issue documents to confirm the disclosure requirements for that issue."
+      },
+      {
+        "role": "Board treasurer",
+        "text": "Keep the financing transcript until 11 years after the tax-exempt obligations are retired under the saved post-issuance regulation. Confirm the record location and retention owner for each issue."
+      }
+    ],
+    "student-activity-money": [
+      {
+        "role": "Business Office",
+        "text": "Deposit receipts from dues, admissions and other student activities in the student activities fund."
+      },
+      {
+        "role": "Board secretary",
+        "text": "Keep the activity accounts complete and up to date."
+      }
+    ],
+    "school-fundraising": [
+      {
+        "role": "Activities director",
+        "text": "Work with the communications director on sponsorship packages. Bring solicitation proposals through the applicable approval path."
+      },
+      {
+        "role": "School Board",
+        "text": "Approve district-affiliated fundraising and act on acceptance of money or items raised."
+      },
+      {
+        "role": "Business Office",
+        "text": "Maintain sponsorship contracts and packages each year."
+      }
+    ],
+    "federal-purchasing": [
+      {
+        "role": "Superintendent",
+        "text": "Check vendor eligibility for covered purchases. Use a screening method allowed by the regulation and record the check."
+      },
+      {
+        "role": "Business Office",
+        "text": "Apply the federal purchasing method and conflict rules alongside district purchasing procedures. Document the basis for any permitted single-source award."
+      }
+    ],
+    "purchase-to-payment": [
+      {
+        "role": "Employee",
+        "text": "Use a requisition for district business and obtain approval before ordering. Keep the packing slip and invoice."
+      },
+      {
+        "role": "Business Office",
+        "text": "Match the invoice, signed purchase order and packing slip before paying. Check the public purpose and use the separate rules for early or emergency checks."
+      },
+      {
+        "role": "School Board",
+        "text": "Review claims and the applicable reports under the payment policy."
+      }
+    ],
+    "district-card-and-stipend": [
+      {
+        "role": "Superintendent",
+        "text": "Authorize district card use and identify staff who qualify for a communication stipend."
+      },
+      {
+        "role": "Employee",
+        "text": "Use a card only for approved work expenses. Attach itemized receipts and purchase documentation."
+      }
+    ],
+    "school-advertising": [
+      {
+        "role": "Employee",
+        "text": "Check that the advertisement is for a school project or school-related service before requesting approval."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Have district administration approve or decline the posting."
+      }
+    ],
+    "federal-award-records": [
+      {
+        "role": "Business Office",
+        "text": "Identify each federal award in the financial system and keep controls and records for its spending."
+      },
+      {
+        "role": "Supervisor",
+        "text": "Keep records that show work performed and support payroll charges to the award."
+      },
+      {
+        "role": "Business Office",
+        "text": "Protect personal information in the award records. Follow the separate reporting route for suspected federal award violations."
+      }
+    ],
+    "payroll-and-deductions": [
+      {
+        "role": "Business Office",
+        "text": "Run monthly payroll using the policy and any applicable collective bargaining terms. Process eligible deduction requests."
+      },
+      {
+        "role": "Employee",
+        "text": "Raise a suspected pay or deduction error with your supervisor or give the Board secretary a written complaint."
+      }
+    ],
+    "financial-control-concern": [
+      {
+        "role": "Employee",
+        "text": "Promptly report a suspected irregularity to your supervisor and superintendent. If the concern involves the superintendent, tell the Board president and vice president."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Coordinate the review and use the applicable state reporting route."
+      },
+      {
+        "role": "Business Office",
+        "text": "For a federal award concern, follow the separate award disclosure procedure."
+      }
+    ],
+    "annual-audit-and-record-retention": [
+      {
+        "role": "School Board",
+        "text": "Hire an independent auditor."
+      },
+      {
+        "role": "Business Office",
+        "text": "Keep the annual audit as a permanent record and file it with the State Auditor."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Keep district records at the central office and follow the retention schedule for each record type."
+      }
+    ],
+    "district-insurance-review": [
+      {
+        "role": "Superintendent",
+        "text": "Administer coverage and loss prevention. Compare costs and coverage and recommend changes."
+      },
+      {
+        "role": "School Board",
+        "text": "Decide which insurance to maintain and which risks the district can retain under the policy."
+      }
+    ],
+    "school-meal-charges": [
+      {
+        "role": "Student or family",
+        "text": "Put money into the meal account online or at school and ask about payment arrangements if needed."
+      },
+      {
+        "role": "School nutrition staff",
+        "text": "Offer standard meals even with a balance due. Use the policy’s separate limits on extras and its steps for unpaid balances."
+      },
+      {
+        "role": "Business Office",
+        "text": "Keep nutrition program sales and revenues in the program under its fund rules."
+      }
+    ],
+    "school-nutrition-complaint": [
+      {
+        "role": "Student or family",
+        "text": "Use the civil rights notice and complaint form if you believe there was discrimination in a covered nutrition program."
+      },
+      {
+        "role": "School nutrition staff",
+        "text": "Accept oral and written complaints and forward them using the route in the district regulation."
+      }
+    ],
+    "staff-technology-access": [
+      {
+        "role": "Superintendent",
+        "text": "Choose a technology director and work with staff to set rules for district systems."
+      },
+      {
+        "role": "Technology director",
+        "text": "Oversee accounts and security practices under the regulation."
+      },
+      {
+        "role": "Employee",
+        "text": "Protect your school account and use the network and social tools under district rules."
+      }
+    ],
+    "annual-school-calendar": [
+      {
+        "role": "Superintendent",
+        "text": "Build the calendar around instruction, district needs and the rules for counting school time. Check the separate provisions for kindergarten and students with individual education programs."
+      },
+      {
+        "role": "School Board",
+        "text": "Review the calendar and any changes. Use the school-day policy for day length and shorter days."
+      }
+    ],
+    "curriculum-cycle": [
+      {
+        "role": "Superintendent",
+        "text": "Lead research and design. Check required subjects by grade and plan career learning across grades."
+      },
+      {
+        "role": "Teacher",
+        "text": "Put the curriculum in use and gather assessment evidence about how it works for students."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Review the written curriculum, what was taught and what students learned. Keep the Board informed of progress and needed revisions."
+      }
+    ],
+    "student-research-consent": [
+      {
+        "role": "Researcher",
+        "text": "Plan how to protect participant information and obtain informed parent consent before involving students."
+      },
+      {
+        "role": "Student or family",
+        "text": "Review the information and decide whether to consent."
+      }
+    ],
+    "private-instruction-and-dual-enrollment": [
+      {
+        "role": "Student or family",
+        "text": "Tell the district which form of private instruction applies and ask about part-time enrollment or activities."
+      },
+      {
+        "role": "District office",
+        "text": "Use the applicable private instruction requirements and the dual enrollment policy to review access to classes, activities and testing."
+      }
+    ],
+    "online-course-credit": [
+      {
+        "role": "Student or family",
+        "text": "Check eligibility and prerequisites. Get the teacher or counselor recommendation before enrolling."
+      },
+      {
+        "role": "Building principal",
+        "text": "Check which rule applies before enrollment. Policy 602.30 allows express approval by the principal or counselor where it alone governs. Regulation 602.29-R(1) requires principal approval, gives a four-credit graduation limit, and describes a petition to the superintendent for more than four online courses. Verify which courses it covers and how the district counts credits and courses."
+      },
+      {
+        "role": "District office",
+        "text": "Obtain the official final grade before awarding credit and check whether the course is covered by the district or may carry a charge."
+      }
+    ],
+    "online-learning-platforms": [
+      {
+        "role": "Superintendent",
+        "text": "Apply district safeguards to online instruction and communication."
+      },
+      {
+        "role": "Teacher",
+        "text": "Teach students how to use district devices and the internet. Use the district rules for appropriate use and supervision."
+      },
+      {
+        "role": "Student or family",
+        "text": "Use the district’s rules for student accounts and devices. Ask school staff how concerns or restrictions are handled."
+      }
+    ],
+    "summer-and-extended-year": [
+      {
+        "role": "School Board",
+        "text": "Decide whether to offer discretionary summer courses or activities."
+      },
+      {
+        "role": "Individualized Education Program team",
+        "text": "Use the individual program process to determine whether extended school year services are needed."
+      }
+    ],
+    "iep-implementation-and-graduation": [
+      {
+        "role": "Individualized Education Program team",
+        "text": "Set the student’s program and document the applicable graduation requirements in it."
+      },
+      {
+        "role": "District office",
+        "text": "Make the program available to staff responsible for it and make sure they know which parts they must carry out."
+      },
+      {
+        "role": "Teacher",
+        "text": "Carry out your assigned IEP supports and confirm review of updates in writing. For changes to accommodations or modifications, a regular education teacher confirms review to the student’s special education teacher. A date-and-time confirmation in the district student information system can satisfy the written step. Confirm who follows up on missing entries."
+      }
+    ],
+    "instructional-field-trip": [
+      {
+        "role": "Teacher",
+        "text": "Explain how the trip supports learning, what students will do and how the trip will be planned."
+      },
+      {
+        "role": "Building principal",
+        "text": "Review the educational purpose and the other policy criteria before authorizing the trip."
+      }
+    ],
+    "health-and-pe-excusal": [
+      {
+        "role": "Student or family",
+        "text": "For a human growth and development lesson, file a written request under the health education policy. For physical education, submit the applicable documentation."
+      },
+      {
+        "role": "Building principal",
+        "text": "Use the physical education policy to decide excusal and check the separate rules for grades nine through twelve."
+      }
+    ],
+    "sensitive-classroom-topics": [
+      {
+        "role": "Teacher",
+        "text": "Teach about religion with an educational purpose. Present contested topics fairly and give students a chance to consider different views."
+      },
+      {
+        "role": "Building principal",
+        "text": "Oversee academic freedom in the classroom."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Check that teaching about religion follows the policy and its regulation."
+      }
+    ],
+    "religious-program-exclusion": [
+      {
+        "role": "Student or family",
+        "text": "Send a written request to the superintendent. Identify the activity, explain the religious objection and propose another activity."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Review the request under the policy. If approved, choose an alternate supervised activity or study."
+      }
+    ],
+    "copyright-permission": [
+      {
+        "role": "Teacher",
+        "text": "Check the district rules before copying, recording or reusing protected material. Ask administration for help when permission is unclear."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Work with the principal or teacher-librarian on district procedures and help staff obtain authorization where needed."
+      }
+    ],
+    "postsecondary-planning": [
+      {
+        "role": "School counselor",
+        "text": "Provide the planning information identified by the policy to interested students in grades eleven and twelve."
+      },
+      {
+        "role": "Student or family",
+        "text": "Check course eligibility and how high school and college credits will count before enrolling."
+      },
+      {
+        "role": "School Board",
+        "text": "Decide whether to enter concurrent enrollment agreements under the policy."
+      }
+    ],
+    "gifted-program-referral": [
+      {
+        "role": "District office",
+        "text": "Follow uniform screening and referral steps and use multiple sources of evidence. The regulation says a single criterion cannot bar participation."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Develop the program and provide for staff training and program review."
+      }
+    ],
+    "at-risk-program": [
+      {
+        "role": "Superintendent",
+        "text": "Develop a plan to identify students who need support, train staff and review the program."
+      },
+      {
+        "role": "School Board",
+        "text": "Provide support for students who need help completing the regular education program."
+      }
+    ],
+    "international-student-admission": [
+      {
+        "role": "Building principal",
+        "text": "Check the admission requirements and review the proposed placement, including academics and activities."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Approve qualifying enrollment or have the designee make the decision."
+      }
+    ],
+    "therapy-dog-approval": [
+      {
+        "role": "Therapy dog handler",
+        "text": "Provide team credentials and use the checklist for the required building and Business Office records. Check the dog’s health and readiness before each working day."
+      },
+      {
+        "role": "Therapy dog handler",
+        "text": "Keep the dog under supervision and follow building access and handling rules."
+      }
+    ],
+    "after-school-supervision": [
+      {
+        "role": "Event supervisor",
+        "text": "Have a district employee or designee available while students wait at the facility. Check that people remaining in the building have a reason to be there."
+      },
+      {
+        "role": "Event supervisor",
+        "text": "Follow the relevant employee handbook rules."
+      }
+    ],
+    "review-instructional-materials": [
+      {
+        "role": "Teacher",
+        "text": "Apply the selection criteria to classroom and library materials. Use the separate textbook approval and review process."
+      },
+      {
+        "role": "Student or family",
+        "text": "Ask the building principal to view instructional materials. The inspection regulation says the district will produce them within seven business days."
+      },
+      {
+        "role": "Building principal",
+        "text": "Oversee the library and help families find the district’s public book list."
+      }
+    ],
+    "individual-material-access-request": [
+      {
+        "role": "Student or family",
+        "text": "Use the form for the specific library material or instructional material. Send one form per student to the superintendent."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Use the individual-access request under the materials policy. Use the separate reconsideration workflow for a request to review use across the district."
+      }
+    ],
+    "classroom-ai-use": [
+      {
+        "role": "Teacher",
+        "text": "Check the accuracy, bias and context of AI output before relying on it. Use the district’s rules for the learning task."
+      },
+      {
+        "role": "Teacher",
+        "text": "Keep a human responsible for decisions and check student information safeguards before using an AI tool."
+      }
+    ],
+    "school-observance": [
+      {
+        "role": "Teacher",
+        "text": "Explain the observance. A student who does not wish to participate may remain silent."
+      },
+      {
+        "role": "Building principal",
+        "text": "Review requests to be excused from the observance."
+      }
+    ],
+    "classroom-animal": [
+      {
+        "role": "Teacher",
+        "text": "Explain the educational purpose and make sure the person bringing the animal arranges transportation."
+      },
+      {
+        "role": "Building principal",
+        "text": "Decide permission and supervision under the policy. Use the separate therapy dog rules when they apply."
+      }
+    ],
+    "class-size-and-space": [
+      {
+        "role": "Superintendent",
+        "text": "Use the class-size guidance and bring a recommendation based on district resources and student needs."
+      },
+      {
+        "role": "School Board",
+        "text": "Decide class sizes and grouping. Determine insufficient space case by case under the criteria in the policy."
+      }
+    ],
+    "school-health-consent": [
+      {
+        "role": "School nurse",
+        "text": "Check whether a planned examination or screening requires written parent consent. Use the policy’s separate exceptions for emergency care, abuse assessments and screenings required by law."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Work with the school health team on procedures and give the Board a written health services report each year."
+      }
+    ],
+    "facilities-planning-and-site-selection": [
+      {
+        "role": "Superintendent",
+        "text": "Identify district needs, recommend any study or consultant, and bring site and building specifications to the Board."
+      },
+      {
+        "role": "School Board",
+        "text": "Review the educational needs, project resources and site requirements. Make the final site decision and decide whether a committee should help develop specifications."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Make sure the district publishes the building size, capacity and use information described in the policy."
+      }
+    ],
+    "design-and-construction-award": [
+      {
+        "role": "Superintendent",
+        "text": "Interview architects with designated staff and take a recommendation to the Board before hiring. Give the authorized architect educational and financial information."
+      },
+      {
+        "role": "Architect",
+        "text": "Prepare preliminary plans after Board authorization and revise them for Board approval."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Use the applicable public bidding procedure and give the Board a recommendation and reasons."
+      },
+      {
+        "role": "School Board",
+        "text": "Approve the plans and award the contract using the policy’s requirements for selecting a responsible bidder."
+      }
+    ],
+    "facilities-maintenance-and-inspection": [
+      {
+        "role": "Employee",
+        "text": "Submit a work order for ordinary repairs or improvements and notify the principal when the policy calls for it."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Maintain the schedule, review work requests and check whether the request needs Board approval."
+      },
+      {
+        "role": "School Board",
+        "text": "Receive the annual facility inspection results at the annual meeting."
+      }
+    ],
+    "emergency-facility-repair": [
+      {
+        "role": "Superintendent",
+        "text": "Use the emergency repair procedure when the policy conditions apply. For qualifying repairs above the state limit, obtain the area education agency administrator’s certification that the repair was needed to prevent school closure."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Notify the Board as soon as circumstances allow."
+      }
+    ],
+    "facilities-accessibility": [
+      {
+        "role": "Superintendent",
+        "text": "Identify what building or site change is needed for access and bring the proposed action to the Board."
+      },
+      {
+        "role": "School Board",
+        "text": "Review the proposed action under the accessibility policy."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Carry out approved changes."
+      }
+    ],
+    "vandalism-on-school-property": [
+      {
+        "role": "Employee",
+        "text": "Report vandalism to the building principal."
+      },
+      {
+        "role": "Building principal",
+        "text": "Address the report under the policy and route any school discipline or law enforcement referral through the applicable process."
+      }
+    ],
+    "equipment-disposal": [
+      {
+        "role": "Business Office",
+        "text": "Document the item’s value and funding source. Check the separate federal-equipment paperwork before disposal."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Use the disposal options in the policy for equipment valued below $5,000."
+      },
+      {
+        "role": "School Board",
+        "text": "For equipment valued at $5,000 or more, hold the required public hearing before making the final decision."
+      }
+    ],
+    "district-real-property-disposition": [
+      {
+        "role": "Superintendent",
+        "text": "Identify the property, recommend a use or disposition, and check whether a hearing or another procedure applies."
+      },
+      {
+        "role": "School Board",
+        "text": "When a hearing is required, adopt the notice resolution, publish notice within the policy’s time window, and hold the hearing before deciding."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Coordinate the approved transaction. Use the applicable procedure for an eligible lease, student-built property or demolition."
+      }
+    ],
+    "school-premises-conduct": [
+      {
+        "role": "Event supervisor",
+        "text": "If conduct disrupts an activity or meets the policy’s removal criteria, use the event removal procedure. Ask law enforcement for help when appropriate."
+      },
+      {
+        "role": "Community member",
+        "text": "Use the Board’s chain of command and complaint policies to challenge a removal. The policy says exclusion stays in effect during an appeal of the superintendent’s decision."
+      }
+    ],
+    "asbestos-management": [
+      {
+        "role": "Superintendent",
+        "text": "Maintain the district’s asbestos management plan and arrange for appropriate employees to be appointed and trained."
+      },
+      {
+        "role": "Facilities staff",
+        "text": "Follow the plan when maintenance or replacement affects material containing asbestos."
+      }
+    ],
+    "stock-opioid-antagonist-oversight": [
+      {
+        "role": "District office",
+        "text": "Arrange the district’s annual prescription and keep secure stock at each attendance center as Policy 804.05 directs. Confirm which staff member handles procurement."
+      },
+      {
+        "role": "School nurse",
+        "text": "Check and log expiration dates monthly and arrange replacement after use or near expiration. Record stock medication administered to students in the student information system and medication log book as applicable under the School Nurse job description."
+      },
+      {
+        "role": "District office",
+        "text": "After stock opioid antagonist is administered, contact emergency medical services immediately. The nurse or authorized personnel stay until help arrives. The district reports administration and covered incidents or errors to the Iowa Department of Education within 48 hours. Verify who receives and records the separate voluntary authorization."
+      }
+    ],
+    "school-recording-access": [
+      {
+        "role": "Superintendent",
+        "text": "Work with the records custodian on secure storage, viewing and disposal. Use the district rules on privacy and provide the annual notice described by the regulation."
+      },
+      {
+        "role": "Records custodian",
+        "text": "Check whether a requested recording contains a student or personnel record and follow the appropriate access process."
+      },
+      {
+        "role": "Building principal",
+        "text": "Review advance authorization requests for covered nondistrict recording. Apply the policy’s separate provisions for extracurricular events and protected activity."
+      }
+    ],
+    "radon-testing-and-follow-up": [
+      {
+        "role": "Superintendent",
+        "text": "Prepare a testing plan for Board approval and use a qualified tester. The saved regulation calls for initial short-term tests by July 1, 2027."
+      },
+      {
+        "role": "Facilities staff",
+        "text": "Record results and arrange a second test within 60 days when the initial result meets the regulation’s threshold."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Use the combined results and the regulation to determine whether to plan mitigation. Document any exception the regulation allows."
+      }
+    ],
+    "public-emergency-operations": [
+      {
+        "role": "Superintendent",
+        "text": "Consult the relevant agencies and decide whether in-person learning or activities need to change under the Board’s delegated authority and any mandatory measures."
+      },
+      {
+        "role": "Business Office",
+        "text": "Communicate changes to families and staff and apply the approved learning or operating arrangements."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Review when temporary measures can end."
+      }
+    ],
+    "district-public-records": [
+      {
+        "role": "Community member",
+        "text": "Contact the Board secretary or designee to arrange a visit. You can request copies by phone or in writing, including electronically."
+      },
+      {
+        "role": "Board secretary",
+        "text": "Arrange viewing as soon as practical. Review the request for protected information and explain any applicable fees or advance payment."
+      }
+    ],
+    "school-community-group-purchase": [
+      {
+        "role": "Community group",
+        "text": "Talk with the superintendent before buying goods or services for the district or raising funds for that purchase. Keep group funds separate from district accounts."
+      },
+      {
+        "role": "Building principal",
+        "text": "Serve as the contact for groups connected to your school."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Help the group identify what meets the district’s needs."
+      }
+    ],
+    "school-visitor-check-in": [
+      {
+        "role": "Community member",
+        "text": "Tell the principal when you arrive. Get the principal’s approval before visiting a classroom during school. A child who visits must have a parent or responsible adult with them."
+      },
+      {
+        "role": "Employee",
+        "text": "Report inappropriate conduct."
+      },
+      {
+        "role": "Building principal",
+        "text": "Arrange approved visits to limit disruption and address any conduct concern under the policy."
+      }
+    ],
+    "community-materials-and-notices": [
+      {
+        "role": "Community member",
+        "text": "Ask the building principal to approve noncurricular materials or a notice before distributing or posting it."
+      },
+      {
+        "role": "Building principal",
+        "text": "Review the material under the applicable policy. Use the regulation’s pickup process for approved nonschool materials instead of giving them to every student."
+      }
+    ],
+    "school-private-transport": [
+      {
+        "role": "Employee",
+        "text": "Get advance approval from the superintendent before coordinating private rides for a school activity."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Decide when private transportation is appropriate and check any district requirements for the driver, vehicle and trip. Give express approval before employees coordinate, facilitate or encourage private rides to or from school activities. Confirm the record used for that approval."
+      },
+      {
+        "role": "Student or family",
+        "text": "If arranging a ride independently for your own child, use the parent-arranged transportation provision."
+      }
+    ],
+    "community-facility-use": [
+      {
+        "role": "Community group",
+        "text": "Complete the facility request form and apply with the activities director or designee."
+      },
+      {
+        "role": "Activities director",
+        "text": "Check availability and the group’s eligibility. Give school activities priority and confirm paperwork, charges and supervision. Check who approves alternate supervision and which eligibility rule applies to student-led groups."
+      },
+      {
+        "role": "School Board",
+        "text": "Review applications from out-of-district, for-profit or other groups referred under the policy. Decide approval and rental fees where required."
+      },
+      {
+        "role": "Community group",
+        "text": "Follow the written agreement and return the space or equipment in the agreed condition."
+      },
+      {
+        "role": "Board secretary",
+        "text": "Keep facility-use request forms, proof of insurance, and the signed use contract on file. Confirm who signs and files any alternate supervision approval."
+      }
+    ],
+    "tobacco-free-school-sites": [
+      {
+        "role": "Employee",
+        "text": "Apply the tobacco and nicotine rule on district grounds, in buildings, in vehicles and at events."
+      },
+      {
+        "role": "Community member",
+        "text": "If directed by school staff, stop using the product, dispose of it, or leave the site as the policy requires."
+      }
+    ],
+    "district-weapons-authorization": [
+      {
+        "role": "Superintendent",
+        "text": "Review any request for written approval under the policy. Check which exception applies before authorizing it."
+      },
+      {
+        "role": "Employee",
+        "text": "Use the district safety procedure when a reported item appears to fall outside an authorized exception. Use the separate student weapons workflow when it applies."
+      }
+    ],
+    "district-drone-request": [
+      {
+        "role": "Community member",
+        "text": "Submit the district application. Provide the insurance, federal registration and authorization, and signed agreement required by the policy before approval."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Decide whether to grant a specific exception and set any additional requirements."
+      },
+      {
+        "role": "Employee",
+        "text": "For curriculum use, work with district administration on insurance and authorizations before adopting the activity."
+      }
+    ],
+    "classroom-guest-speaker": [
+      {
+        "role": "Teacher",
+        "text": "Plan the visit under the district rules for outside resources and notify the building principal at least a week before the expected visit."
+      },
+      {
+        "role": "Building principal",
+        "text": "Use the visitor procedure for classroom arrangements and check whether volunteer rules apply to the role."
+      }
+    ],
+    "community-camp-or-clinic": [
+      {
+        "role": "Camp director",
+        "text": "Check whether the district staff or outside group rules apply. Schedule through the activities director and submit the facility contract and required insurance documents before the event."
+      },
+      {
+        "role": "Activities director",
+        "text": "Review the schedule and any request for a higher camp charge under the policy."
+      },
+      {
+        "role": "Camp director",
+        "text": "Handle registrations and payments separately from the student activity fund."
+      }
+    ],
+    "school-facility-naming": [
+      {
+        "role": "Community group",
+        "text": "Bring a naming request that explains the proposed name’s connection to the facility or the person’s contribution. Check the policy’s eligibility and waiting period."
+      },
+      {
+        "role": "School Board",
+        "text": "Decide whether to end consideration or seek community input and take action in a normal Board meeting."
+      }
+    ],
+    "jersey-retirement-nomination": [
+      {
+        "role": "Community member",
+        "text": "Use the nomination form and send supporting records to the high school principal. Check the eligibility criteria first."
+      },
+      {
+        "role": "High school principal",
+        "text": "Verify that the nominee qualifies. If the nomination advances, select the seven-member committee with staff and community input."
+      },
+      {
+        "role": "Jersey Retirement Committee",
+        "text": "Review the nomination. For an approved recognition, follow the ceremony and display guidance."
+      }
+    ],
+    "senior-activity-pass": [
+      {
+        "role": "Community member",
+        "text": "If you are 65 or older, ask the superintendent’s office which pass applies to your residency. The saved policy provides a district resident pass and a half-price option for nonresidents."
+      },
+      {
+        "role": "Superintendent’s office",
+        "text": "Use the residency and event exclusions in the saved policy. Check any later adopted change before applying revised eligibility."
+      }
+    ],
+    "board-election-and-oath": [
+      {
+        "role": "Community member",
+        "text": "Check the qualifications for the seat and file nomination papers with the county commissioner of elections."
+      },
+      {
+        "role": "Board secretary",
+        "text": "Administer the oath before a new member acts in office. Check the applicable term for an elected or appointed member and the separate oath for Board officers."
+      }
+    ],
+    "board-vacancy": [
+      {
+        "role": "School Board",
+        "text": "Confirm the date of the vacancy. If filling it by appointment, publish notice and follow the petition and appointment deadlines in the policy."
+      },
+      {
+        "role": "Board secretary",
+        "text": "If the Board cannot make an appointment within 30 days, follow the special election timetable in the policy."
+      },
+      {
+        "role": "Board member",
+        "text": "Check when the successor takes office and complete the oath before acting as a Board member."
+      }
+    ],
+    "organize-the-board": [
+      {
+        "role": "Board secretary",
+        "text": "Notify members of the organizational meeting after the election canvass. Prepare the records for transfer, administer oaths, and preside while the incoming Board elects officers."
+      },
+      {
+        "role": "School Board",
+        "text": "Have the outgoing Board complete unfinished business and adjourn. The incoming Board elects the president and vice president. Use the separate regular-meeting timing for officer elections in even years."
+      },
+      {
+        "role": "Board vice president",
+        "text": "Preside when the president cannot serve or hands over the meeting to make or second a motion."
+      }
+    ],
+    "board-conflict-and-gift": [
+      {
+        "role": "Board member",
+        "text": "Check whether the proposed gift comes from a restricted donor or is being accepted on behalf of the district. Use the definitions and exceptions in the gifts policy."
+      },
+      {
+        "role": "Board member",
+        "text": "For outside activity involving an official duty, follow the conflict policy. Where disclosure and stepping aside are allowed, disclose the conflict and refrain from the affected official action."
+      }
+    ],
+    "board-counsel-and-liability": [
+      {
+        "role": "School Board",
+        "text": "Appoint legal counsel and carry the coverage described in the insurance policy."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Contact Board counsel when needed for district management. Keep the Board informed, especially when the work may involve unusual cost. The Board secretary may also contact counsel."
+      },
+      {
+        "role": "School Board",
+        "text": "Use the official-duty scope and other conditions in the liability policy when reviewing whether district defense or indemnification applies."
+      }
+    ],
+    "board-advisory-committee": [
+      {
+        "role": "School Board",
+        "text": "Set the committee’s purpose and duties. Appoint members or designate authority to the superintendent."
+      },
+      {
+        "role": "Committee chair",
+        "text": "Identify which meeting and records requirements apply. Arrange any required training using the regulation."
+      },
+      {
+        "role": "Committee secretary",
+        "text": "Keep minutes, record recommendations, and send the committee records to the district as the regulation directs."
+      }
+    ],
+    "board-policy-development": [
+      {
+        "role": "Community member",
+        "text": "Send a policy idea to the superintendent’s office for possible placement on an agenda."
+      },
+      {
+        "role": "School Board",
+        "text": "Use the readings and open-meeting vote procedure. Check any recorded exception and identify the wording that passed. Record each review date, including reviews that make no change."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Draft any needed implementing regulations for Board review. Check Policy 209.02 when establishing the effective date. It says the later of the passage date and any date stated in the proposal applies."
+      },
+      {
+        "role": "Board secretary",
+        "text": "Make the manual available and help people who cannot access it electronically."
+      }
+    ],
+    "board-policy-exceptions": [
+      {
+        "role": "School Board",
+        "text": "Decide whether an unusual extreme emergency warrants suspending a policy. Record the reasons as the policy directs."
+      },
+      {
+        "role": "Superintendent",
+        "text": "If there is no policy for a matter, act under the separate authority in Policy 209.05 and draft a recommendation when appropriate."
+      }
+    ],
+    "board-meeting-types": [
+      {
+        "role": "School Board",
+        "text": "Set regular meetings at the organizational meeting and hold the annual meeting to review and settle the fiscal reports."
+      },
+      {
+        "role": "Board president",
+        "text": "Use the special meeting process for a distinct issue. Limit the special meeting to its stated purpose and check the separate emergency notice provision when applicable."
+      },
+      {
+        "role": "Board secretary",
+        "text": "Give public notice. Announce work session topics and record the session as a work session. The work session policy reserves it for study and discussion."
+      }
+    ],
+    "board-agenda-and-consent": [
+      {
+        "role": "Community member",
+        "text": "Send a regular agenda request to the superintendent or Board secretary. The regular deadline in the policy is six calendar days before the meeting. For a petition, use the separate Policy 213 route."
+      },
+      {
+        "role": "Board president",
+        "text": "Build the agenda with the superintendent. Use the regular order-of-business exhibit and consult the Board secretary when grouping items for consent."
+      },
+      {
+        "role": "Board secretary",
+        "text": "Post notice and mark any amendment as the regulation directs. If the Board acts on a qualifying late item, enter the reason for immediate action in the minutes."
+      }
+    ],
+    "community-school-concern": [
+      {
+        "role": "Community member",
+        "text": "Start with the teacher or employee closest to the concern. If it remains open, contact the principal or supervisor and then the superintendent."
+      },
+      {
+        "role": "Community member",
+        "text": "If the issue still remains open, follow the written, signed complaint and agenda request process."
+      },
+      {
+        "role": "School Board",
+        "text": "Decide whether to consider the concern under the policy."
+      }
+    ],
+    "board-hearing": [
+      {
+        "role": "Board secretary",
+        "text": "Check the notice procedure for the type of hearing. The general hearing policy calls for notice at least ten days before the hearing."
+      },
+      {
+        "role": "Board president",
+        "text": "Explain the hearing topic and rules and recognize speakers who register to address the issue."
+      },
+      {
+        "role": "School Board",
+        "text": "Receive testimony and take up any decision under the relevant agenda and hearing procedure."
+      }
+    ],
+    "board-minutes": [
+      {
+        "role": "Board secretary",
+        "text": "Record the meeting type, attendance, motions, votes, and other details identified in the minutes exhibit. Keep the minutes as a permanent record."
+      },
+      {
+        "role": "Board secretary",
+        "text": "Make completed minutes awaiting approval available for inspection at the central administration office under the policy."
+      },
+      {
+        "role": "School Board",
+        "text": "Consider approval at the next meeting. Keep the meeting date and the later approval date distinct."
+      }
+    ],
+    "board-expense-claim": [
+      {
+        "role": "Board member",
+        "text": "Submit a detailed receipt for each necessary official expense, with its date, purpose and nature."
+      },
+      {
+        "role": "Board secretary",
+        "text": "Compile the claims and bring them to the Board for audit and approval."
+      }
+    ],
+    "board-social-media-privacy": [
+      {
+        "role": "Board member",
+        "text": "Check whether a post or response could reveal protected student or employee information. Keep that information out of public posts and replies."
+      },
+      {
+        "role": "Board member",
+        "text": "Use the policy to distinguish your governance role when receiving or responding to community concerns."
+      }
+    ],
+    "public-petition-for-board-agenda": [
+      {
+        "role": "Community member",
+        "text": "Use the petition route in Policy 213. Check the required number of eligible elector signatures before submitting."
+      },
+      {
+        "role": "School Board",
+        "text": "Place a qualifying proposal on the next regular meeting agenda or on a special meeting agenda within the policy’s timeframe."
+      },
+      {
+        "role": "Board president",
+        "text": "Use the sign-up sheet and apply the same time limit to speakers on the proposal. The Board decides whether to discuss or act on comments."
+      }
+    ],
+    "superintendent-recruitment-and-contract": [
+      {
+        "role": "School Board",
+        "text": "Set the job qualifications. Review candidates against the requirements and the district’s education, financial and organizational needs. Decide whether to get search assistance."
+      },
+      {
+        "role": "School Board",
+        "text": "Provide the contract. Use the appointment exhibit for term, probation and notice provisions, and confirm the applicable procedure before a renewal or separation decision."
+      }
+    ],
+    "administrator-recruitment-and-contract": [
+      {
+        "role": "Superintendent",
+        "text": "Review candidates using the job qualifications and district needs, recommend a candidate, and prepare the contract."
+      },
+      {
+        "role": "School Board",
+        "text": "Act on the superintendent’s recommendation and set the contract term."
+      },
+      {
+        "role": "Superintendent",
+        "text": "For a probation, renewal or separation decision, check the signed contract and confirm notice requirements. The saved nonrenewal paragraph needs clarification before use as a deadline guide."
+      }
+    ],
+    "administrator-compensation": [
+      {
+        "role": "School Board",
+        "text": "Set pay and benefits using the district’s finances and the administrator’s qualifications and experience."
+      },
+      {
+        "role": "School Board",
+        "text": "Review any requested payment beyond the contract and record the approval as the applicable policy directs. Use the separate provisions for necessary work expenses."
+      }
+    ],
+    "administrator-outside-work": [
+      {
+        "role": "Superintendent",
+        "text": "For outside work by another administrator, review whether it uses personal time and interferes with district duties. The Board also has a role in that judgment."
+      },
+      {
+        "role": "School Board",
+        "text": "Review outside work by the superintendent under Policy 302.08. If directing an administrator or superintendent to stop outside work, use the notice procedure in the applicable policy."
+      }
+    ],
+    "administrator-duties": [
+      {
+        "role": "School Board",
+        "text": "Employ administrators to assist with district operations under the administrative structure."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Assign administrative work and remain accountable for delegated duties."
+      },
+      {
+        "role": "Building principal",
+        "text": "Run the assigned school, supervise staff, maintain records, and work with the superintendent on staffing recommendations."
+      }
+    ],
+    "administrator-professional-learning": [
+      {
+        "role": "Administrator",
+        "text": "Arrange your schedule and get superintendent approval before attending. Report back to the superintendent after the event."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Bring any unusual expense to the Board’s attention before the administrator attends."
+      }
+    ],
+    "administrative-regulation-cycle": [
+      {
+        "role": "Superintendent",
+        "text": "Draft a regulation when needed and consult affected staff and others. Make it available no later than the first regular Board meeting after adoption of the policy unless the Board directs otherwise. Confirm the submission and prior-review record."
+      },
+      {
+        "role": "School Board",
+        "text": "Review the regulation before use under Policy 209.07. Use Policy 304.01 to flag differences from the Board’s intent."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Tell staff, students and the community about the regulation as appropriate. Monitor how it works and revise it when needed."
+      }
+    ],
+    "superintendent-acting-authority": [
+      {
+        "role": "Associate Superintendent",
+        "text": "For a temporary absence, handle duties that require immediate action. The policy lists the Business Manager next in the order of succession."
+      },
+      {
+        "role": "School Board",
+        "text": "For a lengthy absence, appoint an acting superintendent under the policy."
+      }
+    ],
+    "administrator-evaluation": [
+      {
+        "role": "Superintendent",
+        "text": "Get administrator input on the evaluation form and submit it to the Board for approval."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Hold formal reviews twice a year for the first two years and annually after that. Use the job criteria and discuss performance and areas for growth. Check the policy’s May 15 deadline."
+      },
+      {
+        "role": "Administrator",
+        "text": "Discuss the written criteria and sign the completed review. The district files it in the personnel record."
+      }
+    ],
+    "district-service-animal-access": [
+      {
+        "role": "Student or family",
+        "text": "Ask the school how to arrange access. Use the service animal policy to check handler and animal requirements."
+      },
+      {
+        "role": "Building principal",
+        "text": "Use the limited questions and the separate provisions for miniature horses or service animals in training in the saved policy."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Review any proposed exclusion under the specific criteria in Policy 105."
+      }
+    ],
+    "title-ix-report-and-support": [
+      {
+        "role": "Student or family",
+        "text": "Use the district’s Title IX reporting route. The form bank provides a reporting form and a separate formal complaint form."
+      },
+      {
+        "role": "Title IX coordinator",
+        "text": "Discuss supportive measures and available options at intake. Check which process applies and which notices or forms are needed."
+      },
+      {
+        "role": "Investigator",
+        "text": "For a formal investigation, follow the saved manual’s notice, evidence and investigation steps."
+      },
+      {
+        "role": "Decision-maker",
+        "text": "Send the written decision to the parties and give the appeal instructions. Protect private information throughout."
+      }
+    ],
+    "long-range-needs-assessment": [
+      {
+        "role": "School Board",
+        "text": "Authorize a committee with staff, families, students and community members. Seek input about what students need for school, work and community life."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Gather school and community feedback and compare local and state measures with student learning goals. Tell the Board each year how the district keeps the community informed."
+      },
+      {
+        "role": "School Board",
+        "text": "Rank the needs, set long-range goals and shorter plans, keep progress records, and report progress each year to the committee, community and Iowa Department of Education."
+      }
+    ],
+    "religious-expression-guidance": [
+      {
+        "role": "Superintendent",
+        "text": "Send the current guidance identified in Policy 107 to Board members, principals and teachers each year. Make it available to substitute and student teachers and offer staff learning."
+      },
+      {
+        "role": "Teacher",
+        "text": "Apply the same academic grading standards to work with religious content."
+      },
+      {
+        "role": "Student or family",
+        "text": "Direct a concern about religious expression to the district civil rights coordinator."
+      }
+    ],
+    "mandatory-child-abuse-report": [
+      {
+        "role": "Employee",
+        "text": "If you are a mandatory reporter and reasonably suspect child abuse, make the oral report to Iowa HHS within 24 hours. Contact law enforcement if the child needs immediate protection. Iowa HHS says a separate written state report is no longer required. Confirm the district’s separate internal record instructions, which remain open."
+      }
+    ]
   }
 }

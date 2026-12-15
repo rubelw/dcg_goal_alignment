@@ -24,6 +24,7 @@ def assess(records):
 def replay(workflows):
     categories = defaultdict(Counter)
     results = {}
+    reviewed_steps = {}
     for workflow in workflows:
         identifier = workflow["id"]
         if identifier in results or not workflow["steps"] or not workflow["sources"]:
@@ -47,6 +48,7 @@ def replay(workflows):
         if outcomes != expected:
             raise ValueError(f"Unexpected fictional replay result: {identifier}")
         results[identifier] = len(steps)
+        reviewed_steps[identifier] = steps
         categories[workflow["category"]].update(steps=len(steps), workflows=1, **outcomes)
 
     total = sum(categories.values(), Counter())
@@ -55,6 +57,7 @@ def replay(workflows):
         "total": dict(total),
         "categories": {name: dict(counts) for name, counts in sorted(categories.items())},
         "steps_by_workflow": results,
+        "reviewed_steps": reviewed_steps,
     }
 
 

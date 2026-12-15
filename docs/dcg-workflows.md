@@ -42,6 +42,12 @@ permalink: /dcg-case-study/workflows/
     <li><strong>{{ step.role | escape }}</strong><br>{{ step.text | escape }}</li>
     {% endfor %}
   </ol>
+  {% if workflow.related_workflow %}
+    {% assign related = workflows | where: 'id', workflow.related_workflow | first %}
+    {% assign related_category = related.category | slugify %}
+    {% assign related_route = '/dcg-case-study/process-evaluations/categories/' | append: related_category | append: '/' %}
+  <p>Related checklist <a href="{{ related_route | relative_url }}#{{ related.id | escape }}">{{ related.title | escape }}</a></p>
+  {% endif %}
   {% assign category_slug = workflow.category | slugify %}
   {% assign evaluation_route = '/dcg-case-study/process-evaluations/categories/' | append: category_slug | append: '/' %}
   <p><a href="{{ evaluation_route | relative_url }}#{{ workflow.id | escape }}">Open the process evaluation checklist</a></p>

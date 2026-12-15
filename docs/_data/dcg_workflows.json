@@ -228,7 +228,8 @@
       "Student or family",
       "Teacher",
       "Building principal",
-      "Superintendent"
+      "Superintendent",
+      "School official"
     ],
     "reviewed": "2026-12-12",
     "steps": [
@@ -241,12 +242,16 @@
         "text": "Use the quarter or term hours. The saved policy describes chronic absence as over 10 percent and truancy as at least 20 percent for a child of compulsory attendance age."
       },
       {
+        "role": "School official",
+        "text": "When the chronic absence threshold is met and no exception applies, notify the county attorney by mail or email. Also notify the student or, for a minor, their parent, guardian or custodian of the absences and the rules for additional absences."
+      },
+      {
         "role": "School, student, and family",
         "text": "At 15 percent in the grading period, check the conditions for a school engagement meeting. If it applies, meet to identify barriers and sign an absence prevention plan."
       },
       {
         "role": "School official",
-        "text": "When a plan is in place, check in at least weekly for the rest of the school year and follow the regulation if the meeting or plan requirements are missed."
+        "text": "When a plan is in place, contact the student and parent or guardian at least weekly for the rest of the school year. Notify the county attorney if they miss the required meeting, do not enter into a plan, or violate its terms."
       }
     ],
     "sources": [
@@ -557,7 +562,7 @@
       },
       {
         "role": "Classroom and office staff",
-        "text": "Maintain a plan to assist people who need help reaching safety. Teach students what to do."
+        "text": "Maintain a classroom or office plan to help people who need assistance reach safety during an emergency."
       },
       {
         "role": "District",
@@ -569,11 +574,11 @@
       },
       {
         "role": "Teacher",
-        "text": "Teach students what to do in an emergency and practice required drills."
+        "text": "As a licensed employee, teach students how to respond to an emergency and practice the required drills."
       },
       {
         "role": "Building principal",
-        "text": "Use the approved building plan templates. Review plans with staff at the start of each school year and arrange yearly response team training."
+        "text": "Use the approved building plan templates and review and update their content annually. Post plans beside each classroom and office door and in public gathering areas. Review plans with staff at the start of each school year and as needed, and arrange annual response team training."
       },
       {
         "role": "Superintendent",
@@ -1566,10 +1571,20 @@
     "category": "Attendance and enrollment",
     "roles": [
       "Teacher",
-      "Building principal"
+      "Building principal",
+      "Student or family",
+      "School office staff"
     ],
     "reviewed": "2026-12-12",
     "steps": [
+      {
+        "role": "Student or family",
+        "text": "Follow the final 2026–27 student handbook: submit absences, early departures and late arrivals through the Infinite Campus Parent Portal, which sends requests to the building front office. The saved attendance regulation also calls for phoning the school before 7:15 a.m. and using Infinite Campus where available. Confirm the current building instructions."
+      },
+      {
+        "role": "School office staff",
+        "text": "Use the handbook’s front-desk checkout and return check-in steps. An adult must check the student out. For grades K–8, confirm parent or guardian permission by note or phone before release to another adult."
+      },
       {
         "role": "Teacher",
         "text": "Record daily attendance and follow up on absences."
@@ -1594,6 +1609,17 @@
         "label": "Policy 501.08 · Attendance Records",
         "path": "policies/verified/manual-2026-12-04/501-08.md",
         "sha256": "513794c3271be67f5bef525e9f2d7c06bda69ab4e7c1e35a43862c5b210953c7"
+      },
+      {
+        "label": "Regulation 501.09-R(1)",
+        "path": "policies/verified/manual-2026-12-04/501-09-r-1.md",
+        "sha256": "c642bc604efc7cbbe5e90b3c9c9982d8f7000e7bbaddf73f54737d2468d4eec0"
+      },
+      {
+        "label": "2026–27 student handbook",
+        "path": "sources/dcg/board_meetings/public_packets/2026-08-12/special meeting/Final DCG Student Handbook 2026-27_600998l3gopba1re3sblvzndz4z2gl.pdf",
+        "sha256": "858bae581ba4215fcc9db68459c1b18dab33e8f555a346af56de2174f5782a31",
+        "anchor": "page=4"
       }
     ]
   },
@@ -2239,7 +2265,9 @@
     "roles": [
       "Student or family",
       "District office",
-      "Teacher-librarian"
+      "Teacher-librarian",
+      "Building principal",
+      "District staff"
     ],
     "reviewed": "2026-12-12",
     "steps": [
@@ -2252,8 +2280,16 @@
         "text": "Check the notice and restrictions before releasing directory information."
       },
       {
+        "role": "Building principal",
+        "text": "Receive student library circulation record requests and decide whether access is appropriate under the policy. Work with the teacher-librarian on requests that qualify."
+      },
+      {
         "role": "Teacher-librarian",
-        "text": "Review requests for student library circulation records under the separate policy and regulation."
+        "text": "Work with the principal to provide access to student library circulation records when appropriate."
+      },
+      {
+        "role": "District",
+        "text": "Respond to student library circulation record requests within seven business days. Confirm the local routing form and where staff record the response."
       }
     ],
     "sources": [
@@ -2296,7 +2332,9 @@
     "roles": [
       "Student or family",
       "School nurse",
-      "Superintendent"
+      "Superintendent",
+      "Employee",
+      "School staff"
     ],
     "reviewed": "2026-12-12",
     "steps": [
@@ -2315,6 +2353,14 @@
       {
         "role": "School nurse",
         "text": "For routine medication at school, check the signed and dated request and original labeled container. Ensure authorization and required administration details are recorded. The final student handbook directs families to the Medication Authorization Form in Infinite Campus or the Health Office."
+      },
+      {
+        "role": "Employee",
+        "text": "If an authorized practitioner delegates medication administration to you, complete the required course taught by a registered nurse or pharmacist every five years. Complete a procedural skills check each year with a registered nurse or pharmacist."
+      },
+      {
+        "role": "School",
+        "text": "Keep the medication course completion record. Confirm who maintains that record locally."
       }
     ],
     "sources": [
@@ -3823,8 +3869,7 @@
     "category": "Transportation",
     "roles": [
       "Transportation staff",
-      "Student or family",
-      "Superintendent"
+      "Student or family"
     ],
     "reviewed": "2026-12-12",
     "steps": [
@@ -3835,10 +3880,6 @@
       {
         "role": "Student or family",
         "text": "For a qualifying return-ride exception, make personal contact with the coach and give written permission. For a ride home with anyone other than a parent, do both before departure for the event."
-      },
-      {
-        "role": "Superintendent",
-        "text": "Give express advance approval before employees coordinate, facilitate, or encourage private rides for a school activity. Policy 904.01 allows parents or guardians to arrange private transportation independently for their own child. Confirm the record used for staff-coordinated rides."
       }
     ],
     "sources": [
@@ -3857,7 +3898,8 @@
         "path": "policies/verified/manual-2026-12-04/904-01.md",
         "sha256": "34a498e4353646922c17ec364379d1edd5b37014dd11ae9cd9525254ac8c0197"
       }
-    ]
+    ],
+    "related_workflow": "school-private-transport"
   },
   {
     "id": "district-bond-issuance",
@@ -6011,7 +6053,7 @@
       },
       {
         "role": "Superintendent",
-        "text": "Decide when private transportation is appropriate. Check any district requirements for the driver, vehicle and proposed trip."
+        "text": "Decide when private transportation is appropriate and check any district requirements for the driver, vehicle and trip. Give express approval before employees coordinate, facilitate or encourage private rides to or from school activities. Confirm the record used for that approval."
       },
       {
         "role": "Student or family",
