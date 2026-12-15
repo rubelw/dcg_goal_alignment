@@ -31,6 +31,31 @@ These are findings from the saved records and fictional exercises. A gap stays o
 - **Child-abuse report documentation.** Iowa Health and Human Services directs mandatory reporters to make an oral report within 24 hours and says a separate written report from the reporter is no longer required. HHS issues its own written intake decision. Saved Policy 402.02 still directs a written report to the state within 48 hours after the oral report. The district’s current staff instructions, any separate internal record, and who receives it remain open. [Iowa HHS mandatory reporter instructions](https://hhs.iowa.gov/report-abuse-fraud/mandatory-reporters) · [Saved Policy 402.02](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/402-02.md)
 - **Voluntary stock medication and emergency records.** Exhibit 804.05E1 uses a parent or guardian signature for a named student’s voluntary authorization. Policy 804.05 separately describes the stock opioid antagonist emergency procedure and assigns the district a report to the Iowa Department of Education within 48 hours after administration. The school nurse job description identifies the student information system and medication log book for medications administered. The issued stock consent form, who receives and verifies it, and the local instructions linking authorization, administration and reporting remain open. [Saved authorization exhibit](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/804-05e1-e-1.md) · [Policy 804.05](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/804-05.md) · [School Nurse job description](https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/job-descriptions/2026-12-12/school-nurse.pdf)
 
+<details class="dcg-process-gap-list" markdown="1">
+<summary>Records still needed for the 15 Priority 1 gaps</summary>
+
+The saved December 14 Section 504 handbook and eight Policy 102 packet files match their archive copies byte for byte. The saved December 14 records reviewed include captions and packet files. They still leave the final decision record and the versions issued to families open. [December 14 meeting record]({{ '/board-portal/2026-12-14.html' | relative_url }})
+
+| Open gap | Exact evidence still needed |
+| --- | --- |
+| Bullying notice | The current regulation or dated district correction that resolves the 24-hour and 24-business-hour wording. The issued weekend instructions must name the primary and backup notifier and show where staff log the report and notice times. |
+| Direct threat tip and unanswered guardian notice | A blank intake form or screen that records receipt and handoff, plus issued instructions naming the backup recipient and explaining notice timing for a direct tip, approved retry methods, escalation, and proof of notice. |
+| Removal days | The blank removal log or student-system instructions naming who tracks consecutive and cumulative school days, flags limits, and records Board action, applicable disability review, and the authorized placement or return. |
+| Year-round school meal applications | The current application link, secure paper-return instructions, and a blank family decision or carryover notice that explains when prior benefits end and how to apply after registration. |
+| Restraint or seclusion notice | The building’s current backup roster or staff instructions naming who makes the emergency-contact attempt when the primary notifier is unavailable. The saved exhibit already provides the contact log. |
+| Section 504 notice and forms | Recorded actions for items 11(e) and 11(k) matched to the exact issued notice and handbook, with effective dates. Confirm which blank grievance form families receive and reconcile the hearing and arbitration labels with the issued hearing instructions. |
+| Equity complaint routing | The final adopted Policy 102, Regulation 102-R(1), notice and complaint form tied to the recorded action and effective date. Confirm who receives formal filings and how staff refer overlapping complaints to Section 504 or Title IX. |
+| Volunteer handbook and clearance | The issued handbook or revision record showing both July 16 edits, plus staff instructions naming who verifies screening clearance, tells the building office, and records supervision before a volunteer starts. |
+| School fee-waiver appeals | The issued waiver application and blank initial and final denial notices, the Board’s designation of the confidential reviewer, and instructions for documenting delivery and receipt of the final decision. |
+| Student identity updates | The current issued notice and update form, with governing instructions on when notice applies and any exceptions. Confirm who sends and logs the notice, verifies signer authority, approves the update, and enters it in Infinite Campus. |
+| Child-abuse report documentation | The current DCG policy or issued staff instructions reconciling the 48-hour written-report language with Iowa HHS guidance. If DCG uses a separate internal record, identify the form, recipient, secure filing route, and deadline. |
+| Materials reconsideration | A current form and filing instruction that agree on the first recipient, and an intake record showing which receipt starts the two-week committee clock and who tracks it. |
+| Stock medication consent | The current stock-specific authorization and health-office instructions identifying who receives and verifies consent, where it is stored, and how the voluntary form is used alongside emergency administration and reporting. |
+| Student-led facility access | Issued secondary-school request instructions or a dated policy clarification explaining how Policy 504.02 applies to noncurricular groups, who records the principal or designee’s decision, and how supervision is arranged. |
+| Private rides after activities | The issued travel release and instructions for coaches distinguishing a parent-arranged ride from staff coordination, with the approval record for any required advance superintendent sign-off. |
+
+</details>
+
 {% assign gaps = site.data.dcg_workflow_gaps.items %}
 {% assign urgent = gaps | where: "priority", 1 %}
 {% include dcg-process-gap-list.html items=urgent %}
