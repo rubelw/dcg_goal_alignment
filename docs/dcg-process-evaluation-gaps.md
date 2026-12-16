@@ -8,6 +8,8 @@ permalink: /dcg-case-study/process-evaluations/gaps/
 
 These are findings from the saved records and fictional exercises. A gap stays open until a dated instruction, form, or decision resolves it. Within each priority, the process evaluation findings appear first, followed by related entries from the existing workflow register.
 
+[Evidence checklist by proposed verification role]({{ '/dcg-case-study/process-evaluations/gaps/evidence-checklist/' | relative_url }})
+
 ## Priority 1 · Safety, rights, and access
 
 1. **Reconcile the bullying notice deadline.** The saved DCG regulation says 24 business hours. Iowa Code § 280.28(3)(f) says 24 hours after the school official receives the report. The case-study workflow now shows both deadlines. The Friday-to-Monday tabletop still fails the statutory deadline. Verify the district’s issued weekend and backup notice instructions and reconcile the saved regulation with the statute. [Bullying evaluation]({{ '/dcg-case-study/process-evaluations/bullying-report/' | relative_url }}) · [Iowa Code § 280.28](https://www.legis.iowa.gov/docs/code/2026/280.28.pdf#page=2)
