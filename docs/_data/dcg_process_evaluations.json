@@ -207,6 +207,46 @@
         "title": "Compare school improvement results",
         "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/tests/fixtures/document-change-pilot.json#L43"
       }
+    ],
+    "Transportation": [
+      {
+        "title": "School vehicle inspection, repair, and return to service practice checklist",
+        "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/dcg-school-vehicle-return-to-service-checklist.md"
+      }
+    ],
+    "Technology and privacy": [
+      {
+        "title": "District system backup and recovery practice checklist",
+        "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/dcg-system-backup-recovery-checklist.md"
+      },
+      {
+        "title": "Technology support requests practice checklist",
+        "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/dcg-technology-support-request-checklist.md"
+      }
+    ],
+    "Student records and privacy": [
+      {
+        "title": "Student identity notice and update practice checklist",
+        "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/dcg-student-identity-notice-update-checklist.md"
+      }
+    ],
+    "Student support and access": [
+      {
+        "title": "School-to-juvenile-court referrals practice checklist",
+        "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/dcg-school-juvenile-court-referral-checklist.md"
+      }
+    ],
+    "Staff learning and evaluation": [
+      {
+        "title": "Beginning-teacher mentoring practice checklist",
+        "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/dcg-beginning-teacher-mentoring-checklist.md"
+      }
+    ],
+    "Facilities and operations": [
+      {
+        "title": "Building energy guidelines practice checklist",
+        "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/dcg-building-energy-guidelines-checklist.md"
+      }
     ]
   }
 }
