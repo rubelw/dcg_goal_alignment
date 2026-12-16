@@ -1,5 +1,6 @@
 const { expect, test } = require('@playwright/test');
 const { AxeBuilder } = require('@axe-core/playwright');
+const { roles: workloadRoles } = require('../../docs/_data/dcg_policy_impacts.json');
 
 test('the fictional Board portal passes the automated WCAG scan at desktop and phone widths', async ({ page }) => {
   for (const width of [1280, 390]) {
@@ -89,7 +90,7 @@ test('weekly planning examples stay opt-in for every role', async ({ page }) => 
   const confirmAvailable = panel.getByRole('button', { name: 'Confirm available hours for this week' });
   const confirmScheduled = panel.getByRole('button', { name: 'Confirm scheduled work hours for this week' });
   const options = role.locator('option');
-  await expect(options).toHaveCount(75);
+  await expect(options).toHaveText(workloadRoles);
   for (const name of await options.allTextContents()) {
     await role.selectOption(name);
     await expect(available).toHaveValue('');
@@ -141,7 +142,7 @@ for (const width of [320, 390]) {
         if (path.includes('workload-map')) {
           for (const chart of ['#map-roles', '#weekly-sample-roles', '#recurring-chart']) {
             const rows = page.locator(`${chart} > li`);
-            await expect(rows).toHaveCount(75);
+            await expect(rows).toHaveCount(workloadRoles.length);
             await expect(rows.first()).toBeVisible();
           }
         } else {
