@@ -60,6 +60,8 @@ Trigger this step during the same sync whenever it saves new or revised minutes,
 2. Use the DCG analysis skill to compare the operative policy text against the previous adopted version. Trace changed requirements through workflows, duties, scenarios and tabletop replays. Rebuild and verify affected outputs before completing the sync. Check the full playbook in a clean copy.
 3. Record remaining version and rollout gaps beside each verified action. Check what remains open before activating rollout work. Follow any requested hold on rollout statuses, tracker edits or publication.
 
+4. [Check case-study graph freshness](../../../dcg-current/monthly-record-review.md#check-case-study-graph-freshness) whenever a saved decision, adopted text, implementation record, or result changes an evidence claim. Match the graph label, link, and status to the dated review and rebuild and check the graph. A repeat build with identical inputs must produce identical files.
+
 ## Find public personnel actions
 
 Check the agenda, consent items, public personnel summary and other attachments, and minutes for hires, departures, and contract changes. Check individual public motions outside consent too. Record meeting ID, item, source version, page and link in the same dated review. Flag missing lists and keep public proposals pending until the minutes arrive. Match later minutes and revised lists to the same item and action, and preserve older versions as evidence. Keep confidential personnel details out of shared records. Send the matched records to the [workforce review](../../../dcg-current/monthly-record-review.md#check-public-personnel-actions) for aggregate counts.

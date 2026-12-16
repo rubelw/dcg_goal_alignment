@@ -27,6 +27,10 @@ When Simbli sync hands off new or revised minutes or adopted policy text, reconc
 
 Use the previous dated copy for history. Update the current workflow and role duties when the adopted requirement changes. Replay existing scenarios and add boundary or exception cases where the change calls for them. Refresh the tabletop and task data, then check the full playbook in a clean copy. Keep publication and rollout gaps visible. Follow any requested hold on rollout statuses, tracker edits or publication.
 
+### Check case-study graph freshness
+
+Use the [monthly graph check](../../../dcg-current/monthly-record-review.md#check-case-study-graph-freshness) after reconciliation and during monthly review. Trace changed public nodes and links to the dated decision, version, or outcome record. Update the graph source for verified changes, then run `python3 scripts/build_dcg_map.py` and repeat the build to confirm identical output. Keep the recorded vote, publication or effective date, rollout, and outcomes distinct. Leave approved goals, the tracker, and proposed tasks unchanged unless separately authorized.
+
 ## Compare drafts with SAI guidance and IASB models
 
 Review new or revised handbooks and administrative procedures against applicable public [School Administrators of Iowa (SAI) guidance](https://www.sai-iowa.org/resources). Review Board policy drafts and their policy-series regulations and exhibits against the matching [Iowa Association of School Boards (IASB) model or Policy Primer](https://www.ia-sb.org/toolbox/policy-legal-corner). Check both document types when a proposal spans them. Recheck changed attachments and later minutes at any reading stage.
