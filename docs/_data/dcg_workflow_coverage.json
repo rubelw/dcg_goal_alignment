@@ -134,6 +134,7 @@
         "title": "Policy 106 · Discrimination and Harassment Based on Sex",
         "path": "policies/verified/manual-2026-12-04/106.md",
         "workflows": [
+          "equity-complaint",
           "title-ix-report-and-support"
         ]
       }

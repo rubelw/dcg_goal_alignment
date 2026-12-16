@@ -195,11 +195,11 @@
       },
       {
         "role": "Superintendent and Board",
-        "text": "The superintendent may recommend expulsion. Only the Board can expel or authorize removal for more than 10 consecutive school days. Follow the written findings process and applicable disability safeguards. Confirm who counts consecutive and cumulative days, flags limits, and records the authorized placement or return."
+        "text": "The superintendent may recommend expulsion. Only the Board can expel or authorize removal for more than 10 consecutive school days. Follow the written findings process and applicable disability safeguards. The December Section 504 packet handbook calls for the student’s Section 504 team to review removals that together exceed ten cumulative school days. Confirm the issued handbook. Verify who logs each removal, checks both counts, sends alerts, and records the authorized placement or return."
       },
       {
         "role": "Building principal",
-        "text": "Keep expulsion records alongside the Board’s records under Policy 503.02."
+        "text": "Keep expulsion records alongside the Board’s records under Policy 503.02. Policy 503.02 assigns readmission after expulsion to the Board."
       }
     ],
     "sources": [
@@ -217,6 +217,11 @@
         "label": "2026–27 student handbook",
         "path": "sources/dcg/board_meetings/public_packets/2026-08-12/special meeting/Final DCG Student Handbook 2026-27_600998l3gopba1re3sblvzndz4z2gl.pdf",
         "sha256": "858bae581ba4215fcc9db68459c1b18dab33e8f555a346af56de2174f5782a31"
+      },
+      {
+        "label": "December Section 504 packet handbook · cumulative removals, PDF p. 6",
+        "path": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Dallas Center Grimes 504 Handbook Updated 11_30_26 _633941l3gopba1re3sblvzndz4z2gl.pdf",
+        "sha256": "2e4bbab14bb893a7848130d38fbb107c41a93257a65628957d01c26a0936cdcb"
       }
     ]
   },
@@ -426,7 +431,7 @@
     "steps": [
       {
         "role": "Complainant",
-        "text": "Use the district grievance procedure. Informal discussion with a principal or supervisor is optional. Confirm the current intake contact before filing."
+        "text": "Use the district grievance procedure. Informal discussion with a principal or supervisor is optional. The saved adopted Regulation 102-R(1) names the Associate Superintendent for formal filing and provides for an alternate in a conflict. The marked December draft changes the introductory contact to the Director of Human Resources but leaves the formal filing recipient as the Associate Superintendent. Verify the issued regulation and effective date before filing."
       },
       {
         "role": "Equity coordinator",
@@ -438,7 +443,7 @@
       },
       {
         "role": "Equity coordinator",
-        "text": "Use the discrimination complaint, witness disclosure and disposition forms for their respective steps. The annual and continuous notices name the Associate Superintendent. Verify the current contact for the specific complaint route."
+        "text": "Use the discrimination complaint, witness disclosure and disposition forms for their respective steps. Policy 106 names the Director of Human Resources as Title IX Coordinator. The saved Section 504 handbook describes a separate plan or placement grievance route. Verify who receives, acknowledges, logs, and refers a complaint that spans these routes."
       }
     ],
     "sources": [
@@ -506,6 +511,16 @@
         "label": "Exhibit 102-E(6) · Equal Educational Opportunity - Disposition of Complaint Form (PDF)",
         "path": "policies/verified/manual-2026-12-04/pdf/102-e-6.pdf",
         "sha256": "f9f7fcf95d97b7217f362b3c6d9e7c9ff9a67a14e5585ce3147d420d3fd567f5"
+      },
+      {
+        "label": "Policy 106 · Title IX coordinator",
+        "path": "policies/verified/manual-2026-12-04/106.md",
+        "sha256": "ee119a9a8d07a154a399593875717f4164b12e89eb3e0b50c805f381439e0148"
+      },
+      {
+        "label": "Saved equity filing and Section 504 and Title IX handoff comparison",
+        "path": "docs/dcg-process-evaluation-gaps.md",
+        "sha256": "49aef2f280d309fc6b996e3d932779d551d4f0d31f7e08ed6493e93b274d5068"
       }
     ]
   },
@@ -1167,7 +1182,7 @@
       },
       {
         "role": "Student or family",
-        "text": "Use the contact in the saved notice for questions about that notice. Confirm the current contact and form with the district before filing. The December packet contains proposed revisions."
+        "text": "The saved adopted notice names the Associate Superintendent. The marked December notice proposes the Director of Human Resources. For a plan or placement grievance, the December packet handbook describes going to the building Section 504 representative first and the Director of Student Services if unresolved. It describes a written request to the superintendent for an impartial hearing within ten working days after mediation ends. The packet’s official-use form calls that level arbitration. Confirm the issued notice, form, hearing and review instructions, and effective dates before relying on the packet route."
       }
     ],
     "sources": [
@@ -1180,6 +1195,16 @@
         "label": "April 2026 notice, pages 1–2",
         "path": "policies/verified/manual-2026-12-04/pdf/102-e-3.pdf",
         "sha256": "ff31f8ebf4119f4e206508711ddc3261c0aedb8e4ae65e3a4272f33b99974145"
+      },
+      {
+        "label": "December Section 504 packet handbook · grievance, hearing, and official-use form, PDF pp. 12–14 and 37",
+        "path": "sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Dallas Center Grimes 504 Handbook Updated 11_30_26 _633941l3gopba1re3sblvzndz4z2gl.pdf",
+        "sha256": "2e4bbab14bb893a7848130d38fbb107c41a93257a65628957d01c26a0936cdcb"
+      },
+      {
+        "label": "Saved notice and December packet comparison",
+        "path": "docs/dcg-process-evaluation-gaps.md",
+        "sha256": "49aef2f280d309fc6b996e3d932779d551d4f0d31f7e08ed6493e93b274d5068"
       }
     ]
   },
@@ -4799,7 +4824,7 @@
       },
       {
         "role": "Teacher",
-        "text": "Carry out your assigned IEP supports and confirm review of updates in writing. For changes to accommodations or modifications, a regular education teacher confirms review to the student’s special education teacher. A date-and-time confirmation in the district student information system can satisfy the written step. Confirm who follows up on missing entries."
+        "text": "Carry out your assigned IEP supports and confirm review of updates in writing. For changes to accommodations or modifications, a regular education teacher confirms review to the student’s special education teacher. A date-and-time confirmation in the district student information system can satisfy the written step. An access log alone leaves written confirmation open. Verify the exact field for confirmation, who checks for missing entries, and who follows up."
       }
     ],
     "sources": [
