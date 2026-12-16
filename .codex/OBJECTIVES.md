@@ -54,16 +54,37 @@ These are proposed checks for the case study. Use the existing records to log th
 | City, county, and 25-year direction | Case-study reviewer, each year and when a partner plan changes | Check the Grimes, Dallas Center, and Dallas County inventories. Each shared issue names the body with authority and the next evidence to check. Each proposed 2051 outcome has a nearer milestone or a reason to wait. |
 | Results and access to services | Case-study reviewer, at each annual results review | For each reviewed student or family measure, show who was eligible, who was reached, and what changed where comparable group counts are available. Record what is missing and protect small groups and individuals. |
 | Cost, capacity, and rollout | Case-study reviewer, before recommending a pilot | Record the expected benefit, staff hours, cash cost, backup coverage, work displaced, and what would stop or change the pilot. Keep estimates labeled. |
-| Map, meeting updates, and procedures | Playbook maintainer, when a source changes | Trace one changed record to its dated review and affected public views. Verify that pending decisions stay pending and a repeat run adds no duplicate entries. Use the [shared evidence handoff](../.agents/skills/dcg-simbli-sync/SKILL.md#shared-evidence-handoff). |
+| Post-meeting reconciliation and map | Playbook maintainer, when minutes or final text arrive | Check every material decision against the vote and final text. Record any stated effective date and review affected goal evidence, pages, duties, and tests. Log missing records and rollout evidence separately. Rerun with the same sources and confirm zero duplicate entries. |
+| High-priority handoffs | Case-study reviewer, when a governing record changes or new evidence arrives | For each reviewed handoff, record the sender, recipient, event that starts the clock, deadline if applicable, and proof of receipt or completion. Keep the gap open if an issued record leaves any applicable field unanswered. |
+| Procedure tests and rollout evidence | Case-study reviewer, before recommending a change and again after adoption | Give every material change three separate results covering the wording check, fictional rehearsal, and check of real implementation. Record pass, fail, or open for each and cite the evidence or name what is missing. |
+| Public meeting previews and recaps | Meeting-brief reviewer, before sharing each preview or recap | Trace three consequential items, or all items if fewer than three, to their packet sources. For each recap item, check the recorded action or label it pending, and show the next check or what evidence is still needed. |
 | Book and optional AI guide | Playbook maintainer, at each edition or starter-kit review | A reader can find a cited decision and its next step. Check sources and corrections for the book. Rehearse one AI handoff and one forms-only handoff. Keep release approval visible. |
 
 Use the [current document test suite](../analysis/guides/dcg-document-checks.md#before-requesting-approval) to check proposed changes against dated governing records. Record the result and any missing archive evidence.
+
+Use the [shared evidence handoff](../.agents/skills/dcg-simbli-sync/SKILL.md#shared-evidence-handoff) to finish each post-meeting review. Track the vote, posted final text, any stated effective date, and rollout readiness separately. For December 14 item 11(e), the Board adopted eight records and Simbli posted seven matching December revisions. Exhibit 102-E(6) and rollout evidence remain open. [December record check](../dcg-current/agenda-history/2026-december/2026-12-14-record-check.md)
+
+Use the [meeting-brief skill](../.agents/skills/dcg-meeting-brief/SKILL.md) to prepare a plain-language preview and recap. The preview shows what the Board may discuss or vote on. The recap shows what the record verifies, what staff reported, and what comes back next. Label minutes pending when they are unavailable and check the recap again when they arrive.
 
 ## Long-term objective · Keep policy workflows current
 
 Help families and staff see who acts, when, and what happens next. Maintain the [public workflows](https://rubelw.github.io/dcg_goal_alignment/dcg-case-study/workflows/) by category and job role. Start with student threat response and superintendent evaluation. Cite the adopted policies and relevant handbook editions, and show when each workflow was reviewed.
 
 On each sync and analysis run, check policy and handbook changes against the workflow sources. Review affected steps, roles, deadlines, and exceptions before publishing a revision. Show draft changes separately from adopted procedures. Use the workflow source check to catch changed or missing saved files. Test the category and role filters and source links before publishing.
+
+Prioritize handoffs that affect safety, privacy, or family access. Verify who sends and receives each form or notice, which event starts the deadline, and where staff record receipt and completion. Cite the issued record or name the exact evidence still needed. For example, the December equity regulation names the formal filing recipient, while staff instructions for referrals across equity, Section 504, and Title IX remain open. [Process gaps](https://rubelw.github.io/dcg_goal_alignment/dcg-case-study/process-evaluations/gaps/)
+
+For each material change, check the proposed wording against the governing records, run a fictional case through the staff handoffs, and check dated evidence of implementation after adoption. Keep a separate result and source for each check. A wording check can pass while an agreement check blocks rollout, as in the December Policy 405.09 review. A fictional rehearsal records what happened in the exercise. Staff records are still needed to verify actual implementation.
+
+## Proposed progress-report checks for the approved superintendent goals
+
+Use these checks in the next progress review. The November 23 approved wording stays in the [goal record](../dcg-current/goals-and-progress.md). The checks below are case-study proposals.
+
+| Approved goal | What the next report should show |
+| --- | --- |
+| **SU-01 · Carry out the Strategic Roadmap** | Use one row for each of the five Roadmap areas. Cite the plan or decision, show who was eligible and who was reached, and report a starting number and later result using comparable groups and measures where available. Start with learning and student support. Give each missing result an owner and next check date. |
+| **SU-02 · Advance the high school addition and renovation** | Compare the approved schedule and budget with actual dates and the current cost forecast. Show site-plan action, bid release, contract award, and construction start as separate milestones. Cite completed milestones and identify any delay, cost change, or disruption to classes. |
+| **SU-03 · Plan for enrollment and long-term finances** | Show dated enrollment counts and forecasts alongside staffing, classroom capacity, state aid, and General Fund effects. Report building permits as a planning input with the period and area covered. Identify the decision each scenario informs. Show scheduled salary and benefit costs separately from bargaining scenarios and leave unsupported totals open. |
 
 ## Long-term objective · Teacher support and pay planning
 
