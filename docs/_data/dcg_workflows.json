@@ -17,7 +17,7 @@
       },
       {
         "role": "Principal or lead administrator",
-        "text": "Start an investigation when you learn of a credible report, including a direct tip. After receiving a teacher’s report, notify the parents or guardians of the student who reportedly made the threat and of the students it targeted within 24 hours. Confirm office routing, backup notice, and the steps for a guardian who cannot be reached."
+        "text": "Start an investigation when you learn of a credible report, including a direct tip. After receiving a teacher’s report, notify the parents or guardians of the student who reportedly made the threat and of the students it targeted within 24 hours. The final student handbook lists family contact methods on file for individual emergencies. Confirm the direct-tip intake record, authorized backup recipient, and the notice trigger when there is no teacher report. Verify the approved retries, escalation and notice log when a guardian cannot be reached."
       },
       {
         "role": "Principal or lead administrator",
@@ -111,15 +111,15 @@
     "steps": [
       {
         "role": "Student, family, or staff",
-        "text": "Report what happened to a responsible staff member. Share dates, locations, and witnesses if known."
+        "text": "Report what happened to a responsible staff member. Share dates, locations, and witnesses if known. For a formal complaint, Regulation 104-R(1) directs families to submit the complaint form online or at the District Office."
       },
       {
         "role": "District",
-        "text": "Notify the parent or guardian of the student who may have been bullied or harassed within 24 hours after a school official receives the report under Iowa Code § 280.28(3)(f). The saved DCG regulation says 24 business hours. Confirm who sends notice on weekends and who serves as backup."
+        "text": "Notify the parent or guardian of the student who may have been bullied or harassed within 24 hours after a school official receives the report under Iowa Code § 280.28(3)(f). The saved DCG regulation says 24 business hours. Confirm who sends notice on weekends and who serves as backup. Verify how staff log report receipt and the time, method, and outcome of each notice attempt."
       },
       {
         "role": "Investigator and administrator",
-        "text": "Investigate promptly, document the findings, and decide what support, safety steps, or discipline is appropriate."
+        "text": "Investigate promptly, document the findings, and decide what support, safety steps, or discipline is appropriate. For formal student complaints, the regulation names the building principal or designee as primary investigator and district-level investigators as secondary investigators. Confirm who sends guardian notice separately."
       },
       {
         "role": "Investigator",
@@ -2594,7 +2594,7 @@
       },
       {
         "role": "Building principal",
-        "text": "After the situation is under control, the school attempts guardian contact through its emergency contact system as soon as practical. Use the earlier cutoff: one hour after the occurrence or the end of the school day. Log each attempt in Exhibit 503.06-E(1), including who tried, who they contacted, time and method, whether they reached the guardian, and any reason the deadline was missed. Confirm the building’s backup notifier. Follow the regulation for written notice and debriefing."
+        "text": "After the situation is under control, the school attempts guardian contact through its emergency contact system as soon as practical. Use the earlier cutoff: one hour after the occurrence or the end of the school day. Log each attempt on page 3 of Exhibit 503.06-E(1), including who tried, who they contacted, time and method, whether they reached the guardian, and any reason the deadline was missed. Verify who makes and logs the attempt, who serves as backup, and how to reach the backup before the cutoff. Follow the regulation for written notice and debriefing."
       },
       {
         "role": "Building principal",
