@@ -162,7 +162,7 @@
       const occurrences = field("Times this year");
       const effort = field("Hours for this role each time");
       const duty = example?.duties[element.dataset.duty];
-      const oneTime = example?.one_time[element.id];
+      const oneTime = example?.one_time?.[element.id];
       let starting = null;
       if (duty && duty.role === element.dataset.dutyRole && duty.text === element.dataset.dutyText) {
         starting = duty;
@@ -196,8 +196,9 @@
       return show;
     });
     for (const group of groups) {
-      group.hidden = !group.querySelector("[data-task-roles]:not([hidden])");
-      if (group.tagName === "DETAILS" && role.value) group.open = !group.hidden;
+      const matches = group.querySelectorAll("[data-task-roles]:not([hidden])").length;
+      group.hidden = matches === 0;
+      group.querySelector("[data-task-group-count]").textContent = `(${matches})`;
     }
     count.textContent = `${visible.length} tasks and duties shown.`;
     workload.hidden = !role.value;
@@ -205,12 +206,22 @@
   }
 
   function followLink() {
-    const target = document.getElementById(location.hash.slice(1));
-    if (target?.closest("[hidden]") && role.value) {
-      role.value = "";
-      showRole();
-      target.scrollIntoView();
+    if (!location.hash) return;
+    let id;
+    try {
+      id = decodeURIComponent(location.hash.slice(1));
+    } catch {
+      return;
     }
+    const target = document.getElementById(id);
+    const group = target?.closest("[data-task-group]");
+    if (!group) return;
+    if (target.closest("[hidden]") && role.value) {
+      role.value = "";
+      loadRole();
+    }
+    group.open = true;
+    target.scrollIntoView();
   }
 
   function loadRole() {
@@ -221,7 +232,6 @@
     label.value = "";
     roleRows.clear();
     showRole();
-    if (role.value) workload.open = true;
   }
   role.addEventListener("change", loadRole);
   employee.addEventListener("change", showRole);
