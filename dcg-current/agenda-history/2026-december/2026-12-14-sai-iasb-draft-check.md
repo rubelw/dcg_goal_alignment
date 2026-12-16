@@ -1,6 +1,6 @@
 # December 14 packet · SAI and IASB draft check
 
-**Independent public-record review · December 14, 2026 · Simbli 34087.** This review uses the saved packet. December 14 minutes are pending. Reading stages below come from the agenda. Use the minutes to establish any vote, the exact version acted on, and any stated effective date. [Packet and attachment index](../../../sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md)
+**Independent public-record review · December 14, 2026 · Simbli 34087.** This review uses the saved packet. Reading stages below describe the agenda and packet review. The [December 16 reconciliation](2026-12-14-record-check.md#december-16-reconciliation) records verified votes and posted revisions. The eight Policy 102 publication checks remain open. [Packet and attachment index](../../../sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md)
 
 ## Handbook and procedure drafts · SAI comparison
 

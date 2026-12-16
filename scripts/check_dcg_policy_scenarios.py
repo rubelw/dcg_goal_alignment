@@ -86,13 +86,20 @@ def coverage_gaps(suite, root=ROOT):
 
 
 def covered_sources(suite):
-    return {topic["source"].split("#", 1)[0] for topic in suite["topics"].values()}
+    return {
+        topic[key].split("#", 1)[0]
+        for topic in suite["topics"].values()
+        for key in ("source", "prior_source")
+        if key in topic
+    }
 
 
 def current_sources(root):
     sources = set()
     for catalog in document_catalogs(root):
         for document in catalog["documents"].values():
+            if document.get("record_index"):
+                continue
             sources.add(document["path"])
             if document["authority"].startswith("policies/verified/"):
                 sources.add(document["authority"].split("#", 1)[0])

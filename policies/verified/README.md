@@ -12,6 +12,10 @@ Checked December 4, 2026. These Markdown transcriptions document the adopted rev
 | [Regulation 605.08-R(1)-R(1) · Artificial Intelligence in the Educational Environment - Regulation - Regulation](https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=36031143&revid=tnNpyggoQLZVgrYVejjhFQ==&ptid=Xyxb8pg72q5JiUkyXF5uslshg==&secid=n2f0lSIL2pSIvcByjPQfslshQ==&PG=6&IRP=0&isPndg=false) | 02/26/2024 (reviewed) | [Markdown](regulation-605-08-r-1-r-1-artificial-intelligence.md) | [Historical snapshot](../snapshot/regulation-605-08-r-1-r-1-artificial-intelligence-in-the-educational-environment-regulation-regulati-48ed35fd8a.md) |
 | [Policy 107 · Religious Expression](https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=36031143&revid=CK6XY5V0d2SFPjnjHLpL9Q==&ptid=Xyxb8pg72q5JiUkyXF5uslshg==&secid=dNtXA7zJhkroyMAcslshrjccw==&PG=6&IRP=0&isPndg=false) | 11/23/2026 (adopted) | [Markdown](policy-107-religious-expression.md) | No linked historical copy |
 
+## December 14 updates
+
+[Open the 26 adopted December 14 policies and regulations and the publication check](updates-2026-12-16/README.md).
+
 ## Coverage
 
 [Open the 461-entry official manual inventory](official-manual-inventory.md) for the exact status of every record.

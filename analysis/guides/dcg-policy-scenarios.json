@@ -50,8 +50,24 @@
       ]
     },
     "digital-instruction": {
-      "source": "policies/verified/manual-2026-12-04/605-04.md",
+      "source": "policies/verified/updates-2026-12-16/pdf/605-04.pdf",
       "current_rules": [
+        {
+          "when": {
+            "case": "guardian requests further reduction in K–5 digital instruction"
+          },
+          "outcome": {
+            "may_request": true
+          }
+        },
+        {
+          "when": {
+            "exception": "internet instruction meeting minimum calendar requirements"
+          },
+          "outcome": {
+            "daily_limit_applies": false
+          }
+        },
         {
           "when": {
             "exception": "IEP"
@@ -112,7 +128,8 @@
           "facts": {
             "elementary": true,
             "minutes": 60,
-            "exception": "none"
+            "exception": "none",
+            "case": "routine instruction"
           },
           "expected": {
             "daily_limit_applies": true,
@@ -124,7 +141,8 @@
           "facts": {
             "elementary": true,
             "minutes": 61,
-            "exception": "none"
+            "exception": "none",
+            "case": "routine instruction"
           },
           "expected": {
             "daily_limit_applies": true,
@@ -136,7 +154,8 @@
           "facts": {
             "elementary": true,
             "minutes": 75,
-            "exception": "IEP"
+            "exception": "IEP",
+            "case": "routine instruction"
           },
           "expected": {
             "daily_limit_applies": false
@@ -147,7 +166,8 @@
           "facts": {
             "elementary": true,
             "minutes": 75,
-            "exception": "Section 504"
+            "exception": "Section 504",
+            "case": "routine instruction"
           },
           "expected": {
             "daily_limit_applies": false
@@ -158,7 +178,8 @@
           "facts": {
             "elementary": true,
             "minutes": 75,
-            "exception": "assistive technology"
+            "exception": "assistive technology",
+            "case": "routine instruction"
           },
           "expected": {
             "daily_limit_applies": false
@@ -169,13 +190,35 @@
           "facts": {
             "elementary": false,
             "minutes": 75,
-            "exception": "none"
+            "exception": "none",
+            "case": "routine instruction"
           },
           "expected": {
             "daily_limit_applies": false
           }
+        },
+        {
+          "id": "qualifying-internet-instruction",
+          "facts": {
+            "exception": "internet instruction meeting minimum calendar requirements",
+            "case": "routine instruction"
+          },
+          "expected": {
+            "daily_limit_applies": false
+          }
+        },
+        {
+          "id": "guardian-requests-further-reduction",
+          "facts": {
+            "case": "guardian requests further reduction in K–5 digital instruction",
+            "exception": "none"
+          },
+          "expected": {
+            "may_request": true
+          }
         }
-      ]
+      ],
+      "prior_source": "policies/verified/manual-2026-12-04/605-04.md"
     },
     "activities-appeal": {
       "source": "sources/dcg/board_meetings/archive/DCG-SchoolBoard/2026-06-22/regular meeting/Student Activity Handbook 26-27_580668l3gopba1re3sblvzndz4z2gl.pdf#page=12",
@@ -267,8 +310,22 @@
       ]
     },
     "closed-session": {
-      "source": "policies/verified/manual-2026-12-04/212.md",
+      "source": "policies/verified/updates-2026-12-16/pdf/212.pdf",
       "current_rules": [
+        {
+          "when": {
+            "task": "retain closed-session records"
+          },
+          "outcome": {
+            "keep_minutes_and_recording": "one year",
+            "record": [
+              "motion",
+              "roll call",
+              "members present",
+              "begin and end times"
+            ]
+          }
+        },
         {
           "when": {
             "task": "final action"
@@ -325,12 +382,36 @@
           "expected": {
             "keep": "sealed"
           }
+        },
+        {
+          "id": "closed-session-minutes-retention",
+          "facts": {
+            "task": "retain closed-session records"
+          },
+          "expected": {
+            "keep_minutes_and_recording": "one year",
+            "record": [
+              "motion",
+              "roll call",
+              "members present",
+              "begin and end times"
+            ]
+          }
         }
-      ]
+      ],
+      "prior_source": "policies/verified/manual-2026-12-04/212.md"
     },
     "compulsory-attendance": {
-      "source": "policies/verified/manual-2026-12-04/501-09.md",
+      "source": "policies/verified/updates-2026-12-16/pdf/501-09.pdf",
       "current_rules": [
+        {
+          "when": {
+            "school_sponsored_activity": true
+          },
+          "outcome": {
+            "attendance_rule_applies": false
+          }
+        },
         {
           "when": {
             "plan_affects_attendance": true
@@ -374,7 +455,8 @@
           "id": "exactly-ten-percent",
           "facts": {
             "absence_percent": 10,
-            "plan_affects_attendance": false
+            "plan_affects_attendance": false,
+            "school_sponsored_activity": false
           },
           "expected": {
             "chronic": false,
@@ -385,7 +467,8 @@
           "id": "eleven-percent",
           "facts": {
             "absence_percent": 11,
-            "plan_affects_attendance": false
+            "plan_affects_attendance": false,
+            "school_sponsored_activity": false
           },
           "expected": {
             "chronic": true,
@@ -396,7 +479,8 @@
           "id": "nineteen-not-truancy",
           "facts": {
             "absence_percent": 19,
-            "plan_affects_attendance": false
+            "plan_affects_attendance": false,
+            "school_sponsored_activity": false
           },
           "expected": {
             "chronic": true,
@@ -407,7 +491,8 @@
           "id": "twenty-is-truancy",
           "facts": {
             "absence_percent": 20,
-            "plan_affects_attendance": false
+            "plan_affects_attendance": false,
+            "school_sponsored_activity": false
           },
           "expected": {
             "chronic": true,
@@ -418,13 +503,24 @@
           "id": "section-504-affects-attendance",
           "facts": {
             "absence_percent": 20,
-            "plan_affects_attendance": true
+            "plan_affects_attendance": true,
+            "school_sponsored_activity": false
+          },
+          "expected": {
+            "attendance_rule_applies": false
+          }
+        },
+        {
+          "id": "school-sponsored-competition",
+          "facts": {
+            "school_sponsored_activity": true
           },
           "expected": {
             "attendance_rule_applies": false
           }
         }
-      ]
+      ],
+      "prior_source": "policies/verified/manual-2026-12-04/501-09.md"
     },
     "volunteer-screening": {
       "source": "policies/verified/manual-2026-12-04/903-02.md",
@@ -466,8 +562,20 @@
       ]
     },
     "immunization-enrollment": {
-      "source": "policies/verified/manual-2026-12-04/507-01.md",
+      "source": "policies/verified/updates-2026-12-16/pdf/507-01.pdf",
       "current_rules": [
+        {
+          "when": {
+            "communication": "immunization registration email"
+          },
+          "outcome": {
+            "include": [
+              "requirements",
+              "medical and religious exemptions",
+              "provisional enrollment when applicable"
+            ]
+          }
+        },
         {
           "when": {
             "valid_exemption_certificate": true
@@ -496,7 +604,8 @@
           "id": "documented-religious-exemption",
           "facts": {
             "valid_exemption_certificate": true,
-            "immunization_in_progress": false
+            "immunization_in_progress": false,
+            "communication": "individual enrollment"
           },
           "expected": {
             "valid_exemption_path": true
@@ -506,7 +615,8 @@
           "id": "medical-exemption-certificate-missing",
           "facts": {
             "valid_exemption_certificate": false,
-            "immunization_in_progress": false
+            "immunization_in_progress": false,
+            "communication": "individual enrollment"
           },
           "expected": {
             "valid_exemption_path": false
@@ -516,13 +626,30 @@
           "id": "vaccination-series-in-progress",
           "facts": {
             "valid_exemption_certificate": false,
-            "immunization_in_progress": true
+            "immunization_in_progress": true,
+            "communication": "individual enrollment"
           },
           "expected": {
             "conditional_admission": "may be allowed"
           }
+        },
+        {
+          "id": "registration-email-immunization-content",
+          "facts": {
+            "communication": "immunization registration email",
+            "valid_exemption_certificate": false,
+            "immunization_in_progress": false
+          },
+          "expected": {
+            "include": [
+              "requirements",
+              "medical and religious exemptions",
+              "provisional enrollment when applicable"
+            ]
+          }
         }
-      ]
+      ],
+      "prior_source": "policies/verified/manual-2026-12-04/507-01.md"
     },
     "classified-professional-leave": {
       "source": "policies/verified/manual-2026-12-04/414.md",
@@ -592,12 +719,12 @@
       ]
     },
     "nonemergency-purchasing": {
-      "source": "policies/verified/manual-2026-12-04/705-01.md",
+      "source": "policies/verified/updates-2026-12-16/pdf/705-01.pdf",
       "current_rules": [
         {
           "when": {
             "amount_dollars": {
-              "gt": 205999
+              "gt": 219999
             }
           },
           "outcome": {
@@ -607,7 +734,7 @@
         {
           "when": {
             "amount_dollars": {
-              "gt": 82000
+              "gt": 87000
             }
           },
           "outcome": {
@@ -616,7 +743,7 @@
         },
         {
           "when": {
-            "amount_dollars": 82000
+            "amount_dollars": 87000
           },
           "outcome": {
             "route": "requires clarification"
@@ -631,45 +758,46 @@
       ],
       "scenarios": [
         {
-          "id": "equipment-at-82001",
+          "id": "equipment-at-87001",
           "facts": {
-            "amount_dollars": 82001
+            "amount_dollars": 87001
           },
           "expected": {
             "route": "obtain quotes before Board approval"
           }
         },
         {
-          "id": "goods-at-206000",
+          "id": "goods-at-220000",
           "facts": {
-            "amount_dollars": 206000
+            "amount_dollars": 220000
           },
           "expected": {
             "route": "competitive sealed bids"
           }
         },
         {
-          "id": "goods-at-82000-gap",
+          "id": "goods-at-87000-gap",
           "facts": {
-            "amount_dollars": 82000
+            "amount_dollars": 87000
           },
           "expected": {
             "route": "requires clarification"
           }
         },
         {
-          "id": "goods-below-82000",
+          "id": "goods-below-87000",
           "facts": {
-            "amount_dollars": 81999
+            "amount_dollars": 86999
           },
           "expected": {
             "route": "superintendent may authorize without competitive bids or prior Board approval"
           }
         }
-      ]
+      ],
+      "prior_source": "policies/verified/manual-2026-12-04/705-01.md"
     },
     "student-complaint": {
-      "source": "policies/verified/manual-2026-12-04/502-04.md",
+      "source": "policies/verified/updates-2026-12-16/pdf/502-04.pdf",
       "current_rules": [
         {
           "when": {
@@ -734,7 +862,8 @@
             "board_has_discretion": true
           }
         }
-      ]
+      ],
+      "prior_source": "policies/verified/manual-2026-12-04/502-04.md"
     },
     "education-record-access": {
       "source": "policies/verified/manual-2026-12-04/506-01.md",
@@ -926,7 +1055,7 @@
       ]
     },
     "board-organization": {
-      "source": "policies/verified/manual-2026-12-04/200-01-r-1.md",
+      "source": "policies/verified/updates-2026-12-16/pdf/200-01-r-1.pdf",
       "current_rules": [
         {
           "when": {
@@ -961,7 +1090,8 @@
             ]
           }
         }
-      ]
+      ],
+      "prior_source": "policies/verified/manual-2026-12-04/200-01-r-1.md"
     },
     "open-board-meetings": {
       "source": "policies/verified/manual-2026-12-04/211.md",
@@ -1102,8 +1232,27 @@
       ]
     },
     "classroom-readmission": {
-      "source": "policies/verified/manual-2026-12-04/503-11-r-1.md",
+      "source": "policies/verified/updates-2026-12-16/pdf/503-11-r-1.pdf",
       "current_rules": [
+        {
+          "when": {
+            "removed_for_assault_on_teacher": true,
+            "teacher_consents": false
+          },
+          "outcome": {
+            "return_to_that_classroom": false
+          }
+        },
+        {
+          "when": {
+            "severe_or_pervasive": true,
+            "teacher_requests_maximum": true
+          },
+          "outcome": {
+            "principal_action": "maximum allowed by district policy",
+            "apply_disability_safeguards": true
+          }
+        },
         {
           "when": {
             "grade": 3,
@@ -1153,7 +1302,9 @@
           "facts": {
             "grade": 3,
             "disruption": "nonviolent",
-            "plan": "none"
+            "plan": "none",
+            "removed_for_assault_on_teacher": false,
+            "severe_or_pervasive": false
           },
           "expected": {
             "meeting_before_return": [
@@ -1167,7 +1318,9 @@
           "facts": {
             "grade": 8,
             "disruption": "nonviolent",
-            "plan": "none"
+            "plan": "none",
+            "removed_for_assault_on_teacher": false,
+            "severe_or_pervasive": false
           },
           "expected": {
             "meeting_before_return": [
@@ -1182,7 +1335,9 @@
           "facts": {
             "grade": 8,
             "disruption": "nonviolent",
-            "plan": "IEP"
+            "plan": "IEP",
+            "removed_for_assault_on_teacher": false,
+            "severe_or_pervasive": false
           },
           "expected": {
             "meeting_before_return": [
@@ -1192,8 +1347,32 @@
             "earliest_return": "next school day",
             "check_disability_safeguards": true
           }
+        },
+        {
+          "id": "severe-disruption-with-teacher-request",
+          "facts": {
+            "severe_or_pervasive": true,
+            "teacher_requests_maximum": true,
+            "removed_for_assault_on_teacher": false
+          },
+          "expected": {
+            "principal_action": "maximum allowed by district policy",
+            "apply_disability_safeguards": true
+          }
+        },
+        {
+          "id": "assault-on-teacher-without-consent-to-return",
+          "facts": {
+            "removed_for_assault_on_teacher": true,
+            "teacher_consents": false,
+            "severe_or_pervasive": false
+          },
+          "expected": {
+            "return_to_that_classroom": false
+          }
         }
-      ]
+      ],
+      "prior_source": "policies/verified/manual-2026-12-04/503-11-r-1.md"
     },
     "student-group-gift": {
       "source": "policies/verified/manual-2026-12-04/508-01.md",
@@ -1222,7 +1401,7 @@
       ]
     },
     "annual-finance-trends": {
-      "source": "policies/verified/manual-2026-12-04/701-05-r-1.md",
+      "source": "policies/verified/updates-2026-12-16/pdf/701-05-r-1.pdf",
       "current_rules": [
         {
           "when": {
@@ -1232,6 +1411,14 @@
             "recipient": "Board",
             "as_of": "June 30 of preceding fiscal year",
             "minimum_years": 4
+          }
+        },
+        {
+          "when": {
+            "report": "maximum unspent balance"
+          },
+          "outcome": {
+            "maximum_percent": 35
           }
         }
       ],
@@ -1246,8 +1433,18 @@
             "as_of": "June 30 of preceding fiscal year",
             "minimum_years": 4
           }
+        },
+        {
+          "id": "maximum-unspent-balance",
+          "facts": {
+            "report": "maximum unspent balance"
+          },
+          "expected": {
+            "maximum_percent": 35
+          }
         }
-      ]
+      ],
+      "prior_source": "policies/verified/manual-2026-12-04/701-05-r-1.md"
     },
     "drone-permission": {
       "source": "policies/verified/manual-2026-12-04/906.md",
@@ -2419,7 +2616,7 @@
       ]
     },
     "activity-approval-and-participation": {
-      "source": "policies/verified/manual-2026-12-04/504-06.md",
+      "source": "policies/verified/updates-2026-12-16/pdf/504-06.pdf",
       "current_rules": [
         {
           "when": {
@@ -2441,12 +2638,18 @@
         },
         {
           "when": {
-            "case": "eighth grader seeks both levels in same sport and season with guardian permission"
+            "case": "eighth grader with permission and required physical seeks both levels in the same winter sport"
           },
           "outcome": {
-            "may_participate_at_high_school": true,
-            "may_play_on_eighth_grade_team_in_same_sport_and_season": false,
-            "annual_athletic_physical_required": true
+            "may_play_both_levels": true
+          }
+        },
+        {
+          "when": {
+            "case": "eighth grader seeks both levels in the same fall sport"
+          },
+          "outcome": {
+            "winter_exception_applies": false
           }
         }
       ],
@@ -2472,17 +2675,25 @@
           }
         },
         {
-          "id": "eighth-grade-student-with-permission",
+          "id": "eighth-grade-winter-dual-participation",
           "facts": {
-            "case": "eighth grader seeks both levels in same sport and season with guardian permission"
+            "case": "eighth grader with permission and required physical seeks both levels in the same winter sport"
           },
           "expected": {
-            "may_participate_at_high_school": true,
-            "may_play_on_eighth_grade_team_in_same_sport_and_season": false,
-            "annual_athletic_physical_required": true
+            "may_play_both_levels": true
+          }
+        },
+        {
+          "id": "eighth-grade-outside-winter",
+          "facts": {
+            "case": "eighth grader seeks both levels in the same fall sport"
+          },
+          "expected": {
+            "winter_exception_applies": false
           }
         }
-      ]
+      ],
+      "prior_source": "policies/verified/manual-2026-12-04/504-06.md"
     },
     "student-medication-intake": {
       "source": "policies/verified/manual-2026-12-04/507-02.md",
@@ -2547,11 +2758,11 @@
       ]
     },
     "religion-in-coursework": {
-      "source": "policies/verified/manual-2026-12-04/603-08.md",
+      "source": "policies/verified/updates-2026-12-16/pdf/603-08.pdf",
       "current_rules": [
         {
           "when": {
-            "case": "historical study with secular purpose and no advancement or inhibition"
+            "case": "study religious history and traditions without preferential or derogatory treatment"
           },
           "outcome": {
             "study_of_religious_history_permitted": true
@@ -2559,10 +2770,10 @@
         },
         {
           "when": {
-            "case": "primary objective advances religion"
+            "case": "use school authority to impose religious belief"
           },
           "outcome": {
-            "meets_stated_guidelines": false
+            "permitted": false
           }
         }
       ],
@@ -2570,25 +2781,26 @@
         {
           "id": "study-religions-in-world-history",
           "facts": {
-            "case": "historical study with secular purpose and no advancement or inhibition"
+            "case": "study religious history and traditions without preferential or derogatory treatment"
           },
           "expected": {
             "study_of_religious_history_permitted": true
           }
         },
         {
-          "id": "coursework-primary-goal-promotes-religion",
+          "id": "school-authority-imposes-belief",
           "facts": {
-            "case": "primary objective advances religion"
+            "case": "use school authority to impose religious belief"
           },
           "expected": {
-            "meets_stated_guidelines": false
+            "permitted": false
           }
         }
-      ]
+      ],
+      "prior_source": "policies/verified/manual-2026-12-04/603-08.md"
     },
     "classroom-space-review": {
-      "source": "policies/verified/manual-2026-12-04/606-06.md",
+      "source": "policies/verified/updates-2026-12-16/pdf/606-06.pdf",
       "current_rules": [
         {
           "when": {
@@ -2632,7 +2844,8 @@
             "review_by": "Board"
           }
         }
-      ]
+      ],
+      "prior_source": "policies/verified/manual-2026-12-04/606-06.md"
     },
     "goods-and-services-claims": {
       "source": "policies/verified/manual-2026-12-04/705-03.md",
@@ -2730,25 +2943,24 @@
       ]
     },
     "senior-activity-passes": {
-      "source": "policies/verified/manual-2026-12-04/909.md",
+      "source": "policies/verified/updates-2026-12-16/pdf/909.pdf",
       "current_rules": [
         {
           "when": {
-            "case": "district resident age 65 at regular district event"
+            "case": "district supporter age 60 requests regular-season pass"
           },
           "outcome": {
             "eligible": true,
-            "issuer": "superintendent secretary",
-            "valid_while_district_resident": true
+            "cost": "complimentary",
+            "pickup": "Activities Office"
           }
         },
         {
           "when": {
-            "case": "nonresident age 65 at regular district event"
+            "case": "district supporter age 59 requests regular-season pass"
           },
           "outcome": {
-            "eligible_to_purchase": true,
-            "price": "half price"
+            "eligible": false
           }
         },
         {
@@ -2762,24 +2974,23 @@
       ],
       "scenarios": [
         {
-          "id": "district-resident-turns-sixty-five",
+          "id": "supporter-turns-sixty",
           "facts": {
-            "case": "district resident age 65 at regular district event"
+            "case": "district supporter age 60 requests regular-season pass"
           },
           "expected": {
             "eligible": true,
-            "issuer": "superintendent secretary",
-            "valid_while_district_resident": true
+            "cost": "complimentary",
+            "pickup": "Activities Office"
           }
         },
         {
-          "id": "nonresident-age-sixty-five",
+          "id": "supporter-age-fifty-nine",
           "facts": {
-            "case": "nonresident age 65 at regular district event"
+            "case": "district supporter age 59 requests regular-season pass"
           },
           "expected": {
-            "eligible_to_purchase": true,
-            "price": "half price"
+            "eligible": false
           }
         },
         {
@@ -2791,7 +3002,8 @@
             "accept_pass": false
           }
         }
-      ]
+      ],
+      "prior_source": "policies/verified/manual-2026-12-04/909.md"
     },
     "student-handbook-devices": {
       "source": "sources/dcg/board_meetings/public_packets/2026-08-12/special meeting/Final DCG Student Handbook 2026-27_600998l3gopba1re3sblvzndz4z2gl.pdf#page=8",
@@ -5616,7 +5828,7 @@
       ]
     },
     "incoming-board-organization": {
-      "source": "policies/verified/manual-2026-12-04/200-01.md",
+      "source": "policies/verified/updates-2026-12-16/pdf/200-01.pdf",
       "current_rules": [
         {
           "when": {
@@ -5645,7 +5857,8 @@
             "outgoing_board": "transfer materials and responsibility"
           }
         }
-      ]
+      ],
+      "prior_source": "policies/verified/manual-2026-12-04/200-01.md"
     },
     "board-president-special-meeting": {
       "source": "policies/verified/manual-2026-12-04/206-01.md",
@@ -7946,7 +8159,7 @@
       ]
     },
     "withdrawal-and-record-routing": {
-      "source": "policies/verified/manual-2026-12-04/501-07.md",
+      "source": "policies/verified/updates-2026-12-16/pdf/501-07.pdf",
       "current_rules": [
         {
           "when": {
@@ -7967,6 +8180,15 @@
               "new district",
               "recipient at new district"
             ]
+          }
+        },
+        {
+          "when": {
+            "stage": "compulsory-age withdrawal without public or accredited nonpublic transfer"
+          },
+          "outcome": {
+            "notify": "Superintendent",
+            "file": "applicable reports"
           }
         }
       ],
@@ -7993,8 +8215,19 @@
               "recipient at new district"
             ]
           }
+        },
+        {
+          "id": "compulsory-age-withdrawal-without-school-transfer",
+          "facts": {
+            "stage": "compulsory-age withdrawal without public or accredited nonpublic transfer"
+          },
+          "expected": {
+            "notify": "Superintendent",
+            "file": "applicable reports"
+          }
         }
-      ]
+      ],
+      "prior_source": "policies/verified/manual-2026-12-04/501-07.md"
     },
     "locker-inspection-conditions": {
       "source": "policies/verified/manual-2026-12-04/502-08-r-1.md",
@@ -8421,7 +8654,7 @@
       ]
     },
     "exempt-teacher-hearing-record": {
-      "source": "policies/verified/manual-2026-12-04/212-01.md",
+      "source": "policies/verified/updates-2026-12-16/pdf/212-01.pdf",
       "current_rules": [
         {
           "when": {
@@ -8442,7 +8675,8 @@
             "record": "verbatim by court reporter"
           }
         }
-      ]
+      ],
+      "prior_source": "policies/verified/manual-2026-12-04/212-01.md"
     },
     "board-official-duty-insurance": {
       "source": "policies/verified/manual-2026-12-04/216-05.md",
@@ -10829,7 +11063,7 @@
       ]
     },
     "elementary-basic-program": {
-      "source": "policies/verified/manual-2026-12-04/603-01.md",
+      "source": "policies/verified/updates-2026-12-16/pdf/603-01.pdf",
       "current_rules": [
         {
           "when": {
@@ -10872,7 +11106,8 @@
             ]
           }
         }
-      ]
+      ],
+      "prior_source": "policies/verified/manual-2026-12-04/603-01.md"
     },
     "field-trip-learning-approval": {
       "source": "policies/verified/manual-2026-12-04/603-02.star.md",
@@ -13177,7 +13412,7 @@
       ]
     },
     "service-animal-campus-control": {
-      "source": "policies/verified/manual-2026-12-04/105.md",
+      "source": "policies/verified/updates-2026-12-16/pdf/105.pdf",
       "current_rules": [
         {
           "when": {
@@ -13200,7 +13435,8 @@
             "control": "individual with disability or handler keeps animal under control"
           }
         }
-      ]
+      ],
+      "prior_source": "policies/verified/manual-2026-12-04/105.md"
     },
     "title-ix-support-without-formal-complaint": {
       "source": "policies/verified/manual-2026-12-04/106.md",
@@ -17959,6 +18195,287 @@
           "expected": {
             "report_to": "Director of Custodial Services & Buildings",
             "report_timing": "immediately"
+          }
+        }
+      ]
+    },
+    "general-employee-complaints-adopted": {
+      "source": "policies/verified/updates-2026-12-16/pdf/401-04.pdf",
+      "current_rules": [
+        {
+          "when": {
+            "type": "general",
+            "stage": "principal unresolved"
+          },
+          "outcome": {
+            "next": "Superintendent or designee",
+            "within_days_after_speaking_with_principal": 5
+          }
+        },
+        {
+          "when": {
+            "type": "contract grievance"
+          },
+          "outcome": {
+            "next": "applicable master agreement process"
+          }
+        },
+        {
+          "when": {
+            "type": "general",
+            "stage": "superintendent unresolved"
+          },
+          "outcome": {
+            "may_request": "regular Board agenda",
+            "Board_action": "discretionary"
+          }
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "general-complaint-unresolved-by-principal",
+          "facts": {
+            "type": "general",
+            "stage": "principal unresolved"
+          },
+          "expected": {
+            "next": "Superintendent or designee",
+            "within_days_after_speaking_with_principal": 5
+          }
+        },
+        {
+          "id": "contract-grievance-has-specialized-route",
+          "facts": {
+            "type": "contract grievance"
+          },
+          "expected": {
+            "next": "applicable master agreement process"
+          }
+        },
+        {
+          "id": "unresolved-after-superintendent",
+          "facts": {
+            "type": "general",
+            "stage": "superintendent unresolved"
+          },
+          "expected": {
+            "may_request": "regular Board agenda",
+            "Board_action": "discretionary"
+          }
+        }
+      ]
+    },
+    "licensed-employee-transfer-adopted": {
+      "source": "policies/verified/updates-2026-12-16/pdf/405-07.pdf",
+      "current_rules": [
+        {
+          "when": {
+            "requester": "principal"
+          },
+          "outcome": {
+            "recommends": "Superintendent",
+            "decides": "Board"
+          }
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "principal-initiates-licensed-transfer",
+          "facts": {
+            "requester": "principal"
+          },
+          "expected": {
+            "recommends": "Superintendent",
+            "decides": "Board"
+          }
+        }
+      ]
+    },
+    "classified-employee-transfer-adopted": {
+      "source": "policies/verified/updates-2026-12-16/pdf/411-06.pdf",
+      "current_rules": [
+        {
+          "when": {
+            "requester": "employee"
+          },
+          "outcome": {
+            "transfers": "Superintendent",
+            "reported_to": "Board"
+          }
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "employee-initiates-classified-transfer",
+          "facts": {
+            "requester": "employee"
+          },
+          "expected": {
+            "transfers": "Superintendent",
+            "reported_to": "Board"
+          }
+        }
+      ]
+    },
+    "classified-probation-adopted": {
+      "source": "policies/verified/updates-2026-12-16/pdf/411-08.pdf",
+      "current_rules": [
+        {
+          "when": {
+            "new": true,
+            "part_time": true
+          },
+          "outcome": {
+            "probation_workdays": 95,
+            "part_time_workday_counts": true,
+            "waiver_authority": "Board"
+          }
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "new-part-time-classified-employee",
+          "facts": {
+            "new": true,
+            "part_time": true
+          },
+          "expected": {
+            "probation_workdays": 95,
+            "part_time_workday_counts": true,
+            "waiver_authority": "Board"
+          }
+        }
+      ]
+    },
+    "licensed-suspension-adopted": {
+      "source": "policies/verified/updates-2026-12-16/pdf/407-04.pdf",
+      "current_rules": [
+        {
+          "when": {
+            "stage": "investigation"
+          },
+          "outcome": {
+            "authority": "Superintendent",
+            "pay_discretion": true,
+            "due_process": true
+          }
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "licensed-suspension-during-investigation",
+          "facts": {
+            "stage": "investigation"
+          },
+          "expected": {
+            "authority": "Superintendent",
+            "pay_discretion": true,
+            "due_process": true
+          }
+        }
+      ]
+    },
+    "classified-suspension-adopted": {
+      "source": "policies/verified/updates-2026-12-16/pdf/413-03.pdf",
+      "current_rules": [
+        {
+          "when": {
+            "stage": "investigation"
+          },
+          "outcome": {
+            "authority": "Superintendent",
+            "pay_discretion": true,
+            "due_process": true
+          }
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "classified-suspension-during-investigation",
+          "facts": {
+            "stage": "investigation"
+          },
+          "expected": {
+            "authority": "Superintendent",
+            "pay_discretion": true,
+            "due_process": true
+          }
+        }
+      ]
+    },
+    "classified-dismissal-adopted": {
+      "source": "policies/verified/updates-2026-12-16/pdf/413-04.pdf",
+      "current_rules": [
+        {
+          "when": {
+            "immediate_for_cause": false
+          },
+          "outcome": {
+            "notice_days": 14,
+            "recommends": "Superintendent",
+            "due_process": true
+          }
+        },
+        {
+          "when": {
+            "immediate_for_cause": true
+          },
+          "outcome": {
+            "immediate_dismissal_may_apply": true,
+            "recommends": "Superintendent",
+            "due_process": true
+          }
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "ordinary-dismissal-notice",
+          "facts": {
+            "immediate_for_cause": false
+          },
+          "expected": {
+            "notice_days": 14,
+            "recommends": "Superintendent",
+            "due_process": true
+          }
+        },
+        {
+          "id": "immediate-dismissal-for-cause",
+          "facts": {
+            "immediate_for_cause": true
+          },
+          "expected": {
+            "immediate_dismissal_may_apply": true,
+            "recommends": "Superintendent",
+            "due_process": true
+          }
+        }
+      ]
+    },
+    "education-program-goals-reporting": {
+      "source": "policies/verified/updates-2026-12-16/pdf/600.pdf",
+      "current_rules": [
+        {
+          "when": {
+            "case": "annual reporting under posted Policy 600 Option I"
+          },
+          "outcome": {
+            "owner": "Board",
+            "recipient": "education program advisory committee",
+            "frequency": "annually"
+          }
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "annual-education-program-progress-report",
+          "facts": {
+            "case": "annual reporting under posted Policy 600 Option I"
+          },
+          "expected": {
+            "owner": "Board",
+            "recipient": "education program advisory committee",
+            "frequency": "annually"
           }
         }
       ]

@@ -1,0 +1,756 @@
+{
+  "digital-instruction": {
+    "blob": "cac2dbadbc47c67b521e4e23c769ce2b39ca7de1",
+    "rules": [
+      {
+        "when": {
+          "case": "guardian requests further reduction in K–5 digital instruction"
+        },
+        "outcome": {
+          "may_request": true
+        }
+      },
+      {
+        "when": {
+          "exception": "internet instruction meeting minimum calendar requirements"
+        },
+        "outcome": {
+          "daily_limit_applies": false
+        }
+      },
+      {
+        "when": {
+          "exception": "IEP"
+        },
+        "outcome": {
+          "daily_limit_applies": false
+        }
+      },
+      {
+        "when": {
+          "exception": "Section 504"
+        },
+        "outcome": {
+          "daily_limit_applies": false
+        }
+      },
+      {
+        "when": {
+          "exception": "assistive technology"
+        },
+        "outcome": {
+          "daily_limit_applies": false
+        }
+      },
+      {
+        "when": {
+          "elementary": true,
+          "minutes": {
+            "gt": 60
+          }
+        },
+        "outcome": {
+          "daily_limit_applies": true,
+          "within_limit": false
+        }
+      },
+      {
+        "when": {
+          "elementary": true
+        },
+        "outcome": {
+          "daily_limit_applies": true,
+          "within_limit": true
+        }
+      },
+      {
+        "when": {
+          "elementary": false
+        },
+        "outcome": {
+          "daily_limit_applies": false
+        }
+      }
+    ]
+  },
+  "closed-session": {
+    "blob": "089c3ddb819f79d5b474ee677b17511f15a04b5b",
+    "rules": [
+      {
+        "when": {
+          "task": "retain closed-session records"
+        },
+        "outcome": {
+          "keep_minutes_and_recording": "one year",
+          "record": [
+            "motion",
+            "roll call",
+            "members present",
+            "begin and end times"
+          ]
+        }
+      },
+      {
+        "when": {
+          "task": "final action"
+        },
+        "outcome": {
+          "final_action_location": "open session"
+        }
+      },
+      {
+        "when": {
+          "task": "records",
+          "real_estate_complete": true
+        },
+        "outcome": {
+          "keep": "release after transaction"
+        }
+      },
+      {
+        "when": {
+          "task": "records"
+        },
+        "outcome": {
+          "keep": "sealed"
+        }
+      }
+    ]
+  },
+  "compulsory-attendance": {
+    "blob": "31c497e0c43b71534a8c5a74210dc744f1c8f796",
+    "rules": [
+      {
+        "when": {
+          "school_sponsored_activity": true
+        },
+        "outcome": {
+          "attendance_rule_applies": false
+        }
+      },
+      {
+        "when": {
+          "plan_affects_attendance": true
+        },
+        "outcome": {
+          "attendance_rule_applies": false
+        }
+      },
+      {
+        "when": {
+          "absence_percent": {
+            "gt": 19
+          }
+        },
+        "outcome": {
+          "chronic": true,
+          "truant": true
+        }
+      },
+      {
+        "when": {
+          "absence_percent": {
+            "gt": 10
+          }
+        },
+        "outcome": {
+          "chronic": true,
+          "truant": false
+        }
+      },
+      {
+        "when": {},
+        "outcome": {
+          "chronic": false,
+          "truant": false
+        }
+      }
+    ]
+  },
+  "immunization-enrollment": {
+    "blob": "055b38e4c8c25e6afea63bfc46f448f3e9b8881a",
+    "rules": [
+      {
+        "when": {
+          "communication": "immunization registration email"
+        },
+        "outcome": {
+          "include": [
+            "requirements",
+            "medical and religious exemptions",
+            "provisional enrollment when applicable"
+          ]
+        }
+      },
+      {
+        "when": {
+          "valid_exemption_certificate": true
+        },
+        "outcome": {
+          "valid_exemption_path": true
+        }
+      },
+      {
+        "when": {
+          "immunization_in_progress": true
+        },
+        "outcome": {
+          "conditional_admission": "may be allowed"
+        }
+      },
+      {
+        "when": {},
+        "outcome": {
+          "valid_exemption_path": false
+        }
+      }
+    ]
+  },
+  "nonemergency-purchasing": {
+    "blob": "78189fcb57b51ea510265149b39eba94cbfe620a",
+    "rules": [
+      {
+        "when": {
+          "amount_dollars": {
+            "gt": 219999
+          }
+        },
+        "outcome": {
+          "route": "competitive sealed bids"
+        }
+      },
+      {
+        "when": {
+          "amount_dollars": {
+            "gt": 87000
+          }
+        },
+        "outcome": {
+          "route": "obtain quotes before Board approval"
+        }
+      },
+      {
+        "when": {
+          "amount_dollars": 87000
+        },
+        "outcome": {
+          "route": "requires clarification"
+        }
+      },
+      {
+        "when": {},
+        "outcome": {
+          "route": "superintendent may authorize without competitive bids or prior Board approval"
+        }
+      }
+    ]
+  },
+  "student-complaint": {
+    "blob": "feff62e9b3d042726c297fa562246d4c1722aa9f",
+    "rules": [
+      {
+        "when": {
+          "stage": "employee decision"
+        },
+        "outcome": {
+          "next": "principal",
+          "deadline": 5,
+          "unit": "school days"
+        }
+      },
+      {
+        "when": {
+          "stage": "principal discussion"
+        },
+        "outcome": {
+          "next": "superintendent",
+          "deadline": 5,
+          "unit": "days"
+        }
+      },
+      {
+        "when": {
+          "stage": "superintendent discussion"
+        },
+        "outcome": {
+          "next": "request regular Board agenda placement",
+          "board_has_discretion": true
+        }
+      }
+    ]
+  },
+  "board-organization": {
+    "blob": "15407d5d0f778ab7328c437ec833a05bce30f3ef",
+    "rules": [
+      {
+        "when": {
+          "odd_year": true,
+          "event": "canvass complete"
+        },
+        "outcome": {
+          "schedule": "at or before first regular meeting after canvass",
+          "notice_by": "Board secretary",
+          "notify": [
+            "members",
+            "members-elect",
+            "public"
+          ]
+        }
+      }
+    ]
+  },
+  "classroom-readmission": {
+    "blob": "93007fb032d17c91e690aa6f75a09620051e3922",
+    "rules": [
+      {
+        "when": {
+          "removed_for_assault_on_teacher": true,
+          "teacher_consents": false
+        },
+        "outcome": {
+          "return_to_that_classroom": false
+        }
+      },
+      {
+        "when": {
+          "severe_or_pervasive": true,
+          "teacher_requests_maximum": true
+        },
+        "outcome": {
+          "principal_action": "maximum allowed by district policy",
+          "apply_disability_safeguards": true
+        }
+      },
+      {
+        "when": {
+          "grade": 3,
+          "disruption": "nonviolent",
+          "plan": "none"
+        },
+        "outcome": {
+          "meeting_before_return": [
+            "teacher",
+            "principal or designee"
+          ]
+        }
+      },
+      {
+        "when": {
+          "grade": 8,
+          "disruption": "nonviolent",
+          "plan": "none"
+        },
+        "outcome": {
+          "meeting_before_return": [
+            "teacher",
+            "principal or designee"
+          ],
+          "earliest_return": "next school day"
+        }
+      },
+      {
+        "when": {
+          "grade": 8,
+          "disruption": "nonviolent",
+          "plan": "IEP"
+        },
+        "outcome": {
+          "meeting_before_return": [
+            "teacher",
+            "principal or designee"
+          ],
+          "earliest_return": "next school day",
+          "check_disability_safeguards": true
+        }
+      }
+    ]
+  },
+  "annual-finance-trends": {
+    "blob": "6eb4fe63e45ac62602f2b16315c8ea148d8d9812",
+    "rules": [
+      {
+        "when": {
+          "report": "annual financial indicators"
+        },
+        "outcome": {
+          "recipient": "Board",
+          "as_of": "June 30 of preceding fiscal year",
+          "minimum_years": 4
+        }
+      },
+      {
+        "when": {
+          "report": "maximum unspent balance"
+        },
+        "outcome": {
+          "maximum_percent": 35
+        }
+      }
+    ]
+  },
+  "activity-approval-and-participation": {
+    "blob": "35d64dd3a7b53546f17c443f8f4a7bf12fe653a2",
+    "rules": [
+      {
+        "when": {
+          "case": "ordinary school activity event"
+        },
+        "outcome": {
+          "approver": "Superintendent",
+          "avoid_disrupting_district_operations": true
+        }
+      },
+      {
+        "when": {
+          "case": "school event with unusual travel and expense"
+        },
+        "outcome": {
+          "approver": "Board",
+          "avoid_disrupting_district_operations": true
+        }
+      },
+      {
+        "when": {
+          "case": "eighth grader with permission and required physical seeks both levels in the same winter sport"
+        },
+        "outcome": {
+          "may_play_both_levels": true
+        }
+      },
+      {
+        "when": {
+          "case": "eighth grader seeks both levels in the same fall sport"
+        },
+        "outcome": {
+          "winter_exception_applies": false
+        }
+      }
+    ]
+  },
+  "religion-in-coursework": {
+    "blob": "159b2c29bc7944e1689e19fee38fff696c9d03e3",
+    "rules": [
+      {
+        "when": {
+          "case": "study religious history and traditions without preferential or derogatory treatment"
+        },
+        "outcome": {
+          "study_of_religious_history_permitted": true
+        }
+      },
+      {
+        "when": {
+          "case": "use school authority to impose religious belief"
+        },
+        "outcome": {
+          "permitted": false
+        }
+      }
+    ]
+  },
+  "classroom-space-review": {
+    "blob": "5ce360913522c10613ff3d8a9b5acfdf2a99e855",
+    "rules": [
+      {
+        "when": {
+          "case": "potential overload at one grade"
+        },
+        "outcome": {
+          "decision_basis": "case by case",
+          "decision_owner": "Board",
+          "district_may_deny_entry": true
+        }
+      },
+      {
+        "when": {
+          "case": "annual policy review"
+        },
+        "outcome": {
+          "bring_to_board": "Superintendent",
+          "review_by": "Board"
+        }
+      }
+    ]
+  },
+  "senior-activity-passes": {
+    "blob": "ecfe1ec59b14fe28940dfddc07064d5a3e2f45ef",
+    "rules": [
+      {
+        "when": {
+          "case": "district supporter age 60 requests regular-season pass"
+        },
+        "outcome": {
+          "eligible": true,
+          "cost": "complimentary",
+          "pickup": "Activities Office"
+        }
+      },
+      {
+        "when": {
+          "case": "district supporter age 59 requests regular-season pass"
+        },
+        "outcome": {
+          "eligible": false
+        }
+      },
+      {
+        "when": {
+          "case": "state tournament series event"
+        },
+        "outcome": {
+          "accept_pass": false
+        }
+      }
+    ]
+  },
+  "incoming-board-organization": {
+    "blob": "cf27343180c5ea866f391498aa165081fb9cbfe1",
+    "rules": [
+      {
+        "when": {
+          "case": "organizational meeting following canvass"
+        },
+        "outcome": {
+          "secretary": [
+            "administer oaths",
+            "preside during president and vice-president election"
+          ],
+          "outgoing_board": "transfer materials and responsibility"
+        }
+      }
+    ]
+  },
+  "withdrawal-and-record-routing": {
+    "blob": "54e13f5240eba7da314eb0c27c9df02c348b652a",
+    "rules": [
+      {
+        "when": {
+          "stage": "withdrawal notice"
+        },
+        "outcome": {
+          "notify": "Superintendent in writing as soon as possible",
+          "include": "final attendance day"
+        }
+      },
+      {
+        "when": {
+          "stage": "forward records requested"
+        },
+        "outcome": {
+          "notify": "Superintendent in writing",
+          "include": [
+            "new district",
+            "recipient at new district"
+          ]
+        }
+      },
+      {
+        "when": {
+          "stage": "compulsory-age withdrawal without public or accredited nonpublic transfer"
+        },
+        "outcome": {
+          "notify": "Superintendent",
+          "file": "applicable reports"
+        }
+      }
+    ]
+  },
+  "exempt-teacher-hearing-record": {
+    "blob": "a8d54bf5556bdc04a1a15b0412f9a2d3f5565185",
+    "rules": [
+      {
+        "when": {
+          "case": "private hearing on recommended termination of teacher contract"
+        },
+        "outcome": {
+          "record": "verbatim by court reporter"
+        }
+      }
+    ]
+  },
+  "elementary-basic-program": {
+    "blob": "8a2645d3330a118c735a36410b0119066e799be4",
+    "rules": [
+      {
+        "when": {
+          "case": "district plans basic instruction in grade 4"
+        },
+        "outcome": {
+          "includes": [
+            "English language arts",
+            "social studies",
+            "mathematics",
+            "science",
+            "health",
+            "physical education",
+            "traffic safety",
+            "music",
+            "visual art",
+            "computer science"
+          ]
+        }
+      }
+    ]
+  },
+  "service-animal-campus-control": {
+    "blob": "79686d12f8afea9a43b7b0e713163a63059ae65b",
+    "rules": [
+      {
+        "when": {
+          "case": "handler brings service animal onto district grounds"
+        },
+        "outcome": {
+          "vaccinations": "current required vaccinations",
+          "control": "individual with disability or handler keeps animal under control"
+        }
+      }
+    ]
+  },
+  "general-employee-complaints-adopted": {
+    "blob": "4c9365849ca5bf7ce9b9149cd6b14919334cee4a",
+    "rules": [
+      {
+        "when": {
+          "type": "general",
+          "stage": "principal unresolved"
+        },
+        "outcome": {
+          "next": "Superintendent or designee",
+          "within_days_after_speaking_with_principal": 5
+        }
+      },
+      {
+        "when": {
+          "type": "contract grievance"
+        },
+        "outcome": {
+          "next": "applicable master agreement process"
+        }
+      },
+      {
+        "when": {
+          "type": "general",
+          "stage": "superintendent unresolved"
+        },
+        "outcome": {
+          "may_request": "regular Board agenda",
+          "Board_action": "discretionary"
+        }
+      }
+    ]
+  },
+  "licensed-employee-transfer-adopted": {
+    "blob": "19f6b156538e32998846118f34290a67b69aba1c",
+    "rules": [
+      {
+        "when": {
+          "requester": "principal"
+        },
+        "outcome": {
+          "recommends": "Superintendent",
+          "decides": "Board"
+        }
+      }
+    ]
+  },
+  "classified-employee-transfer-adopted": {
+    "blob": "3149780c5efb5289a981fe8f7851e62f30ff457e",
+    "rules": [
+      {
+        "when": {
+          "requester": "employee"
+        },
+        "outcome": {
+          "transfers": "Superintendent",
+          "reported_to": "Board"
+        }
+      }
+    ]
+  },
+  "classified-probation-adopted": {
+    "blob": "42ebc641c9315110a602247a509b88141c0b2a73",
+    "rules": [
+      {
+        "when": {
+          "new": true,
+          "part_time": true
+        },
+        "outcome": {
+          "probation_workdays": 95,
+          "part_time_workday_counts": true,
+          "waiver_authority": "Board"
+        }
+      }
+    ]
+  },
+  "licensed-suspension-adopted": {
+    "blob": "563728c2167fd082543f0893ed3ab07a2c05ce3b",
+    "rules": [
+      {
+        "when": {
+          "stage": "investigation"
+        },
+        "outcome": {
+          "authority": "Superintendent",
+          "pay_discretion": true,
+          "due_process": true
+        }
+      }
+    ]
+  },
+  "classified-suspension-adopted": {
+    "blob": "66ee97b8f92b28f2a70bec29cc72eb896cb647dc",
+    "rules": [
+      {
+        "when": {
+          "stage": "investigation"
+        },
+        "outcome": {
+          "authority": "Superintendent",
+          "pay_discretion": true,
+          "due_process": true
+        }
+      }
+    ]
+  },
+  "classified-dismissal-adopted": {
+    "blob": "cbab27121d14c64c2888993d9dd7d21cebb6b9cf",
+    "rules": [
+      {
+        "when": {
+          "immediate_for_cause": false
+        },
+        "outcome": {
+          "notice_days": 14,
+          "recommends": "Superintendent",
+          "due_process": true
+        }
+      },
+      {
+        "when": {
+          "immediate_for_cause": true
+        },
+        "outcome": {
+          "immediate_dismissal_may_apply": true,
+          "recommends": "Superintendent",
+          "due_process": true
+        }
+      }
+    ]
+  },
+  "education-program-goals-reporting": {
+    "blob": "954a28f9f21dd0c77d58e224ebf6658df2baef05",
+    "rules": [
+      {
+        "when": {
+          "case": "annual reporting under posted Policy 600 Option I"
+        },
+        "outcome": {
+          "owner": "Board",
+          "recipient": "education program advisory committee",
+          "frequency": "annually"
+        }
+      }
+    ]
+  }
+}

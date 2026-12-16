@@ -97,6 +97,11 @@ def review_pages(root, meeting, material_changes):
         if re.search(rf"[?&]MID={meeting['id']}\b", path.read_text()):
             targets[3]["target"] = f"{path.relative_to(root).as_posix()} and monthly log"
             break
+    if "minutes" in material_changes:
+        targets.append({
+            "target": "Published policy manual, workflow register, duties, and scenario tests",
+            "when": "Match final policy votes to posted adopted text. Reconcile affected workflows and replay their checks. Keep unpublished versions and rollout gaps visible.",
+        })
     if material_changes:
         targets.append({"target": "dcg-current/README.md#public-goal-register and docs/dcg-case-study.md",
                         "when": "Review only if the evidence changes a goal route or public finding."})

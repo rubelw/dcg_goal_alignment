@@ -21,6 +21,12 @@ Use the [shared evidence handoff](../dcg-simbli-sync/SKILL.md#shared-evidence-ha
 3. Compare like measures and periods. Record the starting number, definition, who counted, latest result, and next check if supported. When tests, measures, or versions changed, show the difference and leave unsupported comparisons open. Separate a policy requirement, a practice suggestion, and evidence missing from the records reviewed.
 4. Match each finding to an approved goal or existing follow-up when applicable. Record what changed or stayed open, what evidence would settle it, who brings it, and the next proposed or confirmed date. Cite later evidence that shows what the district did, even when it took a different approach that serves the same purpose. Credit approval, implementation, and results at the level the record supports.
 
+## Reconcile workflows after a record sync
+
+When Simbli sync hands off new or revised minutes or adopted policy text, reconcile the affected meeting in the same pass. Match the recorded action to the published version by meeting item and policy code. Compare who acts, what triggers the action, deadlines, exceptions, approval, and which records prove completion.
+
+Use the previous dated copy for history. Update the current workflow and role duties when the adopted requirement changes. Replay existing scenarios and add boundary or exception cases where the change calls for them. Refresh the tabletop and task data, then check the full playbook in a clean copy. Keep publication and rollout gaps visible. Follow any requested hold on rollout statuses, tracker edits or publication.
+
 ## Compare drafts with SAI guidance and IASB models
 
 Review new or revised handbooks and administrative procedures against applicable public [School Administrators of Iowa (SAI) guidance](https://www.sai-iowa.org/resources). Review Board policy drafts and their policy-series regulations and exhibits against the matching [Iowa Association of School Boards (IASB) model or Policy Primer](https://www.ia-sb.org/toolbox/policy-legal-corner). Check both document types when a proposal spans them. Recheck changed attachments and later minutes at any reading stage.

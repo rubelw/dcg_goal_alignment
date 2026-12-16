@@ -125,6 +125,8 @@ class SimbliReviewTests(unittest.TestCase):
             self.assertIn(f"{dated_review.as_posix()} and monthly log",
                           [target["target"] for target in second["review_targets"]])
             self.assertIn("exact motion, vote, and minutes page", second["review_targets"][0]["when"])
+            self.assertIn("Published policy manual, workflow register, duties, and scenario tests",
+                          [target["target"] for target in second["review_targets"]])
             full_records = manifest["records"]
             manifest["records"] = {"attachment:example-gap": {
                 "url": URL + "&AID=999999", "state": "blocked",

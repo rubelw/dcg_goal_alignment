@@ -236,11 +236,11 @@
       "Superintendent",
       "School official"
     ],
-    "reviewed": "2026-12-12",
+    "reviewed": "2026-12-16",
     "steps": [
       {
         "role": "School and family",
-        "text": "Check the attendance record and whether an exception applies. Some exceptions involve a disability plan, legitimate medical reasons, or other circumstances listed in the policy."
+        "text": "Check the attendance record and exceptions. The adopted policy includes a school-sponsored activity, program, competition, or project. Families may provide written or verbal evidence to building administrators."
       },
       {
         "role": "School",
@@ -261,7 +261,7 @@
     ],
     "sources": [
       {
-        "label": "Policy 501.09",
+        "label": "Policy 501.09 · earlier edition",
         "path": "policies/verified/manual-2026-12-04/501-09.md",
         "sha256": "dd9f4f7807c80b491ed1dd1f7f97b17c09d60ea45f41b3a2473d70188520e5e8"
       },
@@ -284,6 +284,11 @@
         "label": "Exhibit 501.09-E(1) · Chronic Absenteeism and Truancy - Request For Remote Learning Form (PDF)",
         "path": "policies/verified/manual-2026-12-04/pdf/501-09-e-1.pdf",
         "sha256": "d0cbe628a07d77a35f3487fcee4e972b1006550dfe03850bf8b8d82cf8777d9b"
+      },
+      {
+        "label": "Policy 501.09 · adopted December 14",
+        "path": "policies/verified/updates-2026-12-16/pdf/501-09.pdf",
+        "sha256": "e6e98771008840792b1413a19298f0c76196a39e579042045f6bd431a2f96a58"
       }
     ]
   },
@@ -520,7 +525,7 @@
       {
         "label": "Saved equity filing and Section 504 and Title IX handoff comparison",
         "path": "docs/dcg-process-evaluation-gaps.md",
-        "sha256": "36f1bded3d7f273d6d2781b1326d20b10c283755f9ed2f0383bb9d6444508503"
+        "sha256": "76192387dbabc97b3d88308b6234515da34479746c054a17dd81869ab6115213"
       }
     ]
   },
@@ -532,7 +537,7 @@
       "Student or family",
       "School health staff"
     ],
-    "reviewed": "2026-12-12",
+    "reviewed": "2026-12-16",
     "steps": [
       {
         "role": "Parent or guardian",
@@ -544,12 +549,12 @@
       },
       {
         "role": "School health staff",
-        "text": "Check the documents and tell the family which requirements still need to be met."
+        "text": "Check the records and tell families which requirements still need to be met. Include immunization requirements, medical and religious exemptions, and provisional enrollment information when applicable in registration materials, emails, website notices, and other immunization communications."
       }
     ],
     "sources": [
       {
-        "label": "Policy 507.01",
+        "label": "Policy 507.01 · earlier edition",
         "path": "policies/verified/manual-2026-12-04/507-01.md",
         "sha256": "3cea5c06937c5b9f4b8f9d03bbba07741bb845be20bf9b759ae26534d73f7133"
       },
@@ -557,6 +562,11 @@
         "label": "2026–27 student handbook",
         "path": "sources/dcg/board_meetings/public_packets/2026-08-12/special meeting/Final DCG Student Handbook 2026-27_600998l3gopba1re3sblvzndz4z2gl.pdf",
         "sha256": "858bae581ba4215fcc9db68459c1b18dab33e8f555a346af56de2174f5782a31"
+      },
+      {
+        "label": "Policy 507.01 · adopted December 14",
+        "path": "policies/verified/updates-2026-12-16/pdf/507-01.pdf",
+        "sha256": "de7f9c4b6591525bd46e10d655b3d205a810f621d631213e7d132624f2a5f3c7"
       }
     ]
   },
@@ -671,7 +681,7 @@
       "Superintendent",
       "School Board"
     ],
-    "reviewed": "2026-12-12",
+    "reviewed": "2026-12-16",
     "steps": [
       {
         "role": "Superintendent",
@@ -683,19 +693,24 @@
       },
       {
         "role": "Student, family, and coach",
-        "text": "If a student wants to compete in a non-school event during the school season, sign the required waiver and file it before the event. The saved adopted Policy 504.06 allows eighth-grade students to compete at the high school level with parent or guardian permission and the required physical. It bars participation on both the eighth-grade and high school teams in the same sport and season. The December second-reading draft proposes a winter sports change. Verify the recorded action, exact final text, and effective date before applying it."
+        "text": "For non-school competition during the school season, sign the required waiver and file it before the event when the grades 9–12 rule applies. For eighth-grade high-school competition, get parent or guardian permission and meet the annual physical requirement. The adopted December policy permits competition at both levels in the same winter sport. Verify the registration and eligibility instructions."
       }
     ],
     "sources": [
       {
-        "label": "Policy 504.06",
+        "label": "Policy 504.06 · earlier edition",
         "path": "policies/verified/manual-2026-12-04/504-06.md",
         "sha256": "9609c1a89043739a10a04ffdc833b2cec690ff0cb4163f7f7145bc330a18d523"
       },
       {
         "label": "Saved winter sports rule and December draft comparison",
         "path": "docs/dcg-process-evaluation-gaps.md",
-        "sha256": "36f1bded3d7f273d6d2781b1326d20b10c283755f9ed2f0383bb9d6444508503"
+        "sha256": "76192387dbabc97b3d88308b6234515da34479746c054a17dd81869ab6115213"
+      },
+      {
+        "label": "Policy 504.06 · adopted December 14",
+        "path": "policies/verified/updates-2026-12-16/pdf/504-06.pdf",
+        "sha256": "401af71858d7357ed2f3859baa5f29da4fffb8cd99864ce42c16e590241e1a15"
       }
     ]
   },
@@ -741,15 +756,15 @@
       "Board president",
       "School Board"
     ],
-    "reviewed": "2026-12-12",
+    "reviewed": "2026-12-16",
     "steps": [
       {
         "role": "Board and secretary",
-        "text": "Identify a lawful basis, list the item with the Iowa Code citation on the agenda, and record the motion and required public roll-call vote."
+        "text": "List the reason and full Iowa Code reference on the tentative agenda. In the open meeting, make and second the motion and record the roll-call vote. The adopted policy requires two-thirds of the Board or all members present if any are absent."
       },
       {
         "role": "Board and secretary",
-        "text": "Keep the detailed minutes and recording required for the closed session."
+        "text": "The Board secretary keeps detailed minutes and a recording. Restate the open-session motion, roll call, members present, and start and end times. Keep both records for one year. Make real estate records public after the transaction is complete."
       },
       {
         "role": "School Board",
@@ -762,14 +777,24 @@
     ],
     "sources": [
       {
-        "label": "Policy 212",
+        "label": "Policy 212 · earlier edition",
         "path": "policies/verified/manual-2026-12-04/212.md",
         "sha256": "8ccaf5194b863b0f9027126d7b4f95f27c102f0c69af7f656a34688d34edde65"
       },
       {
-        "label": "Policy 212.01 · Exempt Meetings",
+        "label": "Policy 212.01 · Exempt Meetings · earlier edition",
         "path": "policies/verified/manual-2026-12-04/212-01.md",
         "sha256": "83a260e57e6e11a711f3002257ba5f14f607f0eae7b688b8d12479ae37dc1bdf"
+      },
+      {
+        "label": "Policy 212 · adopted December 14",
+        "path": "policies/verified/updates-2026-12-16/pdf/212.pdf",
+        "sha256": "3912225456d4fe7056b16dcadcd02f1c8d155c0aedd8162eee2fb22d477b7fcc"
+      },
+      {
+        "label": "Policy 212.01 · Exempt Meetings · adopted December 14",
+        "path": "policies/verified/updates-2026-12-16/pdf/212-01.pdf",
+        "sha256": "1cf41d1390ef8e91ccfb76d4346365cfe7a26c0213bacf4ac5acf367d98ae5f5"
       }
     ]
   },
@@ -782,11 +807,11 @@
       "Superintendent",
       "School Board"
     ],
-    "reviewed": "2026-12-12",
+    "reviewed": "2026-12-16",
     "steps": [
       {
         "role": "Business Office and superintendent",
-        "text": "Identify what is being purchased, the governing rules, the amount, and whether bids or Board approval are required."
+        "text": "For ordinary goods and services under $87,000, the superintendent may approve without competitive bids or prior Board approval. Above $87,000 and below $220,000, obtain quotes before Board approval. At $220,000 or more, obtain sealed bids unless an applicable exception applies. Verify the route at exactly $87,000, which the posted thresholds leave open."
       },
       {
         "role": "Superintendent",
@@ -799,9 +824,14 @@
     ],
     "sources": [
       {
-        "label": "Policy 705.01",
+        "label": "Policy 705.01 · earlier edition",
         "path": "policies/verified/manual-2026-12-04/705-01.md",
         "sha256": "df58037d1f5c6032ecf59ca7053f54b8d098f26610f6b9a86828c452e871aac0"
+      },
+      {
+        "label": "Policy 705.01 · adopted December 14",
+        "path": "policies/verified/updates-2026-12-16/pdf/705-01.pdf",
+        "sha256": "3879ccb9d14a28162404da71a87ef5664468ae0c621d0e700203cbff2736673a"
       }
     ]
   },
@@ -814,11 +844,11 @@
       "Elementary school principal",
       "School Board"
     ],
-    "reviewed": "2026-12-12",
+    "reviewed": "2026-12-16",
     "steps": [
       {
         "role": "Teacher and principal",
-        "text": "Check the time included in the policy’s digital instruction limit for grades K–5. Apply the listed exceptions, including qualifying assistive technology and use required by an IEP or Section 504 plan."
+        "text": "For grades K–5, apply the 60-minute daily limit and the listed exceptions, including required IEP or Section 504 use and qualifying internet instruction that meets minimum calendar requirements. Parents or guardians may request a further reduction. Keep digital devices out of recess for these grades."
       },
       {
         "role": "School Board",
@@ -827,7 +857,7 @@
     ],
     "sources": [
       {
-        "label": "Policy 605.04",
+        "label": "Policy 605.04 · earlier edition",
         "path": "policies/verified/manual-2026-12-04/605-04.md",
         "sha256": "6df9d78ebd6f36fc0942ecf1dbf9f9bcef262c810306d1472b1eb49ff1aab498"
       },
@@ -840,6 +870,11 @@
         "label": "Exhibit 605.04-E(1) · Technology and Instructional Materials (PDF)",
         "path": "policies/verified/manual-2026-12-04/pdf/605-04-e-1.pdf",
         "sha256": "0596adf3db72d184896bf981b7dee292bc336e1025e14c84b44db6ab58349b07"
+      },
+      {
+        "label": "Policy 605.04 · adopted December 14",
+        "path": "policies/verified/updates-2026-12-16/pdf/605-04.pdf",
+        "sha256": "08f7b63931eca40604bea7bca5e713d5028b49e2123e85893d4491382d2e8a6c"
       }
     ]
   },
@@ -1209,7 +1244,7 @@
       {
         "label": "Saved notice and December packet comparison",
         "path": "docs/dcg-process-evaluation-gaps.md",
-        "sha256": "36f1bded3d7f273d6d2781b1326d20b10c283755f9ed2f0383bb9d6444508503"
+        "sha256": "76192387dbabc97b3d88308b6234515da34479746c054a17dd81869ab6115213"
       }
     ]
   },
@@ -1512,7 +1547,7 @@
       {
         "label": "Saved meal application and parent letter evidence",
         "path": "docs/dcg-process-evaluation-gaps.md",
-        "sha256": "36f1bded3d7f273d6d2781b1326d20b10c283755f9ed2f0383bb9d6444508503"
+        "sha256": "76192387dbabc97b3d88308b6234515da34479746c054a17dd81869ab6115213"
       }
     ]
   },
@@ -1525,11 +1560,11 @@
       "District office",
       "Superintendent"
     ],
-    "reviewed": "2026-12-12",
+    "reviewed": "2026-12-16",
     "steps": [
       {
         "role": "Student or family",
-        "text": "Give the district enrollment and residence information. Check the entry age and health records required for the program. For a withdrawal, tell the school the last day of attendance."
+        "text": "Give the district enrollment and residence information and check entry age and health records. For withdrawal or transfer, notify the superintendent in writing as soon as possible, give the final attendance date, and present the notice at the school office. For a child of compulsory attendance age who is not transferring to a public or accredited nonpublic school, notify the superintendent and file applicable reports."
       },
       {
         "role": "District office",
@@ -1562,14 +1597,24 @@
         "sha256": "7943446ab6c2cba37d61ae84a1b8c16cd54005d6ea6415a4ed916041b8dc1684"
       },
       {
-        "label": "Policy 501.07 · Student Transfers Out or Withdrawals",
+        "label": "Policy 501.07 · Student Transfers Out or Withdrawals · earlier edition",
         "path": "policies/verified/manual-2026-12-04/501-07.md",
         "sha256": "5446d1c8cde91501348d499b07c20fbb7a83a0f5a0f7f440b0e6f52ee4df9e0d"
       },
       {
-        "label": "Policy 507.01 · Student Health and Immunization Certificates",
+        "label": "Policy 507.01 · Student Health and Immunization Certificates · earlier edition",
         "path": "policies/verified/manual-2026-12-04/507-01.md",
         "sha256": "3cea5c06937c5b9f4b8f9d03bbba07741bb845be20bf9b759ae26534d73f7133"
+      },
+      {
+        "label": "Policy 501.07 · Student Transfers Out or Withdrawals · adopted December 14",
+        "path": "policies/verified/updates-2026-12-16/pdf/501-07.pdf",
+        "sha256": "68b604eef6c821d9070ca28642b2fe4f730252865f6cde671462166869896acc"
+      },
+      {
+        "label": "Policy 507.01 · Student Health and Immunization Certificates · adopted December 14",
+        "path": "policies/verified/updates-2026-12-16/pdf/507-01.pdf",
+        "sha256": "de7f9c4b6591525bd46e10d655b3d205a810f621d631213e7d132624f2a5f3c7"
       }
     ]
   },
@@ -1740,7 +1785,7 @@
       "Student or family",
       "Building principal"
     ],
-    "reviewed": "2026-12-12",
+    "reviewed": "2026-12-16",
     "steps": [
       {
         "role": "Student or family",
@@ -1757,9 +1802,14 @@
     ],
     "sources": [
       {
-        "label": "Policy 502.04 · Student Complaints and Grievances",
+        "label": "Policy 502.04 · Student Complaints and Grievances · earlier edition",
         "path": "policies/verified/manual-2026-12-04/502-04.md",
         "sha256": "0ca2b8a17f0d3f7b6e7e1727f5909ada14e898ed9c5cf80a000998c78e8982a0"
+      },
+      {
+        "label": "Policy 502.04 · Student Complaints and Grievances · adopted December 14",
+        "path": "policies/verified/updates-2026-12-16/pdf/502-04.pdf",
+        "sha256": "2c70da5db2eb0da6252cd7ab1a364b41914e45103de71c93b315f3f1ca81f635"
       }
     ]
   },
@@ -1996,7 +2046,7 @@
       "Building principal",
       "Individualized Education Program team"
     ],
-    "reviewed": "2026-12-12",
+    "reviewed": "2026-12-16",
     "steps": [
       {
         "role": "Teacher",
@@ -2004,7 +2054,7 @@
       },
       {
         "role": "Building principal",
-        "text": "Check the return procedure for the student’s grade and the reason for removal."
+        "text": "Meet with the teacher before return. Grades six through twelve may return no earlier than the next school day. When removal was for assaulting the teacher and the teacher does not consent, the student cannot return to that classroom. Impose the maximum action allowed by district policy when conduct is severe or pervasive and the teacher requests it. Apply disability safeguards."
       },
       {
         "role": "Individualized Education Program team",
@@ -2018,7 +2068,7 @@
         "sha256": "5c0be99afb3541ccad1b707ad645027baafa7e17a8e2ede3428f35a9ed439d7e"
       },
       {
-        "label": "Regulation 503.11-R(1) · Disruptive Behavior - Removal Procedures",
+        "label": "Regulation 503.11-R(1) · Disruptive Behavior - Removal Procedures · earlier edition",
         "path": "policies/verified/manual-2026-12-04/503-11-r-1.md",
         "sha256": "b0dc2e800d964b0426034acdf6f1eee37736c531560df0de97432348444e19ef"
       },
@@ -2026,6 +2076,11 @@
         "label": "Regulation 503.11-R(2) · Disruptive Behavior - Removal Procedures for Nonviolent Behavior for Students with an IEP",
         "path": "policies/verified/manual-2026-12-04/503-11-r-2.md",
         "sha256": "c84c996a6d559c6113863a54caa44d0bd6f7c7eb64f152bfc6f613b2c77dff40"
+      },
+      {
+        "label": "Regulation 503.11-R(1) · Disruptive Behavior - Removal Procedures · adopted December 14",
+        "path": "policies/verified/updates-2026-12-16/pdf/503-11-r-1.pdf",
+        "sha256": "5e695007354884e92be0421a47d5bdcd0374924171d077dfd49b8f231ea5376d"
       }
     ]
   },
@@ -3749,7 +3804,7 @@
       "Board secretary",
       "Superintendent"
     ],
-    "reviewed": "2026-12-12",
+    "reviewed": "2026-12-16",
     "steps": [
       {
         "role": "Business Office",
@@ -3765,7 +3820,7 @@
       },
       {
         "role": "Superintendent",
-        "text": "After year-end, work with the treasurer to provide the fiscal measures listed in the regulation."
+        "text": "After year-end, work with the treasurer to provide the Board the required fiscal measures, including the maximum unspent balance measure and the regulatory 35 percent maximum. Distinguish this from the target range for the balance net of restricted funds."
       }
     ],
     "sources": [
@@ -3775,7 +3830,7 @@
         "sha256": "d38fa64f80924dcd9bb6757c12e0fb2600ec8382b6a658665494ba4ed36bd9a3"
       },
       {
-        "label": "Regulation 701.05 -R(1) · Fiscal Management",
+        "label": "Regulation 701.05 -R(1) · Fiscal Management · earlier edition",
         "path": "policies/verified/manual-2026-12-04/701-05-r-1.md",
         "sha256": "ba271ab7864d2eb0412da1b27a7624b624a843d0ba10c29dc655d131b1655ce1"
       },
@@ -3788,6 +3843,11 @@
         "label": "Policy 707.01 · Presentation and Publication of Financial Information",
         "path": "policies/verified/manual-2026-12-04/707-01.md",
         "sha256": "e514aaebe46cb52dbd18e690b1e1f7494bba02f28e58ea3bdb97d2d9f4e9f50b"
+      },
+      {
+        "label": "Regulation 701.05 -R(1) · Fiscal Management · adopted December 14",
+        "path": "policies/verified/updates-2026-12-16/pdf/701-05-r-1.pdf",
+        "sha256": "2f8191eea79c75e66a62196c8e070741a8d5bd0a8aff033a79f3c63e9ba1804c"
       }
     ]
   },
@@ -4635,7 +4695,7 @@
       "Superintendent",
       "Teacher"
     ],
-    "reviewed": "2026-12-12",
+    "reviewed": "2026-12-16",
     "steps": [
       {
         "role": "Superintendent",
@@ -4667,7 +4727,7 @@
         "sha256": "d77db16c795b7d66b8eb19eb2a3cf3d755ff02672332d8fef59cd79675b5a6ff"
       },
       {
-        "label": "Policy 603.01 · Basic Instruction Program",
+        "label": "Policy 603.01 · Basic Instruction Program · earlier edition",
         "path": "policies/verified/manual-2026-12-04/603-01.md",
         "sha256": "69b1f2346b4b19ce63751a1f58191062f3f64a32a1748f673695ff6629fc59cd"
       },
@@ -4675,6 +4735,16 @@
         "label": "Policy 603.07 · Career Education",
         "path": "policies/verified/manual-2026-12-04/603-07.md",
         "sha256": "719823a0d67426695cd1e132e4997290fcc999f073fb0d114ea047562586b964"
+      },
+      {
+        "label": "Policy 603.01 · Basic Instruction Program · adopted December 14",
+        "path": "policies/verified/updates-2026-12-16/pdf/603-01.pdf",
+        "sha256": "801d8eff949c9ae6b485368ef504b187b4015d26ea16f6230503e87f91d6b5c6"
+      },
+      {
+        "label": "Policy 600 · Adopted education program goals",
+        "path": "policies/verified/updates-2026-12-16/pdf/600.pdf",
+        "sha256": "342128fd253a2dbe3accef1bc4601a8dcaa3368203bf912db1169d1bb01db4d8"
       }
     ]
   },
@@ -4963,11 +5033,11 @@
       "Building principal",
       "Superintendent"
     ],
-    "reviewed": "2026-12-12",
+    "reviewed": "2026-12-16",
     "steps": [
       {
         "role": "Teacher",
-        "text": "Teach about religion with an educational purpose. Present contested topics fairly and give students a chance to consider different views."
+        "text": "Teach religious history and traditions as part of the curriculum, without preferential or derogatory treatment. Present contested topics fairly and give students a chance to consider different views."
       },
       {
         "role": "Building principal",
@@ -4975,12 +5045,12 @@
       },
       {
         "role": "Superintendent",
-        "text": "Check that teaching about religion follows the policy and its regulation."
+        "text": "Ensure the district may teach about religion and that school authority is never used to advance or impose religious belief."
       }
     ],
     "sources": [
       {
-        "label": "Policy 603.08 · Teaching About Religion",
+        "label": "Policy 603.08 · Teaching About Religion · earlier edition",
         "path": "policies/verified/manual-2026-12-04/603-08.md",
         "sha256": "d559581e590877b4b239590155e7d2a500a4fde25407616dbdc99c574c40e4bd"
       },
@@ -4998,6 +5068,11 @@
         "label": "Regulation 603.09-R(1) · Academic Freedom",
         "path": "policies/verified/manual-2026-12-04/603-09-r-1.md",
         "sha256": "c439224ed8fb99a19e5346e1e3d110df64bc58f533aa366c5e71b6915f6340ed"
+      },
+      {
+        "label": "Policy 603.08 · Teaching About Religion · adopted December 14",
+        "path": "policies/verified/updates-2026-12-16/pdf/603-08.pdf",
+        "sha256": "b97a6b45fcaad2f60ba3f2ea4f165f6baea75e5f9c8e457db69e04aca88158e1"
       }
     ]
   },
@@ -5452,7 +5527,7 @@
       "Superintendent",
       "School Board"
     ],
-    "reviewed": "2026-12-12",
+    "reviewed": "2026-12-16",
     "steps": [
       {
         "role": "Superintendent",
@@ -5465,7 +5540,7 @@
     ],
     "sources": [
       {
-        "label": "Policy 606.06 · Insufficient Classroom Space",
+        "label": "Policy 606.06 · Insufficient Classroom Space · earlier edition",
         "path": "policies/verified/manual-2026-12-04/606-06.md",
         "sha256": "b8e220d806aa100f3b2c2ddc831cb68c833631a819e014a464db48b42d1a2d9f"
       },
@@ -5478,6 +5553,11 @@
         "label": "Regulation 607.04-R(1) · Class Size - Class Grouping",
         "path": "policies/verified/manual-2026-12-04/607-04-r-1.md",
         "sha256": "61ac0eae0263946d4a757f05a88b0d70a6b877a3c4b0e6ee5319a8e175a1f54e"
+      },
+      {
+        "label": "Policy 606.06 · Insufficient Classroom Space · adopted December 14",
+        "path": "policies/verified/updates-2026-12-16/pdf/606-06.pdf",
+        "sha256": "64f3083f717ac18887535678bb84dad344012e736591e8c4f0477d63b4f73440"
       }
     ]
   },
@@ -6443,24 +6523,29 @@
     "category": "Student activities",
     "roles": [
       "Community member",
-      "Superintendent’s office"
+      "Activities office"
     ],
-    "reviewed": "2026-12-12",
+    "reviewed": "2026-12-16",
     "steps": [
       {
         "role": "Community member",
-        "text": "If you are 65 or older, ask the superintendent’s office which pass applies to your residency. The saved policy provides a district resident pass and a half-price option for nonresidents."
+        "text": "District supporters aged 60 or older can pick up a complimentary pass at the Activities Office, Monday through Friday from 8 a.m. to 4 p.m."
       },
       {
-        "role": "Superintendent’s office",
-        "text": "Use the residency and event exclusions in the saved policy. Check any later adopted change before applying revised eligibility."
+        "role": "Activities office",
+        "text": "Use the pass for in-district regular-season activities. Exclude state tournament series events."
       }
     ],
     "sources": [
       {
-        "label": "Policy 909 · Passes for Senior Citizens",
+        "label": "Policy 909 · Passes for Senior Citizens · earlier edition",
         "path": "policies/verified/manual-2026-12-04/909.md",
         "sha256": "55a8f3e33a58eed0139ac22af5f1ae83db9bca7e74f9bdf4cb752fa1c6aabf08"
+      },
+      {
+        "label": "Policy 909 · Passes for Senior Citizens · adopted December 14",
+        "path": "policies/verified/updates-2026-12-16/pdf/909.pdf",
+        "sha256": "6d284d6df10c428526a668047e39adf99b3aaa2feee60ce27477ed77c4c9de86"
       }
     ]
   },
@@ -6547,7 +6632,7 @@
       "School Board",
       "Board vice president"
     ],
-    "reviewed": "2026-12-12",
+    "reviewed": "2026-12-16",
     "steps": [
       {
         "role": "Board secretary",
@@ -6564,12 +6649,12 @@
     ],
     "sources": [
       {
-        "label": "Policy 200.01 · Organization of the Board of Directors",
+        "label": "Policy 200.01 · Organization of the Board of Directors · earlier edition",
         "path": "policies/verified/manual-2026-12-04/200-01.md",
         "sha256": "94d945f6bdfd1be3aca77d0f207c67c62d27c7641b1f11b8ef2397e09d00b211"
       },
       {
-        "label": "Regulation 200.01-R(1) · Organization of the Board of Directors - Organizational Meeting Procedures",
+        "label": "Regulation 200.01-R(1) · Organization of the Board of Directors - Organizational Meeting Procedures · earlier edition",
         "path": "policies/verified/manual-2026-12-04/200-01-r-1.md",
         "sha256": "740e6bbb217c484ee00954e26e69d090734d7b37cc4bc9ade4ebde182a67b7c7"
       },
@@ -6587,6 +6672,16 @@
         "label": "Policy 206.03 · Secretary-Treasurer of the Board",
         "path": "policies/verified/manual-2026-12-04/206-03.md",
         "sha256": "6ac95469509de6be9f8f53da9b097b383956476acf9908262026ec74c91bb4ef"
+      },
+      {
+        "label": "Policy 200.01 · Organization of the Board of Directors · adopted December 14",
+        "path": "policies/verified/updates-2026-12-16/pdf/200-01.pdf",
+        "sha256": "de5d2a26b2af57806f24f59a12a0290555028292dd0b63b5e70cc6b5f579dd44"
+      },
+      {
+        "label": "Regulation 200.01-R(1) · Organization of the Board of Directors - Organizational Meeting Procedures · adopted December 14",
+        "path": "policies/verified/updates-2026-12-16/pdf/200-01-r-1.pdf",
+        "sha256": "fe3945c54b8c007560f2b4e2f78d7029fbf46180a5af7d8cb3f828ce4f4a51b3"
       }
     ]
   },
@@ -6757,7 +6852,7 @@
       {
         "label": "August 12 decision and effective-date evidence comparison",
         "path": "docs/dcg-process-evaluation-gaps.md",
-        "sha256": "36f1bded3d7f273d6d2781b1326d20b10c283755f9ed2f0383bb9d6444508503"
+        "sha256": "76192387dbabc97b3d88308b6234515da34479746c054a17dd81869ab6115213"
       }
     ]
   },
@@ -7159,7 +7254,7 @@
       {
         "label": "Administrator contract extension and notice evidence",
         "path": "docs/dcg-process-evaluation-gaps.md",
-        "sha256": "36f1bded3d7f273d6d2781b1326d20b10c283755f9ed2f0383bb9d6444508503"
+        "sha256": "76192387dbabc97b3d88308b6234515da34479746c054a17dd81869ab6115213"
       }
     ]
   },
@@ -7337,7 +7432,7 @@
       {
         "label": "August 12 regulation review example and open handoff",
         "path": "docs/dcg-process-evaluation-gaps.md",
-        "sha256": "36f1bded3d7f273d6d2781b1326d20b10c283755f9ed2f0383bb9d6444508503"
+        "sha256": "76192387dbabc97b3d88308b6234515da34479746c054a17dd81869ab6115213"
       }
     ]
   },
@@ -7408,7 +7503,7 @@
       "Building principal",
       "Superintendent"
     ],
-    "reviewed": "2026-12-12",
+    "reviewed": "2026-12-16",
     "steps": [
       {
         "role": "Student or family",
@@ -7425,9 +7520,14 @@
     ],
     "sources": [
       {
-        "label": "Policy 105 · Assistance Animals",
+        "label": "Policy 105 · Assistance Animals · earlier edition",
         "path": "policies/verified/manual-2026-12-04/105.md",
         "sha256": "f921a0ad8bab13802f750429e35fe4e5f25c147818b6399fa35965860d278ab8"
+      },
+      {
+        "label": "Policy 105 · Assistance Animals · adopted December 14",
+        "path": "policies/verified/updates-2026-12-16/pdf/105.pdf",
+        "sha256": "61c42167e590b862e8b8a3ec85e89f50750a229b94171c10b4e78448f5946e7c"
       }
     ]
   },
@@ -7569,7 +7669,116 @@
       {
         "label": "Saved Policy 402.02 and July employee handbook evidence",
         "path": "docs/dcg-process-evaluation-gaps.md",
-        "sha256": "36f1bded3d7f273d6d2781b1326d20b10c283755f9ed2f0383bb9d6444508503"
+        "sha256": "76192387dbabc97b3d88308b6234515da34479746c054a17dd81869ab6115213"
+      }
+    ]
+  },
+  {
+    "id": "general-employee-complaint",
+    "title": "Route a general employee complaint",
+    "category": "Staffing and personnel",
+    "roles": [
+      "Employee",
+      "School Board"
+    ],
+    "reviewed": "2026-12-16",
+    "steps": [
+      {
+        "role": "Employee",
+        "text": "Use the general route for ordinary employee complaints. Use the applicable separate procedure for a contract grievance, bullying, or harassment. Discuss the concern directly when appropriate, then bring an unresolved concern to the immediate supervisor."
+      },
+      {
+        "role": "Employee",
+        "text": "If still unresolved after five days from speaking to the supervisor, the employee may speak to the principal within five days of the supervisor’s decision. If still unresolved, the employee may speak to the superintendent or designee within five days of speaking to the principal."
+      },
+      {
+        "role": "School Board",
+        "text": "An employee may request a regular Board agenda item after the superintendent stage. The Board decides whether to consider or act on the complaint. Confirm any formal intake form and filing instructions."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Adopted Policy 401.04 · Employee Complaints",
+        "path": "policies/verified/updates-2026-12-16/pdf/401-04.pdf",
+        "sha256": "e77bd56c9d99c9611736cceb836b8d1d248b848c9e374e5e6a09ae186d3b1f15"
+      }
+    ]
+  },
+  {
+    "id": "staff-transfers-and-classified-probation",
+    "title": "Route staff transfers and classified probation",
+    "category": "Staffing and personnel",
+    "roles": [
+      "Superintendent",
+      "Human Resources",
+      "School Board"
+    ],
+    "reviewed": "2026-12-16",
+    "steps": [
+      {
+        "role": "Superintendent",
+        "text": "Recommend licensed transfers to the Board. For classified transfers, carry out the transfer and report it to the Board under the classified policy. An employee, principal, or superintendent may initiate either transfer."
+      },
+      {
+        "role": "Human Resources",
+        "text": "Check the first 95 workdays for newly employed classified staff as defined in the policy. Count part-time workdays."
+      },
+      {
+        "role": "School Board",
+        "text": "The Board alone may waive classified probation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Adopted Policy 405.07 · Licensed Employee Transfers",
+        "path": "policies/verified/updates-2026-12-16/pdf/405-07.pdf",
+        "sha256": "b7afa3d11969f1c60e7c594723df97a16bb62512f31672e18b5150eddfc16fd2"
+      },
+      {
+        "label": "Adopted Policy 411.06 · Classified Employee Transfers",
+        "path": "policies/verified/updates-2026-12-16/pdf/411-06.pdf",
+        "sha256": "9230233c4ca38106779ebb68d0f53628313de5cbfdb18f745809e52e6674ed9c"
+      },
+      {
+        "label": "Adopted Policy 411.08 · Classified Employee Probationary Status",
+        "path": "policies/verified/updates-2026-12-16/pdf/411-08.pdf",
+        "sha256": "ef89dc548a5e0c599fc4302c6d1a41bbea8efaef4d9ed94d153ea551202ea758"
+      }
+    ]
+  },
+  {
+    "id": "staff-suspension-and-classified-dismissal",
+    "title": "Route staff suspension and classified dismissal",
+    "category": "Staffing and personnel",
+    "roles": [
+      "Superintendent"
+    ],
+    "reviewed": "2026-12-16",
+    "steps": [
+      {
+        "role": "Superintendent",
+        "text": "For a licensed or classified employee, determine whether to suspend with or without pay for investigation, discipline, or pending Board action on discharge. Follow the applicable due process."
+      },
+      {
+        "role": "Superintendent",
+        "text": "Recommend any classified dismissal to the Board. Apply the notice rule of 14 days or immediate dismissal for cause, with due process. Confirm governing terms for the individual case."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Adopted Policy 407.04 · Licensed Employee Suspension",
+        "path": "policies/verified/updates-2026-12-16/pdf/407-04.pdf",
+        "sha256": "2ba58e40bce5ee18513130c66b5b2bce07f255ad2b61542d9b876f9e5d16ddee"
+      },
+      {
+        "label": "Adopted Policy 413.03 · Classified Employee Suspension",
+        "path": "policies/verified/updates-2026-12-16/pdf/413-03.pdf",
+        "sha256": "93d75db45993fa9788b3e813c9421ba434bb935d970bbb32a52e6005fdc6dfd7"
+      },
+      {
+        "label": "Adopted Policy 413.04 · Classified Employee Dismissal",
+        "path": "policies/verified/updates-2026-12-16/pdf/413-04.pdf",
+        "sha256": "7d82959bd06756ed7b72d802fbd7fb8a2cae004bfd41b81479fce2a6bec1bb32"
       }
     ]
   }

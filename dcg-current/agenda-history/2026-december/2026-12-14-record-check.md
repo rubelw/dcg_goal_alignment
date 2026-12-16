@@ -6,9 +6,34 @@
 | --- | --- |
 | Agenda | Saved the public Agenda tab after checking the local archive and dated packet folders. |
 | Supporting documents | Saved and verified all 29 standard packet PDFs exposed by the agenda attachment controls. The calendar proposal appears under two items and is saved once. Original names and SHA-256 digests are recorded in the local archive. The source index lists 62 policy drafts and records which copies were saved. [Packet source index](../../../sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md). |
-| Minutes and recording | December 14 is still upcoming as of this check. Revisit this meeting ID after the meeting for its minutes and any official recording. Item 5 concerns earlier meeting minutes. |
+| Minutes and recording | [Official minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=34087&Tab=Minutes) are posted. Item 5 approved earlier minutes. The recording and minutes provide separate evidence. |
 
-## What the posted agenda supports
+## December 16 reconciliation
+
+[Official minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=34087&Tab=Minutes) · [Saved decision summary](../../../sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/minutes_and_transcripts/Simbli-34087-minutes.md) · [26 posted policy revisions](../../../policies/verified/updates-2026-12-16/README.md)
+
+| Item | Verified action | Still open |
+| --- | --- | --- |
+| 7 | Unanimous approval of the consent agenda, including open enrollment, personnel actions, interagency agreements, outside counsel, the high school site-plan application, and driver pay agreements. | Individual delivery records, implementation dates, and project spending evidence. |
+| 10(a) | Unanimous second-reading approval. Simbli displays 26 corresponding adopted texts. The recorded group also lists rescission of 401.21 and 404.01. | Staff instructions and rollout evidence. |
+| 11(a)–(c) | Unanimous approval of the calendar amendment, at-risk plan, and funding application. The motion states \$1,353,872 in supplemental aid and a \$451,290 local match. | The correct application attachment and year, the handbook budget discrepancy, and staff availability for training. |
+| 11(e) | Unanimous waiver of second reading and adoption as presented of Policy 102, its regulation, and six exhibits. | Simbli still displays April revisions for all eight. Confirm the December text and any later effective date. |
+| 11(f) | Unanimous approval of first readings. | Final action and published versions. |
+| 11(j), 11(k), 11(o) | Unanimous approval of the course book, Section 504 handbook, and November financial statements. | Issued forms and procedures, and follow-through evidence for the applicable goals. |
+
+The 25 rollout tasks remain proposed while the rollout review stays open. The packet-era notes below record what was available before the meeting.
+
+### What changed in the adopted text
+
+| Policy codes | Local reconciliation |
+| --- | --- |
+| 212, 501.07, 501.09, 503.11-R(1), 504.06, 507.01 | Updated the workflows and scenarios for closed-session records, withdrawal notices, attendance exceptions, removal and readmission, winter sports, and immunization communications. |
+| 603.08, 605.04, 701.05-R(1), 705.01, 909 | Updated classroom, reporting, purchasing, and activity-pass duties and scenarios. The purchasing route at exactly \$87,000 remains open because the new wording leaves that boundary unstated. |
+| 401.04, 405.07, 407.04, 411.06, 411.08, 413.03, 413.04 | Added workflow steps and fictional cases for the published employee complaint, transfer, probation, suspension, and dismissal procedures. Check the applicable agreement and individual records before a personnel action. |
+| 105, 200.01, 200.01-R(1), 212.01, 502.04, 603.01, 606.06 | Compared the posted text with the previous version. The workflow steps and scenario outcomes reviewed still apply. |
+| 600 | Linked the posted education-program goals to the curriculum workflow. The title refers to Options I and II, and the posted one-page PDF contains Option I. The minutes do not separately identify an option. Keep that discrepancy visible when citing the program goals. |
+
+## What the posted agenda supported
 
 | Goal or review | Posted item | Evidence to check next |
 | --- | --- | --- |
@@ -45,13 +70,17 @@ Item 7(b) lists **10 proposed rows** in attachment 638088, comprising four new c
 
 [SAI and IASB draft check](2026-12-14-sai-iasb-draft-check.md) compares the three handbook drafts and records the available model comparisons and missing sources for all 62 policy-series files.
 
-The Agenda tab lists 28 second-reading drafts under 10(a), eight first-reading drafts under 11(e) with a proposed waiver, and 26 first-reading drafts under 11(f). The minutes will show any action and the version in effect. [Policy draft links and archive status](../../../sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md#policy-readings).
+[Review all 62 policy drafts by agenda item](2026-12-14-policy-draft-tests.md). The checks start with the saved current rules and record separate results for the proposed text.
+
+The Agenda tab lists 28 second-reading drafts under 10(a), eight first-reading drafts under 11(e) with a proposed waiver, and 26 first-reading drafts under 11(f). See the December 16 reconciliation for the recorded actions and posted versions. [Policy drafts and saved PDFs](../../../sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md#policy-readings).
+
+- **Proposed waiver, item 11(e).** The item covers Policy 102, its grievance regulation, and six exhibits. The drafts replace the listed contact with the Director of Human Resources in the policy, procedure, and three notices. The annual notice PDF has a December-marked copy on page 2 and a separate, earlier marked copy on page 5. Confirm which version the Board considered and whether it voted to waive the second reading or adopt any draft. [Eight item 11(e) PDFs](../../../sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md#policy-readings).
 
 - **Section 504 notices and procedures.** Item 11(e) includes draft Exhibit 102-E(3). Its attached notice describes an impartial hearing and review rights. The proposed handbook at 11(k) also includes a rights notice and a complaint process. Ask staff which notice families will receive and where they can find the adopted procedure and its timelines. The proposed handbook’s approval date is blank. [Existing Exhibit 102-E(3)](../../../policies/verified/manual-2026-12-04/102-e-3.md) · [December packet review](#su-01--the-roadmap-student-support-and-school-plans).
 - **Staff evaluation.** The 405.08 draft under 11(f) describes evaluation of certified employees and excludes administrators from the formal evaluation described in that draft. Keep this separate from the Board’s review of superintendent performance. [Existing Policy 405.08](../../../policies/verified/manual-2026-12-04/405-08.md) · [Draft source index](../../../sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md#policy-readings).
 
 ## December 14 audit update · At-risk funding arithmetic
 
-A direct text and rendered-page check of handbook attachment 637729, PDF p. 12, verifies proposed expenditures of **$1,946,776** and displayed revenue of **$1,946,708**, a **$68 difference**. The displayed revenue components ($462,345 + $1,387,034 + $97,330) sum to **$1,946,709**, one dollar above the displayed total and $67 below expenditures. The cause remains unverified. Ask the Business Office and program lead, through the superintendent, for a corrected or explained schedule and the intended application/year for item 11(c). These are proposed reporting roles. No December vote or actual shortfall is established. [Full audit and recommendations](../../../analysis/research/2026-12-14-dcg-full-audit.md#new-arithmetic-finding-proposed-at-risk-budget).
+A direct text and rendered-page check of handbook attachment 637729, PDF p. 12, verifies proposed expenditures of **$1,946,776** and displayed revenue of **$1,946,708**, a **$68 difference**. The displayed revenue components ($462,345 + $1,387,034 + $97,330) sum to **$1,946,709**, one dollar above the displayed total and $67 below expenditures. The cause remains unverified. Ask the Business Office and program lead, through the superintendent, for a corrected or explained schedule and the intended application/year for item 11(c). These are proposed reporting roles. The December minutes establish the amount in the funding motion. They leave the attachment mismatch and any actual shortfall unresolved. [Full audit and recommendations](../../../analysis/research/2026-12-14-dcg-full-audit.md#new-arithmetic-finding-proposed-at-risk-budget).
 
 The enrollment, budget-spending and school-plan evidence tables were checked against their existing December rows; this proposal arithmetic adds no actual-spending observation, enrollment count or comparable school result. Their rows and W01–W11 remain unchanged.

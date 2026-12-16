@@ -2209,7 +2209,7 @@
         "School staff",
         "Student or family"
       ],
-      "task": "Check the attendance record and whether an exception applies. Some exceptions involve a disability plan, legitimate medical reasons, or other circumstances listed in the policy.",
+      "task": "Check the attendance record and exceptions. The adopted policy includes a school-sponsored activity, program, competition, or project. Families may provide written or verbal evidence to building administrators.",
       "stale": false
     },
     {
@@ -2375,7 +2375,7 @@
       "roles": [
         "School health staff"
       ],
-      "task": "Check the documents and tell the family which requirements still need to be met.",
+      "task": "Check the records and tell families which requirements still need to be met. Include immunization requirements, medical and religious exemptions, and provisional enrollment information when applicable in registration materials, emails, website notices, and other immunization communications.",
       "stale": false
     },
     {
@@ -2522,7 +2522,7 @@
         "Student or family",
         "Coach"
       ],
-      "task": "If a student wants to compete in a non-school event during the school season, sign the required waiver and file it before the event. The saved adopted Policy 504.06 allows eighth-grade students to compete at the high school level with parent or guardian permission and the required physical. It bars participation on both the eighth-grade and high school teams in the same sport and season. The December second-reading draft proposes a winter sports change. Verify the recorded action, exact final text, and effective date before applying it.",
+      "task": "For non-school competition during the school season, sign the required waiver and file it before the event when the grades 9–12 rule applies. For eighth-grade high-school competition, get parent or guardian permission and meet the annual physical requirement. The adopted December policy permits competition at both levels in the same winter sport. Verify the registration and eligibility instructions.",
       "stale": false
     },
     {
@@ -2567,7 +2567,7 @@
         "School Board",
         "Board secretary"
       ],
-      "task": "Identify a lawful basis, list the item with the Iowa Code citation on the agenda, and record the motion and required public roll-call vote.",
+      "task": "List the reason and full Iowa Code reference on the tentative agenda. In the open meeting, make and second the motion and record the roll-call vote. The adopted policy requires two-thirds of the Board or all members present if any are absent.",
       "stale": false
     },
     {
@@ -2579,7 +2579,7 @@
         "School Board",
         "Board secretary"
       ],
-      "task": "Keep the detailed minutes and recording required for the closed session.",
+      "task": "The Board secretary keeps detailed minutes and a recording. Restate the open-session motion, roll call, members present, and start and end times. Keep both records for one year. Make real estate records public after the transaction is complete.",
       "stale": false
     },
     {
@@ -2613,7 +2613,7 @@
         "Business Office",
         "Superintendent"
       ],
-      "task": "Identify what is being purchased, the governing rules, the amount, and whether bids or Board approval are required.",
+      "task": "For ordinary goods and services under $87,000, the superintendent may approve without competitive bids or prior Board approval. Above $87,000 and below $220,000, obtain quotes before Board approval. At $220,000 or more, obtain sealed bids unless an applicable exception applies. Verify the route at exactly $87,000, which the posted thresholds leave open.",
       "stale": false
     },
     {
@@ -2647,7 +2647,7 @@
         "Teacher",
         "Building principal"
       ],
-      "task": "Check the time included in the policy’s digital instruction limit for grades K–5. Apply the listed exceptions, including qualifying assistive technology and use required by an IEP or Section 504 plan.",
+      "task": "For grades K–5, apply the 60-minute daily limit and the listed exceptions, including required IEP or Section 504 use and qualifying internet instruction that meets minimum calendar requirements. Parents or guardians may request a further reduction. Keep digital devices out of recess for these grades.",
       "stale": false
     },
     {
@@ -3212,7 +3212,7 @@
       "roles": [
         "Student or family"
       ],
-      "task": "Give the district enrollment and residence information. Check the entry age and health records required for the program. For a withdrawal, tell the school the last day of attendance.",
+      "task": "Give the district enrollment and residence information and check entry age and health records. For withdrawal or transfer, notify the superintendent in writing as soon as possible, give the final attendance date, and present the notice at the school office. For a child of compulsory attendance age who is not transferring to a public or accredited nonpublic school, notify the superintendent and file applicable reports.",
       "stale": false
     },
     {
@@ -3564,7 +3564,7 @@
       "roles": [
         "Building principal"
       ],
-      "task": "Check the return procedure for the student’s grade and the reason for removal.",
+      "task": "Meet with the teacher before return. Grades six through twelve may return no earlier than the next school day. When removal was for assaulting the teacher and the teacher does not consent, the student cannot return to that classroom. Impose the maximum action allowed by district policy when conduct is severe or pervasive and the teacher requests it. Apply disability safeguards.",
       "stale": false
     },
     {
@@ -4741,7 +4741,7 @@
       "roles": [
         "Superintendent"
       ],
-      "task": "After year-end, work with the treasurer to provide the fiscal measures listed in the regulation.",
+      "task": "After year-end, work with the treasurer to provide the Board the required fiscal measures, including the maximum unspent balance measure and the regulatory 35 percent maximum. Distinguish this from the target range for the balance net of restricted funds.",
       "stale": false
     },
     {
@@ -5599,7 +5599,7 @@
       "roles": [
         "Teacher"
       ],
-      "task": "Teach about religion with an educational purpose. Present contested topics fairly and give students a chance to consider different views.",
+      "task": "Teach religious history and traditions as part of the curriculum, without preferential or derogatory treatment. Present contested topics fairly and give students a chance to consider different views.",
       "stale": false
     },
     {
@@ -5621,7 +5621,7 @@
       "roles": [
         "Superintendent"
       ],
-      "task": "Check that teaching about religion follows the policy and its regulation.",
+      "task": "Ensure the district may teach about religion and that school authority is never used to advance or impose religious belief.",
       "stale": false
     },
     {
@@ -6809,18 +6809,18 @@
       "roles": [
         "Community member"
       ],
-      "task": "If you are 65 or older, ask the superintendent’s office which pass applies to your residency. The saved policy provides a district resident pass and a half-price option for nonresidents.",
+      "task": "District supporters aged 60 or older can pick up a complimentary pass at the Activities Office, Monday through Friday from 8 a.m. to 4 p.m.",
       "stale": false
     },
     {
       "workflow": "senior-activity-pass",
       "title": "Ask about a senior activity pass",
       "category": "Student activities",
-      "role": "Superintendent’s office",
+      "role": "Activities office",
       "roles": [
-        "Superintendent’s office"
+        "Activities office"
       ],
-      "task": "Use the residency and event exclusions in the saved policy. Check any later adopted change before applying revised eligibility.",
+      "task": "Use the pass for in-district regular-season activities. Exclude state tournament series events.",
       "stale": false
     },
     {
@@ -7701,6 +7701,94 @@
         "Employee"
       ],
       "task": "If you are a mandatory reporter and reasonably suspect child abuse, make the oral report to Iowa HHS within 24 hours. Contact law enforcement if the child needs immediate protection. Iowa HHS says a separate written state report is no longer required. Saved Policy 402.02 still describes a separate written report to the state within 48 hours. The July employee handbook packet lists mandatory reporting forms under Central Office Employment File and leaves the type of form unspecified. Verify whether DCG requires an internal record and which form, recipient, secure filing route, and deadline apply.",
+      "stale": false
+    },
+    {
+      "workflow": "general-employee-complaint",
+      "title": "Route a general employee complaint",
+      "category": "Staffing and personnel",
+      "role": "Employee",
+      "roles": [
+        "Employee"
+      ],
+      "task": "Use the general route for ordinary employee complaints. Use the applicable separate procedure for a contract grievance, bullying, or harassment. Discuss the concern directly when appropriate, then bring an unresolved concern to the immediate supervisor.",
+      "stale": false
+    },
+    {
+      "workflow": "general-employee-complaint",
+      "title": "Route a general employee complaint",
+      "category": "Staffing and personnel",
+      "role": "Employee",
+      "roles": [
+        "Employee"
+      ],
+      "task": "If still unresolved after five days from speaking to the supervisor, the employee may speak to the principal within five days of the supervisor’s decision. If still unresolved, the employee may speak to the superintendent or designee within five days of speaking to the principal.",
+      "stale": false
+    },
+    {
+      "workflow": "general-employee-complaint",
+      "title": "Route a general employee complaint",
+      "category": "Staffing and personnel",
+      "role": "School Board",
+      "roles": [
+        "School Board"
+      ],
+      "task": "An employee may request a regular Board agenda item after the superintendent stage. The Board decides whether to consider or act on the complaint. Confirm any formal intake form and filing instructions.",
+      "stale": false
+    },
+    {
+      "workflow": "staff-transfers-and-classified-probation",
+      "title": "Route staff transfers and classified probation",
+      "category": "Staffing and personnel",
+      "role": "Superintendent",
+      "roles": [
+        "Superintendent"
+      ],
+      "task": "Recommend licensed transfers to the Board. For classified transfers, carry out the transfer and report it to the Board under the classified policy. An employee, principal, or superintendent may initiate either transfer.",
+      "stale": false
+    },
+    {
+      "workflow": "staff-transfers-and-classified-probation",
+      "title": "Route staff transfers and classified probation",
+      "category": "Staffing and personnel",
+      "role": "Human Resources",
+      "roles": [
+        "Human Resources"
+      ],
+      "task": "Check the first 95 workdays for newly employed classified staff as defined in the policy. Count part-time workdays.",
+      "stale": false
+    },
+    {
+      "workflow": "staff-transfers-and-classified-probation",
+      "title": "Route staff transfers and classified probation",
+      "category": "Staffing and personnel",
+      "role": "School Board",
+      "roles": [
+        "School Board"
+      ],
+      "task": "The Board alone may waive classified probation.",
+      "stale": false
+    },
+    {
+      "workflow": "staff-suspension-and-classified-dismissal",
+      "title": "Route staff suspension and classified dismissal",
+      "category": "Staffing and personnel",
+      "role": "Superintendent",
+      "roles": [
+        "Superintendent"
+      ],
+      "task": "For a licensed or classified employee, determine whether to suspend with or without pay for investigation, discipline, or pending Board action on discharge. Follow the applicable due process.",
+      "stale": false
+    },
+    {
+      "workflow": "staff-suspension-and-classified-dismissal",
+      "title": "Route staff suspension and classified dismissal",
+      "category": "Staffing and personnel",
+      "role": "Superintendent",
+      "roles": [
+        "Superintendent"
+      ],
+      "task": "Recommend any classified dismissal to the Board. Apply the notice rule of 14 days or immediate dismissal for cause, with due process. Confirm governing terms for the individual case.",
       "stale": false
     }
   ],
@@ -9070,7 +9158,6 @@
     "Substitute",
     "Substitute coordinator",
     "Superintendent",
-    "Superintendent’s office",
     "Supervisor",
     "Teacher",
     "Teacher-librarian",

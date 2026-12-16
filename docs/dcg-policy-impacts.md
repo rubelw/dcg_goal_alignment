@@ -12,6 +12,8 @@ permalink: /dcg-case-study/workflows/policy-impacts/
 
 [Go to the packet inventory](#packet-inventory)
 
+The [December 14 minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=34087&Tab=Minutes) record the policy votes. See the [December reconciliation]({{ source_base }}dcg-current/agenda-history/2026-december/2026-12-14-record-check.md#december-16-reconciliation) for adopted versions and publication gaps. The 25 rollout tasks still show their proposed planning status.
+
 [Browse rollout tasks by department]({{ '/dcg-case-study/workflows/policy-impacts/tasks/' | relative_url }})
 
 Training dates are candidates from the district calendar. Early dismissal does not confirm staff availability. Confirm the roles, time needed, free minutes and coverage before scheduling. [Calendar sources and feasibility check]({{ source_base }}dcg-current/2026-12-12-policy-rollout-calendar.md)

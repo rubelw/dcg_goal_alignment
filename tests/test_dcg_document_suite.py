@@ -104,7 +104,9 @@ class DocumentSuiteTests(unittest.TestCase):
             scenarios = json.loads((repo / "analysis/guides/dcg-policy-scenarios.json").read_text())
             digital = scenarios["topics"]["digital-instruction"]
             digital_path = digital["source"]
-            (repo / digital_path).write_bytes((ROOT / digital_path).read_bytes())
+            staged_digital = repo / digital_path
+            staged_digital.parent.mkdir(parents=True, exist_ok=True)
+            staged_digital.write_bytes((ROOT / digital_path).read_bytes())
             uncovered = "policies/verified/unmapped-fixture.md"
             (repo / uncovered).write_text("# Synthetic policy for the coverage-gate test\n")
             catalog = repo / "analysis/guides/dcg-document-checks.json"
@@ -153,8 +155,7 @@ class DocumentSuiteTests(unittest.TestCase):
             self.assertIn("fixture-playbook-ran", allowed.stdout + allowed.stderr)
             self.assertEqual(git("show", f"HEAD:{path}").stdout, current + "\n")
 
-            staged_digital = repo / digital_path
-            staged_digital.write_text(staged_digital.read_text() + "\n")
+            staged_digital.write_bytes(staged_digital.read_bytes() + b"\n")
             git("add", digital_path)
             blob = git("rev-parse", f":{digital_path}").stdout.strip()
             candidate_path = "analysis/guides/dcg-policy-scenario-candidates.json"
