@@ -35,9 +35,10 @@ edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, a
 "county" [id="node-county", label="Dallas County", fillcolor="#e1efdf", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/workflow/04_cross_organization_alignment/README.md", target="_blank"];
 "vision" [id="node-vision", label="DCG vision and Strategic\nRoadmap\nPublished", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/goals-and-progress.md#roadmap-items-and-the-district-vision", target="_blank"];
 "approval" [id="node-approval", label="November 23, 2026 · Board\napproves three goals\nApproved", fillcolor="#dceff5", URL="https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620&T=1", target="_blank"];
-"december" [id="node-december", label="December 14 · Workshop\nplanning\nProposed", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-december/README.md", target="_blank"];
+"december" [id="node-december", label="December 14 · Regular Board\nmeeting\nMinutes posted · December 16\nreview", fillcolor="#dceff5", URL="https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=34087&Tab=Minutes", target="_blank"];
+"december-policy-actions" [id="node-december-policy-actions", label="December 14 · Policy votes and\npublication\nVotes verified · publication\nand rollout checks open", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/agenda-history/2026-december/2026-12-14-record-check.md#december-16-reconciliation", target="_blank"];
 "policy" [id="node-policy", label="Grading and academic\nrecognition\nSeparate policy question", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md#w06", target="_blank"];
-"portrait" [id="node-portrait", label="Portrait of a Graduate\nevidence\nAdoption and use unverified", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-december/README.md#see-how-the-goals-fit", target="_blank"];
+"portrait" [id="node-portrait", label="Portrait of a Graduate\nevidence\nSchedule saved · adoption\nand use unverified", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/agenda-history/2026-december/2026-12-14-record-check.md#su-01--the-roadmap-student-support-and-school-plans", target="_blank"];
 "partners" [id="node-partners", label="City, county, and district\npriorities", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/workflow/04_cross_organization_alignment/README.md", target="_blank"];
 "SU-01" [id="node-SU-01", label="SU-01 · Carry out the\nStrategic Roadmap\nApproved", fillcolor="#dceff5", URL="https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=632711&MID=33620#page=1", target="_blank"];
 "SU-02" [id="node-SU-02", label="SU-02 · Advance the high\nschool addition and renovation\nApproved", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/2026-2027%20Superintendent%20Goal%20Areas%20-%20Dr.%20Scott%20Blum%20%282%29%20%281%29_632711l3gopba1re3sblvzndz4z2gl.pdf#page=2", target="_blank"];
@@ -51,7 +52,7 @@ edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, a
 "finance-score" [id="node-finance-score", label="Finance scorecard", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/dcg-finance-scorecard.md", target="_blank"];
 "board-score" [id="node-board-score", label="Six-area oversight scorecard", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/dcg-six-area-board-scorecard.md", target="_blank"];
 "public-log" [id="node-public-log", label="2026–27 public progress log", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/2026-27-monthly-log.md", target="_blank"];
-"january" [id="node-january", label="January 2027 · Proposed\nevidence review\nProposed", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2027-january/2027-01-25.md", target="_blank"];
+"january" [id="node-january", label="January 2027 · Proposed\nevidence review\nProposed", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2027-january/2027-01-25-superintendent-review-handout.md", target="_blank"];
 "february" [id="node-february", label="February 2027 · Proposed\nevidence review\nProposed", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2027-february/2027-02-22.md", target="_blank"];
 "W01" [id="node-W01", label="W01 · Find the latest\nimprovement and readiness\nplans\nProposed / pending", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md#w01", target="_blank"];
 "W02" [id="node-W02", label="W02 · Bring group results\nProposed / pending", fillcolor="#dceff5", URL="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md#w02", target="_blank"];
@@ -343,6 +344,7 @@ edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, a
 "operations" -> "dallas-center" [label="can share school access and capacity needs through public processes", constraint=true];
 "county" -> "operations" [label="public plans inform district growth and access checks", constraint=true];
 "operations" -> "county" [label="can share school access and capacity needs through public processes", constraint=true];
+"december" -> "december-policy-actions" [label="records policy votes", constraint=true];
 "grimes" -> "partners" [label="offers context within its own authority", constraint=true];
 "dallas-center" -> "partners" [label="offers context within its own authority", constraint=true];
 "county" -> "partners" [label="offers context within its own authority", constraint=true];
@@ -352,13 +354,13 @@ edge [color="#8194a8", fontcolor="#364b60", fontname="sans-serif", fontsize=9, a
 "secretary" -> "approval" [label="records", constraint=true];
 "approval" -> "SU-01" [label="approves", constraint=true];
 "SU-01" -> "superintendent" [label="superintendent leads", constraint=true];
-"SU-01" -> "december" [label="review in", constraint=true];
+"SU-01" -> "december" [label="find meeting evidence in", constraint=true];
 "approval" -> "SU-02" [label="approves", constraint=true];
 "SU-02" -> "superintendent" [label="superintendent leads", constraint=true];
-"SU-02" -> "december" [label="review in", constraint=true];
+"SU-02" -> "december" [label="find meeting evidence in", constraint=true];
 "approval" -> "SU-03" [label="approves", constraint=true];
 "SU-03" -> "superintendent" [label="superintendent leads", constraint=true];
-"SU-03" -> "december" [label="review in", constraint=true];
+"SU-03" -> "december" [label="find meeting evidence in", constraint=true];
 "vision" -> "roadmap-A" [label="names", constraint=true];
 "vision" -> "roadmap-B" [label="names", constraint=true];
 "vision" -> "roadmap-C" [label="names", constraint=true];

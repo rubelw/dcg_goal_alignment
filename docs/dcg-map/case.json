@@ -365,14 +365,25 @@
     },
     {
       "id": "december",
-      "label": "December 14 · Workshop planning",
+      "label": "December 14 · Regular Board meeting",
       "lane": "public",
       "kind": "Review",
-      "status": "Proposed",
+      "status": "Minutes posted · December 16 review",
       "year": "2026",
-      "detail": "The December 5 review found no December 14 packet or minutes.",
-      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-december/README.md",
-      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-december/README.md"
+      "detail": "Consent, item 7. Unanimous approval of the consent agenda, including open enrollment, personnel actions, interagency agreements, outside counsel, the high school site-plan application, and driver pay agreements. New business, items 11(a)–(c). Unanimous approval of the calendar amendment, at-risk plan, and funding application. The motion states $1,353,872 in supplemental aid and a $451,290 local match. Items 11(j), 11(k), and 11(o). Unanimous approval of the course book, Section 504 handbook, and November financial statements. Implementation and comparable results still need evidence.",
+      "url": "https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=34087&Tab=Minutes",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/agenda-history/2026-december/2026-12-14-record-check.md#december-16-reconciliation"
+    },
+    {
+      "id": "december-policy-actions",
+      "label": "December 14 · Policy votes and publication",
+      "lane": "public",
+      "kind": "Policy review",
+      "status": "Votes verified · publication and rollout checks open",
+      "year": "2026",
+      "detail": "Item 10(a). Unanimous second-reading approval. Simbli displays 26 corresponding adopted texts. The recorded group also lists rescission of 401.21 and 404.01. Staff instructions and rollout evidence. Item 11(e). Unanimous waiver of second reading and adoption as presented of Policy 102, its regulation, and six exhibits. Simbli now displays seven December revisions. Exhibit 102-E(6) still shows April 27, 2026. Confirm its December text and any later effective date. Item 11(f). Unanimous approval of first readings. Final action and published versions.",
+      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/agenda-history/2026-december/2026-12-14-record-check.md#december-16-reconciliation",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/agenda-history/2026-december/2026-12-14-record-check.md#december-16-reconciliation"
     },
     {
       "id": "policy",
@@ -390,11 +401,11 @@
       "label": "Portrait of a Graduate evidence",
       "lane": "public",
       "kind": "Evidence",
-      "status": "Adoption and use unverified",
+      "status": "Schedule saved · adoption and use unverified",
       "year": "",
-      "detail": "",
-      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-december/README.md#see-how-the-goals-fit",
-      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-december/README.md#see-how-the-goals-fit"
+      "detail": "The December packet lists planned design, Board review, and rollout milestones.",
+      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/agenda-history/2026-december/2026-12-14-record-check.md#su-01--the-roadmap-student-support-and-school-plans",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/agenda-history/2026-december/2026-12-14-record-check.md#su-01--the-roadmap-student-support-and-school-plans"
     },
     {
       "id": "partners",
@@ -547,8 +558,8 @@
       "status": "Proposed",
       "year": "2027",
       "detail": "",
-      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2027-january/2027-01-25.md",
-      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2027-january/2027-01-25.md"
+      "url": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2027-january/2027-01-25-superintendent-review-handout.md",
+      "record": "https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2027-january/2027-01-25-superintendent-review-handout.md"
     },
     {
       "id": "february",
@@ -3340,6 +3351,11 @@
       "label": "can share school access and capacity needs through public processes"
     },
     {
+      "start": "december",
+      "end": "december-policy-actions",
+      "label": "records policy votes"
+    },
+    {
       "start": "grimes",
       "end": "partners",
       "label": "offers context within its own authority"
@@ -3387,7 +3403,7 @@
     {
       "start": "SU-01",
       "end": "december",
-      "label": "review in"
+      "label": "find meeting evidence in"
     },
     {
       "start": "approval",
@@ -3402,7 +3418,7 @@
     {
       "start": "SU-02",
       "end": "december",
-      "label": "review in"
+      "label": "find meeting evidence in"
     },
     {
       "start": "approval",
@@ -3417,7 +3433,7 @@
     {
       "start": "SU-03",
       "end": "december",
-      "label": "review in"
+      "label": "find meeting evidence in"
     },
     {
       "start": "vision",

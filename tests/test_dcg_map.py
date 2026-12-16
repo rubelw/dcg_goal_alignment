@@ -11,6 +11,34 @@ SPEC.loader.exec_module(graph)
 
 
 class DCGMapTest(TestCase):
+    def test_december_graph_distinguishes_votes_publication_and_proposed_review(self):
+        case = graph.build_case()
+        meeting = case.nodes["december"]
+        policies = case.nodes["december-policy-actions"]
+        self.assertEqual(meeting["label"], "December 14 · Regular Board meeting")
+        self.assertIn("MID=34087&Tab=Minutes", meeting["url"])
+        self.assertTrue(meeting["record"].endswith("#december-16-reconciliation"))
+        self.assertIn("high school site-plan application", meeting["detail"])
+        self.assertIn("Section 504 handbook", meeting["detail"])
+        self.assertIn("seven December revisions", policies["detail"])
+        self.assertIn("Exhibit 102-E(6) still shows April 27, 2026", policies["detail"])
+        self.assertIn("approval of first readings", policies["detail"])
+        self.assertEqual(case.nodes["january"]["status"], "Proposed")
+        self.assertTrue(case.nodes["january"]["record"].endswith("2027-01-25-superintendent-review-handout.md"))
+        self.assertEqual(case.nodes["practice-dec"]["lane"], "practice")
+
+    def test_december_policy_graph_refreshes_when_the_dated_record_changes(self):
+        read = graph.read
+        saved = read(graph.DEC_REVIEW)
+        new_review = saved.replace("Simbli now displays seven December revisions.",
+                                   "Fictional replay. Simbli displays eight December revisions.")
+        self.assertNotEqual(saved, new_review)
+        with mock.patch.object(graph, "read", side_effect=lambda path: new_review if path == graph.DEC_REVIEW else read(path)):
+            case = graph.build_case()
+        self.assertIn("Fictional replay. Simbli displays eight December revisions.",
+                      case.nodes["december-policy-actions"]["detail"])
+        self.assertEqual(case.nodes["january"]["status"], "Proposed")
+
     def test_workflow_register_drives_overview_and_case_routes(self):
         case = graph.build_case()
         files = graph.outputs(case)

@@ -15,6 +15,8 @@ CURRENT = Path("dcg-current")
 AGENDA_HISTORY = CURRENT / "agenda-history"
 JULY = AGENDA_HISTORY / "2026-july"
 DEC = CURRENT / "upcoming-agendas/2026-december"
+DEC_REVIEW = AGENDA_HISTORY / "2026-december/2026-12-14-record-check.md"
+DEC_RECONCILIATION = "december-16-reconciliation"
 GUIDES = Path("analysis/guides/2027-28-start")
 TRACKER = CURRENT / "open-follow-ups.md"
 WORKFLOW = Path("annual-cycle/workflow-register.md")
@@ -188,13 +190,28 @@ def add_public(case):
     case.node("approval", "November 23, 2026 · Board approves three goals", "public", "Decision",
               GOALS, year="2026", status="Approved",
               url="https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620&T=1")
-    case.node("december", "December 14 · Workshop planning", "public", "Review",
-              DEC / "README.md", year="2026", status="Proposed",
-              detail="The December 5 review found no December 14 packet or minutes.")
+    section = read(DEC_REVIEW).split("## December 16 reconciliation\n", 1)[1]
+    reconciliation = re.split(r"\n#{2,6} ", section, maxsplit=1)[0]
+    decisions = {item: (plain(action), plain(open_items))
+                 for item, action, open_items in rows(reconciliation)}
+    minutes = re.search(r"\[Official minutes\]\((https://[^)]+)\)", reconciliation).group(1)
+    case.node("december", "December 14 · Regular Board meeting", "public", "Review",
+              DEC_REVIEW, DEC_RECONCILIATION, year="2026", status="Minutes posted · December 16 review",
+              detail=" ".join((f"Consent, item 7. {decisions['7'][0]}",
+                               f"New business, items 11(a)–(c). {decisions['11(a)–(c)'][0]}",
+                               f"Items 11(j), 11(k), and 11(o). {decisions['11(j), 11(k), 11(o)'][0]}",
+                               "Implementation and comparable results still need evidence.")), url=minutes)
+    case.node("december-policy-actions", "December 14 · Policy votes and publication", "public", "Policy review",
+              DEC_REVIEW, DEC_RECONCILIATION, year="2026", status="Votes verified · publication and rollout checks open",
+              detail=" ".join(f"Item {item}. {decisions[item][0]} {decisions[item][1]}"
+                              for item in ("10(a)", "11(e)", "11(f)")))
+    case.edge("december", "records policy votes", "december-policy-actions")
     case.node("policy", "Grading and academic recognition", "public", "Policy review",
               TRACKER, "w06", status="Separate policy question")
     case.node("portrait", "Portrait of a Graduate evidence", "public", "Evidence",
-              DEC / "README.md", "see-how-the-goals-fit", status="Adoption and use unverified")
+              DEC_REVIEW, "su-01--the-roadmap-student-support-and-school-plans",
+              status="Schedule saved · adoption and use unverified",
+              detail="The December packet lists planned design, Board review, and rollout milestones.")
     case.node("partners", "City, county, and district priorities", "public", "Context",
               Path("analysis/workflow/04_cross_organization_alignment/README.md"))
     for id in ("grimes", "dallas-center", "county"):
@@ -217,7 +234,7 @@ def add_public(case):
                       detail=" ".join(plain(value) for value in row[1:]), url=goal_url)
             case.edge("approval", "approves", id)
             case.edge(id, "superintendent leads", "superintendent")
-            case.edge(id, "review in", "december")
+            case.edge(id, "find meeting evidence in", "december")
         roadmap = re.fullmatch(r"([A-E]) · (.+)", plain(row[0]))
         if roadmap and len(row) == 3:
             code, title = roadmap.groups()
@@ -240,7 +257,7 @@ def add_public(case):
     case.edge("SU-03", "checked against", "finance-score")
     case.edge("approval", "tracked through", "public-log")
     case.edge("public-log", "uses", "board-score")
-    for id, month in (("january", "2027-january/2027-01-25.md"), ("february", "2027-february/2027-02-22.md")):
+    for id, month in (("january", "2027-january/2027-01-25-superintendent-review-handout.md"), ("february", "2027-february/2027-02-22.md")):
         case.node(id, f"{id.title()} 2027 · Proposed evidence review", "public", "Review",
                   CURRENT / "upcoming-agendas" / month, year="2027", status="Proposed")
         case.edge("december", "proposed carry-forward", id)
@@ -673,7 +690,7 @@ def index(case):
 
 
 def outputs(case):
-    preview = {"board", "vision", "approval", "SU-01", "SU-02", "SU-03", "december", "W02", "W03", "W04",
+    preview = {"board", "vision", "approval", "SU-01", "SU-02", "SU-03", "december", "december-policy-actions", "W02", "W03", "W04",
                "practice-dec", "DEMO-DEC-A", "scorecard-2036", "handoff-2036", "practice-W79"}
     return {
         "case.json": json.dumps(dict(nodes=list(case.nodes.values()), edges=case.edges), ensure_ascii=False, indent=2) + "\n",
@@ -706,7 +723,9 @@ def main():
         result[f"{name}.svg"] = render(result[f"{name}.dot"])
     args.output.mkdir(parents=True, exist_ok=True)
     for name, value in result.items():
-        (args.output / name).write_text(value)
+        output = args.output / name
+        if not output.exists() or output.read_text() != value:
+            output.write_text(value)
     print(f"DCG map: {len(case.nodes)} nodes, {len(case.edges)} links")
 
 

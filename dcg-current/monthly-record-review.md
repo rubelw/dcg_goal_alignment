@@ -121,6 +121,14 @@ After each public meeting record review, check the [dated AI-assisted case summa
 2. Update the current summary only where the new evidence changes what readers should know. Add a dated history entry with the prior issue, the verified district action, what it addresses, and what still needs evidence. If nothing material changed, record the check in the monthly review.
 3. Update the summary’s checked date and page metadata when publishing a new review. Keep earlier journal entries and history visible. Leave the approved goals and live tracker as recorded.
 
+## Check case-study graph freshness
+
+Check the [case-study map](https://rubelw.github.io/dcg_goal_alignment/dcg-map/) when a sync finds new minutes, adopted text, or evidence of implementation or results. Repeat the check during the monthly review. The graph is a view of the dated evidence and follow-up records.
+
+1. Match the affected public graph entries to the dated meeting review, exact agenda item, and source version. Check the label, link, and status. Keep the vote, final text, effective date, rollout, and results distinct. Preserve historical and fictional entries in their own context.
+2. Update the graph source where a verified record changes a claim. Run `python3 scripts/build_dcg_map.py` and `python3 scripts/build_dcg_map.py --check`. Open the changed entries and compare what they say with the source. Rebuild again from the same inputs and confirm the generated files have identical contents.
+3. Use the [December 14 reconciliation](agenda-history/2026-december/2026-12-14-record-check.md#december-16-reconciliation) as a replay. The graph should show a regular meeting with posted minutes, the Policy 102 adoption and remaining publication gap for Exhibit 102-E(6), and the proposed January review. Keep approved goals, tracker statuses, and rollout status unchanged unless separately authorized.
+
 ## Keep the official agenda index current
 
 When checking Simbli, review both the Board Meeting and Sub Committee Meeting selectors and the Upcoming list. Match by meeting ID so same-day sessions stay separate. Add or update the official link in the [portal’s Simbli agenda index](../docs/board-portal/simbli-agendas.html), including cancelled entries when Simbli labels them. Link an existing saved agenda when available. Confirm minutes before adding a minutes link or reporting a decision.
