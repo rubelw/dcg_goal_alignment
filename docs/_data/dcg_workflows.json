@@ -436,7 +436,7 @@
     "steps": [
       {
         "role": "Complainant",
-        "text": "Use the district grievance procedure. Informal discussion with a principal or supervisor is optional. The saved adopted Regulation 102-R(1) names the Associate Superintendent for formal filing and provides for an alternate in a conflict. The marked December draft changes the introductory contact to the Director of Human Resources but leaves the formal filing recipient as the Associate Superintendent. Verify the issued regulation and effective date before filing."
+        "text": "Use the district grievance procedure. Informal discussion with a principal or supervisor is optional. The posted December Regulation 102-R(1) names the Director of Human Resources in its introduction. For formal filing, the regulation names the Associate Superintendent and provides for an alternate if there is a conflict. The December complaint form does not name a filing recipient."
       },
       {
         "role": "Equity coordinator",
@@ -453,12 +453,12 @@
     ],
     "sources": [
       {
-        "label": "Policy 102",
+        "label": "Historical copy · Policy 102",
         "path": "policies/verified/manual-2026-12-04/102.md",
         "sha256": "6180caf877449ba9e86990fbcbfaa28a8df861df522f5e2b83dfb02a30246241"
       },
       {
-        "label": "Regulation 102-R(1)",
+        "label": "Historical copy · Regulation 102-R(1)",
         "path": "policies/verified/manual-2026-12-04/102-r-1.md",
         "sha256": "9e3c4c5a89b80ced40138122a34df628ad7d12a62ac9dea75dd5098fe9a2b6dd"
       },
@@ -468,42 +468,42 @@
         "sha256": "858bae581ba4215fcc9db68459c1b18dab33e8f555a346af56de2174f5782a31"
       },
       {
-        "label": "Exhibit 102-E(1) · Equal Educational Opportunity - Annual Notice of Nondiscrimination",
+        "label": "Historical copy · Exhibit 102-E(1) · Equal Educational Opportunity - Annual Notice of Nondiscrimination",
         "path": "policies/verified/manual-2026-12-04/102-e-1.md",
         "sha256": "85402aca76496964b6192177d794e95b142ef8d060d1a8440a7c159100555d30"
       },
       {
-        "label": "Exhibit 102-E(1) · Equal Educational Opportunity - Annual Notice of Nondiscrimination (PDF)",
+        "label": "Historical copy · Exhibit 102-E(1) · Equal Educational Opportunity - Annual Notice of Nondiscrimination (PDF)",
         "path": "policies/verified/manual-2026-12-04/pdf/102-e-1.pdf",
         "sha256": "f5440789edc8b98f965f94eb8c759be269d103f1b25988a21f4c472f92be66ac"
       },
       {
-        "label": "Exhibit 102-E(2) · Equal Educational Opportunity - Continuous Notice of Nondiscrimination",
+        "label": "Historical copy · Exhibit 102-E(2) · Equal Educational Opportunity - Continuous Notice of Nondiscrimination",
         "path": "policies/verified/manual-2026-12-04/102-e-2.md",
         "sha256": "148226a9cf1e02ca9a7a75c80f95c01580017c297153e99a9ce1cc325d89d300"
       },
       {
-        "label": "Exhibit 102-E(2) · Equal Educational Opportunity - Continuous Notice of Nondiscrimination (PDF)",
+        "label": "Historical copy · Exhibit 102-E(2) · Equal Educational Opportunity - Continuous Notice of Nondiscrimination (PDF)",
         "path": "policies/verified/manual-2026-12-04/pdf/102-e-2.pdf",
         "sha256": "f11cf55224500684b1e25470abae226bf0c2b08f2efadc2340e3ed05a74fc7ea"
       },
       {
-        "label": "Exhibit 102-E(4) · Equal Educational Opportunity - Discrimination Complaint Form",
+        "label": "Historical copy · Exhibit 102-E(4) · Equal Educational Opportunity - Discrimination Complaint Form",
         "path": "policies/verified/manual-2026-12-04/102-e-4.md",
         "sha256": "c3bf48ce615b34088f8b6b6bd051eedabfe1338e3cf09a64ed94ef1ad4d22a43"
       },
       {
-        "label": "Exhibit 102-E(4) · Equal Educational Opportunity - Discrimination Complaint Form (PDF)",
+        "label": "Historical copy · Exhibit 102-E(4) · Equal Educational Opportunity - Discrimination Complaint Form (PDF)",
         "path": "policies/verified/manual-2026-12-04/pdf/102-e-4.pdf",
         "sha256": "1615216e8ba2cccdbc81e9fbe60e03bbb113ff3d96da1ef2c9ebcee1071f556e"
       },
       {
-        "label": "Exhibit 102-E(5) · Equal Educational Opportunity - Witness Disclosure Form",
+        "label": "Historical copy · Exhibit 102-E(5) · Equal Educational Opportunity - Witness Disclosure Form",
         "path": "policies/verified/manual-2026-12-04/102-e-5.md",
         "sha256": "fd0d3d8bb972973ebebbd810514e282e3bd8c6da723337e56116407b64811cd8"
       },
       {
-        "label": "Exhibit 102-E(5) · Equal Educational Opportunity - Witness Disclosure Form (PDF)",
+        "label": "Historical copy · Exhibit 102-E(5) · Equal Educational Opportunity - Witness Disclosure Form (PDF)",
         "path": "policies/verified/manual-2026-12-04/pdf/102-e-5.pdf",
         "sha256": "9f9f9227810f5aeddad05925bbf48cf03c398af2ca20806e65e74128b85f7a07"
       },
@@ -525,7 +525,37 @@
       {
         "label": "Saved equity filing and Section 504 and Title IX handoff comparison",
         "path": "docs/dcg-process-evaluation-gaps.md",
-        "sha256": "76192387dbabc97b3d88308b6234515da34479746c054a17dd81869ab6115213"
+        "sha256": "b014fd84dbef405b6d7a3fda566c99a1db919e97f4700bf4d7f9ddd9a3e4773e"
+      },
+      {
+        "label": "102 · adopted December 14, 2026",
+        "path": "policies/verified/updates-2026-12-16/pdf/102.pdf",
+        "sha256": "0bf02a40a3c85e495d5e6ba29c67f4a7fb2c2b051d27bb6e0248e5c4d26adb11"
+      },
+      {
+        "label": "102-R(1) · adopted December 14, 2026",
+        "path": "policies/verified/updates-2026-12-16/pdf/102-r-1.pdf",
+        "sha256": "000c243bb01b993d03aee7422cd3039bba2783712c264932df996238ed8f5fa7"
+      },
+      {
+        "label": "102-E(1) · adopted December 14, 2026",
+        "path": "policies/verified/updates-2026-12-16/pdf/102-e-1.pdf",
+        "sha256": "b81160084998abf852f4855c13dc7f8c33521b418486bfe4eb29a8ce40e21bc7"
+      },
+      {
+        "label": "102-E(2) · adopted December 14, 2026",
+        "path": "policies/verified/updates-2026-12-16/pdf/102-e-2.pdf",
+        "sha256": "5c3709621158fa3890d32cf58eda46d420343f5c13decd7d7437932c3d244f29"
+      },
+      {
+        "label": "102-E(4) · adopted December 14, 2026",
+        "path": "policies/verified/updates-2026-12-16/pdf/102-e-4.pdf",
+        "sha256": "e07e493fea9f678f140ed4dc439a28cd51d4ec4f44203adadd365338b2732058"
+      },
+      {
+        "label": "102-E(5) · adopted December 14, 2026",
+        "path": "policies/verified/updates-2026-12-16/pdf/102-e-5.pdf",
+        "sha256": "09021641d7132aadd1f20630267b74e47510c63767ee1776efb125b7378ac19c"
       }
     ]
   },
@@ -705,7 +735,7 @@
       {
         "label": "Saved winter sports rule and December draft comparison",
         "path": "docs/dcg-process-evaluation-gaps.md",
-        "sha256": "76192387dbabc97b3d88308b6234515da34479746c054a17dd81869ab6115213"
+        "sha256": "b014fd84dbef405b6d7a3fda566c99a1db919e97f4700bf4d7f9ddd9a3e4773e"
       },
       {
         "label": "Policy 504.06 · adopted December 14",
@@ -1222,17 +1252,17 @@
       },
       {
         "role": "Student or family",
-        "text": "The saved adopted notice names the Associate Superintendent. The marked December notice proposes the Director of Human Resources. For a plan or placement grievance, the December packet handbook describes going to the building Section 504 representative first and the Director of Student Services if unresolved. It describes a written request to the superintendent for an impartial hearing within ten working days after mediation ends. The packet’s official-use form calls that level arbitration. Confirm the issued notice, form, hearing and review instructions, and effective dates before relying on the packet route."
+        "text": "The posted December Exhibit 102-E(3) names the Director of Human Resources as the rights notice contact. For a plan or placement grievance, the handbook approved December 14 describes going to the building Section 504 representative first and the Director of Student Services if unresolved. It describes a written request to the superintendent for an impartial hearing within ten working days after mediation ends. The packet’s official-use form calls that level arbitration. Confirm which form families receive, the issued filing, hearing and review instructions, and any separately stated effective date."
       }
     ],
     "sources": [
       {
-        "label": "Saved adopted Exhibit 102-E(3)",
+        "label": "Historical copy · Saved adopted Exhibit 102-E(3)",
         "path": "policies/verified/manual-2026-12-04/102-e-3.md",
         "sha256": "d17f5c4767d72978aa317a51cfe7711af8e1e801ad306423639888c2632aba6c"
       },
       {
-        "label": "April 2026 notice, pages 1–2",
+        "label": "Historical copy · April 2026 notice, pages 1–2",
         "path": "policies/verified/manual-2026-12-04/pdf/102-e-3.pdf",
         "sha256": "ff31f8ebf4119f4e206508711ddc3261c0aedb8e4ae65e3a4272f33b99974145"
       },
@@ -1244,7 +1274,12 @@
       {
         "label": "Saved notice and December packet comparison",
         "path": "docs/dcg-process-evaluation-gaps.md",
-        "sha256": "76192387dbabc97b3d88308b6234515da34479746c054a17dd81869ab6115213"
+        "sha256": "b014fd84dbef405b6d7a3fda566c99a1db919e97f4700bf4d7f9ddd9a3e4773e"
+      },
+      {
+        "label": "102-E(3) · adopted December 14, 2026",
+        "path": "policies/verified/updates-2026-12-16/pdf/102-e-3.pdf",
+        "sha256": "6515cdd00ab3e1e9bfe54a97a84afdc6bafe6cd0c7fc9c2a7605424f9ebfe719"
       }
     ]
   },
@@ -1547,7 +1582,7 @@
       {
         "label": "Saved meal application and parent letter evidence",
         "path": "docs/dcg-process-evaluation-gaps.md",
-        "sha256": "76192387dbabc97b3d88308b6234515da34479746c054a17dd81869ab6115213"
+        "sha256": "b014fd84dbef405b6d7a3fda566c99a1db919e97f4700bf4d7f9ddd9a3e4773e"
       }
     ]
   },
@@ -6852,7 +6887,7 @@
       {
         "label": "August 12 decision and effective-date evidence comparison",
         "path": "docs/dcg-process-evaluation-gaps.md",
-        "sha256": "76192387dbabc97b3d88308b6234515da34479746c054a17dd81869ab6115213"
+        "sha256": "b014fd84dbef405b6d7a3fda566c99a1db919e97f4700bf4d7f9ddd9a3e4773e"
       }
     ]
   },
@@ -7254,7 +7289,7 @@
       {
         "label": "Administrator contract extension and notice evidence",
         "path": "docs/dcg-process-evaluation-gaps.md",
-        "sha256": "76192387dbabc97b3d88308b6234515da34479746c054a17dd81869ab6115213"
+        "sha256": "b014fd84dbef405b6d7a3fda566c99a1db919e97f4700bf4d7f9ddd9a3e4773e"
       }
     ]
   },
@@ -7432,7 +7467,7 @@
       {
         "label": "August 12 regulation review example and open handoff",
         "path": "docs/dcg-process-evaluation-gaps.md",
-        "sha256": "76192387dbabc97b3d88308b6234515da34479746c054a17dd81869ab6115213"
+        "sha256": "b014fd84dbef405b6d7a3fda566c99a1db919e97f4700bf4d7f9ddd9a3e4773e"
       }
     ]
   },
@@ -7669,7 +7704,7 @@
       {
         "label": "Saved Policy 402.02 and July employee handbook evidence",
         "path": "docs/dcg-process-evaluation-gaps.md",
-        "sha256": "76192387dbabc97b3d88308b6234515da34479746c054a17dd81869ab6115213"
+        "sha256": "b014fd84dbef405b6d7a3fda566c99a1db919e97f4700bf4d7f9ddd9a3e4773e"
       }
     ]
   },

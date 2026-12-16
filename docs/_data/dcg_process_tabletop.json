@@ -1,5 +1,5 @@
 {
-  "workflow_sha256": "fbb6bbbe86199d3a6be978a3c8e04a4ce9c2093cc55ddb621135be48962e336b",
+  "workflow_sha256": "97d59d4c3ad8f43cc30359bd242db5fd89066c4fd2619d0624baa7b7395467d1",
   "total": {
     "steps": 524,
     "workflows": 192,
@@ -470,7 +470,7 @@
     "equity-complaint": [
       {
         "role": "Complainant",
-        "text": "Use the district grievance procedure. Informal discussion with a principal or supervisor is optional. The saved adopted Regulation 102-R(1) names the Associate Superintendent for formal filing and provides for an alternate in a conflict. The marked December draft changes the introductory contact to the Director of Human Resources but leaves the formal filing recipient as the Associate Superintendent. Verify the issued regulation and effective date before filing."
+        "text": "Use the district grievance procedure. Informal discussion with a principal or supervisor is optional. The posted December Regulation 102-R(1) names the Director of Human Resources in its introduction. For formal filing, the regulation names the Associate Superintendent and provides for an alternate if there is a conflict. The December complaint form does not name a filing recipient."
       },
       {
         "role": "Equity coordinator",
@@ -734,7 +734,7 @@
       },
       {
         "role": "Student or family",
-        "text": "The saved adopted notice names the Associate Superintendent. The marked December notice proposes the Director of Human Resources. For a plan or placement grievance, the December packet handbook describes going to the building Section 504 representative first and the Director of Student Services if unresolved. It describes a written request to the superintendent for an impartial hearing within ten working days after mediation ends. The packet’s official-use form calls that level arbitration. Confirm the issued notice, form, hearing and review instructions, and effective dates before relying on the packet route."
+        "text": "The posted December Exhibit 102-E(3) names the Director of Human Resources as the rights notice contact. For a plan or placement grievance, the handbook approved December 14 describes going to the building Section 504 representative first and the Director of Student Services if unresolved. It describes a written request to the superintendent for an impartial hearing within ten working days after mediation ends. The packet’s official-use form calls that level arbitration. Confirm which form families receive, the issued filing, hearing and review instructions, and any separately stated effective date."
       }
     ],
     "board-motion": [
