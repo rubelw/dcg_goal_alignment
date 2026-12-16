@@ -26,7 +26,7 @@ Use the same dated meeting review across sync, analysis, Board Questions, and th
 - Record the check date, source ID and edition, public link or repository path, and exact item, page, or time. Protect private paths and files.
 - Write what the source establishes, what remains open, and which record or role could settle it. Keep proposals, discussion, votes, effective dates, implementation, and results distinct.
 - Reuse existing entries and link to the detailed evidence. Update only fields supported by new evidence. Use a review-only handoff when the user asks for an audit. Publish only when authorized.
-- For Simbli 34087 on December 14, the Minutes tab showed attendance only and Print Options offered the agenda. Record minutes pending, with no verified motion, vote, or effective date from that panel. Use the separately matched transcript for discussion.
+- For Simbli 34087, the December 16 check found the posted December 14 minutes. The [minutes record note](../../../sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/minutes_and_transcripts/Simbli-34087-minutes.md) records verified actions. The [policy revision check](../../../policies/verified/updates-2026-12-16/README.md) records which adopted versions the manual displayed.
 
 ## Hand off packet evidence for the three monthly tables
 
@@ -43,6 +43,22 @@ When an agenda, packet, replacement attachment, or minutes introduce a new draft
 - For handbooks and administrative procedures, look for applicable public [School Administrators of Iowa (SAI) guidance](https://www.sai-iowa.org/resources).
 - For Board policy drafts and their policy-series regulations and exhibits, look for the matching [Iowa Association of School Boards (IASB) model or Policy Primer](https://www.ia-sb.org/toolbox/policy-legal-corner). A packet with both document types needs both comparisons.
 - Start with saved references. Record the official URL, edition or date, relevant section, and availability. Flag an unavailable exact model or guidance and keep restricted copies out of shared files. Hand off the draft, current DCG text, and references to [DCG analysis](../dcg-analyze/SKILL.md#compare-drafts-with-sai-guidance-and-iasb-models).
+
+## Check adopted policy text after each meeting
+
+When posted minutes record a policy vote, make this check part of the same post-meeting sync. List each policy, regulation, exhibit, and rescission by agenda item. Separate first readings from final adoption and adoption with a waived reading.
+
+1. Open the district’s public Simbli policy manual. Compare each recorded action with the exact code, status, revision or adoption date, and text currently posted. Save the official adopted copy and revision URL in a dated verified-policy folder and link it from the verified-policy index. Keep earlier dated copies. Compare contents if a title, date, or revision link is ambiguous.
+2. Record the publication check beside the vote. If the manual still shows the older revision, preserve the verified Board action, keep the updated published text open, and revisit it at the next sync. For rescissions, preserve the older copy as history and record the vote and whether the manual still lists it. Keep first-reading drafts separate from adopted copies.
+3. Check the recorded action and final text for a later effective date. Hand verified changes to DCG analysis to review affected process gaps, workflows, and tests. Apply any user limits on rollout status and tracker edits.
+
+## Run reconciliation when a sync finds new decisions or adopted text
+
+Trigger this step during the same sync whenever it saves new or revised minutes, or finds a newly posted adopted policy tied to an earlier vote. Use the dated meeting review and the exact source versions to scope the work. A repeat sync with identical sources should leave the reconciliation unchanged.
+
+1. Reconcile the Board portal, packet index, dated review, and evidence catalog by meeting ID and item. Keep packet-era findings dated and show the now-verified decisions separately.
+2. Use the DCG analysis skill to compare the operative policy text against the previous adopted version. Trace changed requirements through workflows, duties, scenarios and tabletop replays. Rebuild and verify affected outputs before completing the sync. Check the full playbook in a clean copy.
+3. Record remaining version and rollout gaps beside each verified action. Check what remains open before activating rollout work. Follow any requested hold on rollout statuses, tracker edits or publication.
 
 ## Find public personnel actions
 

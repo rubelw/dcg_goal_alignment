@@ -2,7 +2,7 @@
 
 **Reviewed December 13, 2026 · Simbli 34087.** Use the saved adopted manual and applicable handbook editions to define and test the current procedure first. Then run the same checks against proposed text. For a proposal that intentionally changes a rule, document the change and test the new handoff across dependent policies, handbooks and forms. When the current edition or route is uncertain, keep that baseline check blocked. [Packet index](../../../sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-attachment-index.md#policy-readings) · [Saved handbook edition review](../../2026-12-12-handbook-workflow-review.md).
 
-**Board action and rollout.** December minutes are pending. The agenda verifies the scheduled reading stages. The packet leaves votes, final versions, effective dates and rollout readiness unverified. Add verified motions beside these checks when the decision record arrives. Keep existing verified procedures in view.
+**Board action and rollout.** These results describe the packet review before the vote. See the [December 16 reconciliation](2026-12-14-record-check.md#december-16-reconciliation) for the [recorded actions](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=34087&Tab=Minutes) and posted revisions. All 25 rollout tasks remain proposed. Check final published text and rollout evidence where still open.
 
 ## Checks on the current records
 

@@ -57,7 +57,7 @@ The starting values allow 30 minutes per assigned rollout or gap task to review 
 
 <section id="recurring-workload" aria-labelledby="recurring-workload-heading">
   <h2 id="recurring-workload-heading">Recurring duties and selected-week capacity</h2>
-  <p>Choose a week to see all 75 roles. Open <a href="#recurring-role-heading">Role details</a> to load a planning example for one role and check its duties and sources. Each value counts in the chart only after you confirm it for that week.</p>
+  <p>Choose a week to see all {{ site.data.dcg_policy_impacts.roles.size }} roles. Open <a href="#recurring-role-heading">Role details</a> to load a planning example for one role and check its duties and sources. Each value counts in the chart only after you confirm it for that week.</p>
   <p>Enter scheduled work once. Add only duties outside that work block. For shared work, enter the hours for this role’s part. Changes are planning inputs and stay on this page until it reloads.</p>
   <p><a href="{{ '/dcg-case-study/workflows/policy-impacts/tasks/' | relative_url }}">Open the task register</a> · <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/job-descriptions/2026-12-12/duties-crosswalk.md">Check the job-description crosswalk</a></p>
   <noscript><p>Enable JavaScript to use the recurring-duty chart.</p></noscript>

@@ -1,6 +1,6 @@
 # December 14, 2026 · Packet source index
 
-**Checked December 11, 2026.** This independent case study indexed supporting documents for Simbli meeting 34087. December minutes are pending. [Official meeting](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=34087) · [Saved agenda](Simbli-34087-agenda.md).
+**Checked December 11, 2026.** This independent case study indexed supporting documents for Simbli meeting 34087. [Posted minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=34087&Tab=Minutes) were checked December 16. [Saved decision summary](minutes_and_transcripts/Simbli-34087-minutes.md) · [26 adopted policy copies](../../../../../../policies/verified/updates-2026-12-16/README.md). [Official meeting](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=34087) · [Saved agenda](Simbli-34087-agenda.md).
 
 ## Supporting documents
 
