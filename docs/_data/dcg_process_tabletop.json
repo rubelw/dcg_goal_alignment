@@ -1,5 +1,5 @@
 {
-  "workflow_sha256": "883df801f16d048f5f74c344f28380f982cc743aeab0009562d34a7b294c056c",
+  "workflow_sha256": "b3edc6ce850fa4f02426e1ff0dc013df5d022bc108b11606ef9ba4c869a7ce27",
   "total": {
     "steps": 516,
     "workflows": 189,
@@ -829,11 +829,11 @@
     "meal-benefit-application": [
       {
         "role": "Student or family",
-        "text": "Apply online or ask the Nutrition Service Department for an application. Families can apply during the school year, including after registration."
+        "text": "Apply online or ask the Nutrition Service Department for an application. Families can apply during the school year, including after registration. The saved 2026–27 fillable form directs completed paper applications to the Eligibility Coordinator at the Administration Office, 2405 W. 1st St., P.O. Box 680, Grimes, IA 50111."
       },
       {
         "role": "District office",
-        "text": "Review applications throughout the school year, decide eligibility, and notify families. Carry over approved eligibility for up to 30 operating days at the start of the next school year, ending earlier if a new decision is made. Confirm the current notice and secure paper submission route."
+        "text": "Review applications throughout the school year, decide eligibility, and notify families. Carry over approved eligibility for up to 30 operating days at the start of the next school year, ending earlier if a new decision is made. The 2026–27 parent letter lists October 5, 2026 as the carryover end date for that year. Confirm who accepts paper forms at each school, how they transfer them securely and log receipt, and which household decision notice is issued."
       }
     ],
     "student-enrollment": [
@@ -1847,7 +1847,7 @@
       },
       {
         "role": "District office",
-        "text": "Make the program available to staff responsible for it and make sure they know which parts they must carry out."
+        "text": "Make the program available to staff responsible for it and make sure they know which parts they must carry out. The saved Sign Language Interpreter job description includes interpreting for parent meetings and extracurricular activities and participation in educational team meetings as assigned. Confirm the request route, backup coverage, and where the service assignment is recorded."
       },
       {
         "role": "Teacher",
@@ -2787,7 +2787,7 @@
     "mandatory-child-abuse-report": [
       {
         "role": "Employee",
-        "text": "If you are a mandatory reporter and reasonably suspect child abuse, make the oral report to Iowa HHS within 24 hours. Contact law enforcement if the child needs immediate protection. Iowa HHS says a separate written state report is no longer required. Confirm the district’s separate internal record instructions, which remain open."
+        "text": "If you are a mandatory reporter and reasonably suspect child abuse, make the oral report to Iowa HHS within 24 hours. Contact law enforcement if the child needs immediate protection. Iowa HHS says a separate written state report is no longer required. Saved Policy 402.02 still describes a separate written report to the state within 48 hours. The July employee handbook packet lists mandatory reporting forms under Central Office Employment File and leaves the type of form unspecified. Verify whether DCG requires an internal record and which form, recipient, secure filing route, and deadline apply."
       }
     ]
   }
