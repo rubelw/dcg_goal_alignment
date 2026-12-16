@@ -1,5 +1,5 @@
 {
-  "workflow_sha256": "9e64bbf7a5f894f7945739c1cdab1e8337ddea7cf7c9d1a2850c890781df34e3",
+  "workflow_sha256": "d14aedb28432fde8303ba32c551c0e11d8b1ba990517e3c36f7bb82ac3314e5d",
   "total": {
     "steps": 516,
     "workflows": 189,
@@ -651,15 +651,15 @@
     "volunteer-clearance": [
       {
         "role": "Volunteer and administration office",
-        "text": "Complete the background check before volunteering with students."
+        "text": "Policy 903.02 requires a background check before a volunteer interacts with students. The saved July packet handbook says the Administration Office processes the check. Confirm who approves screening and sends clearance to the building."
       },
       {
         "role": "School office staff",
-        "text": "The saved handbook directs staff to wait for clearance, record the volunteer and issue a badge at check-in."
+        "text": "The saved July packet handbook tells the school to wait for administration to confirm clearance before allowing the person to volunteer. Enter the cleared volunteer in the database, make sure they sign in and out, and issue and collect a badge at each visit. The handbook calls for a record of days and hours worked. Confirm the issued handbook and who records clearance and verifies the assigned supervisor at sign-in."
       },
       {
         "role": "School staff and volunteer",
-        "text": "Work under staff supervision, refer discipline concerns to the teacher, and sign out and return the badge at the end of the visit."
+        "text": "The saved July packet handbook calls for direct supervision by professional staff. Refer discipline concerns to the teacher and sign out and return the badge at the end of the visit. Confirm where the school records the assigned supervisor."
       },
       {
         "role": "Superintendent",
@@ -1011,11 +1011,11 @@
     "student-groups": [
       {
         "role": "Student or family",
-        "text": "Ask the building principal to use school space for a student-led group unrelated to the curriculum."
+        "text": "Ask the building principal to use school space for a student-led group unrelated to the curriculum. Under Policy 504.02, the group arranges supervision by a certified or classified employee for an approved meeting."
       },
       {
         "role": "Building principal",
-        "text": "Apply the rules for approved groups, which meet outside instruction and participate voluntarily. Check the facility-use regulation with the district because it has different language about student-led groups unrelated to the curriculum. Use the separate student council election guidelines."
+        "text": "Under Policy 504.02, determine whether the group is curriculum-related. The principal or designee approves or denies the request. Approved groups may meet before the first class period or after the last, with voluntary student participation. The assigned employee monitors without participating or helping plan the meeting. Regulation 905.01-R(1) uses different eligibility language for student-initiated groups. Confirm which rule applies and where to log the decision and supervision. Use the separate student council election guidelines."
       }
     ],
     "student-performances": [
@@ -2303,7 +2303,7 @@
       },
       {
         "role": "Activities director",
-        "text": "Check availability and the group’s eligibility. Give school activities priority and confirm paperwork, charges and supervision. Check who approves alternate supervision and which eligibility rule applies to student-led groups."
+        "text": "Check availability and eligibility, give school activities priority, and confirm forms and charges. Regulation 905.01-R(1) assigns the Activities Director the decision on how much supervision outside renters need and names the superintendent for special prior arrangements in place of district-employee supervision. Policy 905.01 routes special arrangements through the Activities Director or designee. Confirm which eligibility rule applies to student-led groups."
       },
       {
         "role": "School Board",
@@ -2315,7 +2315,7 @@
       },
       {
         "role": "Board secretary",
-        "text": "Keep facility-use request forms, proof of insurance, and the signed use contract on file. Confirm who signs and files any alternate supervision approval."
+        "text": "Keep facility-use request forms, proof of insurance, and the signed use contract on file. The regulation requires written permission through a signed rental contract. Confirm who signs the alternate supervision approval and whether the decision is recorded on the contract or in a separate approval record."
       }
     ],
     "tobacco-free-school-sites": [
