@@ -1441,11 +1441,11 @@
     "steps": [
       {
         "role": "Student or family",
-        "text": "Apply online or ask the Nutrition Service Department for an application. Families can apply during the school year, including after registration."
+        "text": "Apply online or ask the Nutrition Service Department for an application. Families can apply during the school year, including after registration. The saved 2026–27 fillable form directs completed paper applications to the Eligibility Coordinator at the Administration Office, 2405 W. 1st St., P.O. Box 680, Grimes, IA 50111."
       },
       {
         "role": "District office",
-        "text": "Review applications throughout the school year, decide eligibility, and notify families. Carry over approved eligibility for up to 30 operating days at the start of the next school year, ending earlier if a new decision is made. Confirm the current notice and secure paper submission route."
+        "text": "Review applications throughout the school year, decide eligibility, and notify families. Carry over approved eligibility for up to 30 operating days at the start of the next school year, ending earlier if a new decision is made. The 2026–27 parent letter lists October 5, 2026 as the carryover end date for that year. Confirm who accepts paper forms at each school, how they transfer them securely and log receipt, and which household decision notice is issued."
       }
     ],
     "sources": [
@@ -1468,6 +1468,11 @@
         "label": "Meal application evaluation · Federal carryover citation",
         "path": "docs/dcg-evaluation-meal-benefit-application.md",
         "sha256": "f3c3ecaf7a5d7cd3234808dc53543e7f04d11577ed36d1bd50e3b25e6a8b9c74"
+      },
+      {
+        "label": "Saved meal application and parent letter evidence",
+        "path": "docs/dcg-process-evaluation-gaps.md",
+        "sha256": "49aef2f280d309fc6b996e3d932779d551d4f0d31f7e08ed6493e93b274d5068"
       }
     ]
   },
@@ -4790,7 +4795,7 @@
       },
       {
         "role": "District office",
-        "text": "Make the program available to staff responsible for it and make sure they know which parts they must carry out."
+        "text": "Make the program available to staff responsible for it and make sure they know which parts they must carry out. The saved Sign Language Interpreter job description includes interpreting for parent meetings and extracurricular activities and participation in educational team meetings as assigned. Confirm the request route, backup coverage, and where the service assignment is recorded."
       },
       {
         "role": "Teacher",
@@ -4812,6 +4817,11 @@
         "label": "Policy 503.11 · Written confirmation of review",
         "path": "policies/verified/manual-2026-12-04/503-11.md",
         "sha256": "5c0be99afb3541ccad1b707ad645027baafa7e17a8e2ede3428f35a9ed439d7e"
+      },
+      {
+        "label": "Sign Language Interpreter job description · duties 1–3, PDF p. 1",
+        "path": "sources/dcg/job-descriptions/2026-12-12/sign-language-interpreter.pdf",
+        "sha256": "b70c5895dc01221a9114317e1b3d1f5b092c812531c7419b01404c234a4617f5"
       }
     ]
   },
@@ -7457,7 +7467,7 @@
     "steps": [
       {
         "role": "Employee",
-        "text": "If you are a mandatory reporter and reasonably suspect child abuse, make the oral report to Iowa HHS within 24 hours. Contact law enforcement if the child needs immediate protection. Iowa HHS says a separate written state report is no longer required. Confirm the district’s separate internal record instructions, which remain open."
+        "text": "If you are a mandatory reporter and reasonably suspect child abuse, make the oral report to Iowa HHS within 24 hours. Contact law enforcement if the child needs immediate protection. Iowa HHS says a separate written state report is no longer required. Saved Policy 402.02 still describes a separate written report to the state within 48 hours. The July employee handbook packet lists mandatory reporting forms under Central Office Employment File and leaves the type of form unspecified. Verify whether DCG requires an internal record and which form, recipient, secure filing route, and deadline apply."
       }
     ],
     "sources": [
@@ -7465,6 +7475,11 @@
         "label": "Policy 402.02 · Saved district reporting policy",
         "path": "policies/verified/manual-2026-12-04/402-02.md",
         "sha256": "b3d872cc94e852157912fadf0ac30e28f14b8f0d6ea4164c432e44ccc092d50c"
+      },
+      {
+        "label": "Saved Policy 402.02 and July employee handbook evidence",
+        "path": "docs/dcg-process-evaluation-gaps.md",
+        "sha256": "49aef2f280d309fc6b996e3d932779d551d4f0d31f7e08ed6493e93b274d5068"
       }
     ]
   }
