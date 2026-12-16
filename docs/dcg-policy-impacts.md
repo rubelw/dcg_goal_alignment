@@ -3,30 +3,42 @@ title: DCG proposed policy impacts
 permalink: /dcg-case-study/workflows/policy-impacts/
 ---
 
-**Independent case-study review.** See which policies, handbooks, forms and workflows may need changes before a proposal takes effect. A reading or a proposed waiver gives the agenda status. An adoption and effective date need a supporting public decision.
-
-[Back to policy workflows]({{ '/dcg-case-study/workflows/' | relative_url }}) · [Workflow gaps and issues]({{ '/dcg-case-study/workflows/gaps/' | relative_url }})
+**Independent case-study review.** Check what each proposal could change, what the Board decided, and what staff would need before rollout.
 
 {% assign impact = site.data.dcg_policy_impacts %}
 {% assign source_base = 'https://github.com/rubelw/dcg_goal_alignment/blob/main/' %}
+{% assign dates = impact.drafts | map: 'date' | uniq %}
 
-[Go to the packet inventory](#packet-inventory)
+<nav class="dcg-reader-links dcg-impact-nav" aria-label="Policy impact sections">
+  <a href="#changes-to-review-before-use"><strong>{{ impact.reviews.size }} impact reviews</strong><span>Changes, rollout, and costs</span></a>
+  <a href="#packet-inventory"><strong>{{ impact.drafts.size }} packet attachments</strong><span>Browse by meeting and item</span></a>
+  <a href="{{ '/dcg-case-study/workflows/policy-impacts/tasks/' | relative_url }}"><strong>{{ impact.tasks.size }} proposed rollout tasks</strong><span>Browse by department</span></a>
+</nav>
 
-The [December 14 minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=34087&Tab=Minutes) record the policy votes. See the [December reconciliation]({{ source_base }}dcg-current/agenda-history/2026-december/2026-12-14-record-check.md#december-16-reconciliation) for adopted versions and publication gaps. The 25 rollout tasks still show their proposed planning status.
+The [December 14 minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=34087&Tab=Minutes) record the policy votes. See the [December reconciliation]({{ source_base }}dcg-current/agenda-history/2026-december/2026-12-14-record-check.md#december-16-reconciliation) for adopted versions and publication gaps.
 
-[Browse rollout tasks by department]({{ '/dcg-case-study/workflows/policy-impacts/tasks/' | relative_url }})
+[Policy workflows]({{ '/dcg-case-study/workflows/' | relative_url }}) · [Workflow gaps and issues]({{ '/dcg-case-study/workflows/gaps/' | relative_url }})
+
+<details class="dcg-impact-disclosure" markdown="1">
+<summary>How to read the rollout and cost estimates</summary>
 
 Training dates are candidates from the district calendar. Early dismissal does not confirm staff availability. Confirm the roles, time needed, free minutes and coverage before scheduling. [Calendar sources and feasibility check]({{ source_base }}dcg-current/2026-12-12-policy-rollout-calendar.md)
 
 Staff hours count the time of everyone involved, including people who attend training. Labor examples show the value of that time. Added spending, such as paid coverage or a vendor bill, needs its own estimate. A new draft starts with cost review open. A changed draft or rollout plan puts the previous estimate back into review.
 
+</details>
+
 ## Changes to review before use
 
 {% for review in impact.reviews %}
-<section class="dcg-impact-review" id="{{ review.id | escape }}">
-  <h3>{{ review.title | escape }}</h3>
-  {% assign draft = impact.drafts | where: 'review', review.id | first %}
-  <p><strong>{{ draft.stage | escape }}</strong> · {{ draft.date }} · Item {{ draft.item | escape }}</p>
+{% assign draft = impact.drafts | where: 'review', review.id | first %}
+<details class="dcg-impact-disclosure dcg-impact-review">
+  <summary>
+    <strong>{{ review.title | escape }}</strong>
+    <span>{{ draft.date | date: "%b %-d, %Y" }} · Item {{ draft.item | escape }}{% if review.stale %} · Recheck needed{% endif %}</span>
+  </summary>
+  <div class="dcg-impact-content">
+  <p id="{{ review.id | escape }}"><strong>{{ draft.stage | escape }}</strong> · {{ draft.date }} · Item {{ draft.item | escape }}</p>
   {% if review.stale %}<p><strong>Recheck needed.</strong> A saved draft changed or is missing. The notes below describe the earlier review.</p>{% endif %}
   <p>{{ review.change | escape }}</p>
   <ul>
@@ -88,17 +100,27 @@ Staff hours count the time of everyone involved, including people who attend tra
     {% if review.decision %} · <a href="{{ source_base }}{{ review.decision | uri_escape }}">Board decision record</a>{% endif %}
     · <a href="{{ source_base }}{{ review.source | uri_escape }}">Dated record check</a>
   </p>
-</section>
+  </div>
+</details>
 {% endfor %}
 
 ## Packet inventory
 
 {{ impact.drafts.size }} draft attachments from saved packet indexes. An open impact review means the case study still needs to compare the draft with the related records.
 
-<ul class="dcg-draft-list">
-  {% for draft in impact.drafts %}
+{% for date in dates %}
+{% assign meeting_drafts = impact.drafts | where: 'date', date %}
+{% assign items = meeting_drafts | map: 'item' | uniq %}
+<h3>{{ date | date: "%B %-d, %Y" }}</h3>
+{% for item in items %}
+{% assign item_drafts = meeting_drafts | where: 'item', item %}
+<details class="dcg-impact-disclosure">
+  <summary><strong>Item {{ item | escape }}</strong> <span>{{ item_drafts.size }} attachments · {{ item_drafts.first.stage | escape }}</span></summary>
+  <div class="dcg-impact-content">
+  <ul class="dcg-draft-list">
+  {% for draft in item_drafts %}
     <li>
-      <h3>{% if draft.pdf != '' %}<a href="{{ source_base }}{{ draft.pdf | uri_escape }}">{{ draft.title | escape }}</a>{% else %}{{ draft.title | escape }} · saved draft missing{% endif %}</h3>
+      <h4>{% if draft.pdf != '' %}<a href="{{ source_base }}{{ draft.pdf | uri_escape }}">{{ draft.title | escape }}</a>{% else %}{{ draft.title | escape }} · saved draft missing{% endif %}</h4>
       <p><a href="{{ source_base }}{{ draft.index | uri_escape }}#policy-readings">{{ draft.date }} · {{ draft.item | escape }}</a> · {{ draft.stage | escape }}</p>
       <p>
         {% if draft.review %}
@@ -110,3 +132,7 @@ Staff hours count the time of everyone involved, including people who attend tra
     </li>
   {% endfor %}
 </ul>
+  </div>
+</details>
+{% endfor %}
+{% endfor %}
