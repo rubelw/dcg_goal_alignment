@@ -1,11 +1,11 @@
 {
-  "workflow_sha256": "161cb6dfa5b048cc49ec59d7fe52dc225c8793d3a335dc0bf7049af4b176a7e8",
+  "workflow_sha256": "883df801f16d048f5f74c344f28380f982cc743aeab0009562d34a7b294c056c",
   "total": {
-    "steps": 515,
+    "steps": 516,
     "workflows": 189,
     "pass": 189,
-    "fail": 515,
-    "open": 515
+    "fail": 516,
+    "open": 516
   },
   "categories": {
     "Attendance and enrollment": {
@@ -65,11 +65,11 @@
       "open": 9
     },
     "Facilities and operations": {
-      "steps": 39,
+      "steps": 40,
       "workflows": 13,
       "pass": 13,
-      "fail": 39,
-      "open": 39
+      "fail": 40,
+      "open": 40
     },
     "Instruction and curriculum": {
       "steps": 52,
@@ -290,7 +290,7 @@
     "school-health-consent": 2,
     "facilities-planning-and-site-selection": 3,
     "design-and-construction-award": 4,
-    "facilities-maintenance-and-inspection": 3,
+    "facilities-maintenance-and-inspection": 4,
     "emergency-facility-repair": 2,
     "facilities-accessibility": 3,
     "vandalism-on-school-property": 2,
@@ -761,7 +761,7 @@
     "instructional-material-review": [
       {
         "role": "Student or family",
-        "text": "Start with the appropriate licensed staff member, often the classroom teacher. If the concern continues, use the reconsideration form and confirm where to file it."
+        "text": "Start with the appropriate licensed staff member, often the classroom teacher. If the concern continues, use the reconsideration form and confirm where to file it. The saved regulation says each attendance center and the central administrative office must make the form available."
       },
       {
         "role": "Building principal",
@@ -769,7 +769,7 @@
       },
       {
         "role": "Superintendent",
-        "text": "Convene the review committee within two weeks of receiving the form. The committee has five school days after it meets to recommend a decision."
+        "text": "Convene the review committee within two weeks of receiving the form. The committee has five school days after it meets to recommend a decision. Confirm which receipt starts the two-week clock if the school and the superintendent’s office receive the form on different days."
       },
       {
         "role": "Superintendent",
@@ -977,7 +977,7 @@
       },
       {
         "role": "Student or family",
-        "text": "Submit the district form and renew it each year. The regulation describes full, partial and temporary waivers."
+        "text": "Apply at any time on the district form and renew the waiver each year under Regulation 704.06-R(1). Ask any school office for the temporary-waiver form. The regulation describes full, partial and temporary waivers. Confirm the application currently in use and where to file it."
       },
       {
         "role": "District office",
@@ -2082,6 +2082,10 @@
       {
         "role": "Employee",
         "text": "Submit a work order for ordinary repairs or improvements and notify the principal when the policy calls for it."
+      },
+      {
+        "role": "Facilities staff",
+        "text": "The saved Head Custodian job description assigns documented building safety checks, including daily checks of building systems, grounds and parking lots, weekly playground equipment checks, and monthly building cleanliness checks. Confirm the issued building checklist, where checks are logged, and who receives and follows up on safety reports."
       },
       {
         "role": "Superintendent",
