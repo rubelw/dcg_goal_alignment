@@ -3817,7 +3817,7 @@
       "roles": [
         "Teacher-librarian"
       ],
-      "task": "Work with the principal to provide access to student library circulation records when appropriate.",
+      "task": "Maintain student library circulation records and approve access requests under Policy 506.04. Work with the principal on the request. Confirm how staff record the principal’s review and the teacher-librarian’s approval.",
       "stale": false
     },
     {
@@ -3839,7 +3839,7 @@
       "roles": [
         "Student or family"
       ],
-      "task": "Give the school a signed and dated request for medication. Ask the school nurse about the correct form for self-carry or stock medicine.",
+      "task": "Give the school a signed and dated request for medication. Ask the school nurse about the correct form for self-carry or stock medicine. The saved voluntary over-the-counter stock exhibit accepts a dated annual authorization with an electronic signature. The exhibit calls for a protocol shared with parents that explains when staff contact them and how staff document the medication given and the contact. Confirm the issued stock consent form, who verifies it, and where it is filed. A record of medication given leaves the signed consent unverified.",
       "stale": false
     },
     {
@@ -4345,7 +4345,7 @@
       "roles": [
         "Supervisor"
       ],
-      "task": "Call 911 for an emergency and contact the superintendent’s office with the necessary information. Otherwise, contact the designated nurse service. Complete the injury report within 24 hours of the accident with the employee if able. Confirm the after-hours backup.",
+      "task": "Call 911 for an emergency and contact the superintendent’s office with the necessary information. Otherwise, notify the Careworks Nurse for treatment. Under Policy 403.02, the immediate supervisor and employee, if able, should complete the incident report by calling the Careworks Nurse on a recorded line within 24 hours of the accident. Confirm the after-hours backup.",
       "stale": false
     },
     {
@@ -4863,6 +4863,17 @@
         "Student or family"
       ],
       "task": "For a qualifying return-ride exception, make personal contact with the coach and give written permission. For a ride home with anyone other than a parent, do both before departure for the event.",
+      "stale": false
+    },
+    {
+      "workflow": "activity-transportation",
+      "title": "Arrange rides for approved school activities",
+      "category": "Transportation",
+      "role": "Bus driver",
+      "roles": [
+        "Bus driver"
+      ],
+      "task": "Before leaving the activity site, confirm the departure time, location, and any changes to the return plan with the coach or teacher. Wait for that person to confirm students are accounted for before leaving. Confirm where staff record return-plan changes and written travel releases.",
       "stale": false
     },
     {
