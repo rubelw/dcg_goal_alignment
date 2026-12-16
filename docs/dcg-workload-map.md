@@ -8,7 +8,10 @@ permalink: /dcg-case-study/workflows/workload-map/
 
 [Open the task register and source links]({{ '/dcg-case-study/workflows/policy-impacts/tasks/' | relative_url }})
 
-## Teacher workload pilot
+[Annual chart](#annual-hours-by-role) · [Recurring duties and weekly capacity](#recurring-workload) · [Manual weekly comparison](#weekly-workload) · [Teacher pilot](#teacher-workload-pilot)
+
+<details class="dcg-workload-section" id="teacher-workload-pilot" markdown="1">
+<summary><h2>Teacher workload pilot</h2></summary>
 
 ### Scheduled teaching and regular work
 
@@ -28,9 +31,10 @@ Threat reports, classroom removals, field trips, performances and similar duties
 
 The Board approved the 2026–27 district calendar in January. The December packet contains a proposed amendment. The saved employee handbook gives building attendance windows and refers conflicts to the applicable contract or policy. Its exact approved edition remains unresolved. Policy 601.02 describes the student day. A teacher’s classroom assignment still needs their building timetable and assignment. [April 27 agreement vote]({{ '/board-portal/2026-04-27.html' | relative_url }}) · [January 26 calendar vote]({{ '/board-portal/2026-01-26.html' | relative_url }}) · [December packet]({{ '/board-portal/2026-12-14.html' | relative_url }}) · [Saved handbook review](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/2026-12-12-handbook-workflow-review.md#employee) · [Policy 601.02](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/601-02.md).
 
-<p><a href="#recurring-workload">See recurring duties and weekly capacity</a> · <a href="#weekly-workload">Compare weekly workload manually</a></p>
+</details>
 
-<h2>Annual hours by role</h2>
+<details class="dcg-workload-section" id="annual-hours-by-role">
+<summary><h2>Annual hours by role</h2></summary>
 
 <p id="workload-map-preview">The chart uses JavaScript. The task register lists the duties and source links.</p>
 
@@ -49,25 +53,29 @@ The Board approved the 2026–27 district calendar in January. The December pack
   <ul id="map-roles" role="list" aria-label="Annual workload chart by role"></ul>
 </div>
 
-### How the chart handles every role
+<h3 id="how-the-chart-handles-every-role">How the chart handles every role</h3>
 
-Each role starts with a planning scenario. For most roles it allows one occurrence per mapped duty, using a sample time by topic. Three roles use their saved task-by-task examples for mapped duties. The Teacher scenario skips regular work already counted in the schedule and uses one occurrence for each mapped event or assignment. The one-occurrence assumption does not establish annual frequency.
+<p>Each role starts with a planning scenario. For most roles it allows one occurrence per mapped duty, using a sample time by topic. Three roles use their saved task-by-task examples for mapped duties. The Teacher scenario skips regular work already counted in the schedule and uses one occurrence for each mapped event or assignment. The one-occurrence assumption does not establish annual frequency.</p>
 
-The starting values allow 30 minutes per assigned rollout or gap task to review the work. They leave completion effort and staff shares open. General employee duties are a separate group. When selected, the model adds one sample occurrence per mapped general duty without repeating an entry already mapped to that position. Suggested budgets round the selected hours up to a whole hour. Actual annual workload and available time remain unverified.
+<p>The starting values allow 30 minutes per assigned rollout or gap task to review the work. They leave completion effort and staff shares open. General employee duties are a separate group. When selected, the model adds one sample occurrence per mapped general duty without repeating an entry already mapped to that position. Suggested budgets round the selected hours up to a whole hour. Actual annual workload and available time remain unverified.</p>
+</details>
 
-<section id="recurring-workload" aria-labelledby="recurring-workload-heading">
-  <h2 id="recurring-workload-heading">Recurring duties and selected-week capacity</h2>
+<details class="dcg-workload-section" id="recurring-workload">
+  <summary><h2 id="recurring-workload-heading">Recurring duties and selected-week capacity</h2></summary>
   <p>Choose a week to see all {{ site.data.dcg_policy_impacts.roles.size }} roles. Open <a href="#recurring-role-heading">Role details</a> to load a planning example for one role and check its duties and sources. Each value counts in the chart only after you confirm it for that week.</p>
   <p>Enter scheduled work once. Add only duties outside that work block. For shared work, enter the hours for this role’s part. Changes are planning inputs and stay on this page until it reloads.</p>
   <p><a href="{{ '/dcg-case-study/workflows/policy-impacts/tasks/' | relative_url }}">Open the task register</a> · <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/job-descriptions/2026-12-12/duties-crosswalk.md">Check the job-description crosswalk</a></p>
   <noscript><p>Enable JavaScript to use the recurring-duty chart.</p></noscript>
   <div id="recurring-workload-controls" hidden>
     <label>Week starting <input id="recurring-week" type="date"></label>
-    <p><label><input type="checkbox" id="recurring-show-samples" checked> Show mapped-work reference bars where hours are missing</label></p>
     <p id="recurring-summary" role="status"></p>
+    <details class="dcg-workload-section" id="recurring-chart-section">
+      <summary>Selected-week chart by role</summary>
+    <p><label><input type="checkbox" id="recurring-show-samples" checked> Show mapped-work reference bars where hours are missing</label></p>
     <p>Bars share a scale in hours. Blue shows scheduled work, purple shows timed duties outside it, and the dark line marks entered available hours. Gray shows either mapped-work reference hours or estimated extra hours awaiting confirmation. Gray hours stay out of the capacity calculation.</p>
     <div id="recurring-axis" class="weekly-sample-axis" aria-hidden="true"></div>
     <ul id="recurring-chart" role="list" aria-label="Selected-week hours by role"></ul>
+    </details>
     <h3 id="recurring-role-heading" tabindex="-1">Role details</h3>
     <label for="recurring-role">Role</label> <select id="recurring-role"></select>
     <p id="recurring-schedule-evidence"></p>
@@ -85,16 +93,16 @@ The starting values allow 30 minutes per assigned rollout or gap task to review 
     <p>Set a start date for a repeating rule. Each scheduled weekday starts with Monday through Friday. Use the actual school or work calendar to correct the count for breaks or days off. Enter the actual occurrence count if there is a holiday, a changed due date, or an event. Use zero only when you know the duty does not apply this week. Duration defaults are planning estimates. Confirm the occurrence, time, and overlap before entering a figure for the capacity check.</p>
     <ul id="recurring-duties"></ul>
   </div>
-</section>
+</details>
 
-<section id="weekly-workload" aria-labelledby="weekly-workload-heading">
-  <h2 id="weekly-workload-heading">Weekly workload by role</h2>
+<details class="dcg-workload-section" id="weekly-workload">
+  <summary><h2 id="weekly-workload-heading">Weekly workload by role</h2></summary>
   <p><a href="#recurring-workload">See the recurring-duty register and selected-week chart</a></p>
   <p>Use this view for any role in the register. Enter the hours available for the same person, position or team whose duties you count. Use their schedule for that week, with leave and time off accounted for. Count regular work, outside events and additional tasks once.</p>
   <p>Check typical and peak weeks. A repeated shortfall, work outside the schedule or work deferred can help identify where coverage needs a closer look. Use role-level figures and keep personal details out. Entries stay on this page until it reloads.</p>
   <noscript><p>Enable JavaScript to enter and compare weekly workloads.</p></noscript>
-  <div id="weekly-workload-samples" hidden>
-    <h3 id="weekly-sample-heading">Mapped-work sample</h3>
+  <details class="dcg-workload-section" id="weekly-workload-samples" hidden>
+    <summary><h3 id="weekly-sample-heading">Mapped-work sample</h3></summary>
     <label>Weeks to spread the mapped-work sample across <input id="weekly-sample-weeks" type="number" min="1" max="53" step="1" value="40" required></label>
     <p><strong>Regular weekly hours are unverified for all roles.</strong> The bars show only the work in the annual sample, averaged over 40 weeks. They leave out regular work outside that sample and do not show when events actually fall. The view opens to the current week in Central time.</p>
     <p>Use the <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/sources/dcg/job-descriptions/2026-12-12/duties-crosswalk.md">job description and policy crosswalk</a> to identify assigned work. Confirm the schedule and how long each duty takes before estimating a full week. For a role or group without a matching job description, use its applicable assignment or schedule.</p>
@@ -102,7 +110,7 @@ The starting values allow 30 minutes per assigned rollout or gap task to review 
     <p class="weekly-sample-key"><span>Mapped duties</span><span>Additional task review</span></p>
     <div class="weekly-sample-axis" id="weekly-sample-axis" aria-hidden="true"></div>
     <ul id="weekly-sample-roles" role="list" aria-label="Weekly sample workload by role"></ul>
-  </div>
+  </details>
   <form id="weekly-workload-form" hidden>
     <div class="dcg-load-inputs">
       <label>Role or group <select name="role" required></select></label>
@@ -125,7 +133,28 @@ The starting values allow 30 minutes per assigned rollout or gap task to review 
     <h3>Roles with saved weeks on this page</h3>
     <ul id="weekly-workload-overview"></ul>
   </form>
-</section>
+</details>
+
+<style>
+.dcg-workload-section {
+  border: 1px solid var(--line);
+  border-radius: .35rem;
+  margin-block: .7rem;
+}
+.dcg-workload-section > summary {
+  cursor: pointer;
+  padding: .7rem .85rem;
+}
+.dcg-workload-section > summary h2, .dcg-workload-section > summary h3 {
+  display: inline;
+  margin: 0;
+  font-size: 1.1rem;
+}
+.dcg-workload-section > summary:focus-visible { outline-offset: -3px; }
+.dcg-workload-section[open] > summary { border-block-end: 1px solid var(--line); }
+.dcg-workload-section > :not(summary) { margin-inline: .85rem; }
+.dcg-workload-section[hidden] { display: none; }
+</style>
 
 <script id="workload-map-examples" type="application/json">{{ site.data.dcg_workload_examples | jsonify }}</script>
 <script id="workload-map-model" type="application/json">{{ site.data.dcg_workload_model | jsonify }}</script>
@@ -136,3 +165,27 @@ The starting values allow 30 minutes per assigned rollout or gap task to review 
 <script id="workload-recurring-data" type="application/json">{{ site.data.dcg_recurring_duties | jsonify }}</script>
 <script id="workload-workflow-base" type="application/json">{{ '/dcg-case-study/workflows/' | relative_url | jsonify }}</script>
 <script src="{{ '/dcg-recurring-workload.js' | relative_url }}?v={{ workload_revision }}-school-week-examples-8" defer></script>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  function openWorkloadSection() {
+    if (!location.hash) return;
+    let id;
+    try {
+      id = decodeURIComponent(location.hash.slice(1));
+    } catch {
+      return;
+    }
+    const target = document.getElementById(id);
+    const section = target?.closest(".dcg-workload-section");
+    if (!section) return;
+    section.open = true;
+    const parent = section.parentElement.closest(".dcg-workload-section");
+    if (parent) parent.open = true;
+    target.scrollIntoView();
+  }
+  window.addEventListener("hashchange", openWorkloadSection);
+  openWorkloadSection();
+});
+</script>
