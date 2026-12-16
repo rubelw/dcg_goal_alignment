@@ -1265,7 +1265,7 @@
     "steps": [
       {
         "role": "Student or family",
-        "text": "Start with the appropriate licensed staff member, often the classroom teacher. If the concern continues, use the reconsideration form and confirm where to file it."
+        "text": "Start with the appropriate licensed staff member, often the classroom teacher. If the concern continues, use the reconsideration form and confirm where to file it. The saved regulation says each attendance center and the central administrative office must make the form available."
       },
       {
         "role": "Building principal",
@@ -1273,7 +1273,7 @@
       },
       {
         "role": "Superintendent",
-        "text": "Convene the review committee within two weeks of receiving the form. The committee has five school days after it meets to recommend a decision."
+        "text": "Convene the review committee within two weeks of receiving the form. The committee has five school days after it meets to recommend a decision. Confirm which receipt starts the two-week clock if the school and the superintendent’s office receive the form on different days."
       },
       {
         "role": "Superintendent",
@@ -1902,7 +1902,7 @@
       },
       {
         "role": "Student or family",
-        "text": "Submit the district form and renew it each year. The regulation describes full, partial and temporary waivers."
+        "text": "Apply at any time on the district form and renew the waiver each year under Regulation 704.06-R(1). Ask any school office for the temporary-waiver form. The regulation describes full, partial and temporary waivers. Confirm the application currently in use and where to file it."
       },
       {
         "role": "District office",
@@ -5527,13 +5527,18 @@
     "roles": [
       "Employee",
       "Superintendent",
-      "School Board"
+      "School Board",
+      "Facilities staff"
     ],
     "reviewed": "2026-12-12",
     "steps": [
       {
         "role": "Employee",
         "text": "Submit a work order for ordinary repairs or improvements and notify the principal when the policy calls for it."
+      },
+      {
+        "role": "Facilities staff",
+        "text": "The saved Head Custodian job description assigns documented building safety checks, including daily checks of building systems, grounds and parking lots, weekly playground equipment checks, and monthly building cleanliness checks. Confirm the issued building checklist, where checks are logged, and who receives and follows up on safety reports."
       },
       {
         "role": "Superintendent",
@@ -5559,6 +5564,11 @@
         "label": "Policy 804.01 · Facilities Inspections",
         "path": "policies/verified/manual-2026-12-04/804-01.md",
         "sha256": "9e8a605f49e64661f34eb668d6498e5f322b58d1cfcb0c0126e3119dd750fd53"
+      },
+      {
+        "label": "Head Custodian job description · duty 8, PDF p. 2",
+        "path": "sources/dcg/job-descriptions/2026-12-12/custodian-head.pdf",
+        "sha256": "60ce8a860bd8111900c3298fc2dc1f0150d458b71a2cc36c2ae315d5603f389c"
       }
     ]
   },
