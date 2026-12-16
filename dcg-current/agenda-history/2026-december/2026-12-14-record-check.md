@@ -17,7 +17,7 @@
 | 7 | Unanimous approval of the consent agenda, including open enrollment, personnel actions, interagency agreements, outside counsel, the high school site-plan application, and driver pay agreements. | Individual delivery records, implementation dates, and project spending evidence. |
 | 10(a) | Unanimous second-reading approval. Simbli displays 26 corresponding adopted texts. The recorded group also lists rescission of 401.21 and 404.01. | Staff instructions and rollout evidence. |
 | 11(a)–(c) | Unanimous approval of the calendar amendment, at-risk plan, and funding application. The motion states \$1,353,872 in supplemental aid and a \$451,290 local match. | The correct application attachment and year, the handbook budget discrepancy, and staff availability for training. |
-| 11(e) | Unanimous waiver of second reading and adoption as presented of Policy 102, its regulation, and six exhibits. | Simbli still displays April revisions for all eight. Confirm the December text and any later effective date. |
+| 11(e) | Unanimous waiver of second reading and adoption as presented of Policy 102, its regulation, and six exhibits. | Simbli now displays seven December revisions. Exhibit 102-E(6) still shows April 27, 2026. Confirm its December text and any later effective date. |
 | 11(f) | Unanimous approval of first readings. | Final action and published versions. |
 | 11(j), 11(k), 11(o) | Unanimous approval of the course book, Section 504 handbook, and November financial statements. | Issued forms and procedures, and follow-through evidence for the applicable goals. |
 

@@ -36,5 +36,19 @@ The December 14 minutes record unanimous approval of the second-reading group un
 ## Other December actions
 
 - Item 10(a) also lists 401.21 and 404.01 for rescission in the approved second-reading group. Keep the earlier copies for historical reference.
-- Item 11(e) records approval to waive the second reading and adopt Policy 102, Regulation 102-R(1), and Exhibits 102-E(1) through 102-E(6) as presented. The public manual still showed April 27, 2026 for all eight entries on December 16. The matching published December text remains open.
+- Item 11(e) records approval to waive the second reading and adopt Policy 102, Regulation 102-R(1), and Exhibits 102-E(1) through 102-E(6) as presented. The earlier December 16 check showed April 27, 2026 for all eight entries. The follow-up check verified seven December revisions in the public manual. Exhibit 102-E(6), Disposition of Complaint Form, still shows April 27, 2026. Its December text remains a publication gap.
 - Item 11(f) records first-reading approval, including Policy 414 and the proposed rescission of 410.03. Final action remains open.
+
+## December 14 revisions posted for item 11(e)
+
+The public Simbli PDFs below show adopted status and a last revised date of December 14, 2026. The revision date by itself does not establish a separately stated effective date.
+
+| Record | Simbli | Saved PDF |
+| --- | --- | --- |
+| 102 | [Official adopted text](https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=36031143&revid=n6SKpLkO01QbzGWAVqjBGA==&ptid=Xyxb8pg72q5JiUkyXF5uslshg==&secid=&PG=6&IRP=0&isPndg=false) | `pdf/102.pdf` |
+| 102-R(1) | [Official adopted text](https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=36031143&revid=5zkL2iOSyFszQc99FItTKw==&ptid=Xyxb8pg72q5JiUkyXF5uslshg==&secid=&PG=6&IRP=0&isPndg=false) | `pdf/102-r-1.pdf` |
+| 102-E(1) | [Official adopted text](https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=36031143&revid=7iz7EpXys3n8BVplus7RnslshVZw==&ptid=Xyxb8pg72q5JiUkyXF5uslshg==&secid=&PG=6&IRP=0&isPndg=false) | `pdf/102-e-1.pdf` |
+| 102-E(2) | [Official adopted text](https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=36031143&revid=2F8Z03nQIIx6Gzl3CYCFwA==&ptid=Xyxb8pg72q5JiUkyXF5uslshg==&secid=&PG=6&IRP=0&isPndg=false) | `pdf/102-e-2.pdf` |
+| 102-E(3) | [Official adopted text](https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=36031143&revid=GGQBYyw1VT3L7IG5nslshUigA==&ptid=Xyxb8pg72q5JiUkyXF5uslshg==&secid=&PG=6&IRP=0&isPndg=false) | `pdf/102-e-3.pdf` |
+| 102-E(4) | [Official adopted text](https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=36031143&revid=Z0pLK5DswjHYsXB8oqxhtA==&ptid=Xyxb8pg72q5JiUkyXF5uslshg==&secid=&PG=6&IRP=0&isPndg=false) | `pdf/102-e-4.pdf` |
+| 102-E(5) | [Official adopted text](https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=36031143&revid=gSZMki70h9u6MWjsdCmF5w==&ptid=Xyxb8pg72q5JiUkyXF5uslshg==&secid=&PG=6&IRP=0&isPndg=false) | `pdf/102-e-5.pdf` |
