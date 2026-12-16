@@ -1,11 +1,11 @@
 {
-  "workflow_sha256": "b2bdcced33b0e6619c26baa42175d074ad035371f4e4313b40c97041b56900d7",
+  "workflow_sha256": "161cb6dfa5b048cc49ec59d7fe52dc225c8793d3a335dc0bf7049af4b176a7e8",
   "total": {
-    "steps": 514,
+    "steps": 515,
     "workflows": 189,
     "pass": 189,
-    "fail": 514,
-    "open": 514
+    "fail": 515,
+    "open": 515
   },
   "categories": {
     "Attendance and enrollment": {
@@ -149,11 +149,11 @@
       "open": 8
     },
     "Transportation": {
-      "steps": 18,
+      "steps": 19,
       "workflows": 7,
       "pass": 7,
-      "fail": 18,
-      "open": 18
+      "fail": 19,
+      "open": 19
     }
   },
   "steps_by_workflow": {
@@ -245,7 +245,7 @@
     "school-bus-access": 2,
     "bus-weather-and-drills": 3,
     "outside-bus-use": 2,
-    "activity-transportation": 2,
+    "activity-transportation": 3,
     "district-bond-issuance": 2,
     "bond-compliance-records": 4,
     "student-activity-money": 2,
@@ -1099,7 +1099,7 @@
       },
       {
         "role": "Teacher-librarian",
-        "text": "Work with the principal to provide access to student library circulation records when appropriate."
+        "text": "Maintain student library circulation records and approve access requests under Policy 506.04. Work with the principal on the request. Confirm how staff record the principal’s review and the teacher-librarian’s approval."
       },
       {
         "role": "District",
@@ -1109,7 +1109,7 @@
     "medication-and-health-plans": [
       {
         "role": "Student or family",
-        "text": "Give the school a signed and dated request for medication. Ask the school nurse about the correct form for self-carry or stock medicine."
+        "text": "Give the school a signed and dated request for medication. Ask the school nurse about the correct form for self-carry or stock medicine. The saved voluntary over-the-counter stock exhibit accepts a dated annual authorization with an electronic signature. The exhibit calls for a protocol shared with parents that explains when staff contact them and how staff document the medication given and the contact. Confirm the issued stock consent form, who verifies it, and where it is filed. A record of medication given leaves the signed consent unverified."
       },
       {
         "role": "School nurse",
@@ -1329,7 +1329,7 @@
     "employee-injury": [
       {
         "role": "Supervisor",
-        "text": "Call 911 for an emergency and contact the superintendent’s office with the necessary information. Otherwise, contact the designated nurse service. Complete the injury report within 24 hours of the accident with the employee if able. Confirm the after-hours backup."
+        "text": "Call 911 for an emergency and contact the superintendent’s office with the necessary information. Otherwise, notify the Careworks Nurse for treatment. Under Policy 403.02, the immediate supervisor and employee, if able, should complete the incident report by calling the Careworks Nurse on a recorded line within 24 hours of the accident. Confirm the after-hours backup."
       },
       {
         "role": "Employee",
@@ -1556,6 +1556,10 @@
       {
         "role": "Student or family",
         "text": "For a qualifying return-ride exception, make personal contact with the coach and give written permission. For a ride home with anyone other than a parent, do both before departure for the event."
+      },
+      {
+        "role": "Bus driver",
+        "text": "Before leaving the activity site, confirm the departure time, location, and any changes to the return plan with the coach or teacher. Wait for that person to confirm students are accounted for before leaving. Confirm where staff record return-plan changes and written travel releases."
       }
     ],
     "district-bond-issuance": [
