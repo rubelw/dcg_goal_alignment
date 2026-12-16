@@ -3102,7 +3102,7 @@
       "roles": [
         "District office"
       ],
-      "task": "Produce the annual asset list and record where each asset is assigned. Follow the regulation’s rules for purchase prices, donations, and separate textbook and technology lists.",
+      "task": "Produce the annual asset list and record where each asset is assigned. Follow the regulation’s rules for purchase prices, donations, and separate textbook and technology lists. Regulation 802.04-R(1) sets a $1,000 minimum for the annual district office list and gives a $250–$4,999 range for the standard asset list. Confirm the issued instructions for items from $250 through $999 and grouped items.",
       "stale": false
     },
     {
@@ -3113,7 +3113,7 @@
       "roles": [
         "Business Office"
       ],
-      "task": "Review the updated asset list. The business manager selects areas for physical verification under the regulation. Confirm the separate coverage of the standard list and annual inventory, and reconcile the exact capitalization threshold with the audit before classifying a boundary item.",
+      "task": "Review the updated asset list. The business manager selects areas for physical verification under the regulation. Confirm the separate coverage of the standard list and annual inventory, and reconcile the exact capitalization threshold with the audit before classifying a boundary item. The FY25 and FY26 audit notes say in excess of $5,000 for governmental activities, while Policy 802.04 says $5,000 or more. The audits list a separate $500 amount for school nutrition. Verify how staff classify exact boundary amounts before applying either threshold.",
       "stale": false
     },
     {
@@ -4906,7 +4906,7 @@
       "roles": [
         "Board treasurer"
       ],
-      "task": "Use both saved rules to check who owns the work. Regulation 704.02-R(1) names the Board Secretary/Treasurer and 704.03-R(1) names the Board Treasurer.",
+      "task": "Use both saved rules to check who owns the work. Regulation 704.02-R(1) names the Board Secretary/Treasurer and 704.03-R(1) names the Board Treasurer. Policy 206.03 assigns general custody of Board and financial records to the Secretary-Treasurer. Verify the issue-specific recordkeeper and filing reviewer.",
       "stale": false
     },
     {
@@ -4928,7 +4928,7 @@
       "roles": [
         "Business Office"
       ],
-      "task": "Keep project fund and payment records for the applicable retention period. Use the signed issue documents to confirm the disclosure requirements for that issue.",
+      "task": "Keep project fund and payment records for the applicable retention period. Use the signed issue documents to confirm the disclosure requirements for that issue. For Series 2026, the June 22 consent vote includes the Piper Sandler agreement. Its April 23 packet addendum names Piper Sandler as dissemination agent and leaves the district signature line blank. Verify the executed addendum, signed disclosure certificate, first reporting deadline, and filing receipts.",
       "stale": false
     },
     {
@@ -7029,7 +7029,7 @@
       "roles": [
         "Superintendent"
       ],
-      "task": "Draft any needed implementing regulations for Board review. Check Policy 209.02 when establishing the effective date. It says the later of the passage date and any date stated in the proposal applies.",
+      "task": "Draft any needed implementing regulations for Board review. Check Policy 209.02 when establishing the effective date. It says the later of the passage date and any date stated in the proposal applies. Match the recorded vote to the exact adopted text before applying that rule. For the earlier Policy 504.06 version, the August 12 agenda and minutes identify the approved second-reading group and the saved adopted text shows an August 12 revision with no later date. This supports August 12 for that version. Keep December passage and effective dates open until the recorded motions and final versions are verified.",
       "stale": false
     },
     {

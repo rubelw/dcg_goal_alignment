@@ -1373,11 +1373,11 @@
     "steps": [
       {
         "role": "District office",
-        "text": "Produce the annual asset list and record where each asset is assigned. Follow the regulation’s rules for purchase prices, donations, and separate textbook and technology lists."
+        "text": "Produce the annual asset list and record where each asset is assigned. Follow the regulation’s rules for purchase prices, donations, and separate textbook and technology lists. Regulation 802.04-R(1) sets a $1,000 minimum for the annual district office list and gives a $250–$4,999 range for the standard asset list. Confirm the issued instructions for items from $250 through $999 and grouped items."
       },
       {
         "role": "Business Office",
-        "text": "Review the updated asset list. The business manager selects areas for physical verification under the regulation. Confirm the separate coverage of the standard list and annual inventory, and reconcile the exact capitalization threshold with the audit before classifying a boundary item."
+        "text": "Review the updated asset list. The business manager selects areas for physical verification under the regulation. Confirm the separate coverage of the standard list and annual inventory, and reconcile the exact capitalization threshold with the audit before classifying a boundary item. The FY25 and FY26 audit notes say in excess of $5,000 for governmental activities, while Policy 802.04 says $5,000 or more. The audits list a separate $500 amount for school nutrition. Verify how staff classify exact boundary amounts before applying either threshold."
       },
       {
         "role": "Board secretary",
@@ -1394,6 +1394,16 @@
         "label": "Policy 802.04 · Fixed Assets Management System",
         "path": "policies/verified/manual-2026-12-04/802-04.md",
         "sha256": "9691cec1bf776cbad0bbb84a49d864593b40f86e8df10c0992e08ae8cc9304a7"
+      },
+      {
+        "label": "FY25 audit · capital asset note, PDF p. 43",
+        "path": "sources/dcg/financial-audits/fy2025.pdf",
+        "sha256": "80c5b8b7182377ece01f8c3b3c74687f6e4818392e563050acd749b715fd2461"
+      },
+      {
+        "label": "FY26 audit · capital asset note, PDF p. 43",
+        "path": "sources/dcg/financial-audits/fy2026.pdf",
+        "sha256": "45fad9baeefdea96a0b970d04b0949db3786950961561aa94e772840bfae555d"
       }
     ]
   },
@@ -4000,7 +4010,7 @@
     "steps": [
       {
         "role": "Board treasurer",
-        "text": "Use both saved rules to check who owns the work. Regulation 704.02-R(1) names the Board Secretary/Treasurer and 704.03-R(1) names the Board Treasurer."
+        "text": "Use both saved rules to check who owns the work. Regulation 704.02-R(1) names the Board Secretary/Treasurer and 704.03-R(1) names the Board Treasurer. Policy 206.03 assigns general custody of Board and financial records to the Secretary-Treasurer. Verify the issue-specific recordkeeper and filing reviewer."
       },
       {
         "role": "Board treasurer",
@@ -4008,7 +4018,7 @@
       },
       {
         "role": "Business Office",
-        "text": "Keep project fund and payment records for the applicable retention period. Use the signed issue documents to confirm the disclosure requirements for that issue."
+        "text": "Keep project fund and payment records for the applicable retention period. Use the signed issue documents to confirm the disclosure requirements for that issue. For Series 2026, the June 22 consent vote includes the Piper Sandler agreement. Its April 23 packet addendum names Piper Sandler as dissemination agent and leaves the district signature line blank. Verify the executed addendum, signed disclosure certificate, first reporting deadline, and filing receipts."
       },
       {
         "role": "Board treasurer",
@@ -4025,6 +4035,16 @@
         "label": "Regulation 704.03-R(1) · Sale of Bonds - Sale of Bonds",
         "path": "policies/verified/manual-2026-12-04/704-03-r-1.md",
         "sha256": "28fa7d1bed32076a9bc528010994552fa747b7c6e2ca899434bcf87e7485eff1"
+      },
+      {
+        "label": "Policy 206.03 · Secretary-Treasurer records custody",
+        "path": "policies/verified/manual-2026-12-04/206-03.md",
+        "sha256": "6ac95469509de6be9f8f53da9b097b383956476acf9908262026ec74c91bb4ef"
+      },
+      {
+        "label": "Series 2026 bond oversight and disclosure evidence",
+        "path": "dcg-current/bond-oversight.md",
+        "sha256": "bd87c9b0487ddacbc953a97d49b221dc3f777d2a7bbad7884b17060728820cc9"
       }
     ]
   },
@@ -6691,7 +6711,7 @@
       },
       {
         "role": "Superintendent",
-        "text": "Draft any needed implementing regulations for Board review. Check Policy 209.02 when establishing the effective date. It says the later of the passage date and any date stated in the proposal applies."
+        "text": "Draft any needed implementing regulations for Board review. Check Policy 209.02 when establishing the effective date. It says the later of the passage date and any date stated in the proposal applies. Match the recorded vote to the exact adopted text before applying that rule. For the earlier Policy 504.06 version, the August 12 agenda and minutes identify the approved second-reading group and the saved adopted text shows an August 12 revision with no later date. This supports August 12 for that version. Keep December passage and effective dates open until the recorded motions and final versions are verified."
       },
       {
         "role": "Board secretary",
@@ -6723,6 +6743,11 @@
         "label": "Policy 209.07 · Review of Administrative Regulations",
         "path": "policies/verified/manual-2026-12-04/209-07.md",
         "sha256": "38289581c000a10e8b15828da5f755f7b490a68428e063b02ed53106a394bba5"
+      },
+      {
+        "label": "August 12 decision and effective-date evidence comparison",
+        "path": "docs/dcg-process-evaluation-gaps.md",
+        "sha256": "49aef2f280d309fc6b996e3d932779d551d4f0d31f7e08ed6493e93b274d5068"
       }
     ]
   },

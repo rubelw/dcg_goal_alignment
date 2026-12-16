@@ -253,6 +253,7 @@
         "title": "Policy 206.03 · Secretary-Treasurer of the Board",
         "path": "policies/verified/manual-2026-12-04/206-03.md",
         "workflows": [
+          "bond-compliance-records",
           "organize-the-board"
         ]
       },
