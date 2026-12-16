@@ -79,10 +79,11 @@ test('weekly planning examples stay opt-in for every role', async ({ page }) => 
     url.pathname = url.pathname.replace(/^\/dcg_goal_alignment/, '');
     return route.continue({ url: url.href });
   });
-  await page.goto('/dcg-case-study/workflows/workload-map/');
+  await page.goto('/dcg-case-study/workflows/workload-map/#recurring-workload');
   const panel = page.locator('#recurring-workload');
   await panel.getByRole('link', { name: 'Role details' }).click();
   await expect(page).toHaveURL(/#recurring-role-heading$/);
+  await panel.locator('#recurring-chart-section > summary').click();
   const role = panel.getByLabel('Role', { exact: true });
   const available = panel.getByLabel('Available hours this week');
   const scheduled = panel.getByLabel('Work already in the schedule, in hours');
@@ -140,6 +141,9 @@ for (const width of [320, 390]) {
         const response = await page.goto(path);
         expect(response?.ok()).toBe(true);
         if (path.includes('workload-map')) {
+          for (const section of ['#annual-hours-by-role', '#recurring-workload', '#recurring-chart-section', '#weekly-workload', '#weekly-workload-samples']) {
+            await page.locator(`${section} > summary`).click();
+          }
           for (const chart of ['#map-roles', '#weekly-sample-roles', '#recurring-chart']) {
             const rows = page.locator(`${chart} > li`);
             await expect(rows).toHaveCount(workloadRoles.length);
