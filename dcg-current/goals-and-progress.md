@@ -32,7 +32,7 @@ For each item, the proposed progress report would show **what the district wants
 
 ### Proposed Roadmap measures
 
-These are **proposed checks for 2026–27**, with example targets for discussion. Starting numbers below **need verification**. Confirm the starting numbers, definitions, and targets before using them to judge progress. The superintendent can use the same five rows to report progress under [SU-01](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=632711&MID=33620#page=1) and the [December workshop scorecard](../analysis/research/dcg-december-2026-proposed-workshop-packet.md#one-page-public-scorecard).
+These are **proposed checks for 2026–27**, with example targets for discussion. Starting numbers below **need verification**. Confirm the starting numbers, definitions, and targets before using them to judge progress. The superintendent can use the same five rows to report progress under [SU-01](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=632711&MID=33620#page=1) and the [Case-study scorecard prepared in December](../analysis/research/dcg-december-2026-proposed-workshop-packet.md#one-page-public-scorecard).
 
 | Roadmap item | What to count | Starting number to verify | Proposed target and check date | Who brings the evidence |
 | --- | --- | --- | --- | --- |

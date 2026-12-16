@@ -1,6 +1,6 @@
 # December 2026 · Agenda questions
 
-**Start with the [December workshop brief](workshop-brief.md).** The official regular-meeting agenda is posted. Supporting documents are available in the record check. [December 14 minutes are posted](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=34087&Tab=Minutes).
+**December 14 was a regular meeting.** Start with the [agenda, packet, and minutes review](../../agenda-history/2026-december/2026-12-14-record-check.md). The separate workshop materials below are independent planning exercises. Use the [proposed January 25 handout](../2027-january/2027-01-25-superintendent-review-handout.md) for the next goal review.
 
 **Independent case-study checklist.** The roles, tasks, and dates are suggestions for discussion. Use the official minutes to confirm any Board direction. W07–W11 use case-study proposed Roadmap measures. Ask staff which measures DCG uses and where it reports results. A missing number for a proposed measure leaves the case-study question open.
 

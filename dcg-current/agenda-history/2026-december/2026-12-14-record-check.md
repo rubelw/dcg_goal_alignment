@@ -2,6 +2,8 @@
 
 **Checked December 11, 2026.** Simbli lists meeting **34087** for **5:30 p.m.** at the Administration Center Board Room in Grimes. The meeting is listed as a regular meeting. The independent workshop brief remains preparation material. [Official Simbli meeting](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=34087) · [Saved Agenda tab](../../../sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/Simbli-34087-agenda.md) · [Board portal](../../../docs/board-portal/2026-12-14.html).
 
+**Meeting type.** The posted December 14 agenda and minutes record a regular meeting. The November 23 discussion contemplated a separate work session on superintendent evaluation. No separate December workshop appears in the records reviewed.
+
 | Record | What this pass verified |
 | --- | --- |
 | Agenda | Saved the public Agenda tab after checking the local archive and dated packet folders. |

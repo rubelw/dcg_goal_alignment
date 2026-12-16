@@ -1,5 +1,7 @@
 # December 14 workshop · One-page guide
 
+**Archived case-study material.** Prepared for a proposed workshop. The [December 14 record](../../agenda-history/2026-december/2026-12-14-record-check.md) covers the regular meeting.
+
 [One-page Board brief · saved evidence, workshop questions, and secretary’s read-back](workshop-brief.md).
 
 **Start here.** Open the [district goals and gaps](../../district-goals.md). The Board approved four May 2029 targets in June 2025 and the five Roadmap directions in July 2025. In December, ask which targets still apply and what matching evidence staff can bring. The secretary routes plan status to [W01](../../open-follow-ups.md#w01) and results to [W02](../../open-follow-ups.md#w02) for the proposed January 25 review.

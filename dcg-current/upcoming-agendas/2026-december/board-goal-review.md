@@ -1,5 +1,7 @@
 # December workshop · What goals has the Board set?
 
+**Archived case-study material.** Prepared for a proposed workshop. The [December 14 record](../../agenda-history/2026-december/2026-12-14-record-check.md) covers the regular meeting.
+
 **Independent public-record review · December 7, 2026.** Use these questions if the posted agenda includes goal review. The December packet remains unverified. The gaps below describe what the reviewed records leave unclear.
 
 ## What DCG has approved

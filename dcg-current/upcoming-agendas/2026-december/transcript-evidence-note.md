@@ -1,5 +1,7 @@
 # October and November meeting evidence for the December workshop
 
+**Archived case-study material.** Prepared for a proposed workshop. The [December 14 record](../../agenda-history/2026-december/2026-12-14-record-check.md) covers the regular meeting.
+
 **Checked December 10, 2026.** This is an independent case-study note. Captions help locate questions and staff reports. The minutes and approved attachment establish what the Board approved. The December requests below are proposed.
 
 | Approved goal | What the meeting discussion adds | What the saved records confirm and what to ask next |

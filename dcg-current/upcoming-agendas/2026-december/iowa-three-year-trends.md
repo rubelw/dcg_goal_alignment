@@ -1,5 +1,7 @@
 # December workshop evidence · DCG trends from spring 2023 to spring 2025
 
+**Archived case-study material.** Prepared for a proposed workshop. The [December 14 record](../../agenda-history/2026-december/2026-12-14-record-check.md) covers the regular meeting.
+
 **Independent public-record review · December 7, 2026.** Use these figures for discussion if goal review is posted. The values describe historical district results. Approved goals, proposed review dates, and tracker statuses stay as recorded.
 
 [Check the numbers across Iowa’s public reports](iowa-reporting-consistency-check.md).

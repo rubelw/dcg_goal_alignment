@@ -1,6 +1,6 @@
-# December 14 Board workshop · One-page brief
+# December 14 Board meeting · Preparation brief
 
-**Independent preparation for the December 14 regular meeting.** The official agenda is posted. Use the [December 14 record check](../../agenda-history/2026-december/2026-12-14-record-check.md) to see what is listed and which evidence is still due.
+**Archived planning brief.** December 14 was a regular meeting. No separate December workshop appears in the records reviewed. See the [agenda, packet, and minutes review](../../agenda-history/2026-december/2026-12-14-record-check.md) and the [proposed January goal review](../2027-january/2027-01-25-superintendent-review-handout.md).
 
 - [One-page Board discussion sheet](board-discussion-sheet.md) · What the records show, what staff could bring, and what the secretary would record.
 - [Match the official agenda and packet to the three superintendent goals](read-back-rehearsal.md#agenda-to-brief-crosswalk--fill-in-when-the-official-packet-posts)

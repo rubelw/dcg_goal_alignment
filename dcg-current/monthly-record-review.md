@@ -144,7 +144,7 @@ When checking Simbli, review both the Board Meeting and Sub Committee Meeting se
 
 Use this local check when a packet or late minutes arrive. It reads the checkout first, then compares the files listed in your input. It prints a report for review. It makes no network requests or changes to the site, goal files, or tracker. Install Poppler so the command can read first-page text with `pdftotext`.
 
-If the official meeting ID is still unknown, check saved files by date and meeting type first. Keep the meeting pending if the local check does not establish the ID. For December 14, start with the [workshop brief](upcoming-agendas/2026-december/workshop-brief.md). Leave the official crosswalk fields blank until the public records support entries.
+If the official meeting ID is still unknown, check saved files by date and meeting type first. Keep the meeting pending if the local check does not establish the ID. For the December 14 regular meeting, use [the dated record check](agenda-history/2026-december/2026-12-14-record-check.md) for Simbli meeting 34087 and the posted minutes. Leave the official crosswalk fields blank until the public records support entries.
 
 **Try the saved example first.** From the repository root, run the [packet example](../scripts/simbli-review-example-packet.json) and then the [minutes-only example](../scripts/simbli-review-example-minutes.json). The first pass intentionally leaves the minutes out of scope even though a saved copy exists today.
 

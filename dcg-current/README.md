@@ -58,7 +58,7 @@ The [December 14 agenda and minutes are posted](../docs/board-portal/2026-12-14.
 | What do you need? | Open this |
 | --- | --- |
 | See how the three approved goals fit | [Visual and source links](upcoming-agendas/2026-december/README.md#see-how-the-goals-fit) |
-| See what the workshop could cover | [Proposed agenda and script](upcoming-agendas/2026-december/2026-12-14.md) · [Workshop checklist](upcoming-agendas/2026-december/workshop-checklist.md) |
+| Prepare for the next proposed goal review | [January 25 superintendent review handout](upcoming-agendas/2027-january/2027-01-25-superintendent-review-handout.md) |
 | Find questions families can ask | [Community questions](upcoming-agendas/2026-december/README.md#questions-community-members-may-ask) |
 | Find who brings the next update | [Open follow-ups](open-follow-ups.md) · [Assignments by owner](follow-ups/by-owner.md) |
 
