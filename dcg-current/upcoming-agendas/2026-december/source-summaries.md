@@ -1,5 +1,7 @@
 # December workshop · Public evidence in plain words
 
+**Archived case-study material.** Prepared for a proposed workshop. The [December 14 record](../../agenda-history/2026-december/2026-12-14-record-check.md) covers the regular meeting.
+
 **Independent summary.** Use these notes to prepare for the proposed December 14, 2026 workshop. The November 23 goal attachment and Board record establish what was approved. The questions and new progress measures in this workshop are proposals.
 
 ## DCG Strategic Roadmap

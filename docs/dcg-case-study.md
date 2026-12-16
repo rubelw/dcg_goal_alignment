@@ -2,37 +2,37 @@
 title: Dallas Center–Grimes Goal-Setting Case Study
 description: See what Dallas Center–Grimes approved, what the public records verify, and which goal-setting improvements the independent case study suggests.
 permalink: /dcg-case-study/
-last_modified: 2026-12-14
+last_modified: 2026-12-16
 ---
 
-**Independent, AI-assisted analysis · December 14, 2026.** This playbook has no affiliation with Dallas Center–Grimes Community School District.
+**Independent, AI-assisted analysis · Updated December 16, 2026.** This playbook has no affiliation with Dallas Center–Grimes Community School District.
 
-[Teacher support and pay planning]({{ '/dcg-case-study/teacher-support/' | relative_url }}) covers requests teachers can raise during evaluations and when to review the budget for salary talks.
+Follow Dallas Center–Grimes Board decisions, see how they connect to district goals, and find the records needed to check progress.
 
-## What the records show now
+## Latest decisions and progress
 
-<p class="dcg-evidence-date">Minutes reviewed through November 23, 2026 · Latest packet is for the December 14 meeting</p>
+<p class="dcg-evidence-date">Agenda, packet, and minutes reviewed through the December 14, 2026 regular meeting</p>
 
 <dl class="dcg-record-status">
   <div>
-    <dt>Board approved</dt>
+    <dt>District goals</dt>
     <dd>The Board adopted the Strategic Roadmap in July 2025 and approved all three 2026–27 superintendent goals on November 23. <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/district-goals.md">District goals and Roadmap</a> · <a href="{{ '/board-portal/2026-11-23.html' | relative_url }}#superintendent-goal-vote">November 23 vote</a></dd>
+  </div>
+  <div>
+    <dt>December 14 decisions</dt>
+    <dd>The Board approved the at-risk plan, the high school course book, and the updated Section 504 handbook. The consent vote included the high school site-plan application. The minutes record a regular meeting. No separate December workshop appears in the records reviewed. <a href="{{ '/board-portal/2026-12-14.html' | relative_url }}">December 14 agenda and minutes</a> · <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/agenda-history/2026-december/2026-12-14-record-check.md#december-16-reconciliation">Recorded votes and open questions</a></dd>
   </div>
   <div>
     <dt>Staff reported</dt>
     <dd>Staff reported work on school improvement, the high school project, and district finances. The packet adds a Portrait of a Graduate schedule, a high school site-plan application, and enrollment and budget figures. <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/agenda-history/2026-december/2026-12-14-record-check.md">Read the packet review</a></dd>
   </div>
   <div>
-    <dt>Decision pending</dt>
-    <dd>December Board action remains pending in the records reviewed. <a href="{{ '/board-portal/2026-12-14.html' | relative_url }}">Posted December 14 agenda</a> · <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-december/workshop-brief.md">December workshop brief</a></dd>
+    <dt>What comes next</dt>
+    <dd>The proposed January 25 review covers learning and student support, high school project milestones, and enrollment and finances. Comparable results, project approvals and costs, and forecast effects still need evidence. <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2027-january/2027-01-25-superintendent-review-handout.md">Proposed January 25 handout</a></dd>
   </div>
 </dl>
 
-[Full audit and prioritized recommendations · December 14](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/2026-12-14-dcg-full-audit.md) traces goals through plans, results, resources and Board follow-through. A direct check of the proposed at-risk handbook found a $68 difference between displayed expenditures and revenue, plus a $1 difference between revenue components and their displayed total. The cause and December Board action remain unverified. [Dated evidence check](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/agenda-history/2026-december/2026-12-14-record-check.md#december-14-audit-update--at-risk-funding-arithmetic).
-
-[Use the audit implementation and evidence return packet](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/audit-implementation.md) for plan versions, comparable results, project and finance controls, evaluation dates and capacity checks. These remain proposed district reporting requests.
-
-## Find what you need
+## Explore the case study
 
 <nav class="dcg-reader-links" aria-label="Case-study topics">
   <section>
@@ -54,6 +54,7 @@ last_modified: 2026-12-14
     <h3>Policies and staff work</h3>
     <ul>
       <li><a href="{{ '/dcg-case-study/workflows/' | relative_url }}">Policy workflows by category and role</a></li>
+      <li><a href="{{ '/dcg-case-study/teacher-support/' | relative_url }}">Teacher support and pay planning</a></li>
       <li id="student-threat-response-checklist"><span id="three-fictional-student-threat-checks"></span><span id="fictional-tabletop-results"></span><a href="{{ '/dcg-case-study/process-evaluations/' | relative_url }}">Process evaluation checklists and tabletop exercises</a></li>
       <li><a href="{{ '/dcg-case-study/workflows/policy-impacts/' | relative_url }}">Proposed policy impacts</a></li>
       <li><a href="{{ '/dcg-case-study/workflows/gaps/' | relative_url }}">Workflow gaps and issues</a></li>
@@ -62,14 +63,18 @@ last_modified: 2026-12-14
   </section>
 </nav>
 
-## AI-suggested improvements and documented district actions
+## Where the case study suggests improvements
+
+[Full audit and prioritized recommendations · December 14](https://github.com/rubelw/dcg_goal_alignment/blob/main/analysis/research/2026-12-14-dcg-full-audit.md) traces goals through plans, results, resources and Board follow-through. A direct check of the proposed at-risk handbook found a $68 difference between displayed expenditures and revenue, plus a $1 difference between revenue components and their displayed total. The minutes record approval of the plan. The cause of the differences and the match between the funding motion and application attachment remain open. [Dated evidence check](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/agenda-history/2026-december/2026-12-14-record-check.md#december-14-audit-update--at-risk-funding-arithmetic).
+
+[Use the audit implementation and evidence return packet](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/audit-implementation.md) for plan versions, comparable results, project and finance controls, evaluation dates and capacity checks. These remain proposed district reporting requests.
 
 <div class="dcg-recommendations">
   <section>
     <h3>School plans and district goals</h3>
     <dl>
       <div><dt>Suggested improvement</dt><dd><strong>Show how school plans support district goals.</strong> Use one school example to show the approved target, action, staff time or cost, comparable result, and next check.</dd></div>
-      <div><dt>What DCG has done</dt><dd>The Board adopted the Roadmap, and staff reported improvement and readiness work. The July packet includes a draft improvement plan. The September readiness attachment says FINAL. The December packet adds an at-risk program proposal and a Portrait of a Graduate schedule. A matching plan approval and comparable school result remain unverified in the reviewed records.</dd></div>
+      <div><dt>What DCG has done</dt><dd>The Board adopted the Roadmap, and staff reported improvement and readiness work. The July packet includes a draft improvement plan. The September readiness attachment says FINAL. The Board approved the at-risk plan on December 14. The packet also includes a Portrait of a Graduate schedule. Separate action on the improvement and readiness plans and comparable school results remain unverified.</dd></div>
       <div><dt>Next check</dt><dd>Ask for the dated plan in use and what changed. Check the decision record, then look for the same measure at the starting point and later check. The school-plan and budget proposal is awaiting a verified district response.<br><a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-december/goal-setting-evaluation-crosswalk.md#question-to-decision-crosswalk">W01 and W02 evidence</a> · <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/upcoming-agendas/2026-december/2026-12-09-proposal-to-practice.md">Proposal journal</a></dd></div>
     </dl>
   </section>
@@ -85,7 +90,7 @@ last_modified: 2026-12-14
     <h3>High school project progress</h3>
     <dl>
       <div><dt>Suggested improvement</dt><dd><strong>Put the approved high school plan beside actual progress.</strong> Give families one link with approved dates and budget, estimates, actual progress, and effects on classes.</dd></div>
-      <div><dt>What DCG has done</dt><dd>The approved superintendent goal calls for project milestones and monthly updates. November Operations reported design and phasing and an estimated bid window. The December packet includes the high school city site-plan application. The approved starting dates and budget and a public report showing both alongside progress remain unverified.</dd></div>
+      <div><dt>What DCG has done</dt><dd>The approved superintendent goal calls for project milestones and monthly updates. November Operations reported design and phasing and an estimated bid window. The December 14 consent vote included the high school site-plan application. The approved starting dates and budget and a public report showing both alongside progress remain unverified.</dd></div>
       <div><dt>Next check</dt><dd>Ask for the dated approval record and a public update link. Check the bid, construction start, spending, and how changes affect students.<br><a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md#w03">W03 progress</a> · <a href="https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/open-follow-ups.md#w11">W11 starting dates and budget</a></dd></div>
     </dl>
   </section>
@@ -101,7 +106,7 @@ last_modified: 2026-12-14
 
 ## High school addition and renovation
 
-**Public records checked December 11, 2026.** This independent case-study update uses district records. The latest Operations project report reviewed is from November 23. The December 14 packet adds the city site-plan application. It leaves the city’s decision, project schedule, budget, and classroom effects unverified.
+**Public records checked December 16, 2026.** This independent case-study update uses district records. The latest Operations project report reviewed is from November 23. The December 14 consent vote included the site-plan application. The record leaves the city’s decision, project schedule, budget, and classroom effects unverified.
 
 ### What the Board approved
 
@@ -142,6 +147,7 @@ The records reviewed do not establish a missed payment or misuse of bond proceed
 
 The suggestions come from the case study. Each district action needs a public source. A gap means the review has yet to verify a needed record or result.
 
+- **December 16, 2026 · Minutes review.** Added the December 14 votes and the proposed January reporting checks. The proposed December workshop has no separate meeting record in the sources reviewed.
 - **December 14, 2026 · Full audit.** Added the proposed at-risk funding arithmetic check and prioritized evidence requests. No new district decision or response was verified. Approved goals and live follow-up statuses remain unchanged.
 - **December 10, 2026 · First AI-assisted summary.** Recorded prior district actions above as starting evidence. The records reviewed do not yet show a district response to the proposed December school-plan and budget exercise.
 - When new public records arrive, add a dated entry showing the suggestion, the district’s response, the action or work verified, and any result still due. A motion can show approval. A later plan, report, or result can show what changed in practice. Credit a district action when it addresses the issue even if it began before the case-study suggestion. [How this review is updated](https://github.com/rubelw/dcg_goal_alignment/blob/main/dcg-current/monthly-record-review.md#refresh-the-case-study-summary)

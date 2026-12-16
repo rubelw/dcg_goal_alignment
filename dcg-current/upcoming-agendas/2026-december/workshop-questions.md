@@ -1,5 +1,7 @@
 # December 14 workshop · Questions to ask or resolve
 
+**Archived case-study material.** Prepared for a proposed workshop. The [December 14 record](../../agenda-history/2026-december/2026-12-14-record-check.md) covers the regular meeting.
+
 **Independent case-study checklist.** The roles, tasks, and dates are suggestions for discussion. Use the official minutes to confirm any Board direction. W07–W11 use case-study proposed Roadmap measures. Ask staff which measures DCG uses and where it reports results. A missing number for a proposed measure leaves the case-study question open.
 
 **Ask what the Board should see.** Which results belong in the annual scorecard? Which show that students benefited, which show that staff completed the work, and which show that a budget or project limit is at risk? [Board goal comparison](board-goal-review.md).

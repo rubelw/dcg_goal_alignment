@@ -1,5 +1,7 @@
 # December workshop audit · Make the goal discussion easier
 
+**Archived case-study material.** Prepared for a proposed workshop. The [December 14 record](../../agenda-history/2026-december/2026-12-14-record-check.md) covers the regular meeting.
+
 **Independent review · December 7, 2026.** This is an audit of the proposed workshop materials. Use the posted agenda to confirm what the Board can discuss or act on. The saved December precheck leaves the agenda, packet, and minutes pending. This audit records no new Board direction or changes to approved goals. [Draft agenda](2026-12-14.md) · [Approved November goals and minutes links](../../goals-and-progress.md)
 
 ## What makes the packet hard to use

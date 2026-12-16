@@ -20,4 +20,4 @@
 
 Start with the December 14 packet and minutes when available. For each open item, save the meeting date, agenda item, attachment and page, and the period the evidence covers. Match any new action to the exact motion and vote. Carry forward open items with the owner and next date. The saved packets through November 23 provide no December disposition.
 
-[Packet archive index](../../sources/README.md) · [Detailed evidence audit](2026-27-dcg-plan-record-check.md) · [December workshop tracker](dcg-december-2026-proposed-workshop-packet.md#follow-up-tracker).
+[Packet archive index](../../sources/README.md) · [Detailed evidence audit](2026-27-dcg-plan-record-check.md) · [Open follow-ups](dcg-december-2026-proposed-workshop-packet.md#follow-up-tracker).

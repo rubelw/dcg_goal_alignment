@@ -1,5 +1,7 @@
 # December 14 · Solo workshop rehearsal and fact check
 
+**Archived case-study material.** Prepared for a proposed workshop. The [December 14 record](../../agenda-history/2026-december/2026-12-14-record-check.md) covers the regular meeting.
+
 **Sample district goal read-back.** “For W01, the superintendent and secretary bring the current plan and any action that kept or revised the [May 2029 targets](../../district-goals.md#four-may-2029-targets). For W02, Teaching and Learning brings starting numbers and matching results through the superintendent. Both return January 25, proposed. Keep both open if the evidence is missing.”
 
 [Local workshop source summaries](source-summaries.md)

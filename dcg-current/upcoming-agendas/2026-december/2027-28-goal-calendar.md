@@ -1,5 +1,7 @@
 # Proposed 2027–28 DCG Board goal calendar
 
+**Archived case-study material.** Prepared for a proposed workshop. The [December 14 record](../../agenda-history/2026-december/2026-12-14-record-check.md) covers the regular meeting.
+
 **December workshop discussion draft · December 8, 2026.** All windows below are proposed. Use DCG’s regular-meeting pattern to plan next year while checking this year’s work. The workshop question is **“When do we need results, community input, and cost estimates so they can shape the spring budget and next year’s goals?”** [Verified regular-meeting cadence and minutes](../../review-calendar.md#annual-board-cadence-from-past-records)
 
 | Proposed window | Who brings what | What the Board decides or asks | What carries forward |

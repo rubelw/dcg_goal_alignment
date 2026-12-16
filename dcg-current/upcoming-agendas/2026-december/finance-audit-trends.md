@@ -1,5 +1,7 @@
 # DCG financial audits · What changed from FY24 to FY26?
 
+**Archived case-study material.** Prepared for a proposed workshop. The [December 14 record](../../agenda-history/2026-december/2026-12-14-record-check.md) covers the regular meeting.
+
 **Independent public-record review · December 7, 2026.** Use this handout for the proposed December workshop discussion of [SU-03 and W04](../../open-follow-ups.md#w04) on enrollment and finances. Each fiscal year ended June 30. The audits show past financial results and checks. Ask for a current forecast before drawing conclusions about next year’s services.
 
 ## What changed in the money?
