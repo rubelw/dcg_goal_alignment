@@ -1017,7 +1017,8 @@
         "title": "Exhibit 409.03-E(2) · Family and Medical Leave - Employee Family and Medical Leave Request Form",
         "path": "policies/verified/manual-2026-12-04/409-03-e-2.md",
         "workflows": [
-          "family-medical-leave"
+          "family-medical-leave",
+          "staff-leave-and-payroll"
         ]
       },
       {

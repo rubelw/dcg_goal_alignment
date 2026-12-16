@@ -2746,7 +2746,7 @@
       "roles": [
         "Substitute"
       ],
-      "task": "The saved handbook allows online cancellation until 12 hours before the assignment. If the system cannot cancel it, notify the school. For urgent cancellations, also email the substitute coordinator and administrative assistant.",
+      "task": "The saved July packet handbook allows cancellation in Absence Management up until 12 hours before the assignment starts. If the system cannot cancel it, notify the school. For an urgent cancellation, contact the school and also email both the Substitute Coordinator and the Administrative Assistant. Confirm the issued handbook, current cutoff, and after-hours backup.",
       "stale": false
     },
     {
@@ -4543,7 +4543,7 @@
       "roles": [
         "Employee"
       ],
-      "task": "Check the applicable vacation or leave eligibility and alert the district about an extended illness. A teacher injured by a student’s violent disruption at work may qualify for up to three days of physical recovery leave at full pay. For additional time, submit a request supported by a physician’s note for the Board’s decision. Confirm the initial leave form and intake route.",
+      "task": "Check the applicable vacation or leave eligibility and alert the district about an extended illness. A teacher injured by a student’s violent disruption at work may qualify for up to three days of physical recovery leave at full pay. For additional time, submit a request supported by a physician’s note for the Board’s decision. Confirm the initial leave form and intake route. The saved Family and Medical Leave Act request form serves a separate leave review. Verify which form and secure route apply to physical recovery leave.",
       "stale": false
     },
     {
@@ -4565,7 +4565,7 @@
       "roles": [
         "Business Office"
       ],
-      "task": "Check approved leave against the applicable policy and employment terms. If an employee works part of a day, adjust the leave so work time and leave equal the regular scheduled day. Verify any workers’ compensation decision before applying a sick-leave supplement, and confirm the secure payroll handoff and code.",
+      "task": "Check approved leave against the applicable policy and employment terms. If an employee works part of a day, adjust the leave so work time and leave equal the regular scheduled day. Verify any workers’ compensation decision before applying a sick-leave supplement, and confirm the secure payroll handoff and code. The Payroll and Benefits Specialist job description assigns timekeeping and absence-system support and payroll compliance advice. Confirm who sends the approved decision, who checks the agreement, and where payroll records corrections if the decision changes.",
       "stale": false
     },
     {
@@ -6072,7 +6072,7 @@
       "roles": [
         "Facilities staff"
       ],
-      "task": "The saved Head Custodian job description assigns documented building safety checks, including daily checks of building systems, grounds and parking lots, weekly playground equipment checks, and monthly building cleanliness checks. Confirm the issued building checklist, where checks are logged, and who receives and follows up on safety reports.",
+      "task": "The saved Head Custodian job description assigns documented building safety checks, including daily checks of building systems, grounds and parking lots, weekly playground equipment checks, and monthly building cleanliness checks. Confirm the issued building checklist, where checks are logged, and who receives and follows up on safety reports. The saved HVAC Technician job description also assigns daily operation and safety checks of boilers, rooftop units, air-handling units, and ventilation systems. Verify the HVAC check record and who handles exceptions.",
       "stale": false
     },
     {
