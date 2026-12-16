@@ -4745,11 +4745,11 @@
     "steps": [
       {
         "role": "Student or family",
-        "text": "Check eligibility and prerequisites. Get the teacher or counselor recommendation before enrolling."
+        "text": "Check eligibility and prerequisites. Get the teacher or counselor recommendation before enrolling. The saved 2026–27 course book directs juniors and seniors interested in DMACC online courses to their counselor and a parent permission form. It lists two credits per semester-long course."
       },
       {
         "role": "Building principal",
-        "text": "Check which rule applies before enrollment. Policy 602.30 allows express approval by the principal or counselor where it alone governs. Regulation 602.29-R(1) requires principal approval, gives a four-credit graduation limit, and describes a petition to the superintendent for more than four online courses. Verify which courses it covers and how the district counts credits and courses."
+        "text": "Check which rule applies before enrollment. Policy 602.30 allows express approval by the principal or counselor where it alone governs. Regulation 602.29-R(1) requires principal approval, gives a four-credit graduation limit, and describes a petition to the superintendent for more than four online courses. Verify which courses it covers and how the district counts credits and courses. For DMACC, confirm the issued parent permission form, approved course list, which courses need principal sign-off, and where staff record approval. The course book leaves application of the four-credit limit to those courses open."
       },
       {
         "role": "District office",
@@ -4766,6 +4766,11 @@
         "label": "Policy 602.30 · Virtual/On-Line Courses",
         "path": "policies/verified/manual-2026-12-04/602-30.md",
         "sha256": "c334f26a22c61c6398161ca27e3b51d91d1e0c3caa76d1dbc24197fd46353574"
+      },
+      {
+        "label": "2026–27 course book · DMACC online courses, PDF p. 9",
+        "path": "sources/dcg/board_meetings/public_packets/2025-11-24/regular_meeting/attachments/Course Description Book 2026-27_487103bzvrv21pvceipieoxqsi1tbm.pdf",
+        "sha256": "1dd73a15dc7ff125a79d5ff324b6c85f02439ba33e436a30af9ea45111c1f0bf"
       }
     ]
   },
@@ -7132,7 +7137,7 @@
       },
       {
         "role": "Superintendent",
-        "text": "For a probation, renewal or separation decision, check the signed contract and confirm notice requirements. The saved nonrenewal paragraph needs clarification before use as a deadline guide."
+        "text": "For a probation, renewal, or separation decision, verify the signed contract, any amendments, and the applicable notice route. Saved Policy 303.03 uses “not being renewed” in its automatic-extension clause. The saved evidence review distinguishes annual continuation, probationary nonrenewal, and consideration of termination for a nonprobationary administrator. Confirm the applicable route and notice before setting an individual deadline."
       }
     ],
     "sources": [
@@ -7145,6 +7150,11 @@
         "label": "Policy 303.03 · Administrator Contract and Contract Nonrenewal",
         "path": "policies/verified/manual-2026-12-04/303-03.md",
         "sha256": "4ccd32b1d896bc81a0175bb30e7a636d51865cac3e1e0f0e51d2a299085907c3"
+      },
+      {
+        "label": "Administrator contract extension and notice evidence",
+        "path": "docs/dcg-process-evaluation-gaps.md",
+        "sha256": "49aef2f280d309fc6b996e3d932779d551d4f0d31f7e08ed6493e93b274d5068"
       }
     ]
   },
@@ -7296,7 +7306,7 @@
       },
       {
         "role": "School Board",
-        "text": "Review the regulation before use under Policy 209.07. Use Policy 304.01 to flag differences from the Board’s intent."
+        "text": "Review the regulation before use under Policy 209.07. Use Policy 304.01 to flag differences from the Board’s intent. The August 12 agenda lists Regulations 503.11-R(1) and 503.11-R(2) in the second-reading group, and the minutes record approval of that group. For each revision, verify the submission instructions, the Board review record tied to the exact version, and the date staff first used it."
       },
       {
         "role": "Superintendent",
@@ -7318,6 +7328,11 @@
         "label": "Policy 209.07 · Review of Administrative Regulations",
         "path": "policies/verified/manual-2026-12-04/209-07.md",
         "sha256": "38289581c000a10e8b15828da5f755f7b490a68428e063b02ed53106a394bba5"
+      },
+      {
+        "label": "August 12 regulation review example and open handoff",
+        "path": "docs/dcg-process-evaluation-gaps.md",
+        "sha256": "49aef2f280d309fc6b996e3d932779d551d4f0d31f7e08ed6493e93b274d5068"
       }
     ]
   },
