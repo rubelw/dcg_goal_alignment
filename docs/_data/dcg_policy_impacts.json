@@ -2758,7 +2758,7 @@
         "Volunteer",
         "District office"
       ],
-      "task": "Complete the background check before volunteering with students.",
+      "task": "Policy 903.02 requires a background check before a volunteer interacts with students. The saved July packet handbook says the Administration Office processes the check. Confirm who approves screening and sends clearance to the building.",
       "stale": false
     },
     {
@@ -2769,7 +2769,7 @@
       "roles": [
         "School office staff"
       ],
-      "task": "The saved handbook directs staff to wait for clearance, record the volunteer and issue a badge at check-in.",
+      "task": "The saved July packet handbook tells the school to wait for administration to confirm clearance before allowing the person to volunteer. Enter the cleared volunteer in the database, make sure they sign in and out, and issue and collect a badge at each visit. The handbook calls for a record of days and hours worked. Confirm the issued handbook and who records clearance and verifies the assigned supervisor at sign-in.",
       "stale": false
     },
     {
@@ -2781,7 +2781,7 @@
         "School staff",
         "Volunteer"
       ],
-      "task": "Work under staff supervision, refer discipline concerns to the teacher, and sign out and return the badge at the end of the visit.",
+      "task": "The saved July packet handbook calls for direct supervision by professional staff. Refer discipline concerns to the teacher and sign out and return the badge at the end of the visit. Confirm where the school records the assigned supervisor.",
       "stale": false
     },
     {
@@ -3608,7 +3608,7 @@
       "roles": [
         "Student or family"
       ],
-      "task": "Ask the building principal to use school space for a student-led group unrelated to the curriculum.",
+      "task": "Ask the building principal to use school space for a student-led group unrelated to the curriculum. Under Policy 504.02, the group arranges supervision by a certified or classified employee for an approved meeting.",
       "stale": false
     },
     {
@@ -3619,7 +3619,7 @@
       "roles": [
         "Building principal"
       ],
-      "task": "Apply the rules for approved groups, which meet outside instruction and participate voluntarily. Check the facility-use regulation with the district because it has different language about student-led groups unrelated to the curriculum. Use the separate student council election guidelines.",
+      "task": "Under Policy 504.02, determine whether the group is curriculum-related. The principal or designee approves or denies the request. Approved groups may meet before the first class period or after the last, with voluntary student participation. The assigned employee monitors without participating or helping plan the meeting. Regulation 905.01-R(1) uses different eligibility language for student-initiated groups. Confirm which rule applies and where to log the decision and supervision. Use the separate student council election guidelines.",
       "stale": false
     },
     {
@@ -6578,7 +6578,7 @@
       "roles": [
         "Activities director"
       ],
-      "task": "Check availability and the group’s eligibility. Give school activities priority and confirm paperwork, charges and supervision. Check who approves alternate supervision and which eligibility rule applies to student-led groups.",
+      "task": "Check availability and eligibility, give school activities priority, and confirm forms and charges. Regulation 905.01-R(1) assigns the Activities Director the decision on how much supervision outside renters need and names the superintendent for special prior arrangements in place of district-employee supervision. Policy 905.01 routes special arrangements through the Activities Director or designee. Confirm which eligibility rule applies to student-led groups.",
       "stale": false
     },
     {
@@ -6611,7 +6611,7 @@
       "roles": [
         "Board secretary"
       ],
-      "task": "Keep facility-use request forms, proof of insurance, and the signed use contract on file. Confirm who signs and files any alternate supervision approval.",
+      "task": "Keep facility-use request forms, proof of insurance, and the signed use contract on file. The regulation requires written permission through a signed rental contract. Confirm who signs the alternate supervision approval and whether the decision is recorded on the contract or in a separate approval record.",
       "stale": false
     },
     {
