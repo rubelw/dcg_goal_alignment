@@ -8,6 +8,7 @@
     category: element.dataset.category,
     roles: JSON.parse(element.dataset.roles),
   }));
+  const groups = [...document.querySelectorAll("[data-workflow-group]")];
   const categories = [...category.options];
   const roles = [...role.options];
 
@@ -36,13 +37,45 @@
       workflow.element.hidden = !matches;
       if (matches) visible += 1;
     }
+    for (const group of groups) {
+      const matches = group.querySelectorAll("[data-workflow]:not([hidden])").length;
+      group.hidden = matches === 0;
+      group.querySelector("[data-workflow-group-count]").textContent = `(${matches})`;
+    }
     count.textContent = visible
       ? `${visible} ${visible === 1 ? "workflow" : "workflows"}`
       : "No workflows match. Choose another category or role.";
   }
 
-  category.addEventListener("change", showMatches);
+  function openLinkedWorkflow() {
+    if (!location.hash) return;
+    let id;
+    try {
+      id = decodeURIComponent(location.hash.slice(1));
+    } catch {
+      return;
+    }
+    const workflow = document.getElementById(id)?.closest("[data-workflow]");
+    if (!workflow) return;
+    if (workflow.hidden) {
+      category.value = "";
+      role.value = "";
+      showMatches();
+    }
+    workflow.closest("[data-workflow-group]").open = true;
+    workflow.open = true;
+    workflow.scrollIntoView();
+  }
+
+  category.addEventListener("change", () => {
+    showMatches();
+    if (category.value) {
+      document.querySelector("[data-workflow-group]:not([hidden])").open = true;
+    }
+  });
   role.addEventListener("change", showMatches);
   showMatches();
   filters.hidden = false;
+  openLinkedWorkflow();
+  window.addEventListener("hashchange", openLinkedWorkflow);
 })();
