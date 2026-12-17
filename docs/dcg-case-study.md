@@ -9,6 +9,14 @@ last_modified: 2026-12-16
 
 Follow Dallas Center–Grimes Board decisions, see how they connect to district goals, and find the records needed to check progress.
 
+<section class="dcg-record-status" aria-label="DCG organizational assessment">
+  <div>
+    <h2>DCG organizational assessment</h2>
+    <p>December 17, 2026 edition with the AI-led methods annex.</p>
+    <a class="button primary" href="{{ '/dcg-case-study/assessment/' | relative_url }}">Read the assessment and release note</a>
+  </div>
+</section>
+
 ## Latest decisions and progress
 
 <p class="dcg-evidence-date">Agenda, packet, and minutes reviewed through the December 14, 2026 regular meeting</p>
