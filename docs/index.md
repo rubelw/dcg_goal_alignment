@@ -10,6 +10,8 @@ last_modified: 2026-12-10
 
 <p><a href="{{ '/board-portal/' | relative_url }}">Open the DCG Board portal</a> · Find saved agendas, packets, and minutes.</p>
 
+<p><a href="https://github.com/rubelw/dcg_goal_alignment/discussions/494">Start with the GitHub Discussions welcome thread</a>. Ask a question, suggest an improvement, or report a source correction.</p>
+
 <section class="hero" aria-labelledby="start-title">
   <div class="hero-copy">
     <p class="eyebrow">Independent guide · No district affiliation</p>

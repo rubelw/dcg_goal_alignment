@@ -148,4 +148,6 @@ See who is involved, what the Board decided, who did the work, and how results c
 
 ## Help improve this guide
 
+[Start with the GitHub Discussions welcome thread](https://github.com/rubelw/dcg_goal_alignment/discussions/494). Ask a question, suggest an improvement, or report a source correction.
+
 **I’d like your feedback.** If you try the guide, tell me what helped and where you got stuck. [Open a GitHub issue](https://github.com/rubelw/dcg_goal_alignment/issues/new) if a step is hard to follow, a form or example is missing, or something is wrong. Ideas for new forms or examples are welcome too. Tell me what you were trying to do and link to the page or step if you can. Issues are public. Keep student names and private staff details out. [Try the 10-minute OER Commons review](analysis/guides/2027-28-start/oer-commons-review.md).
