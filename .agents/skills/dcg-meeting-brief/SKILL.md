@@ -1,6 +1,6 @@
 ---
 name: dcg-meeting-brief
-description: Use Codex to create a sourced DCG school board packet analysis and one-page infographic, compare the packet with historical DCG records, and explain each proposed policy change from red strikeouts and green highlights or a verified prior version.
+description: Use Codex to create a sourced DCG school board packet analysis and one-page infographic, compare the packet with historical DCG records, and explain each proposed policy change from red strikeouts and green highlights or a verified prior version. Also draft local Facebook previews, policy spotlights, and meeting recaps.
 ---
 
 # DCG meeting brief and infographic
@@ -18,6 +18,10 @@ Use the [DCG packet analysis prompt](references/packet-analysis-prompt.md) as th
 3. Compare each substantive topic with the most relevant earlier DCG record. Look through the monthly log, earlier minutes and packets, the goal register, topic reviews and, where useful, the same month in a previous year. Cite both dates and page or item locations. Explain whether the item is new, a repeat, a revision, evidence of progress, or still open. Compare like with like. If measures, time periods, or versions differ, show their definitions and leave the change unverified. Record gaps and conflicts without inferring outcomes from silence.
 4. For every policy, regulation, and exhibit on the agenda, follow [the policy review procedure](references/editorial-workflow.md#review-policy-changes). Summarize the practical effects separately from the draft wording and from any documented implementation.
 5. Write the plain-language analysis first, with an opening summary, key items and their statuses, historical comparisons, a complete policy-by-policy review, and sources. Use aggregate personnel or student facts. Keep private files and paths out of the outputs.
+
+## Draft Facebook posts
+
+Use the [Facebook drafting workflow](references/facebook-drafts.md) when asked for Facebook drafts or on an explicitly requested Facebook handoff from Simbli sync. Reuse the shared evidence handoff. A Facebook-only run ends after the local drafts and source checks are verified. All Facebook outputs are local review copies. Leave publishing and scheduling to the user outside this workflow.
 
 ## Save and verify
 
