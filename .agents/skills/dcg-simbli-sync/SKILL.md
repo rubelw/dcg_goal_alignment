@@ -28,6 +28,12 @@ Use the same dated meeting review across sync, analysis, Board Questions, and th
 - Reuse existing entries and link to the detailed evidence. Update only fields supported by new evidence. Use a review-only handoff when the user asks for an audit. Publish only when authorized.
 - For Simbli 34087, the December 16 check found the posted December 14 minutes. The [minutes record note](../../../sources/dcg/board_meetings/public_packets/2026-12-14/regular_meeting/minutes_and_transcripts/Simbli-34087-minutes.md) records verified actions. The [policy revision check](../../../policies/verified/updates-2026-12-16/README.md) records which adopted versions the manual displayed.
 
+## Hand off Facebook drafts
+
+Generate Facebook drafts only when the user explicitly asks for them for the meeting being synced. A routine sync, newly posted minutes, or approval of an earlier draft does not opt in. For regular syncs, skip the Facebook handoff.
+
+When the user opts in, pass matching usable packet, transcript, and minutes evidence to the [Draft Facebook posts section of the meeting-brief skill](../dcg-meeting-brief/SKILL.md#draft-facebook-posts). Give it the meeting ID, date, session, source versions, and minutes status. Generate a preview and supported policy spotlights from the packet. Use a matched transcript for the recap. When matching official minutes arrive and the user requests a refresh, revise the working recap and preserve any approved copy and its checksum. Reuse drafts when evidence is unchanged. Respect read-only and limited-scope requests. The Facebook handoff ends with local review copies. Never post, schedule, or queue Facebook content during sync.
+
 ## Hand off packet evidence for the three monthly tables
 
 When a packet or later minutes introduce a policy or handbook version, record its document ID, saved path, and whether the public record shows adoption. Pass the changed document to DCG analyze to check the workflows that cite the same policy or handbook, including replacements saved under new names.
