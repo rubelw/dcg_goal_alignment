@@ -38,13 +38,31 @@ The example ends in June. [See what closed and what goes to the superintendent f
 | [W02 · Building support](../../open-follow-ups.md#w02) | The saved 2025 profile lists Oak View as **Acceptable, Targeted Year 2** and DCG High School as **Commendable, No Support Required**. Verify the group and reason in the state notice. [Saved state profile](../../../sources/iowa-school-performance/dcg-2025.json) |
 | [W02 · Four-year graduation](../../open-follow-ups.md#w02) | The class of 2024 was **237 of 242 (97.93%)**. The class of 2025 was **246 of 263 (93.54%)**, down **4.39 percentage points**. The counts describe different graduating classes. [State figures](../../../analysis/research/dcg-state-metric-inventory.md#verified-dcg-figures) |
 
-**New test starting point.** Iowa treats spring 2026 Iowa LEAD English language arts and math results as a new starting point. Report them in their own rows once verified. Keep the 2024 and 2025 ISASP achievement rates as history. If a proposed target needs a new test or scoring rule, bring that change to the Board for review. [Iowa assessment guidance](https://educate.iowa.gov/pk-12/standards/assessment)
+**Spring 2026 starting numbers.** Districtwide, grades 3–11, **1,629 of 2,474 (65.8%)** met grade-level expectations in English language arts (ELA) and **1,501 of 2,469 (60.8%)** in math. Grade 5 math was **142 of 277 (51.3%)**. Grade 11 math was **103 of 266 (38.7%)**.
+
+Source: [Iowa district-by-grade workbook](https://educate.iowa.gov/media/13920/download?inline=), ELA and Math tabs, row 86, district 1576. The counts include qualifying partial-academic-year students who took Iowa LEAD or the Dynamic Learning Maps alternate assessment. Iowa excludes English learners in their first or second year enrolled in the U.S. Combined rates divide the sum meeting expectations by the sum of grade counts. Keep 2025 ISASP proficiency in its own historical series.
+
+The [Iowa school-by-grade workbook](https://educate.iowa.gov/media/13921/download?inline=) adds school and grade counts. The [math report](w02-math-report.md) records newly verified counts for DCG High School, DCG Middle School and Oak View.
+
+W07’s separate Grade 3 Reading measure remains open. The saved 2026 profiles report median math growth percentiles of **43 districtwide**, **46 at DCG High School**, **43 at DCG Middle School**, and **40 at Oak View**. The [math report](w02-math-report.md) lists all seven schools and the tested count behind each math growth percentile. The [Iowa Growth detail](https://www.iaschoolperformance.gov/ECP/StateDistrictSchool/DistrictDetails?DetailType=SGP&k=9615&y=2026) reports **2,194 tested students** in the district math growth group. The [Iowa Percent Students Not Assessed/Assessed detail](https://www.iaschoolperformance.gov/ECP/StateDistrictSchool/DistrictDetails?DetailType=Percent%20Students%20Assessed&k=9615&y=2026) shows **7 of 2,527** not assessed in math (**2,520 assessed**, calculated). Matching eligible counts for achievement and growth, grade-level growth counts, and classroom follow-through remain open. If a proposed target needs a new test or scoring rule, bring that change to the Board for review.
+
+## Grades 10–11 math
+
+**What the state results show.** In spring 2026, **132 of 290 grade 10 students (45.5%)** and **103 of 266 grade 11 students (38.7%)** met math grade-level expectations. These are two grade groups tested in the same spring. The results point to where to look for support needs. They do not show how the same students changed over time. The district’s median math growth percentile was **43**, compared with Iowa’s **50**, with **2,194 students** in the district growth chart. Growth compares students with peers who had similar prior scores. Keep 2025 ISASP proficiency in the historical series. [School-by-grade achievement workbook](https://educate.iowa.gov/media/13921/download?inline=) · [Iowa district Growth detail](https://www.iaschoolperformance.gov/ECP/StateDistrictSchool/DistrictDetails?DetailType=SGP&k=9615&y=2026) · [W02 math report](w02-math-report.md)
+
+**What Teaching and Learning could bring with the high school principal.**
+
+- For grades 10 and 11, name the courses and skills reviewed. Show a common unit check, the scoring rule, and counts of students eligible, assessed with a valid score, and meeting the mark. List missing checks and whether courses taught by one teacher are covered.
+- Name one change staff propose to try, who will lead it, and which students will receive the support. Bring group counts and keep individual records private.
+- At the **proposed January 25 review**, confirm a follow-up date and the evidence to bring. At that check, use the same skill and scoring rule with a comparable group. Show the before and after counts, how many received the support, and what staff propose to keep or change.
+
+W07’s separate Grade 3 Reading result stays open.
 
 ## What staff still need to bring
 
 | Follow-up and missing evidence | Owner | Proposed Board check | Local result and dated source |
 | --- | --- | --- | --- |
-| **W02 · Math.** School and grade results, who counts, and separate proficiency and growth measures. Bring the verified Iowa LEAD starting numbers or say what is still missing. Show what staff will try and when they will check again. [Blank math report](w02-math-report.md) | Teaching and Learning lead with Student Services | January 25, 2027 | |
+| **W02 · Math.** School and grade results, who counts, and separate proficiency and growth measures. Use the verified district and grade starting numbers above. Use the published school rows where available and bring matching eligible counts and grade-level growth counts. Show what staff will try and when they will check again. [Math report](w02-math-report.md) | Teaching and Learning lead with Student Services | January 25, 2027 | |
 | **W02 · Work-based learning.** Who qualifies, how participation is counted, and the latest requests, placements, unmet requests, and known barriers. | Teaching and Learning lead with career education | January 25, 2027 | |
 | **W02 · Oak View support.** State notice, group and reason if publicly shareable, matching school improvement plan, latest group results, support in place, and next check. | Teaching and Learning lead with Oak View principal | January 25, 2027 | |
 | **W02 · Graduation.** Check both cohort counts against state and local records. Bring what the high school can verify about the change and how it checks progress for current students. | High school principal with Counseling and Teaching and Learning | January 25, 2027 | |
@@ -56,7 +74,7 @@ The example ends in June. [See what closed and what goes to the superintendent f
 
 **Example for the proposed January review.** The historical figures above are available for discussion. The blank local results still need evidence. The next Board dates for any unresolved items would be set at the review.
 
-- **W02 stays open.** Teaching and Learning brings the verified Iowa LEAD starting numbers and Oak View evidence with the principal. The high school principal and Counseling bring the graduation cohort check. The career education lead brings work-based learning requests and placements. Teaching and Learning also brings the remaining unit-check evidence.
+- **W02 stays open.** The Iowa LEAD starting numbers are available. Teaching and Learning brings classroom follow-through and Oak View evidence with the principal. The high school principal and Counseling bring the graduation cohort check. The career education lead brings work-based learning requests and placements. Teaching and Learning also brings the remaining unit-check evidence.
 - **W08 stays open.** Student Services brings current attendance and dated support starts. Teaching and Learning brings matched skill checks. The superintendent reports what staff will try and when they will check again.
 
 **Secretary’s read-back.** “W02 and W08 stay open. For each item, record what came back, what is still missing, who brings it, and the next date.” Use the [central tracker](../../open-follow-ups.md#record-the-boards-response) to record any actual response. Use only public group results in the handoff. [Return to the proposed agenda](2027-01-25.md#superintendent-goal-follow-ups)
