@@ -1,5 +1,7 @@
 # DCG Board scorecard · Six areas of oversight
 
+[District goals and reporting gaps](../../dcg-current/district-goals.md) shows how the May 2029 targets and Roadmap connect to SU-01 through SU-03.
+
 **Independent review of public records · December 5, 2026.** Evidence covers the records reviewed through the November 23 Board meeting. The last column proposes who should report and when. DCG lists those meeting dates as tentative. Placement on an agenda is unverified. [DCG meeting calendar](https://dcgschools.com/school-board/)
 
 The Board approved the Strategic Roadmap on July 21, 2025, and the superintendent’s annual goals on November 23, 2026. The roadmap gives broad direction. The table identifies specific policies, targets, and votes where the records support them. [Roadmap vote](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=22616&T=1) · [November vote](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620&T=1)
@@ -14,3 +16,5 @@ The Board approved the Strategic Roadmap on July 21, 2025, and the superintenden
 | **Board effectiveness and succession** | Policy 216.02 encourages Board learning. Policy 202.04 covers vacancies. [Board training](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/216-02.md) · [Vacancies](https://github.com/rubelw/dcg_goal_alignment/blob/main/policies/verified/manual-2026-12-04/202-04.md) | October and November records show discussion of how to measure the superintendent’s goals. A Board self-check, a standard new-member handoff, and agreed superintendent scoring criteria and check dates are **unverified**. [October workshop](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33630&T=1) · [November minutes](https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031143&MID=33620&T=1) | **January 25, 2027 · Board president and secretary.** Bring a proposed Board self-check and handoff. Confirm public superintendent progress dates with the superintendent. |
 
 [Companion finance scorecard](dcg-finance-scorecard.md)
+
+[Open follow-ups by owner](../../dcg-current/follow-ups/by-owner.md) · [W02 · Learning and access results](../../dcg-current/open-follow-ups.md#w02) · [W03 · Facilities](../../dcg-current/open-follow-ups.md#w03) · [W04 · Finance](../../dcg-current/open-follow-ups.md#w04) · [W05 · Board feedback](../../dcg-current/open-follow-ups.md#w05)

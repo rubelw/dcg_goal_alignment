@@ -1,5 +1,7 @@
 # How the 2026–27 DCG goals fit
 
+[District goals and reporting gaps](../../dcg-current/district-goals.md) shows how the May 2029 targets and Roadmap connect to SU-01 through SU-03.
+
 [See the proposed superintendent goals and Board scorecard](superintendent-oversight-scorecard.md).
 
 **Independent guide. Reviewed December 4, 2026.** The school improvement targets below come from the July draft. The readiness targets also appear in the September attachment labeled FINAL. The November minutes record approval of the superintendent’s goals. Practice records use fictional results. [Source and progress audit](2026-27-dcg-plan-record-check.md#what-the-newly-archived-attachments-add)
