@@ -4,6 +4,12 @@
 
 [Monthly progress log](../../2026-27-monthly-log.md) · [Agenda template](../monthly-templates.md#january) · [Proposed agenda example](2027-01-25.md)
 
+## Learning and student support
+
+[Iowa LEAD results](2026-iowa-lead-audit.md) · [How students get extra help](academic-intervention-audit.md) · [January W02 handoff](w02-w08-handoff.md)
+
+[Download the SU-01 intervention scorecard (Excel)](https://raw.githubusercontent.com/rubelw/dcg_goal_alignment/d981b81d799e3f6a2ce14ef96e50eb8c1bb98b55/outputs/dcg-su01-20261231/SU-01-academic-intervention.xlsx)
+
 ## What to put on the draft agenda
 
 - **Regular business:** Attendance or quorum, visitors, agenda approval, prior minutes, bills, consent items, reports, old and new business as needed, financial statements, closing communications, and adjournment. [Regular meeting checklist](../agenda-patterns.md#core-items-for-a-regular-meeting)

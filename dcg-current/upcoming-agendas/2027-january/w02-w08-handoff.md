@@ -7,6 +7,10 @@
 
 **Proposed Board review · January 25, 2027.** Staff preparation is proposed for January 22. Reports go through the superintendent. The Iowa figures below are verified historical results. Staff can fill the blank cells with local group results and dated sources. [December evidence brief](../2026-december/iowa-profile-evidence-brief.md) · [Saved Iowa comparison](../../../analysis/research/dcg-iowa-performance-profile-audit.md)
 
+**W02 review materials** · [Iowa LEAD results](2026-iowa-lead-audit.md) · [How students get extra help](academic-intervention-audit.md) · [Download the SU-01 intervention scorecard (Excel)](https://raw.githubusercontent.com/rubelw/dcg_goal_alignment/d981b81d799e3f6a2ce14ef96e50eb8c1bb98b55/outputs/dcg-su01-20261231/SU-01-academic-intervention.xlsx)
+
+Use the scorecard for documented services and outcomes. State growth percentiles alone cannot establish how many students met their intervention goals.
+
 ## May 2029 targets · W01 and W02
 
 **Proposed dates.** Staff prepare by January 22, 2027. Board review is January 25, 2027. Reports go through the superintendent. Fill the blank cells only from dated evidence. [District goals](../../district-goals.md#four-may-2029-targets) · [December rehearsal](../2026-december/facilitator-rehearsal.md#solo-check--the-four-may-2029-district-targets).
@@ -45,6 +49,31 @@ Source: [Iowa district-by-grade workbook](https://educate.iowa.gov/media/13920/d
 The [Iowa school-by-grade workbook](https://educate.iowa.gov/media/13921/download?inline=) adds school and grade counts. The [math report](w02-math-report.md) records newly verified counts for DCG High School, DCG Middle School and Oak View.
 
 W07’s separate Grade 3 Reading measure remains open. The saved 2026 profiles report median math growth percentiles of **43 districtwide**, **46 at DCG High School**, **43 at DCG Middle School**, and **40 at Oak View**. The [math report](w02-math-report.md) lists all seven schools and the tested count behind each math growth percentile. The [Iowa Growth detail](https://www.iaschoolperformance.gov/ECP/StateDistrictSchool/DistrictDetails?DetailType=SGP&k=9615&y=2026) reports **2,194 tested students** in the district math growth group. The [Iowa Percent Students Not Assessed/Assessed detail](https://www.iaschoolperformance.gov/ECP/StateDistrictSchool/DistrictDetails?DetailType=Percent%20Students%20Assessed&k=9615&y=2026) shows **7 of 2,527** not assessed in math (**2,520 assessed**, calculated). Matching eligible counts for achievement and growth, grade-level growth counts, and classroom follow-through remain open. If a proposed target needs a new test or scoring rule, bring that change to the Board for review.
+
+## Where math results were below Iowa
+
+Spring 2026 Iowa LEAD achievement was below the statewide rate in two DCG grades. The gap uses the displayed rates for the same grade and test.
+
+| Grade | DCG met expectations | Iowa met expectations | DCG gap |
+| --- | ---: | ---: | ---: |
+| 5 | 142 of 277 (51.3%) | 52.7% | 1.4 percentage points below |
+| 11 | 103 of 266 (38.7%) | 41.5% | 2.8 percentage points below |
+
+[District-by-grade workbook, Math tab, DCG row 86 and State row 342](https://educate.iowa.gov/media/13920/download?inline=)
+
+**Six of seven schools had median math growth below the Iowa midpoint.** The district median was **43**, seven percentile points below the [state reference midpoint](https://www.iaschoolperformance.gov/ECP/Home/TechGuide#page=18) of **50**. Growth percentiles describe progress relative to students with similar prior scores. The gaps below are percentile points.
+
+| School | Median math growth percentile | Compared with the midpoint of 50 |
+| --- | ---: | ---: |
+| North Ridge Elementary | 35 | 15 below |
+| South Prairie Elementary | 38 | 12 below |
+| Oak View | 40 | 10 below |
+| DCG Middle School | 43 | 7 below |
+| DCG High School | 46 | 4 below |
+| Heritage Elementary | 46 | 4 below |
+| Dallas Center Elementary | 50 | At midpoint |
+
+[District Growth profile](https://www.iaschoolperformance.gov/ECP/StateDistrictSchool/DistrictDetails?DetailType=SGP&k=9615&y=2026) · [School growth counts and sources](w02-math-report.md#what-the-math-checks-show)
 
 ## Grades 10–11 math
 
