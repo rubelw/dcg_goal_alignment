@@ -40,6 +40,12 @@ Review new or revised handbooks and administrative procedures against applicable
 3. Compare specific steps, owners, deadlines, handoffs, exceptions, and records. Mark matches, differences, and unverified items, with the evidence needed to resolve gaps. Keep model guidance, binding requirements, adopted DCG text, and verified practice distinct.
 4. Record findings in the dated review. Keep verified Board actions visible while edition, distribution, and rollout questions remain open. Add scenarios only for verified steps. Use the [SAI handbook pilot](../../../analysis/research/dcg-sai-handbook-guidance-pilot.md#july-16-packet-replay) as the replay example.
 
+## Test draft and source changes
+
+When a packet, replacement file, vote or progress report changes a rule, handoff or measure, follow the [monthly testing steps](../../../dcg-current/monthly-record-review.md#test-draft-and-source-changes). Run the fictional pilot separately. Read the actual dated sources and compare the same cases before and after the change. Flag any document the automated checks missed.
+
+In the existing meeting review, cite the item, version and page. Explain each mismatch or missing record, who could verify it and when to recheck. Preserve earlier results when later evidence changes the answer. Keep the vote, published text, effective date, rollout and measured results separate.
+
 ## Review first-reading policy changes
 
 For each rollout, maintain tasks in the impact review data with a stable ID, department, proposed owner role, action, timing, and evidence needed to close. Keep proposed roles visible after adoption unless the public record confirms a district assignment. Rebuild the task register when minutes change the outcome or effective date. A first reading keeps tasks proposed. Verified adoption activates follow-up in the case study, while a changed draft needs recheck. A deferral puts tasks on hold, and a decision declining adoption closes the proposed rollout. Cite public completion evidence before closing an active task. Keep this register separate from the live follow-up tracker.
