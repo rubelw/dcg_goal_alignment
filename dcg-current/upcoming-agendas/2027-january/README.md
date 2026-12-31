@@ -28,7 +28,7 @@ The [five proposed Roadmap measures](../../goals-and-progress.md#proposed-roadma
 | [W08](../../open-follow-ups.md#w08) · Student support | Fall 2026 starts within 10 school days and counts of matched skill checks. | Dated support assignments, service logs, and skill checks. |
 | [W09](../../open-follow-ups.md#w09) · Staff | Fall 2026 teacher return counts, eligible prior-year teachers, and vacancies. | Prior-year and fall staffing rosters. |
 | [W10](../../open-follow-ups.md#w10) · Community | Family survey responses to the question about knowing where to get help. | Prior survey question and response export. |
-| [W11](../../open-follow-ups.md#w11) · Operations | Approved starting schedule and budget for the high school addition. | Dated project approvals. The [November Operations report](https://simbli.eboardsolutions.com/Meetings/Attachment.aspx?S=36031143&AID=632263&MID=33620) gives the staff estimate for bid readiness. |
+| [W11](../../open-follow-ups.md#w11) · Operations | Approved starting schedule and budget for the high school addition. | Dated project approvals. The [November Operations report](../../../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/Operations%20Board%20Report%20-%20Nov_632263l3gopba1re3sblvzndz4z2gl.pdf) gives the staff estimate for bid readiness. |
 
 ## Questions for the meeting
 
