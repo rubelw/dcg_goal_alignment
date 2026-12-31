@@ -8,3 +8,7 @@ PUBLIC-REVIEW.md
 /.local-voice-analysis/
 dcg-speaker-check/
 dcg-update-*-voice-paths.py
+
+# Private SU-01 rehearsal workbooks
+/outputs/dcg-su01-fictional*/
+/outputs/**/FICTIONAL-SU-01-*.xlsx
