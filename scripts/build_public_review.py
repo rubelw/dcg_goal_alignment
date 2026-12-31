@@ -9,6 +9,13 @@ from urllib.parse import unquote, urlsplit
 from update_follow_up_views import OWNER_VIEW, TRACKER, render_owner_view
 
 ROOT = Path(__file__).resolve().parents[1]
+LOCAL_WORKING_FILES = {
+    "analysis/guides/dcg-case-study-book.md",
+    "analysis/research/2026-12-12-weekly-workload-evidence-audit.md",
+    "analysis/research/dcg-process-catalog-coverage-audit.md",
+    "dcg-current/agenda-history/2026-december/2026-12-14-minutes-reconciliation-checklist.md",
+    "dcg-current/upcoming-agendas/2027-january/2027-01-25-superintendent-review-brief.md",
+}
 OMIT = {
     "analysis/guides/codex-goal-alignment-guide.md",
     "analysis/guides/document-change-tests-proposal.md",
@@ -19,6 +26,39 @@ PRIVATE_PATH = re.compile(
     r"sources/(?:external|dcg/board_meetings/archive)/|\.local-voice-analysis/",
     re.IGNORECASE,
 )
+
+
+# Add new Iowa downloads only after reviewing them for public distribution.
+PUBLIC_PROFILE_FILES = (
+    "dcg-2024.json",
+    "dcg-2025.json",
+    "iowa-2025.json",
+    "dcg-profile-performance-detail-2024-2026.csv",
+    "download-specifications.pdf",
+    "naep-iowa-2024.pdf",
+    "technical-guide.pdf",
+    "iowa-chronic-absence-district-2023.xlsx",
+    "iowa-chronic-absence-district-2024.xlsx",
+    "iowa-chronic-absence-district-2025.xlsx",
+    "iowa-isasp-district-2023.xlsx",
+    "iowa-isasp-district-2024.xlsx",
+    "iowa-isasp-district-2025.xlsx",
+)
+
+
+def public_profile_assets(directory):
+    """Select reviewed files without scanning for local research downloads."""
+    paths = [directory / name for name in PUBLIC_PROFILE_FILES]
+    for path in paths:
+        if path.is_symlink() or not path.is_file():
+            raise ValueError(f"Expected regular Iowa profile file: {path.name}")
+    return paths
+
+
+def is_local_working_file(relative):
+    """Exclude working papers even when building outside a Git checkout."""
+    return (relative in LOCAL_WORKING_FILES
+            or relative.startswith("analysis/guides/dcg-case-study-book/"))
 
 
 def load_archive_sources(register):
@@ -74,7 +114,8 @@ def build(out):
             *sorted(p for folder in ("roles", "annual-cycle", "forms", "examples", "reference", "dcg-current")
                     for p in (ROOT / folder).rglob("*.md")),
             *sorted(p for p in policy_dir.rglob("*.md") if p not in policy_copies)]
-    docs = [p for p in docs if p.relative_to(ROOT).as_posix() not in OMIT]
+    docs = [p for p in docs if (relative := p.relative_to(ROOT).as_posix()) not in OMIT
+            and not is_local_working_file(relative)]
     simbli_skill = ROOT / ".agents/skills/dcg-simbli-sync"
     docs.extend([simbli_skill / "SKILL.md", simbli_skill / "references/november-replay.md"])
     analyze_skill = ROOT / ".agents/skills/dcg-analyze"
@@ -161,10 +202,7 @@ def build(out):
     assets.append(policy_sources / "iasb-2027-public-policy-agenda.pdf")
     profile_dir = ROOT / "sources/iowa-school-performance"
     docs.append(profile_dir / "README.md")
-    for pattern in ("iowa-isasp-district-*.xlsx", "iowa-chronic-absence-district-*.xlsx"):
-        assets.extend(sorted(profile_dir.glob(pattern)))
-    assets.extend(sorted(profile_dir.glob("*.json")))
-    assets.extend(sorted(profile_dir.glob("*.pdf")))
+    assets.extend(public_profile_assets(profile_dir))
     assets.extend([
         ROOT / "sources/iowa-draft-standards/2026-11-computer-science-ai-data-science-draft.pdf",
         ROOT / "analysis/research/iowa-draft-standards/inventory.csv",
@@ -187,6 +225,8 @@ def build(out):
         if resolved in included or any(resolved in p.parents for p in included):
             return match[0]
         relative = resolved.relative_to(ROOT).as_posix()
+        if is_local_working_file(relative):
+            return label
         if resolved.parent == verified_manual / "pdf" and resolved.suffix == ".pdf":
             transcription = verified_manual / (resolved.stem + ".md")
             if transcription in included:
