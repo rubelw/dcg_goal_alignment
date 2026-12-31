@@ -56,6 +56,23 @@ python3 scripts/cache_dcg_packet_ocr.py "/path/to/saved/meeting-folder"
 
 Use the text path printed by the helper for later searches. The cache keeps searchable page text and adds OCR text for pages without it, in the original page order. The cache stays in the ignored local archive. The page-aware cache uses a new version folder. Repeat runs reuse its text for unchanged PDFs, including copies with a different filename. The original PDFs stay intact. Check any finding against the original page before citing it.
 
+## Test draft and source changes
+
+When a policy, handbook or plan changes, check what a family or staff member would do next. Repeat the affected checks when a form, vote, effective date or measure changes.
+
+1. **Start with the rule in use.** Cite the adopted text, issued handbook and linked forms by date and page. Test an ordinary case, a deadline or exception if one applies, and a step that should stay the same.
+2. **Try the same cases on the draft.** Compare who acts, what starts the clock and how staff record completion. For a progress claim, compare the student groups, counts, measure and time periods. Explain any intended change and test the replacement step.
+3. **Record both results.** In the dated review, give the item, version, expected result and evidence for each case. Mark **Pass** when the evidence supports the expectation, **Fail** when it shows a mismatch and **Blocked** when evidence is missing. Name the next record, who could supply it and when to check again.
+4. **Return after the vote.** Match the motion to the posted text. Check the effective date separately. Use [dated process evidence](../analysis/guides/dcg-test-driven-governance.md#check-the-order-of-real-events) to verify what happened next. Keep unverified steps open.
+
+### Run the checks from the repository root
+
+- **Practice.** Run `python3 scripts/check_document_change_pilot.py`. The fictional leave, Section 504 and school improvement examples deliberately give 3 passes, 2 failures and 2 blocked checks. Check the results as well as the exit code. The pilot returns 1 for any failure or block, 0 for all passes and 2 for invalid input. It reads a practice file. It does not inspect the meeting packet.
+- **Policy and handbook changes.** Follow the [document suite guide](../analysis/guides/dcg-document-checks.md#before-requesting-approval). Use `python3 scripts/check_dcg_document_suite.py --staged` for staged changes. For committed changes, run `python3 scripts/check_dcg_document_suite.py --against origin/main` if that is the reviewed base. Save the before and after results. If nothing matched, check the file mapping and review the source directly.
+- **Follow-through.** Run `python3 scripts/check_dcg_process_trace.py` to check the order of recorded events. Report unverified events separately. Read the source before crediting staff action or a change in results.
+
+For example, the [December 14 draft checks](agenda-history/2026-december/2026-12-14-policy-draft-tests.md) flagged two contacts in Regulation 102-R(1). The [later record check](agenda-history/2026-december/2026-12-14-record-check.md#december-16-reconciliation) identifies the Associate Superintendent for formal filing. How staff record receipt and route overlapping complaints remains open.
+
 ## Check public personnel actions
 
 Use one dated review for public hires, resignations, retirements, terminations, transfers, and other contract changes. Check both the consent list and separate motions. Match by meeting ID and item, then match each listed action across packet versions and minutes so it counts once. Keep the vote date and effective date separate. Record whether the action was proposed, approved, deferred, or rescinded and whether it took effect. Flag missing lists and uncertain matches.

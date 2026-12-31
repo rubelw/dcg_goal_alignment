@@ -76,6 +76,12 @@ Prioritize handoffs that affect safety, privacy, or family access. Verify who se
 
 For each material change, check the proposed wording against the governing records, run a fictional case through the staff handoffs, and check dated evidence of implementation after adoption. Keep a separate result and source for each check. A wording check can pass while an agreement check blocks rollout, as in the December Policy 405.09 review. A fictional rehearsal records what happened in the exercise. Staff records are still needed to verify actual implementation.
 
+## Long-term objective · Test changes to district records
+
+For each material change to a policy, handbook or strategic plan, [test the current and proposed versions](../dcg-current/monthly-record-review.md#test-draft-and-source-changes) with the same case. Cover an ordinary request, an exception or deadline where relevant, and one step that should still work. For a changed measure, check who counts and which periods can be compared.
+
+A review is complete when each case has a dated source, an expected result, a result for each version and a next check for any gap. Count passes, failures and blocked checks separately. Recheck affected cases when the text, form, decision or effective date changes.
+
 ## Proposed progress-report checks for the approved superintendent goals
 
 Use these checks in the next progress review. The November 23 approved wording stays in the [goal record](../dcg-current/goals-and-progress.md). The checks below are case-study proposals.
