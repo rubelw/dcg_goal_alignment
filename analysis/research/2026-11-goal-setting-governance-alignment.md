@@ -86,9 +86,9 @@ These are alignment checks on the written goal areas, not a finding that any goa
 
 ### DCG policy
 
-- [Policy 103, Long-Range Needs Assessment (district policy index)](https://dcgschools.com/school-board/) — adopted; last revised/reviewed October 27, 2025.
-- [Policy 302.05, Superintendent Evaluation (district policy index)](https://dcgschools.com/school-board/) — adopted; last revised/reviewed December 1, 2021.
-- [Policy 200.03, Responsibilities of the Board of Directors (district policy index)](https://dcgschools.com/school-board/) — adopted; last reviewed June 1, 2022.
-- [2026–2027 Superintendent Goal Areas (district records index)](https://dcgschools.com/school-board/) — supplied by the user; approval date is not stated.
+- [Policy 103, Long-Range Needs Assessment](../../policies/snapshot/policy-103-long-range-needs-assessment-a42a2d2c3b.md) — adopted; last revised/reviewed October 27, 2025.
+- [Policy 302.05, Superintendent Evaluation](../../policies/snapshot/policy-302-05-superintendent-evaluation-99a23a7e90.md) — adopted; last revised/reviewed December 1, 2021.
+- [Policy 200.03, Responsibilities of the Board of Directors](../../policies/snapshot/policy-200-03-responsibilities-of-the-board-of-directors-d6911488c9.md) — adopted; last reviewed June 1, 2022.
+- [2026–2027 Superintendent Goal Areas](../../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/2026-2027%20Superintendent%20Goal%20Areas%20-%20Dr.%20Scott%20Blum%20%282%29%20%281%29_632711l3gopba1re3sblvzndz4z2gl.pdf) — supplied by the user; approval date is not stated.
 
 The November transcript is not a verbatim certified record, has no speaker diarization, and does not include the exact meeting date or video URL. Confirm the precise discussion, motion, vote, and any December follow-up in official minutes, the meeting packet, and the recording. This review identifies governance alignment issues from the available documents; it is not a legal opinion about compliance.

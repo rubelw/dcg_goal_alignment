@@ -10,7 +10,7 @@ The school and program names come from district sources. All 2027–28 goals, co
 
 ## The three superintendent objectives
 
-The supplied [2026–27 Superintendent Goal Areas, pp. 1–4 (district records index)](https://dcgschools.com/school-board/) contains the three objectives and associated measures. Its publication and Board approval dates remain unverified. Page 4 is a summary. The IDs and 2027–28 commitments below are additions for this exercise. [Superintendent goal inventory](../../workflow/03_organization_inventories/dcg_superintendent.md)
+The supplied [2026–27 Superintendent Goal Areas, pp. 1–4](../../../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/2026-2027%20Superintendent%20Goal%20Areas%20-%20Dr.%20Scott%20Blum%20%282%29%20%281%29_632711l3gopba1re3sblvzndz4z2gl.pdf) contains the three objectives and associated measures. Its publication and Board approval dates remain unverified. Page 4 is a summary. The IDs and 2027–28 commitments below are additions for this exercise. [Superintendent goal inventory](../../workflow/03_organization_inventories/dcg_superintendent.md)
 
 | ID and source | What the supplied document calls for | Proposed practice goal for the superintendent |
 | --- | --- | --- |

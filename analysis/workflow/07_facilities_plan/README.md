@@ -23,4 +23,4 @@ A facilities plan does not set the district’s broader long-term direction for 
 
 ## Source
 
-User-provided [2026–2027 Superintendent Goal Areas PDF (district records index)](https://dcgschools.com/school-board/), pp. 1–3. See also the existing [superintendent goal gap analysis](../../research/2026-2027-superintendent-goal-alignment-gap-analysis.md).
+User-provided [2026–2027 Superintendent Goal Areas PDF](../../../sources/dcg/board_meetings/public_packets/2026-11-23/regular%20meeting/2026-2027%20Superintendent%20Goal%20Areas%20-%20Dr.%20Scott%20Blum%20%282%29%20%281%29_632711l3gopba1re3sblvzndz4z2gl.pdf), pp. 1–3. See also the existing [superintendent goal gap analysis](../../research/2026-2027-superintendent-goal-alignment-gap-analysis.md).
