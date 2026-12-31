@@ -2,12 +2,19 @@
 AGENTS.md
 PUBLIC-REVIEW.md
 /.idea/
+/.venv/
 /sources/dcg/board_meetings/archive/
+
+# Local reference copies pending review for public redistribution
+/sources/external/
 
 # Private voice-analysis tools and working files
 /.local-voice-analysis/
 dcg-speaker-check/
 dcg-update-*-voice-paths.py
+
+# Local Facebook drafts and source checks
+/.local-facebook-drafts/
 
 # Private SU-01 rehearsal workbooks
 /outputs/dcg-su01-fictional*/
