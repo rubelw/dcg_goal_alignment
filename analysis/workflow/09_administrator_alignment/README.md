@@ -87,7 +87,7 @@ Use one row per administrator goal:
 
 ## Source files and official references
 
-- Local DCG policies in the repository: [Policy 300 (district policy index)](https://dcgschools.com/school-board/), [Policy 303.05 (district policy index)](https://dcgschools.com/school-board/), and [Policy 303.06 (district policy index)](https://dcgschools.com/school-board/). The local copies say these policies were last reviewed/revised July 1, 2021 or December 1, 2021; confirm the current policy database before formal use.
+- Local DCG policies in the repository: [Policy 300](../../../policies/snapshot/policy-300-role-of-school-district-administration-3fc20b3386.md), [Policy 303.05](../../../policies/snapshot/policy-303-05-administrator-duties-e2127815b5.md), and [Policy 303.06](../../../policies/snapshot/policy-303-06-administrator-evaluation-867b4699d1.md). The local copies say these policies were last reviewed/revised July 1, 2021 or December 1, 2021; confirm the current policy database before formal use.
 - [Iowa Code § 284A.4](../../../sources/iowa-law/284A.4.pdf), [§ 284A.6](../../../sources/iowa-law/284A.6.pdf), and [§ 284A.7](../../../sources/iowa-law/284A.7.pdf) (2026).
 - [Iowa Code § 280.12](../../../sources/iowa-law/280.12.pdf) and [Iowa Administrative Code 281—12.8](../../../sources/iowa-law/10-28-2026.281.pdf) for SIAC, achievement goals, needs assessment, and community input.
 - [IASB Superintendent Evaluation: A Guide for Board–Superintendent Teams](https://www.ia-sb.org/docs/default-source/learning-hub/_suptevalfeb25_26-resources.pdf) and [IASB Standards for Effective School Boards](https://www.ia-sb.org/toolbox/standards-for-effective-school-boards) are professional guidance, not law.

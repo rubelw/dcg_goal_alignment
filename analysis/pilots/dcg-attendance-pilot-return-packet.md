@@ -6,7 +6,7 @@
 
 - **Historical baseline:** Iowa reports 475 of 3,647 DCG K–12 students chronically absent (13.02%) in 2024–25. This is a districtwide reporting measure. [Iowa workbook, row 85](https://educate.iowa.gov/media/11856/download)
 - **District direction:** The published roadmap identifies student supports. The supplied Policy 501.09 identifies fostering attendance and reducing barriers as a priority. That supplies a policy connection. The secretary should confirm the applicable Board goal record before attributing a numeric target to the Board. [District roadmap](https://dcgschools.com/dallas-center-grimes-csd-strategic-plan/)
-- **Local procedures to check:** The supplied copies of [Policy 501.09 (district policy index)](https://dcgschools.com/school-board/) and [Regulation 501.09-R(1) (district policy index)](https://dcgschools.com/school-board/) show July 21, 2025 revision dates. The policy copy describes absence based on hours in the district’s quarter or term. Keep that operational definition separate from the state annual scorecard. Confirm the live versions before making procedural changes.
+- **Local procedures to check:** The supplied copies of [Policy 501.09](../../policies/snapshot/policy-501-09-chronic-absenteeism-and-truancy-a35be3fed8.md) and [Regulation 501.09-R(1)](../../policies/snapshot/regulation-501-09-r-1-chronic-absenteeism-and-truancy-62852061d0.md) show July 21, 2025 revision dates. The policy copy describes absence based on hours in the district’s quarter or term. Keep that operational definition separate from the state annual scorecard. Confirm the live versions before making procedural changes.
 
 ## Workshop record and tracker
 
